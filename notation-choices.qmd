@@ -1116,12 +1116,14 @@ Write it as the cardinality of the set of indices, such as `\card{B_t}`, because
 
 ## The training set {#sec-training-set}
 
-We write the training set as $\trainset$, from the macro `\trainset`, a calligraphic T.
+We write the training set as $\trainset$, a calligraphic T,
+from the macro `\trainset`.
 Hastie, Tibshirani and Friedman write it the same way,
 as the set $\mathcal{T}$ that a prediction model is estimated from
 [@hastie2009esl, Section 7.2, p. 219].
 A single letter keeps the subscripts of a fitted model short:
-the fitted model on the training set is `\fitmodf{\trainset}`, which prints $\fitmodf{\trainset}$.
+the fitted model on the training set is `\fitmodf{\trainset}`,
+which prints $\fitmodf{\trainset}$.
 The macro used to print $\mathcal{D}_{\text{train}}$.
 The validation and test sets keep $\valset$ and $\testset$.
 Other sources write $\mathcal{D}$, $\mathcal{D}_{\text{train}}$, or $\mathbf{X}$ and $\mathbf{t}$ for the training set;
