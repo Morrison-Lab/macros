@@ -188,6 +188,7 @@ macros,symbol,interpretation
 \Coef,\Coef{a},uppercase regression coefficient for covariate (B_x)
 \coef,\coef{a},regression coefficient for covariate (β_x)
 \coll \scrC \collection,\coll,collection of sets symbol 𝒞
+\concmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{\Theta})"
 \condcdf,\condcdf{a}{b},"conditional cumulative distribution function F(A | B), \condcdf{A}{B}"
 \condCov,\condCov{a}{b}{c},"conditional covariance Cov(A, B | C), \condCov{A}{B}{C}"
 \condE,\condE{a}{b},"conditional expected value E[A | B], \condE{A}{B}"
