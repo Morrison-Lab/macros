@@ -705,6 +705,7 @@ window.Quarto = {
   <li><a href="#sec-estimand-estimator-symbols" id="toc-sec-estimand-estimator-symbols" class="nav-link" data-scroll-target="#sec-estimand-estimator-symbols">Symbols for estimands and estimators</a></li>
   <li><a href="#sec-bias-variance-symbols" id="toc-sec-bias-variance-symbols" class="nav-link" data-scroll-target="#sec-bias-variance-symbols">Short symbols for the pieces of the bias-variance decomposition</a></li>
   <li><a href="#sec-single-variance-symbol" id="toc-sec-single-variance-symbol" class="nav-link" data-scroll-target="#sec-single-variance-symbol">One symbol for a variance</a></li>
+  <li><a href="#sec-concentration-matrix" id="toc-sec-concentration-matrix" class="nav-link" data-scroll-target="#sec-concentration-matrix">The concentration matrix</a></li>
   <li><a href="#sec-noise-deviation-error" id="toc-sec-noise-deviation-error" class="nav-link" data-scroll-target="#sec-noise-deviation-error">Noise, deviation and error</a></li>
   <li><a href="#sec-deviation-difference" id="toc-sec-deviation-difference" class="nav-link" data-scroll-target="#sec-deviation-difference">A deviation and a difference</a></li>
   <li><a href="#sec-italic-upright" id="toc-sec-italic-upright" class="nav-link" data-scroll-target="#sec-italic-upright">Italic and upright</a></li>
@@ -956,6 +957,25 @@ window.Quarto = {
 <li>A capital <span class="math inline">\(V\)</span> collides with <code>\V</code> and with the variance function <span class="math inline">\(V(\mu)\)</span> of a generalized linear model.</li>
 </ul>
 <p>The precision <span class="math inline">\(\tau\)</span> (<code>\precision</code>) stays a separate symbol, because it is the reciprocal of the variance.</p>
+</section>
+<section id="sec-concentration-matrix" class="level2">
+<h2 class="anchored" data-anchor-id="sec-concentration-matrix">The concentration matrix</h2>
+<p>We write the inverse of a covariance matrix as <span class="math inline">\(\concmat = \invn{\matr{\covmat}}\)</span> (<code>\concmat</code>), a bold upright <span class="math inline">\(\Theta\)</span>. The bold <span class="math inline">\(\matr{\covmat}\)</span> is how the pds notes write the covariance matrix of a random vector, because <code>\covmat</code> alone prints a plain <span class="math inline">\(\covmat\)</span>. We call the inverse the concentration matrix, and give “precision matrix” as an alias. <a href="https://en.wikipedia.org/wiki/Precision_(statistics)">Precision (statistics)</a> on Wikipedia gives both names. We prefer “concentration matrix” so that the matrix is not confused with precision, the classification metric.</p>
+<p>Other books use these symbols and names:</p>
+<ul>
+<li>Hastie, Tibshirani, and Friedman use <span class="math inline">\(\Theta = \Sigma^{-1}\)</span> in undirected graphical models and the graphical lasso <span class="citation" data-cites="hastie2009esl">(<a href="#ref-hastie2009esl" role="doc-biblioref">Hastie et al. 2009, sec. 17.3</a>, p.&nbsp;630)</span>.</li>
+<li>Murphy writes <span class="math inline">\(\Lambda = \Sigma^{-1}\)</span> and calls it “the precision matrix or concentration matrix” <span class="citation" data-cites="murphy2012mlapp">(<a href="#ref-murphy2012mlapp" role="doc-biblioref">Murphy 2012, sec. 2.5.2</a>, p.&nbsp;46)</span>.</li>
+<li>Bishop writes <span class="math inline">\(\Lambda \equiv \Sigma^{-1}\)</span> and calls it the precision matrix <span class="citation" data-cites="bishop2006prml">(<a href="#ref-bishop2006prml" role="doc-biblioref">Bishop 2006, sec. 2.3</a>, Equation 2.68, p.&nbsp;85)</span>.</li>
+</ul>
+<p>We did not use <span class="math inline">\(\Lambda\)</span>, because the macros already print <span class="math inline">\(\Lambda\)</span> for five other objects:</p>
+<ul>
+<li>the cumulative hazard (<code>\cuhaz</code>),</li>
+<li>the diagonal matrix of eigenvalues (<code>\Eigvals</code>),</li>
+<li>a grid of penalty values (<code>\penaltygrid</code>),</li>
+<li>a random rate (<code>\rvrate</code>),</li>
+<li>and the likelihood-ratio statistic (<code>\lrstat</code>).</li>
+</ul>
+<p>The italic <span class="math inline">\(\Theta\)</span> of <code>\Param</code> and <code>\Paramspace</code> names a parameter or a parameter space; the bold upright <span class="math inline">\(\concmat\)</span> is a matrix, and <code>\matr</code> makes every other matrix bold in the same way.</p>
 </section>
 <section id="sec-noise-deviation-error" class="level2">
 <h2 class="anchored" data-anchor-id="sec-noise-deviation-error">Noise, deviation and error</h2>
