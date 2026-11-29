@@ -838,6 +838,20 @@ which names the set instead of restating its defining inequality.
 Other sources write $B(\vx, r)$,
 and some write $N_r(\vx)$ for a neighborhood.
 
+## The tolerance in a probability bound {#sec-tolerance-notation}
+
+We write the tolerance in a concentration bound,
+the distance by which an average may miss its mean,
+as $\tol$, from the macro `\tol`.
+Hoeffding's inequality then reads
+$\Pf{\abs{\erf{\est{\theta}}} > \tol} \le 2 \e{-2 \tol^2 n}$.
+The estimation error $\erf{\est{\theta}}$ already prints $\varepsilon$,
+so writing the tolerance as `\tolout` would put two epsilons with different meanings in one line.
+Wikipedia's statement of Hoeffding's inequality also writes the tolerance as $t$
+[@wikipedia_hoeffdings_inequality].
+Keep `\tolout` for the $\varepsilon$ of an $\varepsilon$-$\delta$ statement,
+where no estimation error appears.
+
 ## Probability notation {#sec-probability-notation}
 
 A random variable is a function of the outcome of a random experiment, as in [the stochastic process example](#exm-stochastic-process-slots).

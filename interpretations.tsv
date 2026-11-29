@@ -1276,6 +1276,7 @@ name	interpretation
 \lingrad	linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})
 \lingradf	linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
 \tolout	an output tolerance (the epsilon of an epsilon-delta statement) (prints \varepsilon)
+\tol	the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error ε appears in the same expression (prints t)
 \tolin	an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta)
 \smallconst	a small positive constant (a small step, cutoff or half-width) (prints \varepsilon)
 \machineps	machine epsilon (prints \varepsilon)
