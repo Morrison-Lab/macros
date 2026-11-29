@@ -1324,7 +1324,8 @@
 \def\covmat{\Sigma}
 \def\hcovmat{\hat{\Sigma}}
 \def\ecovmat{\est{\covmat}}
-\def\concmat{\matr{\Theta}}
+\def\concmat{\matr{K}}
+\def\precmat{\concmat}
 \def\corpar{\rho}
 \def\noise{\varepsilon}
 \def\Noise{\varepsilon}
@@ -1447,8 +1448,9 @@
 \def\universe{\Omega}
 \def\lowend{\alpha}
 \def\highend{\beta}
-\def\precision{\tau}
-\def\hprecision{\hat{\tau}}
+\def\conc{\kappa}
+\def\precision{\conc}
+\def\hprecision{\hat{\conc}}
 \def\eprecision{\est{\precision}}
 \def\mahal{\Delta}
 \def\mahaldist{\delta}
