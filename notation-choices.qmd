@@ -523,12 +523,19 @@ so that the matrix is not confused with precision, the classification metric.
 
 Other books use these symbols and names:
 
--   Hastie, Tibshirani and Friedman write $\Theta = \Sigma^{-1}$ for undirected graphical models and the graphical lasso [@hastie2009esl, Section 17.3, p. 630].
+-   Hastie, Tibshirani, and Friedman use $\Theta = \Sigma^{-1}$ in undirected graphical models and the graphical lasso [@hastie2009esl, Section 17.3, p. 630].
 -   Murphy writes $\Lambda = \Sigma^{-1}$ and calls it "the precision matrix or concentration matrix" [@murphy2012mlapp, Section 2.5.2, p. 46].
 -   Bishop writes $\Lambda \equiv \Sigma^{-1}$ and calls it the precision matrix [@bishop2006prml, Section 2.3, Equation 2.68, p. 85].
 
-We did not use $\Lambda$, because the macros already print $\Lambda$ for five other objects:
-the cumulative hazard (`\cuhaz`), the diagonal matrix of eigenvalues (`\Eigvals`), a grid of penalty values (`\penaltygrid`), a random rate (`\rvrate`) and the likelihood-ratio statistic (`\lrstat`).
+We did not use $\Lambda$,
+because the macros already print $\Lambda$ for five other objects:
+
+-   the cumulative hazard (`\cuhaz`),
+-   the diagonal matrix of eigenvalues (`\Eigvals`),
+-   a grid of penalty values (`\penaltygrid`),
+-   a random rate (`\rvrate`),
+-   and the likelihood-ratio statistic (`\lrstat`).
+
 The italic $\Theta$ of `\Param` and `\Paramspace` names a parameter or a parameter space;
 the bold upright $\concmat$ is a matrix,
 and `\matr` makes every other matrix bold in the same way.
