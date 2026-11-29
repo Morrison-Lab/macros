@@ -188,7 +188,7 @@ macros,symbol,interpretation
 \Coef,\Coef{a},uppercase regression coefficient for covariate (B_x)
 \coef,\coef{a},regression coefficient for covariate (β_x)
 \coll \scrC \collection,\coll,collection of sets symbol 𝒞
-\concmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{\Theta})"
+\concmat \precmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{K})"
 \condcdf,\condcdf{a}{b},"conditional cumulative distribution function F(A | B), \condcdf{A}{B}"
 \condCov,\condCov{a}{b}{c},"conditional covariance Cov(A, B | C), \condCov{A}{B}{C}"
 \condE,\condE{a}{b},"conditional expected value E[A | B], \condE{A}{B}"
@@ -666,7 +666,7 @@ macros,symbol,interpretation
 \hpoprisk,\hpoprisk,"estimated population risk R̂ (hat-wrapped \poprisk); the empirical risk; deprecated, use \epoprisk"
 \hpopriskf,\hpopriskf{a},"estimated population risk function R̂(·) (hat-wrapped \popriskf); deprecated, use \epopriskf"
 \hPr,\hPr{a},"estimated probability with brackets Pr̂[·]; deprecated, use \ePr"
-\hprecision,\hprecision,"an estimated precision (prints \hat{\tau}); deprecated, use \eprecision"
+\hprecision,\hprecision,"an estimated precision (prints \hat{\conc}); deprecated, use \eprecision"
 \hprev \hprob \hrisk \hprobs,\hprev,"estimated prevalence π̂ (alias for \hprob); deprecated, use \eprev"
 \hprevfactorf,\hprevfactorf{a},"estimated prevalence factor function θ̂_π(·); deprecated, use \eprevfactorf"
 \hprevratiof,\hprevratiof{a},"estimated prevalence ratio function ϙ̂_π(·); deprecated, use \eprevratiof"
@@ -765,7 +765,7 @@ macros,symbol,interpretation
 \IQRf,\IQRf{a},interquartile range function IQR(·)
 \iter,\iter,"index t of the step of an iterative algorithm, such as gradient descent"
 \iterpoint,\iterpoint{a}{b},point that an iterative algorithm has reached after the given number of steps; takes the point's symbol and the step index (prints #1^{(#2)})
-\k \cs \condnum \condsurv \foldassign,\k,Greek letter kappa (κ)
+\k \cs \conc \condnum \condsurv \precision \foldassign,\k,Greek letter kappa (κ)
 \keepindof,\keepindof{a},"dropout keep indicator of the unit given as the argument, \delta with the unit as subscript"
 \kerngaus,\kerngaus,Gaussian distribution kernel exponent
 \kldiv,\kldiv,Kullback–Leibler divergence symbol D_KL
@@ -820,7 +820,7 @@ macros,symbol,interpretation
 \meanfnoff,\meanfnoff{a}{b},"mean function of the distribution model in the first argument, applied to the covariate value in the second"
 \med,\med,median operator symbol
 \medf,\medf{a},median function med(·)
-\midpt \sdest \sdprior \schedlen \precision \sdbetween \clipthresh,\midpt,an intermediate point in a mean-value or Taylor remainder (prints \tau)
+\midpt \sdest \sdprior \schedlen \sdbetween \clipthresh,\midpt,an intermediate point in a mean-value or Taylor remainder (prints \tau)
 \minf,\minf{a},"minimum of a comma-separated list, min(·)"
 \mnnwt,\mnnwt,"a weight matrix of a neural network, one column per unit of the layer it feeds (prints bold \Omega)"
 \mnnwtof,\mnnwtof{a},the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)

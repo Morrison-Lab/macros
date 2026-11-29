@@ -508,35 +508,54 @@ We rejected these letters, each for a collision in the macros:
 -   A lower-case Latin $v$ collides with the vector macros, such as `\vv`.
 -   A capital $V$ collides with `\V` and with the variance function $V(\mu)$ of a generalized linear model.
 
-The precision $\tau$ (`\precision`) stays a separate symbol, because it is the reciprocal of the variance.
+The precision (`\precision`) stays a separate symbol, because it is the reciprocal of the variance.
+[The concentration matrix](#sec-concentration-matrix) says why it prints $\conc$.
 
 ## The concentration matrix {#sec-concentration-matrix}
 
-We write the inverse of a covariance matrix as $\concmat = \invn{\matr{\covmat}}$ (`\concmat`), a bold upright $\Theta$.
+We write the inverse of a covariance matrix as $\concmat = \invn{\matr{\covmat}}$ (`\concmat`), a bold upright $K$,
+and the reciprocal of a variance as $\conc = \inv{\varpar}$ (`\conc`), a Greek $\kappa$.
 The bold $\matr{\covmat}$ is how the pds notes write the covariance matrix of a random vector,
 because `\covmat` alone prints a plain $\covmat$.
-We call the inverse the concentration matrix,
-and give "precision matrix" as an alias.
-[Precision (statistics)](https://en.wikipedia.org/wiki/Precision_(statistics)) on Wikipedia gives both names.
-We prefer "concentration matrix"
-so that the matrix is not confused with precision, the classification metric.
+We call the inverse the concentration matrix and the scalar the concentration,
+and give "precision matrix" (`\precmat`) and "precision" (`\precision`) as aliases that print the same symbols.
+[Precision (statistics)](https://en.wikipedia.org/wiki/Precision_(statistics)) on Wikipedia gives both names for the matrix.
+We prefer "concentration"
+so that neither is confused with precision, the classification metric.
+
+The scalar is the one-by-one case of the matrix,
+so the two share a letter:
+$\kappa$ is the Greek form of $K$.
 
 Other books use these symbols and names:
 
 -   Hastie, Tibshirani, and Friedman use $\Theta = \Sigma^{-1}$ in undirected graphical models and the graphical lasso [@hastie2009esl, Section 17.3, p. 630].
 -   Murphy writes $\Lambda = \Sigma^{-1}$ and calls it "the precision matrix or concentration matrix" [@murphy2012mlapp, Section 2.5.2, p. 46].
 -   Bishop writes $\Lambda \equiv \Sigma^{-1}$ and calls it the precision matrix [@bishop2006prml, Section 2.3, Equation 2.68, p. 85].
+-   Bishop calls the parameter $m$ of the von Mises distribution "the concentration parameter" and says it "is analogous to the inverse variance (precision) for the Gaussian" [@bishop2006prml, Section 2.3.8, p. 108].
 
-We did not use $\Lambda$,
-because the macros already print $\Lambda$ for five other objects:
+We did not use these pairs:
 
--   the cumulative hazard (`\cuhaz`),
--   the diagonal matrix of eigenvalues (`\Eigvals`),
--   a grid of penalty values (`\penaltygrid`),
--   a random rate (`\rvrate`),
--   and the likelihood-ratio statistic (`\lrstat`).
+-   $\theta$ and $\Theta$, which we used until 2026-11-29,
+    because $\theta$ names a generic parameter (`\param`),
+    and a precision is often the parameter a likelihood is written in.
+-   $\tau$ for the scalar,
+    because the mds notes use $\tau$ for $2 \pi$,
+    and the multivariate Gaussian density writes both.
+-   $\lambda$ and $\Lambda$,
+    because the macros already print $\lambda$ for an eigenvalue (`\eigval`), a penalty (`\regpar`), and a rate (`\rate`),
+    and print $\Lambda$ for five other objects:
 
-The italic $\Theta$ of `\Param` and `\Paramspace` names a parameter or a parameter space;
+    -   the cumulative hazard (`\cuhaz`),
+    -   the diagonal matrix of eigenvalues (`\Eigvals`),
+    -   a grid of penalty values (`\penaltygrid`),
+    -   a random rate (`\rvrate`),
+    -   and the likelihood-ratio statistic (`\lrstat`).
+
+$\kappa$ also prints a condition number (`\condnum`), a conditional survival probability (`\condsurv`), and a fold assignment (`\foldassign`).
+Those belong to linear algebra, survival analysis, and cross-validation,
+which rarely share a page with a concentration.
+The italic $K$ of `\npatterns` and `\kolm` is a count or a statistic;
 the bold upright $\concmat$ is a matrix,
 and `\matr` makes every other matrix bold in the same way.
 
