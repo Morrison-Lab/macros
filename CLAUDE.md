@@ -23,8 +23,15 @@ read both before editing `macros.qmd`.
   and every finding addressed, rebutted or deferred.
   Where it can run,
   ai-config's `scripts/check-pr-fully-clean.py` is the check.
-  A cloud session cannot run it (it needs GraphQL), so run it through Remote Control on the XPS
-  and see exit 0 on the current head before every standing-`mwc` merge.
+  See exit 0 on the current head before every standing-`mwc` merge.
+  A cloud session can run it as `python3 <plugin root>/scripts/check-pr-fully-clean.py <N> -R Morrison-Lab/macros`.
+  The checker builds a REST payload there in place of GraphQL (checked on macros#445, 2026-11-28).
+  Run it alone in its Bash call, with no pipe after it, or the merge hook does not credit its line.
+  A passing check with annotations still fails it.
+  Read the annotations with `scripts/batch-read-annotations.py --repo Morrison-Lab/macros --sha <head>`,
+  post a PR comment that begins `Annotation dispositions for head <sha7>:`,
+  and rerun with `--annotations-read <ids>`.
+  Remote Control on the XPS is the fallback.
   A hand reading of the check runs and the review verdict does not replace it
   ([macros#298](https://github.com/Morrison-Lab/macros/pull/298) was merged that way on 2026-10-25 and checked only afterwards).
 
