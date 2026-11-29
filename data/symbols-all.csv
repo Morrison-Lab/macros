@@ -1154,7 +1154,7 @@ macros,symbol,interpretation
 \va,\va,vector a (a̰)
 \valerr,\valerr,"validation error (average loss on the validation set), over-barred err with subscript val"
 \validx,\validx,index set of the validation set (prints I with a val subscript)
-\valset,\valset,validation set: the held-out observations used to choose among fitted models (prints a calligraphic D with a val subscript)
+\valset,\valset,validation set: the held-out observations used to choose among fitted models (prints a calligraphic V)
 \var,\var{a},variance function Var(·)
 \Var \Varf \varf,\Var{a},variance function (alias for \var)
 \varh,\varh{a},estimated variance function (alias)

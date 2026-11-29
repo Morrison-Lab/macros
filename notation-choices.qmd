@@ -1200,7 +1200,13 @@ A single letter keeps the subscripts of a fitted model short:
 the fitted model on the training set is `\fitmodf{\trainset}`,
 which prints $\fitmodf{\trainset}$.
 The macro used to print $\mathcal{D}_{\text{train}}$.
-The validation and test sets keep $\valset$ and $\testset$.
+The validation set is a single letter for the same reason:
+we write it as $\valset$, a calligraphic V,
+from the macro `\valset`,
+so the error rate on it is `\empriskf{\modmem; \valset}`,
+which prints $\empriskf{\modmem; \valset}$.
+That macro used to print $\mathcal{D}_{\text{val}}$.
+The test set keeps $\testset$.
 Other sources write $\mathcal{D}$, $\mathcal{D}_{\text{train}}$, or $\mathbf{X}$ and $\mathbf{t}$ for the training set;
 [the notation table](notation-across-sources.qmd) lists them.
 Some texts also write a set of data transformations as $\mathcal{T}$,
