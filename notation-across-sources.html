@@ -3403,8 +3403,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\concmat\)</span></td>
-<td style="text-align: left;"><code>\concmat</code></td>
-<td style="text-align: left;">a concentration matrix (precision matrix), the inverse of a covariance matrix (prints <code>\matr{\Theta}</code>)</td>
+<td style="text-align: left;"><code>\concmat \precmat</code></td>
+<td style="text-align: left;">a concentration matrix (precision matrix), the inverse of a covariance matrix (prints <code>\matr{K}</code>)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\condcdf{a}{b}\)</span></td>
@@ -5794,7 +5794,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\hprecision\)</span></td>
 <td style="text-align: left;"><code>\hprecision</code></td>
-<td style="text-align: left;">an estimated precision (prints <code>\hat{\tau}</code>); deprecated, use <code>\eprecision</code></td>
+<td style="text-align: left;">an estimated precision (prints <code>\hat{\conc}</code>); deprecated, use <code>\eprecision</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\hprev\)</span></td>
@@ -6288,7 +6288,7 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\k\)</span></td>
-<td style="text-align: left;"><code>\k \cs \condnum \condsurv \foldassign</code></td>
+<td style="text-align: left;"><code>\k \cs \conc \condnum \condsurv \precision \foldassign</code></td>
 <td style="text-align: left;">Greek letter kappa (κ)</td>
 </tr>
 <tr class="even">
@@ -6563,7 +6563,7 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\midpt\)</span></td>
-<td style="text-align: left;"><code>\midpt \sdest \sdprior \schedlen \precision \sdbetween \clipthresh</code></td>
+<td style="text-align: left;"><code>\midpt \sdest \sdprior \schedlen \sdbetween \clipthresh</code></td>
 <td style="text-align: left;">an intermediate point in a mean-value or Taylor remainder (prints <code>\tau</code>)</td>
 </tr>
 <tr class="odd">

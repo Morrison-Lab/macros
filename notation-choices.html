@@ -956,26 +956,33 @@ window.Quarto = {
 <li>A lower-case Latin <span class="math inline">\(v\)</span> collides with the vector macros, such as <code>\vv</code>.</li>
 <li>A capital <span class="math inline">\(V\)</span> collides with <code>\V</code> and with the variance function <span class="math inline">\(V(\mu)\)</span> of a generalized linear model.</li>
 </ul>
-<p>The precision <span class="math inline">\(\tau\)</span> (<code>\precision</code>) stays a separate symbol, because it is the reciprocal of the variance.</p>
+<p>The precision (<code>\precision</code>) stays a separate symbol, because it is the reciprocal of the variance. <a href="#sec-concentration-matrix">The concentration matrix</a> says why it prints <span class="math inline">\(\conc\)</span>.</p>
 </section>
 <section id="sec-concentration-matrix" class="level2">
 <h2 class="anchored" data-anchor-id="sec-concentration-matrix">The concentration matrix</h2>
-<p>We write the inverse of a covariance matrix as <span class="math inline">\(\concmat = \invn{\matr{\covmat}}\)</span> (<code>\concmat</code>), a bold upright <span class="math inline">\(\Theta\)</span>. The bold <span class="math inline">\(\matr{\covmat}\)</span> is how the pds notes write the covariance matrix of a random vector, because <code>\covmat</code> alone prints a plain <span class="math inline">\(\covmat\)</span>. We call the inverse the concentration matrix, and give “precision matrix” as an alias. <a href="https://en.wikipedia.org/wiki/Precision_(statistics)">Precision (statistics)</a> on Wikipedia gives both names. We prefer “concentration matrix” so that the matrix is not confused with precision, the classification metric.</p>
+<p>We write the inverse of a covariance matrix as <span class="math inline">\(\concmat = \invn{\matr{\covmat}}\)</span> (<code>\concmat</code>), a bold upright <span class="math inline">\(K\)</span>, and the reciprocal of a variance as <span class="math inline">\(\conc = \inv{\varpar}\)</span> (<code>\conc</code>), a Greek <span class="math inline">\(\kappa\)</span>. The bold <span class="math inline">\(\matr{\covmat}\)</span> is how the pds notes write the covariance matrix of a random vector, because <code>\covmat</code> alone prints a plain <span class="math inline">\(\covmat\)</span>. We call the inverse the concentration matrix and the scalar the concentration, and give “precision matrix” (<code>\precmat</code>) and “precision” (<code>\precision</code>) as aliases that print the same symbols. <a href="https://en.wikipedia.org/wiki/Precision_(statistics)">Precision (statistics)</a> on Wikipedia gives both names for the matrix. We prefer “concentration” so that neither is confused with precision, the classification metric.</p>
+<p>The scalar is the one-by-one case of the matrix, so the two share a letter: <span class="math inline">\(\kappa\)</span> is the Greek form of <span class="math inline">\(K\)</span>.</p>
 <p>Other books use these symbols and names:</p>
 <ul>
 <li>Hastie, Tibshirani, and Friedman use <span class="math inline">\(\Theta = \Sigma^{-1}\)</span> in undirected graphical models and the graphical lasso <span class="citation" data-cites="hastie2009esl">(<a href="#ref-hastie2009esl" role="doc-biblioref">Hastie et al. 2009, sec. 17.3</a>, p.&nbsp;630)</span>.</li>
 <li>Murphy writes <span class="math inline">\(\Lambda = \Sigma^{-1}\)</span> and calls it “the precision matrix or concentration matrix” <span class="citation" data-cites="murphy2012mlapp">(<a href="#ref-murphy2012mlapp" role="doc-biblioref">Murphy 2012, sec. 2.5.2</a>, p.&nbsp;46)</span>.</li>
 <li>Bishop writes <span class="math inline">\(\Lambda \equiv \Sigma^{-1}\)</span> and calls it the precision matrix <span class="citation" data-cites="bishop2006prml">(<a href="#ref-bishop2006prml" role="doc-biblioref">Bishop 2006, sec. 2.3</a>, Equation 2.68, p.&nbsp;85)</span>.</li>
+<li>Bishop calls the parameter <span class="math inline">\(m\)</span> of the von Mises distribution “the concentration parameter” and says it “is analogous to the inverse variance (precision) for the Gaussian” <span class="citation" data-cites="bishop2006prml">(<a href="#ref-bishop2006prml" role="doc-biblioref">Bishop 2006, sec. 2.3.8</a>, p.&nbsp;108)</span>.</li>
 </ul>
-<p>We did not use <span class="math inline">\(\Lambda\)</span>, because the macros already print <span class="math inline">\(\Lambda\)</span> for five other objects:</p>
+<p>We did not use these pairs:</p>
+<ul>
+<li><p><span class="math inline">\(\theta\)</span> and <span class="math inline">\(\Theta\)</span>, which we used until 2026-11-29, because <span class="math inline">\(\theta\)</span> names a generic parameter (<code>\param</code>), and a precision is often the parameter a likelihood is written in.</p></li>
+<li><p><span class="math inline">\(\tau\)</span> for the scalar, because the mds notes use <span class="math inline">\(\tau\)</span> for <span class="math inline">\(2 \pi\)</span>, and the multivariate Gaussian density writes both.</p></li>
+<li><p><span class="math inline">\(\lambda\)</span> and <span class="math inline">\(\Lambda\)</span>, because the macros already print <span class="math inline">\(\lambda\)</span> for an eigenvalue (<code>\eigval</code>), a penalty (<code>\regpar</code>), and a rate (<code>\rate</code>), and print <span class="math inline">\(\Lambda\)</span> for five other objects:</p>
 <ul>
 <li>the cumulative hazard (<code>\cuhaz</code>),</li>
 <li>the diagonal matrix of eigenvalues (<code>\Eigvals</code>),</li>
 <li>a grid of penalty values (<code>\penaltygrid</code>),</li>
 <li>a random rate (<code>\rvrate</code>),</li>
 <li>and the likelihood-ratio statistic (<code>\lrstat</code>).</li>
+</ul></li>
 </ul>
-<p>The italic <span class="math inline">\(\Theta\)</span> of <code>\Param</code> and <code>\Paramspace</code> names a parameter or a parameter space; the bold upright <span class="math inline">\(\concmat\)</span> is a matrix, and <code>\matr</code> makes every other matrix bold in the same way.</p>
+<p><span class="math inline">\(\kappa\)</span> also prints a condition number (<code>\condnum</code>), a conditional survival probability (<code>\condsurv</code>), and a fold assignment (<code>\foldassign</code>). Those belong to linear algebra, survival analysis, and cross-validation, which rarely share a page with a concentration. The italic <span class="math inline">\(K\)</span> of <code>\npatterns</code> and <code>\kolm</code> is a count or a statistic; the bold upright <span class="math inline">\(\concmat\)</span> is a matrix, and <code>\matr</code> makes every other matrix bold in the same way.</p>
 </section>
 <section id="sec-noise-deviation-error" class="level2">
 <h2 class="anchored" data-anchor-id="sec-noise-deviation-error">Noise, deviation and error</h2>
