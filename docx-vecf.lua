@@ -79,7 +79,7 @@ local function replace_vecf(text)
       -- the vector mark is dropped and the other accent (such as the hat of
       -- an estimate) is kept. Word cannot convert an accent over a script
       -- either, so for a letter with a subscript or superscript, such as
-      -- \prederr, the tilde goes over the base letter.
+      -- \vecf{\varepsilon_{i}}, the tilde goes over the base letter.
       local has_accent = arg:match("^\\hat{") or arg:match("^\\widehat{")
         or arg:match("^\\bar{") or arg:match("^\\dot{")
         or arg:match("^\\tilde{") or arg:match("^\\widetilde{")

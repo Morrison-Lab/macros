@@ -929,8 +929,10 @@ macros,symbol,interpretation
 \powf,\powf{a}{b},"first argument (·) raised to the power of the second argument, with parentheses around the base"
 \ppi,\ppi{a},potential outcome probability π_a (shorthand for \potprob)
 \predbar,\predbar,sample mean of the predictor values (prints \bar{\predvar})
-\prederr,\prederr,"prediction error, predicted minus observed outcome, symbol ε with the upright label pred; same meaning as \esterr{\predval}{\Outvar}"
-\prederrf,\prederrf{a},"prediction error of the predictor in the argument, ε_pred(·) (prints \prederr followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}"
+\prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}"
+\prederrf,\prederrf{a},"prediction error of the predictor in the argument (prints symbol ε followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}"
+\prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
+\prederrif,\prederrif{a}{b},"prediction error of the predictor in the second argument on the observation indexed by the first (prints symbol ε with the index as its subscript, followed by the predictor in parentheses)"
 \predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
 \predfn,\predfn,"symbol for a prediction function, which maps predictor values to a predicted outcome"
@@ -1198,7 +1200,7 @@ macros,symbol,interpretation
 \vp,\vp,"vector p, such as a probability distribution (p̰)"
 \vphi,\vphi,"vector φ, such as features (φ̰)"
 \vpi \vprob,\vpi,vector of probabilities π (π̰)
-\vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (the vec accent applied to \prederr)"
+\vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (prints the vec accent on ε followed by \veoutvar in parentheses)"
 \vPredvar,\vPredvar,random vector of predictors (prints X̰)
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
 \vq,\vq,"vector q, such as a second probability distribution (q̰)"

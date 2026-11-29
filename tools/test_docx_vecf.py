@@ -35,6 +35,8 @@ $\hvb$
 
 $\vprederr$
 
+$\vecf{\varepsilon_{i}}$
+
 $\lingradf{\stepvec}$
 """
 
