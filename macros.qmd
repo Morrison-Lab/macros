@@ -222,7 +222,7 @@
 \def\cmean{\truemean_{\Outvar \given \Predvar}}
 \providecommand{\cmeanf}[1]{\truemeansubf{\Outvar \given \Predvar}{#1}}
 \def\dataset{\mathcal{D}}
-\def\trainset{\mathcal{D}_{\text{train}}}
+\def\trainset{\mathcal{T}}
 \def\valset{\mathcal{D}_{\text{val}}}
 \def\testset{\mathcal{D}_{\text{test}}}
 \def\trainidx{I_{\text{train}}}

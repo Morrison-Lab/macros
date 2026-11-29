@@ -728,6 +728,7 @@ window.Quarto = {
   <li><a href="#sec-sum-of-elements" id="toc-sec-sum-of-elements" class="nav-link" data-scroll-target="#sec-sum-of-elements">The sum of the elements of a vector</a></li>
   <li><a href="#sec-input-counts" id="toc-sec-input-counts" class="nav-link" data-scroll-target="#sec-input-counts">The number of inputs and the number of input variables</a></li>
   <li><a href="#sec-training-symbols" id="toc-sec-training-symbols" class="nav-link" data-scroll-target="#sec-training-symbols">Sums of squares, and counts and indices for training</a></li>
+  <li><a href="#sec-training-set" id="toc-sec-training-set" class="nav-link" data-scroll-target="#sec-training-set">The training set</a></li>
   <li><a href="#sec-ith-observation" id="toc-sec-ith-observation" class="nav-link" data-scroll-target="#sec-ith-observation">The predictor and the outcome of the <span class="math inline">\(i\)</span>th observation</a></li>
   <li><a href="#sec-exponential-family-notation" id="toc-sec-exponential-family-notation" class="nav-link" data-scroll-target="#sec-exponential-family-notation">Exponential families</a></li>
   <li><a href="#sec-level-set-preimage" id="toc-sec-level-set-preimage" class="nav-link" data-scroll-target="#sec-level-set-preimage">Level sets and preimages</a></li>
@@ -1170,6 +1171,10 @@ window.Quarto = {
 <li>The number of features in a feature vector is <code>\ninputvars</code>, which prints <span class="math inline">\(\ninputvars\)</span>, because we avoid <span class="math inline">\(D\)</span> for a count. See <a href="#sec-input-counts">the input counts entry</a>.</li>
 </ul>
 <p>We do not give the size of a minibatch a letter of its own. Write it as the cardinality of the set of indices, such as <code>\card{B_t}</code>, because neural network texts already write <span class="math inline">\(b\)</span> for a unit’s intercept term, as in <a href="#sec-ml-statistics-names">the names entry</a>.</p>
+</section>
+<section id="sec-training-set" class="level2">
+<h2 class="anchored" data-anchor-id="sec-training-set">The training set</h2>
+<p>We write the training set as <span class="math inline">\(\trainset\)</span>, a calligraphic T, from the macro <code>\trainset</code>. Hastie, Tibshirani and Friedman write it the same way, as the set <span class="math inline">\(\mathcal{T}\)</span> that a prediction model is estimated from <span class="citation" data-cites="hastie2009esl">(<a href="#ref-hastie2009esl" role="doc-biblioref">Hastie et al. 2009, sec. 7.2</a>, p.&nbsp;219)</span>. A single letter keeps the subscripts of a fitted model short: the fitted model on the training set is <code>\fitmodf{\trainset}</code>, which prints <span class="math inline">\(\fitmodf{\trainset}\)</span>. The macro used to print <span class="math inline">\(\mathcal{D}_{\text{train}}\)</span>. The validation and test sets keep <span class="math inline">\(\valset\)</span> and <span class="math inline">\(\testset\)</span>. Other sources write <span class="math inline">\(\mathcal{D}\)</span>, <span class="math inline">\(\mathcal{D}_{\text{train}}\)</span>, or <span class="math inline">\(\mathbf{X}\)</span> and <span class="math inline">\(\mathbf{t}\)</span> for the training set; <a href="./notation-across-sources.html">the notation table</a> lists them. Some texts also write a set of data transformations as <span class="math inline">\(\mathcal{T}\)</span>, so a page that uses <code>\trainset</code> needs another letter for such a set.</p>
 </section>
 <section id="sec-ith-observation" class="level2">
 <h2 class="anchored" data-anchor-id="sec-ith-observation">The predictor and the outcome of the <span class="math inline">\(i\)</span>th observation</h2>
