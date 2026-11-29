@@ -513,10 +513,13 @@ The precision $\tau$ (`\precision`) stays a separate symbol, because it is the r
 ## The concentration matrix {#sec-concentration-matrix}
 
 We write the inverse of a covariance matrix as $\concmat = \invn{\matr{\covmat}}$ (`\concmat`), a bold upright $\Theta$.
-We call it the concentration matrix,
-and give "precision matrix" as an alias,
-the name that [Precision (statistics)](https://en.wikipedia.org/wiki/Precision_(statistics)) on Wikipedia uses.
-We prefer "concentration matrix" so that the matrix is not confused with precision, the classification metric.
+The bold $\matr{\covmat}$ is how the pds notes write the covariance matrix of a random vector,
+because `\covmat` alone prints a plain $\covmat$.
+We call the inverse the concentration matrix,
+and give "precision matrix" as an alias.
+[Precision (statistics)](https://en.wikipedia.org/wiki/Precision_(statistics)) on Wikipedia gives both names.
+We prefer "concentration matrix"
+so that the matrix is not confused with precision, the classification metric.
 
 Other books use these symbols and names:
 
@@ -527,7 +530,8 @@ Other books use these symbols and names:
 We did not use $\Lambda$, because the macros already print $\Lambda$ for five other objects:
 the cumulative hazard (`\cuhaz`), the diagonal matrix of eigenvalues (`\Eigvals`), a grid of penalty values (`\penaltygrid`), a random rate (`\rvrate`) and the likelihood-ratio statistic (`\lrstat`).
 The italic $\Theta$ of `\Param` and `\Paramspace` names a parameter or a parameter space;
-the bold upright $\concmat$ is a matrix, as `\matr` makes every other matrix.
+the bold upright $\concmat$ is a matrix,
+and `\matr` makes every other matrix bold in the same way.
 
 ## Noise, deviation and error {#sec-noise-deviation-error}
 
