@@ -217,10 +217,12 @@ name	interpretation
 \ModResid	modified residual (alias)
 \devof	deviation of the first argument from the reference value in the second (prints the first minus the second inside parentheses; see notation-choices for compound references)
 \esterr	estimation error: the error ε of the estimate in the first argument for the estimand in the second, ε_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}
-\prederr	prediction error, predicted minus observed outcome, symbol ε with the upright label pred; same meaning as \esterr{\predval}{\Outvar}
+\prederr	prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}
 \sqprederr	squared prediction error, the square of \prederr (prints \sqf{\prederr})
 \sqprederrf	squared prediction error of the predictor in the argument (prints \sqf{\prederrf{·}})
-\prederrf	prediction error of the predictor in the argument, ε_pred(·) (prints \prederr followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}
+\prederrf	prediction error of the predictor in the argument (prints symbol ε followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}
+\prederri	prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})
+\prederrif	prediction error of the predictor in the second argument on the observation indexed by the first (prints symbol ε with the index as its subscript, followed by the predictor in parentheses)
 \score	score function ℓ′
 \scorev	score vector
 \scorei	per-observation score vector ℓ′_i
@@ -466,7 +468,7 @@ name	interpretation
 \mnoise	noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)
 \vPredvar	random vector of predictors (prints X̰)
 \vresid	vector of residuals, observed minus predicted outcomes (the negative of the prediction errors \prederr) (prints ε̰̂)
-\vprederr	vector of prediction errors, predicted minus observed outcomes (the vec accent applied to \prederr)
+\vprederr	vector of prediction errors, predicted minus observed outcomes (prints the vec accent on ε followed by \veoutvar in parentheses)
 \vz	vector z (z̰)
 \vZ	random vector Z (Z̰)
 \vD	exposure/treatment vector D (D̰)

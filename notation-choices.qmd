@@ -577,9 +577,17 @@ The textbooks call $\varepsilon$ the error term, but we call it the noise.
 
 We keep the errors distinct from the noise by giving them a label.
 The macro `\esterr{a}{b}` prints $\esterr{a}{b}$, the error of the estimate $a$ for the estimand $b$.
-The macro `\prederr` prints $\prederr$, with the upright label "pred".
+A prediction error is labeled by an argument instead: the prediction being judged, in parentheses.
+The macro `\prederr` prints $\prederr$, the prediction error of the prediction $\eoutvar$.
 The macro `\prederrf{g}` prints $\prederrf{g}$, the prediction error of the predictor $g$.
-It is the short form of the estimation error of $g$ for the new outcome, `\esterr{g}{\Outvar}`, and uses the label "pred" in place of the estimand.
+It is the short form of the estimation error of $g$ for the new outcome, `\esterr{g}{\Outvar}`.
+An observation index goes in the subscript, as everywhere in these notes (@sec-subscripts-parentheses):
+`\prederri{i}` prints $\prederri{i}$, the prediction error of observation $i$,
+and `\prederrif{i}{g}` prints $\prederrif{i}{g}$, the prediction error of the predictor $g$ on observation $i$.
+So the subscript holds the index and the parentheses hold the prediction, and neither is mistaken for the other.
+Write `\prederri{i}`, never `\prederr_i`, which would hang the index after the parentheses.
+Earlier versions printed $\varepsilon_{\text{pred}}$, with an upright label;
+we dropped it for the shorter form that names what is judged (Ezra, 2026-11-29: "why not put yhat in the subscript of the glyph", then "daytb" on putting the index in the subscript and the prediction in parentheses).
 The older macros `\err` and `\eps` print the bare $\varepsilon$, the same symbol as the noise.
 
 The macro `\sqprederr` prints $\sqprederr$, the squared prediction error, and `\sqprederrf{g}` prints $\sqprederrf{g}$.
