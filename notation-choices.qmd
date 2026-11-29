@@ -1114,6 +1114,17 @@ Some existing macros already cover other symbols that lecture exercises write as
 We do not give the size of a minibatch a letter of its own.
 Write it as the cardinality of the set of indices, such as `\card{B_t}`, because neural network texts already write $b$ for a unit's intercept term, as in [the names entry](#sec-ml-statistics-names).
 
+## The training set {#sec-training-set}
+
+We write the training set as $\trainset$, from the macro `\trainset`, a calligraphic T.
+It follows the book that writes the training set as $\mathcal{T}$ in its chapter on model assessment [@hastie2009esl, sec. 7.2].
+A single letter keeps the subscripts of a fitted model short:
+the fitted model on the training set is `\fitmodf{\trainset}`, which prints $\fitmodf{\trainset}$.
+The macro printed $\mathcal{D}_{\text{train}}$ until 2026-11-28.
+The validation and test sets keep $\valset$ and $\testset$.
+Other sources write $\mathcal{D}$, $\mathcal{D}_{\text{train}}$, or $\mathbf{X}$ and $\mathbf{t}$ for the training set; [the notation table](notation-across-sources.qmd) lists them.
+A set of data transformations, which some texts also write as $\mathcal{T}$, needs another letter on a page that uses `\trainset`.
+
 ## The predictor and the outcome of the $i$th observation {#sec-ith-observation}
 
 Derivations about a sample write the predictor and the outcome of the $i$th observation hundreds of times, for example in a sum over the observations.

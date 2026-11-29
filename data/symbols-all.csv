@@ -1133,7 +1133,7 @@ macros,symbol,interpretation
 \tr,\tr,matrix trace operator (tr)
 \trainerr,\trainerr,"training error (average loss on the training set), over-barred err"
 \trainidx,\trainidx,index set of the training set (prints I with a train subscript)
-\trainset,\trainset,training set: the labelled data a model is fitted to (prints a calligraphic D with a train subscript)
+\trainset,\trainset,training set: the labelled data a model is fitted to (prints a calligraphic T)
 \trf,\trf{a},matrix trace applied to argument
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)
