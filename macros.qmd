@@ -223,7 +223,7 @@
 \providecommand{\cmeanf}[1]{\truemeansubf{\Outvar \given \Predvar}{#1}}
 \def\dataset{\mathcal{D}}
 \def\trainset{\mathcal{T}}
-\def\valset{\mathcal{D}_{\text{val}}}
+\def\valset{\mathcal{V}}
 \def\testset{\mathcal{D}_{\text{test}}}
 \def\trainidx{I_{\text{train}}}
 \def\validx{I_{\text{val}}}
