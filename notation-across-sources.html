@@ -7109,12 +7109,22 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prederr\)</span></td>
 <td style="text-align: left;"><code>\prederr</code></td>
-<td style="text-align: left;">prediction error, predicted minus observed outcome, symbol ε with the upright label pred; same meaning as <code>\esterr{\predval}{\Outvar}</code></td>
+<td style="text-align: left;">prediction error of the prediction <code>\eoutvar</code>, predicted minus observed outcome (prints <code>\prederrf{\eoutvar}</code>); same meaning as <code>\esterr{\predval}{\Outvar}</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prederrf{a}\)</span></td>
 <td style="text-align: left;"><code>\prederrf</code></td>
-<td style="text-align: left;">prediction error of the predictor in the argument, ε_pred(·) (prints <code>\prederr</code> followed by its argument in parentheses); the estimation error of that predictor for the new outcome, <code>\esterr{predictor}{\Outvar}</code></td>
+<td style="text-align: left;">prediction error of the predictor in the argument (prints symbol ε followed by its argument in parentheses); the estimation error of that predictor for the new outcome, <code>\esterr{predictor}{\Outvar}</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\prederri{a}\)</span></td>
+<td style="text-align: left;"><code>\prederri</code></td>
+<td style="text-align: left;">prediction error of observation i, its prediction minus its observed outcome (prints <code>\prederrif{i}{\eoutvar}</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\prederrif{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\prederrif</code></td>
+<td style="text-align: left;">prediction error of the predictor in the second argument on the observation indexed by the first (prints symbol ε with the index as its subscript, followed by the predictor in parentheses)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predfam\)</span></td>
@@ -8454,7 +8464,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vprederr\)</span></td>
 <td style="text-align: left;"><code>\vprederr</code></td>
-<td style="text-align: left;">vector of prediction errors, predicted minus observed outcomes (the vec accent applied to <code>\prederr</code>)</td>
+<td style="text-align: left;">vector of prediction errors, predicted minus observed outcomes (prints the vec accent on ε followed by <code>\veoutvar</code> in parentheses)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vPredvar\)</span></td>

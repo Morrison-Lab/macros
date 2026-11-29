@@ -298,8 +298,10 @@
 \def\modresid{\modresidual}
 \def\ModResidual{\modresidual}
 \def\ModResid{\ModResidual}
-\def\prederr{{\varepsilon_{\text{pred}}}}
-\providecommand{\prederrf}[1]{{\prederr\paren{#1}}}
+\providecommand{\prederrf}[1]{{\varepsilon\paren{#1}}}
+\providecommand{\prederrif}[2]{{\varepsilon_{#1}\paren{#2}}}
+\def\prederr{{\prederrf{\eoutvar}}}
+\providecommand{\prederri}[1]{{\prederrif{#1}{\eoutvar}}}
 \def\sqprederr{{\sqf{\prederr}}}
 \providecommand{\sqprederrf}[1]{{\sqf{\prederrf{#1}}}}
 \def\score{\llik'}
@@ -553,7 +555,7 @@
 \def\mcoef{\matr{\Regcoef}}
 \def\mnoise{\matr{E}}
 \def\vresid{\vecf{\resid}}
-\def\vprederr{\vecf{\prederr}}
+\def\vprederr{{\vecf{\varepsilon}\paren{\veoutvar}}}
 \def\vz{\vecf{z}}
 \def\vZ{\vecf{Z}}
 \def\vD{\vecf{D}}
