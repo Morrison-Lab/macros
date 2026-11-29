@@ -453,7 +453,7 @@ macros,symbol,interpretation
 \eratiof,\eratiof{a},generic estimated ratio function ϙ̂(·)
 \eRD,\eRD,estimated risk difference RD̂ (via \Est)
 \eregcoef,\eregcoef,an estimated unsubscripted regression coefficient (forward-looking form) (prints \est{\regcoef})
-\erf,\erf{a},"error function ε(·); for an estimate, the estimation error (estimate minus truth), written \esterr{estimate}{truth}"
+\erf,\erf{a},"error function ε(·); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error ε(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand"
 \eriskfactorf,\eriskfactorf{a},estimated risk factor function θ̂_π(·)
 \eriskr \errisk \eriskratio,\eriskr,estimated risk ratio (alias for \eriskratio)
 \eriskratiof,\eriskratiof{a},estimated risk ratio function ϙ̂_π(·)
