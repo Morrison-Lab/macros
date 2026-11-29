@@ -1324,6 +1324,7 @@
 \def\covmat{\Sigma}
 \def\hcovmat{\hat{\Sigma}}
 \def\ecovmat{\est{\covmat}}
+\def\concmat{\matr{\Theta}}
 \def\corpar{\rho}
 \def\noise{\varepsilon}
 \def\Noise{\varepsilon}
