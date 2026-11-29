@@ -715,6 +715,7 @@ window.Quarto = {
   <li><a href="#sec-extreme-eigenvalues" id="toc-sec-extreme-eigenvalues" class="nav-link" data-scroll-target="#sec-extreme-eigenvalues">The largest and smallest eigenvalues</a></li>
   <li><a href="#sec-frobenius-norm" id="toc-sec-frobenius-norm" class="nav-link" data-scroll-target="#sec-frobenius-norm">The Frobenius norm</a></li>
   <li><a href="#sec-open-ball-notation" id="toc-sec-open-ball-notation" class="nav-link" data-scroll-target="#sec-open-ball-notation">The open ball</a></li>
+  <li><a href="#sec-tolerance-notation" id="toc-sec-tolerance-notation" class="nav-link" data-scroll-target="#sec-tolerance-notation">The tolerance in a probability bound</a></li>
   <li><a href="#sec-probability-notation" id="toc-sec-probability-notation" class="nav-link" data-scroll-target="#sec-probability-notation">Probability notation</a></li>
   <li><a href="#sec-estimated-class-prior" id="toc-sec-estimated-class-prior" class="nav-link" data-scroll-target="#sec-estimated-class-prior">The estimated class prior</a></li>
   <li><a href="#sec-true-mean-function" id="toc-sec-true-mean-function" class="nav-link" data-scroll-target="#sec-true-mean-function">The true mean function and its conditional form</a></li>
@@ -1056,6 +1057,10 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="sec-open-ball-notation">The open ball</h2>
 <p>We write the open ball of radius <span class="math inline">\(r\)</span> around a point <span class="math inline">\(\vx\)</span>, the set of points whose distance from <span class="math inline">\(\vx\)</span> is less than <span class="math inline">\(r\)</span>, as <span class="math inline">\(\ball{\vx}{r}\)</span>. The macro takes the center first and the radius second, as in <code>\ball{\vx}{r}</code>. <code>\ballsym</code> prints the symbol alone. The same letter <span class="math inline">\(B\)</span> is the uppercase regression coefficient <code>\Regcoef</code>, but a ball always carries a radius subscript and a parenthesized center, while a coefficient carries a covariate subscript and no parentheses. A neighborhood condition such as “for all <span class="math inline">\(\vx\)</span> with <span class="math inline">\(\norm{\vx - \vx^*} &lt; \tolin\)</span>” then reads “for all <span class="math inline">\(\vx \in \ball{\vx^*}{\tolin}\)</span>”, which names the set instead of restating its defining inequality. Other sources write <span class="math inline">\(B(\vx, r)\)</span>, and some write <span class="math inline">\(N_r(\vx)\)</span> for a neighborhood.</p>
 </section>
+<section id="sec-tolerance-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-tolerance-notation">The tolerance in a probability bound</h2>
+<p>We write the tolerance in a concentration bound, the distance by which an average may miss its mean, as <span class="math inline">\(\tol\)</span>, from the macro <code>\tol</code>. Hoeffding’s inequality then reads <span class="math inline">\(\Pf{\abs{\erf{\est{\theta}}} &gt; \tol} \le 2 \e{-2 \tol^2 n}\)</span>. The estimation error <span class="math inline">\(\erf{\est{\theta}}\)</span> already prints <span class="math inline">\(\varepsilon\)</span>, so writing the tolerance as <code>\tolout</code> would put two epsilons with different meanings in one line. Wikipedia’s statement of Hoeffding’s inequality also writes the tolerance as <span class="math inline">\(t\)</span> <span class="citation" data-cites="wikipedia_hoeffdings_inequality">(<a href="#ref-wikipedia_hoeffdings_inequality" role="doc-biblioref">Wikipedia contributors 2026</a>)</span>. Keep <code>\tolout</code> for the <span class="math inline">\(\varepsilon\)</span> of an <span class="math inline">\(\varepsilon\)</span>-<span class="math inline">\(\delta\)</span> statement, where no estimation error appears.</p>
+</section>
 <section id="sec-probability-notation" class="level2">
 <h2 class="anchored" data-anchor-id="sec-probability-notation">Probability notation</h2>
 <p>A random variable is a function of the outcome of a random experiment, as in <a href="#exm-stochastic-process-slots">the stochastic process example</a>. Its value depends on chance. Our convention is to write random variables with uppercase letters, such as <span class="math inline">\(X\)</span>, <span class="math inline">\(Y\)</span> and <span class="math inline">\(Z\)</span>, and their observed values with the matching lowercase letters, such as <span class="math inline">\(x\)</span>, <span class="math inline">\(y\)</span> and <span class="math inline">\(z\)</span>. Some sources keep uppercase letters for matrices, and use other symbols for random variables. Check a source’s own notation section before assuming ours.</p>
@@ -1305,6 +1310,9 @@ Rényi, Alfréd. 1961. <span>“On Measures of Entropy and Information.”</span
 </div>
 <div id="ref-wasserman2004all" class="csl-entry" role="listitem">
 Wasserman, Larry. 2004. <em>All of Statistics: A Concise Course in Statistical Inference</em>. Springer Texts in Statistics. Springer. <a href="https://doi.org/10.1007/978-0-387-21736-9">https://doi.org/10.1007/978-0-387-21736-9</a>.
+</div>
+<div id="ref-wikipedia_hoeffdings_inequality" class="csl-entry" role="listitem">
+Wikipedia contributors. 2026. <em>Hoeffding’s Inequality — <span>Wikipedia</span><span>,</span> the Free Encyclopedia</em>. <a href="https://en.wikipedia.org/wiki/Hoeffding%27s_inequality">https://en.wikipedia.org/wiki/Hoeffding%27s_inequality</a>.
 </div>
 </div></section></div></main> <!-- /main -->
 <script>
