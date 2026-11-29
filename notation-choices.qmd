@@ -596,6 +596,10 @@ The textbooks call $\varepsilon$ the error term, but we call it the noise.
 
 We keep the errors distinct from the noise by giving them a label.
 The macro `\esterr{a}{b}` prints $\esterr{a}{b}$, the error of the estimate $a$ for the estimand $b$.
+When the estimate's own notation names its estimand,
+as a hat does,
+drop the label and write `\erf{\est{\theta}}`, which prints $\erf{\est{\theta}}$:
+the estimand of $\est{\theta}$ is $\theta$.
 A prediction error is labeled by an argument instead: the prediction being judged, in parentheses.
 The macro `\prederr` prints $\prederr$, the prediction error of the prediction $\eoutvar$.
 The macro `\prederrf{g}` prints $\prederrf{g}$, the prediction error of the predictor $g$.

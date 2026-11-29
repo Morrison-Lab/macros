@@ -435,7 +435,7 @@ name	interpretation
 \ssdev	sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq
 \sq	square superscript ² (postfix)
 \err	error term ε (alias for \eps); the same symbol as the noise \Noise
-\erf	error function ε(·); for an estimate, the estimation error (estimate minus truth), written \esterr{estimate}{truth}
+\erf	error function ε(·); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error ε(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand
 \vec	vector notation (undertilde style)
 \vecf	vector notation (alias for \vec)
 \v	vector shorthand (alias for \vecf)
