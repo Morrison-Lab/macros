@@ -1377,6 +1377,7 @@
 \providecommand{\lingradf}[1]{{\lingrad\paren{#1}}}
 \def\tolout{\varepsilon}
 \def\tolin{\delta}
+\def\tol{t}
 \def\smallconst{\varepsilon}
 \def\machineps{\varepsilon}
 \def\kron{\delta}

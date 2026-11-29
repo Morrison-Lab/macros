@@ -763,7 +763,6 @@ macros,symbol,interpretation
 \iprodf,\iprodf{a}{b},inner product (alias for \iprod)
 \IQR,\IQR,interquartile range operator symbol
 \IQRf,\IQRf{a},interquartile range function IQR(·)
-\iter,\iter,"index t of the step of an iterative algorithm, such as gradient descent"
 \iterpoint,\iterpoint{a}{b},point that an iterative algorithm has reached after the given number of steps; takes the point's symbol and the step index (prints #1^{(#2)})
 \k \cs \conc \condnum \condsurv \precision \foldassign,\k,Greek letter kappa (κ)
 \keepindof,\keepindof{a},"dropout keep indicator of the unit given as the argument, \delta with the unit as subscript"
@@ -1130,6 +1129,7 @@ macros,symbol,interpretation
 \Th \Param \Paramspace \unitthresh,\Th,uppercase Theta (Θ)
 \thmADistMLE,\thmADistMLE,asymptotic normal distribution of the MLE
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
+\tol \iter,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error ε appears in the same expression (prints t)"
 \tp,\tp{a},transpose of argument x′
 \tprod \ccprod,\tprod{a}{b},transpose-based product x′y
 \tprodf,\tprodf{a}{b},transpose-based product (alias for \tprod)
