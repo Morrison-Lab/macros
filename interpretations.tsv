@@ -283,6 +283,9 @@ name	interpretation
 \purple	typeset argument in purple
 \teal	typeset argument in teal
 \violet	typeset argument in violet
+\colorterma	first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)
+\colortermb	second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)
+\colortermc	third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)
 \hE	estimated expected value (prints the hat of \Expp, with the argument in square brackets); deprecated, use \eE
 \hExp	estimated expected value (alias for \hE); deprecated, use \eExp
 \hExpf	estimated expected value (alias for \hE); deprecated, use \eExpf

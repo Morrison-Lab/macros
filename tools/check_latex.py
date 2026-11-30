@@ -54,6 +54,9 @@ EXPECTED = {
     # An exponent after \ball rises over a tall argument, and the radius
     # subscript adds width; a body without the radius is the control.
     "ball-exponent": ["BALLEXPRISES", "BALLRADIUSPRINTED", "CTRLSTUCK", "RADIUSCTRLMISSING"],
+    # An exponent after a recurring-term color rises over a tall argument,
+    # and the color does not change the width; a singly braced body is the control.
+    "term-colors": ["TERMAEXPRISES", "TERMBSUBPRINTED", "TERMCSAMEWIDTH", "CTRLSTUCK"],
     # Compiles with bbm loaded: the distribution-function macros print lowercase
     # blackboard letters through \mathbbm. A LaTeX error fails the render.
     "kl-surprisal-check": ["KLSURPRISALOK"],
