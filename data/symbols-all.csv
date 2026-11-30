@@ -298,6 +298,7 @@ macros,symbol,interpretation
 \distmem \popdist \nnetparams,\distmem,generic member P of a distribution model family: a probability distribution model for the outcome given the covariate; the mean-function model it contains is \meanfnof{\distmem}
 \distmemof,\distmemof{a},"member of a distribution model family, with its label as the subscript, P with the label below"
 \distop,\distop{a},"blackboard bold distribution/function symbol (the shared form of \p, \f, \F, \h, \H, \S, \Q, \entropy and \surprisal)"
+\divergencef,\divergencef{a}{b},"divergence of the second distribution from the first, D(p ‖ q)"
 \dLaplace,\dLaplace,Laplace distribution operator
 \dLaplacef,\dLaplacef{a},Laplace distribution applied to parameters
 \dlog,\dlog,derivative of log (log′)
@@ -530,7 +531,7 @@ macros,symbol,interpretation
 \factorf,\factorf{a},generic factor function θ(·)
 \factorial,\factorial{a},factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
 \fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor (alias for \cuhazfactor)
-\featmap,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function)"
+\featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function)"
 \ff,\ff{a},generic factor function (shorthand for \factorf)
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
 \fhaz \hazfactor,\fhaz,hazard factor (alias for \hazfactor)
@@ -764,6 +765,8 @@ macros,symbol,interpretation
 \IQR,\IQR,interquartile range operator symbol
 \IQRf,\IQRf{a},interquartile range function IQR(·)
 \iterpoint,\iterpoint{a}{b},point that an iterative algorithm has reached after the given number of steps; takes the point's symbol and the step index (prints #1^{(#2)})
+\jsdiv,\jsdiv,Jensen–Shannon divergence symbol D_JS
+\jsdivf,\jsdivf{a}{b},"Jensen–Shannon divergence of two distributions, D_JS(p ‖ q)"
 \k \cs \conc \condnum \condsurv \precision \foldassign,\k,Greek letter kappa (κ)
 \keepindof,\keepindof{a},"dropout keep indicator of the unit given as the argument, \delta with the unit as subscript"
 \kerngaus,\kerngaus,Gaussian distribution kernel exponent
@@ -1146,6 +1149,8 @@ macros,symbol,interpretation
 \truenulls,\truenulls,index set I_0 of the true null hypotheses
 \truthindf,\truthindf{a},"prints \truthind\paren{...}, the truth indicator of its condition"
 \TSS,\TSS,"total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean"
+\tvdist,\tvdist,total variation distance symbol d_TV
+\tvdistf,\tvdistf{a}{b},"total variation distance between two distributions, d_TV(p, q)"
 \ub,\ub{a},underbrace shorthand (alias for \underbrace)
 \ubf \dims,\ubf{a}{b},underbrace with subscript label \underbrace{·}_{label}
 \ubound,\ubound,an upper bound of a set (u)

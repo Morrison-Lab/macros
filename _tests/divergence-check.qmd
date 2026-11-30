@@ -1,0 +1,15 @@
+---
+title: "Divergence macros: PDF check"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+---
+
+{{< include ../macros.qmd >}}
+
+Generic divergence: $\divergencef{p}{q}$, $\divergencef{\frac{a}{b}}{q}^2$, $\divergence_{\param_0}$.
+
+Jensen--Shannon divergence: $\jsdivf{p}{q}$, $\jsdivf{\frac{a}{b}}{q}^2$, $\jsdiv_{\param_0}$.
+
+Total variation distance: $\tvdistf{p}{q}$, $\tvdistf{\frac{a}{b}}{q}^2$, $\tvdist_{\param_0}$.

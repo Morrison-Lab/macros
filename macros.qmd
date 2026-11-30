@@ -1529,6 +1529,12 @@
 \providecommand{\avgcrossentbase}[1]{{\avgcrossent_{#1}}}
 \def\kldiv{{D_{\mathrm{KL}}}}
 \providecommand{\kldivf}[2]{{\kldiv\paren{#1 \,\Vert\, #2}}}
+\def\divergence{D}
+\providecommand{\divergencef}[2]{{\divergence\paren{#1 \,\Vert\, #2}}}
+\def\jsdiv{{D_{\mathrm{JS}}}}
+\providecommand{\jsdivf}[2]{{\jsdiv\paren{#1 \,\Vert\, #2}}}
+\def\tvdist{{d_{\mathrm{TV}}}}
+\providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
 \def\mutinfo{\distop{I}}
 \providecommand{\mutinfof}[2]{{\mutinfo\paren{#1 ; #2}}}
 \providecommand{\cmutinfof}[3]{{\mutinfo\paren{#1 ; #2 \mid #3}}}
