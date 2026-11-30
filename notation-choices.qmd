@@ -290,6 +290,17 @@ Bishop calls it the relative entropy or Kullback--Leibler divergence [@bishop200
 Bishop's derivation of the EM algorithm puts the approximating distribution $q$ first, as $\mathrm{KL}(q \,\Vert\, p)$ [@bishop2006prml, Section 9.4, Equation 9.72].
 Check which distribution comes first before comparing a formula with ours.
 
+The set of probability mass functions on $\set{1, \ldots, K}$, on which these divergences are defined, is written $\pmfset{K}$.
+It prints the same calligraphic letter as the distribution model family $\distfam$, but it always carries the number of outcomes as its subscript.
+A divergence in general, of which the Kullback--Leibler divergence is one, is written $\divergencef{p}{q}$, with the same double bar and the same order as $\kldivf{p}{q}$.
+The double bar marks an argument order that can matter, as it does for the Kullback--Leibler divergence.
+The Jensen--Shannon divergence is written $\jsdivf{p}{q}$ in the same form, although it is symmetric, so that it reads as a member of the same family.
+Other sources write $\mathrm{JSD}(P \,\Vert\, Q)$ [@wikipedia_jensen_shannon].
+The total variation distance is a metric, so it is written $\tvdistf{p}{q}$ with a comma, as a distance $d(x, y)$ is, and a lowercase $d$.
+Other sources write $\delta(P, Q)$ [@wikipedia_total_variation].
+The total variation distance here is the largest difference $\abs{P(A) - Q(A)}$ over events $A$, which equals $\tfrac{1}{2} \sum_k \abs{p_k - q_k}$ [@wikipedia_total_variation].
+Some sources define the total variation distance as the sum $\sum_k \abs{p_k - q_k}$, which is twice ours, so check the scaling before comparing a formula with ours.
+
 The [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy) of $q$ relative to $p$ is written $\crossentropyf{p}{q}$, again with $p$ first, and it uses the same letter as the entropy because $\crossentropyf{p}{p}$ is the entropy.
 It is not symmetric either, so check the order of the arguments in a source before comparing a formula with ours.
 
