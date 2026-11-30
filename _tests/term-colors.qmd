@@ -1,0 +1,37 @@
+---
+title: "Exponent and subscript after a recurring-term color"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after a colored term must rise over a tall argument,
+and the color must not change the term's size.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\colorterma{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\colorterma{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt TERMAEXPRISES\else TERMAEXPSTUCK\fi
+\sbox{\withexp}{$\colortermb{\inv{\covmat}}_{k}$}
+\sbox{\withoutexp}{$\colortermb{\inv{\covmat}}$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax>1pt TERMBSUBPRINTED\else TERMBSUBMISSING\fi
+\sbox{\withexp}{$\colortermc{\vm_1 - \vm_0}$}
+\sbox{\withoutexp}{$\vm_1 - \vm_0$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax=0pt TERMCSAMEWIDTH\else TERMCWIDTHCHANGED\fi
+```
+
+The control is the singly braced body that the named-color macros (`\red` and the rest) use.
+xcolor's `\color` resets the color with `\aftergroup`,
+so the reset lands after that one group, and a following exponent attaches to the reset instead of the term.
+The control must come out stuck, which shows the height test can fail;
+the doubly braced body keeps the reset inside the outer group.
+
+```{=latex}
+\newcommand{\singlebracecontrol}[1]{{\color[RGB]{213,94,0}{#1}}}
+\sbox{\withexp}{$\singlebracecontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\singlebracecontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```

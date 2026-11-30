@@ -188,6 +188,9 @@ macros,symbol,interpretation
 \Coef,\Coef{a},uppercase regression coefficient for covariate (B_x)
 \coef,\coef{a},regression coefficient for covariate (β_x)
 \coll \scrC \collection,\coll,collection of sets symbol 𝒞
+\colorterma,\colorterma{a},"first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)"
+\colortermb,\colortermb{a},"second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)"
+\colortermc,\colortermc{a},"third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)"
 \concmat \precmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{K})"
 \condcdf,\condcdf{a}{b},"conditional cumulative distribution function F(A | B), \condcdf{A}{B}"
 \condCov,\condCov{a}{b}{c},"conditional covariance Cov(A, B | C), \condCov{A}{B}{C}"
