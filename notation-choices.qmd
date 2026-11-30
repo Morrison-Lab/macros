@@ -298,6 +298,7 @@ The Jensen--Shannon divergence is written $\jsdivf{p}{q}$ in the same form, alth
 Other sources write $\mathrm{JSD}(P \,\Vert\, Q)$ [@wikipedia_jensen_shannon].
 The total variation distance is a metric, so it is written $\tvdistf{p}{q}$ with a comma, as a distance $d(x, y)$ is, and a lowercase $d$.
 Other sources write $\delta(P, Q)$ [@wikipedia_total_variation].
+The total variation distance here is the largest difference $\abs{P(A) - Q(A)}$ over events $A$, which equals $\tfrac{1}{2} \sum_k \abs{p_k - q_k}$ [@wikipedia_total_variation].
 Some sources define the total variation distance as the sum $\sum_k \abs{p_k - q_k}$, which is twice ours, so check the scaling before comparing a formula with ours.
 
 The [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy) of $q$ relative to $p$ is written $\crossentropyf{p}{q}$, again with $p$ first, and it uses the same letter as the entropy because $\crossentropyf{p}{p}$ is the entropy.
