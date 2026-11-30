@@ -911,6 +911,7 @@ macros,symbol,interpretation
 \pMAEt,\pMAEt,population mean absolute error operator pMAE
 \pmat,\pmat{a},matrix formatted with parentheses (pmatrix)
 \pmf,\pmf{a},probability mass function ℙ(·)
+\pmfset,\pmfset{a},"set of probability mass functions on {1, ..., K}, with K as the subscript (prints P-script sub K)"
 \pMSE,\pMSE{a},population mean squared error pMSE(·) applied to argument
 \pMSEf,\pMSEf{a},population mean squared error pMSE(·) applied to argument (alias for \pMSE)
 \pMSEt,\pMSEt,population mean squared error operator pMSE

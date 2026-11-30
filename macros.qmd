@@ -1529,6 +1529,7 @@
 \providecommand{\avgcrossentbase}[1]{{\avgcrossent_{#1}}}
 \def\kldiv{{D_{\mathrm{KL}}}}
 \providecommand{\kldivf}[2]{{\kldiv\paren{#1 \,\Vert\, #2}}}
+\providecommand{\pmfset}[1]{{\mathcal{P}_{#1}}}
 \def\divergence{D}
 \providecommand{\divergencef}[2]{{\divergence\paren{#1 \,\Vert\, #2}}}
 \def\jsdiv{{D_{\mathrm{JS}}}}

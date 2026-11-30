@@ -8,6 +8,8 @@ format:
 
 {{< include ../macros.qmd >}}
 
+Set of mass functions: $\pmfset{K}$, $\pmfset{K}^2$, $\pmfset{\frac{a}{b}}$.
+
 Generic divergence: $\divergencef{p}{q}$, $\divergencef{\frac{a}{b}}{q}^2$, $\divergence_{\param_0}$.
 
 Jensen--Shannon divergence: $\jsdivf{p}{q}$, $\jsdivf{\frac{a}{b}}{q}^2$, $\jsdiv_{\param_0}$.

@@ -1508,6 +1508,7 @@ name	interpretation
 \avgcrossentbase	average cross-entropy per example with the base of the logarithm as the argument (prints \avgcrossent with that subscript, as in \avgcrossentbase{b})
 \kldiv	Kullback–Leibler divergence symbol D_KL
 \kldivf	Kullback–Leibler divergence of the second distribution from the first, D_KL(p ‖ q)
+\pmfset	set of probability mass functions on {1, ..., K}, with K as the subscript (prints P-script sub K)
 \divergence	generic divergence symbol D
 \divergencef	divergence of the second distribution from the first, D(p ‖ q)
 \jsdiv	Jensen–Shannon divergence symbol D_JS
