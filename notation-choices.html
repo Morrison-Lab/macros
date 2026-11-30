@@ -739,6 +739,7 @@ window.Quarto = {
   <li><a href="#sec-cross-product-gram" id="toc-sec-cross-product-gram" class="nav-link" data-scroll-target="#sec-cross-product-gram">The cross-product and Gram matrices</a></li>
   <li><a href="#sec-bilinear-quadratic-forms" id="toc-sec-bilinear-quadratic-forms" class="nav-link" data-scroll-target="#sec-bilinear-quadratic-forms">Bilinear and quadratic forms</a></li>
   <li><a href="#sec-closing-brace" id="toc-sec-closing-brace" class="nav-link" data-scroll-target="#sec-closing-brace">A brace that closes a display</a></li>
+  <li><a href="#sec-recurring-term-colors" id="toc-sec-recurring-term-colors" class="nav-link" data-scroll-target="#sec-recurring-term-colors">Colors for recurring terms</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/d-morrison/macros/blob/main/notation-choices.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
     </div>
@@ -1270,6 +1271,12 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="sec-closing-brace">A brace that closes a display</h2>
 <p>A one-sided brace that groups several lines of a display and labels the group uses <code>\cbr{...}</code>, which prints the argument followed by a closing curly brace that spans the argument’s height, with no opening delimiter. For example, <code>\cbr{\begin{array}{l}a\\b\end{array}}</code> prints <span class="math inline">\(\cbr{\begin{array}{l}a\\b\end{array}}\)</span>. <code>\cbl{...}</code> is its mirror, an opening brace alone. The pair <code>\left.</code> and <code>\right\}</code> written by hand is the same construct, and the macro names it.</p>
 <p>Other sources draw the same brace with <code>\left.</code>, <code>\right\}</code> or <code>\underbrace</code> and <code>\overbrace</code>, which place the label under or over the grouped expression instead of beside it.</p>
+</section>
+<section id="sec-recurring-term-colors" class="level2">
+<h2 class="anchored" data-anchor-id="sec-recurring-term-colors">Colors for recurring terms</h2>
+<p>A term that recurs many times in a long expression can be colored, so the eye can follow it from line to line. <code>\colorterma{...}</code>, <code>\colortermb{...}</code> and <code>\colortermc{...}</code> print their argument in three fixed colors: <span class="math inline">\(\colorterma{\vx}\)</span> (vermillion, RGB 213, 94, 0), <span class="math inline">\(\colortermb{\vx}\)</span> (blue, RGB 31, 130, 192) and <span class="math inline">\(\colortermc{\vx}\)</span> (violet, RGB 176, 64, 248). Use them in that order, one macro per term, and the same macro for that term everywhere on the page.</p>
+<p>The three colors were chosen to stay legible on every page background the lab’s sites use: each has a contrast ratio of at least 3.1 against white, the Parchment page (#f1e8d0) and the dark pages (#222222 and #2b3035). That narrow window of brightness is why there are only three: a fourth color at the same brightness is hard to tell from one of the three under red-green color blindness. Vermillion and blue come from the Okabe–Ito palette, which is built to stay distinct for color-blind readers; the violet replaces Okabe–Ito’s reddish purple, which is too pale on white. The colors are given in the <code>RGB</code> model because MathJax and LaTeX’s <code>xcolor</code> both accept it, while MathJax rejects the <code>HTML</code> hex model. Each body is braced twice, so that in a PDF an exponent or subscript after the macro attaches to the colored term (<code>_tests/term-colors.qmd</code> checks it). Word output drops the color and prints the term in the text color.</p>
+<p>The named-color macros <code>\red</code>, <code>\blue</code> and the rest print fixed named colors, and on the website several of them fall below a contrast of 2 on a dark page (<code>\blue</code> 1.9, <code>\black</code> 1.3 and <code>\purple</code> 1.7 against #222222, with MathJax’s CSS colors), so prefer these three for recurring terms. Other sources color terms with raw <code>\textcolor{red}{...}</code> or <code>\color{blue}</code>, or with <code>\class{...}</code> and a style sheet, which MathJax supports but LaTeX does not.</p>
 
 
 

@@ -364,6 +364,9 @@
 \providecommand{\purple}[1]{{\color{purple}{#1}}}
 \providecommand{\teal}[1]{{\color{teal}{#1}}}
 \providecommand{\violet}[1]{{\color{violet}{#1}}}
+\providecommand{\colorterma}[1]{{{\color[RGB]{213,94,0}{#1}}}}
+\providecommand{\colortermb}[1]{{{\color[RGB]{31,130,192}{#1}}}}
+\providecommand{\colortermc}[1]{{{\color[RGB]{176,64,248}{#1}}}}
 \providecommand{\hE}[1]{{\mathop{\hat{\mathbb{E}}}\nolimits\sb{#1}}}
 \def\hExp{\hE}
 \def\hExpf{\hE}
