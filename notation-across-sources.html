@@ -795,7 +795,7 @@ window.Quarto = {
 <li><strong>Labels</strong>: the two-class label is <span class="math inline">\(\{0, 1\}\)</span> for logistic regression and <span class="math inline">\(\{-1, +1\}\)</span> for SVMs in most sources, and always <span class="math inline">\(\{-1, +1\}\)</span> in LfD.</li>
 <li><strong>The SVM constant <span class="math inline">\(C\)</span></strong>: Bishop, Murphy and Hutchinson use <span class="math inline">\(C\)</span> as a penalty on the slack, so a larger <span class="math inline">\(C\)</span> allows fewer violations. ISL uses <span class="math inline">\(C\)</span> as a budget on the slack, so a larger <span class="math inline">\(C\)</span> allows more.</li>
 <li><strong>Sample index</strong>: a subscript <span class="math inline">\(i\)</span> in ISL and ESL, a subscript <span class="math inline">\(n\)</span> in LfD, Bishop and Murphy, and a superscript in parentheses (<span class="math inline">\(x^{(i)}\)</span>) in Hutchinson’s notes.</li>
-<li><strong>Prediction of the fitted model, averaged over data sets</strong>: these notes write the prediction at <span class="math inline">\(x\)</span> as <span class="math inline">\(\predvalf{x}\)</span>, as ISL and ESL do (<span class="math inline">\(\hat{f}(x)\)</span>). Where <span class="math inline">\(x\)</span> is fixed and its dependence is not the point, as in the <a href="https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-bias-variance">bias–variance decomposition</a>, they drop the argument and write <span class="math inline">\(\predval\)</span>. Either way the prediction is a random variable, because it depends on the training set. The <a href="https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-average-fit">average fit</a> <span class="math inline">\(\avgfitf{x}\)</span> is the population expectation of that prediction over training sets, written with no bar and no hat.</li>
+<li><strong>Prediction of the fitted model, averaged over data sets</strong>: these notes write the prediction at <span class="math inline">\(x\)</span> as <span class="math inline">\(\predvalf{x}\)</span>, as ISL and ESL do (<span class="math inline">\(\hat{f}(x)\)</span>). Where <span class="math inline">\(x\)</span> is fixed and its dependence is not the point, as in the <a href="https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-bias-variance">bias–variance decomposition</a>, they drop the argument and write <span class="math inline">\(\predval\)</span>. Either way the prediction is a random variable, because it depends on the training set. The <a href="https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-average-fit">average fit</a> <span class="math inline">\(\avgfitf{x}\)</span> is the population expectation of that prediction over training sets, written as the population mean with the prediction as subscript, with no bar. ESL and Bishop write the expectation itself, and <em>Learning from Data</em> writes <span class="math inline">\(\bar{g}(x)\)</span>.</li>
 <li><strong>Target</strong>: Bishop calls the output <span class="math inline">\(t\)</span> for <em>target</em>, and every other source calls it <span class="math inline">\(y\)</span>.</li>
 <li><strong>Subscripts and parentheses</strong>: which arguments go in a subscript and which in parentheses varies, as in <span class="math inline">\(f_\theta(x)\)</span> versus <span class="math inline">\(f(x; \theta)\)</span>. The <a href="./notation-choices.html#sec-subscripts-parentheses">Notation Choices page</a> states our convention and the alternatives.</li>
 </ul>
@@ -2549,12 +2549,12 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\avgfit\)</span></td>
 <td style="text-align: left;"><code>\avgfit</code></td>
-<td style="text-align: left;">average fit: the population mean over training sets of the fitted model, written as the population mean with the model as subscript (mu_h; no bar or hat)</td>
+<td style="text-align: left;">average fit: the population mean over training sets of the prediction, written as the population mean with the prediction as subscript (prints <code>\popmean_{\predval}</code>; no bar, and no hat on the mean)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\avgfitf{a}\)</span></td>
 <td style="text-align: left;"><code>\avgfitf</code></td>
-<td style="text-align: left;">average fit at input x: the population expectation over training sets of the fitted model’s value at x, mu_h(x)</td>
+<td style="text-align: left;">average fit at the covariate value given as the argument: the population mean over training sets of the prediction at that value (prints <code>\avgfit\paren{x}</code>, the same quantity as <code>\Epredvalf{x}</code>)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\avgiN\)</span></td>
@@ -4619,7 +4619,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Epredvalf{a}\)</span></td>
 <td style="text-align: left;"><code>\Epredvalf</code></td>
-<td style="text-align: left;">expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model’s prediction at that value (prints the expectation over the training set of <code>\fitted\paren{x}</code>; the same quantity <code>\avgfitf</code> prints as mu_h(x), written as an expectation of a prediction rather than as a function in a model family; unlike <code>\Epredval</code>, it names the covariate value)</td>
+<td style="text-align: left;">expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model’s prediction at that value (prints the expectation over the training set of <code>\fitted\paren{x}</code>; the same quantity <code>\avgfitf</code> prints as the population mean with the prediction as subscript, written here as an expectation of a prediction; unlike <code>\Epredval</code>, it names the covariate value)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\eprev\)</span></td>
