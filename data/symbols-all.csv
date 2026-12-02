@@ -847,7 +847,7 @@ macros,symbol,interpretation
 \mX,\mX,predictor matrix X (bold): the matrix of covariate values; the design matrix built from a feature map is \mdesign
 \mx,\mx,design matrix x lowercase (bold)
 \NA \naa,\NA,"not-available / missing-value placeholder (text ""NA"")"
-\Nat \bbN,\Nat,natural numbers set ℕ (blackboard-bold)
+\Nat \bbN,\Nat,"natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints"
 \NB \NegBin,\NB,Negative Binomial distribution label
 \ndist,\ndist{a},Normal distribution expression N(·)
 \negclass,\negclass,negative class or negative test result in binary classification (prints a minus sign)
@@ -863,6 +863,7 @@ macros,symbol,interpretation
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
 \nobs,\nobs,sample size n: the number of observations or training examples
+\nonnegints,\nonnegints,"nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})"
 \norm,\norm{a},Euclidean norm ‖·‖
 \normcdf,\normcdf,the standard normal CDF (prints \Phi)
 \normF,\normF{a},Frobenius norm ‖·‖_F
@@ -928,6 +929,7 @@ macros,symbol,interpretation
 \posclass,\posclass,positive class or positive test result in binary classification (prints a plus sign)
 \posenc,\posenc,positional encoding symbol (prints PE)
 \posencf,\posencf{a},positional encoding of a position (prints PE(·))
+\posints,\posints,"positive integers {1, 2, 3, ...} (prints \bbZ_{> 0})"
 \potmean \meanfnof,\potmean{a},potential outcome mean μ_a (e.g. E[Y_a])
 \potout,\potout{a},potential outcome Y_a (outcome under intervened exposure a)
 \potprob,\potprob{a},potential outcome probability π_a (e.g. Pr(Y_a=1) for binary Y)
