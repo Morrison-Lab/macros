@@ -499,11 +499,15 @@ The symbol has no bar and no hat, because the average fit is a population mean t
 We used two other symbols before this one:
 
 -   A bar over the model, $\bar{h}(x)$, as *Learning from Data* writes $\bar{g}(x)$ [@abumostafa2012learning, Section 2.3.1].
-    We dropped it on 2026-10-16, because a bar marks a sample mean, as in `\smean{x}`, and the average fit is a population mean.
-    A page that simulates many training sets also takes the sample mean of the simulated predictions, which is the place a bar belongs.
+    We dropped it on 2026-10-16,
+    because a bar marks a sample mean, as in `\smean{x}`,
+    and the average fit is a population mean.
+    A page that simulates many training sets also takes the sample mean of the simulated predictions,
+    which is the place a bar belongs.
 -   The population mean with the model as its subscript, $\mu_h(x)$, from 2026-10-16 to 2026-12-01.
     Ezra asked for a better notation than the subscript $h$ ([lds#3527](https://github.com/Morrison-Lab/lds/issues/3527)).
-    The letter $h$ names a member of the model family, not the random prediction, so the symbol can read as a property of one fixed model.
+    The letter $h$ names a member of the model family, not the random prediction,
+    so the symbol can read as a property of one fixed model.
 
 *The Elements of Statistical Learning* writes the expectation itself, $\mathrm{E}\hat{f}(x_0)$, in its bias-variance decomposition [@hastie2009esl, Section 7.3],
 and Bishop writes $\mathbb{E}_{\mathcal{D}}[y(\mathbf{x}; \mathcal{D})]$ [@bishop2006prml, Section 3.2].
