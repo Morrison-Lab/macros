@@ -1346,6 +1346,7 @@
 \providecommand{\devsymf}[1]{{\devsym\sb{#1}}}
 \def\devval{\mathbbm{d}}
 \def\resvar{\varpar}
+\providecommand{\resvarf}[1]{{\ssqf{#1}}}
 \def\irrerr{\resvar}
 \def\rvar{x}
 \def\Rvar{X}
