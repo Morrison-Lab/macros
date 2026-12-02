@@ -397,7 +397,7 @@ name	interpretation
 \invn	inverse of a single symbol with no delimiters (prints \Sigma^{-1} for \invn{\Sigma})
 \oinf	observed information symbol I
 \oinfm	observed information matrix symbol
-\Nat	natural numbers set ℕ (blackboard-bold)
+\Nat	natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints
 \oinff	observed information function I(·)
 \einf	expected (Fisher) information symbol ℐ
 \EInf	expected information (alias for \einf)
@@ -966,8 +966,10 @@ name	interpretation
 \efsurv	estimated survival factor (alias for \esurvfactor)
 \efsurvf	estimated survival factor function (alias for \esurvfactorf)
 \esurvff	estimated survival factor function (shorthand for \esurvfactorf)
-\bbN	blackboard bold N (natural numbers)
+\bbN	blackboard bold N (natural numbers); whether it holds 0 varies by source, so prefer \nonnegints or \posints
 \bbZ	blackboard bold Z (integers)
+\nonnegints	nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})
+\posints	positive integers {1, 2, 3, ...} (prints \bbZ_{> 0})
 \bbQ	blackboard bold Q (rational numbers)
 \bbR	blackboard bold R (real numbers)
 \bbC	blackboard bold C (complex numbers)
