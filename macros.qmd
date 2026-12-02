@@ -285,7 +285,7 @@
 \def\Deviation{\Delta}
 \def\Devn{\Deviation}
 \providecommand{\devof}[2]{{\paren{#1 - #2}}}
-\providecommand{\esterr}[2]{{\err_{#2}\paren{#1}}}
+\providecommand{\esterr}[2]{{\errsym_{#2}\paren{#1}}}
 \def\residual{\est{\Noise}}
 \def\resid{\residual}
 \def\Residual{\residual}
@@ -298,8 +298,8 @@
 \def\modresid{\modresidual}
 \def\ModResidual{\modresidual}
 \def\ModResid{\ModResidual}
-\providecommand{\prederrf}[1]{{\varepsilon\paren{#1}}}
-\providecommand{\prederrif}[2]{{\varepsilon_{#1}\paren{#2}}}
+\providecommand{\prederrf}[1]{{\errsym\paren{#1}}}
+\providecommand{\prederrif}[2]{{\errsym_{#1}\paren{#2}}}
 \def\prederr{{\prederrf{\eoutvar}}}
 \providecommand{\prederri}[1]{{\prederrif{#1}{\eoutvar}}}
 \def\sqprederr{{\sqf{\prederr}}}
@@ -525,7 +525,7 @@
 \providecommand{\ssdev}[1]{\suminf{\devsq{\rvar_\iobs}{#1}}}
 \providecommand{\sq}{^2}
 \def\err{\eps}
-\providecommand{\erf}[1]{{\err\paren{#1}}}
+\providecommand{\erf}[1]{{\errsym\paren{#1}}}
 \renewcommand{\vec}[1]{\vecf{#1}}
 \providecommand{\vecf}[1]{\mathord{\smash[b]{\underset{\raise.3ex\hbox{$\scriptstyle\sim$}}{#1}}\vphantom{#1}}}
 \renewcommand{\v}[1]{\vecf{#1}}
@@ -558,7 +558,7 @@
 \def\mcoef{\matr{\Regcoef}}
 \def\mnoise{\matr{E}}
 \def\vresid{\vecf{\resid}}
-\def\vprederr{{\vecf{\varepsilon}\paren{\veoutvar}}}
+\def\vprederr{{\vecf{\errsym}\paren{\veoutvar}}}
 \def\vz{\vecf{z}}
 \def\vZ{\vecf{Z}}
 \def\vD{\vecf{D}}
@@ -1345,6 +1345,7 @@
 \def\devsym{\mathbb{D}}
 \providecommand{\devsymf}[1]{{\devsym\sb{#1}}}
 \def\devval{\mathbbm{d}}
+\def\errsym{\mathbbm{e}}
 \def\resvar{\varpar}
 \providecommand{\resvarf}[1]{{\ssqf{#1}}}
 \def\irrerr{\resvar}
