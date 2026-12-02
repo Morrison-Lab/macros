@@ -80,11 +80,11 @@ name	interpretation
 \gb	Greek letter beta (alias for \b)
 \gg	Greek letter gamma (alias for \g)
 \gd	Greek letter delta (δ)
-\eps	varepsilon error term (ε)
+\eps	the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant
 \cdev	deviation from conditional mean (alias for \popdev, symbol 𝕕; the noise is \Noise, which prints ε)
-\veps	error vector (ε-vector)
-\epsp	the letter ε applied to an argument (prints \eps\paren{·}); deprecated for errors, which print 𝕖: write \erf, \esterr or \prederrf
-\epsf	the letter ε applied to an argument (alias for \epsp); deprecated for errors, which print 𝕖: write \erf, \esterr or \prederrf
+\veps	the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors
+\epsp	the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf
+\epsf	the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf
 \om	Greek letter omega (ω)
 \m	Greek letter mu / population mean (μ)
 \mean	population mean symbol μ
@@ -437,7 +437,7 @@ name	interpretation
 \devsq	squared deviation of the first argument from the reference value in the second (𝔻_r(z))²
 \ssdev	sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq
 \sq	square superscript ² (postfix)
-\err	the letter ε (alias for \eps), the same symbol as the noise \Noise; deprecated: write \noise or \Noise for the noise, and \erf, \esterr or \prederr for an error, which print \errsym (𝕖)
+\err	the letter ε (alias for \eps), the same symbol as the noise \Noise; deprecated, use \noise or \Noise for the noise, and \erf, \esterr or \prederr for an error, which print \errsym (𝕖)
 \erf	error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand
 \vec	vector notation (undertilde style)
 \vecf	vector notation (alias for \vec)

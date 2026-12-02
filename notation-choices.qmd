@@ -661,8 +661,10 @@ Write `\prederri{i}`, never `\prederr_i`, which would hang the index after the p
 Earlier versions printed $\varepsilon_{\text{pred}}$, with an upright label;
 we dropped it for the shorter form that names what is judged (Ezra, 2026-11-29: "why not put yhat in the subscript of the glyph", then "daytb" on putting the index in the subscript and the prediction in parentheses).
 The older macros `\err` and `\eps` print the bare $\varepsilon$, the same symbol as the noise.
-They are deprecated for both meanings:
-write `\noise` or `\Noise` for the noise, and `\erf`, `\esterr` or `\prederr` for an error.
+They are deprecated for both meanings, and so are `\veps`, `\epsp` and `\epsf`:
+write `\noise`, `\Noise` or `\vnoise` for the noise, and `\erf`, `\esterr`, `\prederr` or `\vprederr` for an error.
+Their rows in `interpretations.tsv` say "deprecated, use", the form that gha's `check-literal-math-letters` reads,
+so a caller that passes this file in `LML_DEPRECATED_FILES` fails a new use of any of them.
 
 The macro `\sqprederr` prints $\sqprederr$, the squared prediction error, and `\sqprederrf{g}` prints $\sqprederrf{g}$.
 The squared prediction error is a concept of its own, the quantity whose expectation is the expected squared prediction error,

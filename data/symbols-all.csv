@@ -437,9 +437,9 @@ macros,symbol,interpretation
 \eprevratiof,\eprevratiof{a},estimated prevalence ratio function ϙ̂_π(·)
 \eprr \eprevratio,\eprr,estimated prevalence ratio (alias for \eprevratio)
 \eprrf,\eprrf{a},estimated prevalence ratio function (alias for \eprevratiof)
-\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,varepsilon error term (ε)
-\epsf,\epsf{a},"the letter ε applied to an argument (alias for \epsp); deprecated for errors, which print 𝕖: write \erf, \esterr or \prederrf"
-\epsp,\epsp{a},"the letter ε applied to an argument (prints \eps\paren{·}); deprecated for errors, which print 𝕖: write \erf, \esterr or \prederrf"
+\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,"the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant"
+\epsf,\epsf{a},"the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf"
+\epsp,\epsp{a},"the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf"
 \eQ,\eQ,estimated quantile function Q̂
 \eqby,\eqby{a},equals sign with the reason written over it (prints \eqby{\text{Thm 2}})
 \eQf,\eQf{a},estimated quantile function Q̂(·) applied to argument
@@ -1192,7 +1192,7 @@ macros,symbol,interpretation
 \ve,\ve,residual vector e (ḛ)
 \vecf,\vecf{a},vector notation (alias for \vec)
 \veoutvar \vpredval,\veoutvar,vector of predicted outcomes (prints a tilde under ŷ)
-\veps \vlsresid,\veps,error vector (ε-vector)
+\veps \vlsresid,\veps,"the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors"
 \vepsilon \vhidgrad,\vepsilon,vector ϵ (ϵ̰); see also \veps for an error vector
 \vg,\vg,"vector g, such as a gradient (g̰)"
 \vh,\vh,"vector h, such as hidden-unit values (h̰)"
