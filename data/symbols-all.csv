@@ -437,9 +437,9 @@ macros,symbol,interpretation
 \eprevratiof,\eprevratiof{a},estimated prevalence ratio function ϙ̂_π(·)
 \eprr \eprevratio,\eprr,estimated prevalence ratio (alias for \eprevratio)
 \eprrf,\eprrf{a},estimated prevalence ratio function (alias for \eprevratiof)
-\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,varepsilon error term (ε)
-\epsf,\epsf{a},ε(·) error function (alias for \epsp)
-\epsp,\epsp{a},ε(·) error function
+\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,"the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant"
+\epsf,\epsf{a},"the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf"
+\epsp,\epsp{a},"the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf"
 \eQ,\eQ,estimated quantile function Q̂
 \eqby,\eqby{a},equals sign with the reason written over it (prints \eqby{\text{Thm 2}})
 \eQf,\eQf{a},estimated quantile function Q̂(·) applied to argument
@@ -457,7 +457,7 @@ macros,symbol,interpretation
 \eratiof,\eratiof{a},generic estimated ratio function ϙ̂(·)
 \eRD,\eRD,estimated risk difference RD̂ (via \Est)
 \eregcoef,\eregcoef,an estimated unsubscripted regression coefficient (forward-looking form) (prints \est{\regcoef})
-\erf,\erf{a},"error function ε(·); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error ε(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand"
+\erf \prederrf,\erf{a},"error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand"
 \eriskfactorf,\eriskfactorf{a},estimated risk factor function θ̂_π(·)
 \eriskr \errisk \eriskratio,\eriskr,estimated risk ratio (alias for \eriskratio)
 \eriskratiof,\eriskratiof{a},estimated risk ratio function ϙ̂_π(·)
@@ -468,6 +468,7 @@ macros,symbol,interpretation
 \eror,\eror,"estimated odds ratio ϙ̂_ω (\eratio subscripted by \odds, so the hat covers only the main symbol)"
 \eRR,\eRR,estimated risk ratio RR̂ (via \Est)
 \errcov \universe \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega)
+\errsym,\errsym,"the error symbol, double-struck lowercase e 𝕖, for an error: an estimate or prediction minus its estimand (\esterr, \erf, \prederrf); distinct from the noise \Noise, which prints ε, and from Euler's number \euler (the PDF needs bbm, see macros-pdf-header.tex)"
 \ersurv \esurvr \esurvratio,\ersurv,estimated survival ratio (alias for \esurvratio)
 \ersurvf \esurvrf,\ersurvf{a},estimated survival ratio function (alias for \esurvratiof)
 \es \esig,\es,estimated sigma σ̂
@@ -497,7 +498,7 @@ macros,symbol,interpretation
 \ESPEt,\ESPEt,"expected squared prediction error operator ESPE, of a predicted value"
 \Est,\Est{a},estimated / wide-hat version of argument (for multi-character targets)
 \est,\est{a},estimated / hat version of argument
-\esterr,\esterr{a}{b},"estimation error: the error ε of the estimate in the first argument for the estimand in the second, ε_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}"
+\esterr,\esterr{a}{b},"estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}"
 \estmeanf,\estmeanf{a},"estimate of the mean function value at the covariate value given as the argument (prints \emuf{x}, the estimated mean function applied to x; the value that the fitted model's prediction \predvalf{x} estimates, here named by its role as an estimator of \truemeanf{x} rather than as a prediction)"
 \esttmp,\esttmp{a},alternative estimate notation (·̂*)
 \esttmpl,\esttmpl,alternative estimate of lambda
@@ -938,9 +939,8 @@ macros,symbol,interpretation
 \ppi,\ppi{a},potential outcome probability π_a (shorthand for \potprob)
 \predbar,\predbar,sample mean of the predictor values (prints \bar{\predvar})
 \prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}"
-\prederrf,\prederrf{a},"prediction error of the predictor in the argument (prints symbol ε followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}"
 \prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
-\prederrif,\prederrif{a}{b},"prediction error of the predictor in the second argument on the observation indexed by the first (prints symbol ε with the index as its subscript, followed by the predictor in parentheses)"
+\prederrif,\prederrif{a}{b},"prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol \errsym with the index as its subscript, followed by the predictor in parentheses)"
 \predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
 \predfn,\predfn,"symbol for a prediction function, which maps predictor values to a predicted outcome"
@@ -1139,7 +1139,7 @@ macros,symbol,interpretation
 \Th \Param \Paramspace \unitthresh,\Th,uppercase Theta (Θ)
 \thmADistMLE,\thmADistMLE,asymptotic normal distribution of the MLE
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
-\tol \iter,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error ε appears in the same expression (prints t)"
+\tol \iter,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t)"
 \tp,\tp{a},transpose of argument x′
 \tprod \ccprod,\tprod{a}{b},transpose-based product x′y
 \tprodf,\tprodf{a}{b},transpose-based product (alias for \tprod)
@@ -1192,7 +1192,7 @@ macros,symbol,interpretation
 \ve,\ve,residual vector e (ḛ)
 \vecf,\vecf{a},vector notation (alias for \vec)
 \veoutvar \vpredval,\veoutvar,vector of predicted outcomes (prints a tilde under ŷ)
-\veps \vlsresid,\veps,error vector (ε-vector)
+\veps \vlsresid,\veps,"the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors"
 \vepsilon \vhidgrad,\vepsilon,vector ϵ (ϵ̰); see also \veps for an error vector
 \vg,\vg,"vector g, such as a gradient (g̰)"
 \vh,\vh,"vector h, such as hidden-unit values (h̰)"
@@ -1212,7 +1212,7 @@ macros,symbol,interpretation
 \vp,\vp,"vector p, such as a probability distribution (p̰)"
 \vphi,\vphi,"vector φ, such as features (φ̰)"
 \vpi \vprob,\vpi,vector of probabilities π (π̰)
-\vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (prints the vec accent on ε followed by \veoutvar in parentheses)"
+\vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (prints \vecf{\errsym} followed by \veoutvar in parentheses)"
 \vPredvar,\vPredvar,random vector of predictors (prints X̰)
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
 \vq,\vq,"vector q, such as a second probability distribution (q̰)"

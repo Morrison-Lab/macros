@@ -80,11 +80,11 @@ name	interpretation
 \gb	Greek letter beta (alias for \b)
 \gg	Greek letter gamma (alias for \g)
 \gd	Greek letter delta (δ)
-\eps	varepsilon error term (ε)
+\eps	the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant
 \cdev	deviation from conditional mean (alias for \popdev, symbol 𝕕; the noise is \Noise, which prints ε)
-\veps	error vector (ε-vector)
-\epsp	ε(·) error function
-\epsf	ε(·) error function (alias for \epsp)
+\veps	the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors
+\epsp	the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf
+\epsf	the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf
 \om	Greek letter omega (ω)
 \m	Greek letter mu / population mean (μ)
 \mean	population mean symbol μ
@@ -216,13 +216,13 @@ name	interpretation
 \ModResidual	modified residual ε̂* (alias for \modresidual)
 \ModResid	modified residual (alias)
 \devof	deviation of the first argument from the reference value in the second (prints the first minus the second inside parentheses; see notation-choices for compound references)
-\esterr	estimation error: the error ε of the estimate in the first argument for the estimand in the second, ε_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}
+\esterr	estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}
 \prederr	prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}
 \sqprederr	squared prediction error, the square of \prederr (prints \sqf{\prederr})
 \sqprederrf	squared prediction error of the predictor in the argument (prints \sqf{\prederrf{·}})
-\prederrf	prediction error of the predictor in the argument (prints symbol ε followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}
+\prederrf	prediction error of the predictor in the argument (prints the error symbol \errsym followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}
 \prederri	prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})
-\prederrif	prediction error of the predictor in the second argument on the observation indexed by the first (prints symbol ε with the index as its subscript, followed by the predictor in parentheses)
+\prederrif	prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol \errsym with the index as its subscript, followed by the predictor in parentheses)
 \score	score function ℓ′
 \scorev	score vector
 \scorei	per-observation score vector ℓ′_i
@@ -437,8 +437,8 @@ name	interpretation
 \devsq	squared deviation of the first argument from the reference value in the second (𝔻_r(z))²
 \ssdev	sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq
 \sq	square superscript ² (postfix)
-\err	error term ε (alias for \eps); the same symbol as the noise \Noise
-\erf	error function ε(·); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error ε(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand
+\err	the letter ε (alias for \eps), the same symbol as the noise \Noise; deprecated, use \noise or \Noise for the noise, and \erf, \esterr or \prederr for an error, which print \errsym (𝕖)
+\erf	error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand
 \vec	vector notation (undertilde style)
 \vecf	vector notation (alias for \vec)
 \v	vector shorthand (alias for \vecf)
@@ -471,7 +471,7 @@ name	interpretation
 \mnoise	noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)
 \vPredvar	random vector of predictors (prints X̰)
 \vresid	vector of residuals, observed minus predicted outcomes (the negative of the prediction errors \prederr) (prints ε̰̂)
-\vprederr	vector of prediction errors, predicted minus observed outcomes (prints the vec accent on ε followed by \veoutvar in parentheses)
+\vprederr	vector of prediction errors, predicted minus observed outcomes (prints \vecf{\errsym} followed by \veoutvar in parentheses)
 \vz	vector z (z̰)
 \vZ	random vector Z (Z̰)
 \vD	exposure/treatment vector D (D̰)
@@ -1250,6 +1250,7 @@ name	interpretation
 \devsym	deviation operator 𝔻 for any random variable, X minus its mean (blackboard bold like \varsym and \Expp; the design matrix \mdesign is bold D, and the observed value 𝕕 is \deviation)
 \devsymf	deviation operator applied to a random variable, like \varsymf (prints \devsym with its argument in square brackets)
 \devval	observed deviation, double-struck lowercase d 𝕕 (a value, as 𝔼 is the operator and x the value; the PDF needs bbm, see macros-pdf-header.tex)
+\errsym	the error symbol, double-struck lowercase e 𝕖, for an error: an estimate or prediction minus its estimand (\esterr, \erf, \prederrf); distinct from the noise \Noise, which prints ε, and from Euler's number \euler (the PDF needs bbm, see macros-pdf-header.tex)
 \mathbbm	double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)
 \resvar	short symbol for the residual variance, the variance of the noise \Noise given the inputs (alias for \varpar)
 \irrerr	short symbol for the residual variance (alias for \resvar); deprecated, use \resvar
@@ -1282,7 +1283,7 @@ name	interpretation
 \lingrad	linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})
 \lingradf	linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
 \tolout	an output tolerance (the epsilon of an epsilon-delta statement) (prints \varepsilon)
-\tol	the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error ε appears in the same expression (prints t)
+\tol	the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t)
 \tolin	an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta)
 \smallconst	a small positive constant (a small step, cutoff or half-width) (prints \varepsilon)
 \machineps	machine epsilon (prints \varepsilon)

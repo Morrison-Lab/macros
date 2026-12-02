@@ -610,8 +610,8 @@ An estimation error is the deviation of an estimate from its estimand, $\devof{\
 A prediction error is the estimation error whose estimand is the new outcome.
 In meaning, these three differ only in the reference.
 The macro `\devof` states that shared structure, and prints the difference itself.
-The macro `\esterr` prints the error symbol $\varepsilon$, with the estimand as a subscript, so an error is not mistaken for another deviation.
-The macros `\Noise` and `\prederr` have their own symbols, $\Noise$ and $\prederr$.
+The macro `\esterr` prints the error symbol $\errsym$, with the estimand as a subscript, so an error is not mistaken for another deviation.
+The noise has its own symbol, $\Noise$, and the prediction error is $\prederr$.
 In all three we subtract the reference from the quantity.
 So an estimate or prediction that is too large has a positive error.
 The [residual](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-residual) `\resid` is the exception, because it is the observed outcome minus the predicted outcome, the opposite sign of the prediction error.
@@ -633,7 +633,17 @@ It is the outcome minus its mean given the input, so nothing was estimated and n
 An estimation error is an estimate minus its estimand, and a prediction error is the case where the estimand is the new outcome.
 The textbooks call $\varepsilon$ the error term, but we call it the noise.
 
-We keep the errors distinct from the noise by giving them a label.
+We keep the errors distinct from the noise by giving them a glyph of their own,
+the double-struck lowercase e, $\errsym$, from the macro `\errsym`.
+Earlier versions printed the errors as $\varepsilon$ too, told apart from the noise only by a label,
+so a bare $\varepsilon$ could mean either one;
+Ezra chose $\errsym$ for the errors on 2026-12-02 ("let's deconflict the glyphs for error and noise?", then $\errsym$ on a decision card).
+The letter comes from "error",
+and the double strike puts it in the family of the deviation, $\deviation$ and $\devsym$,
+of which an error is a case.
+It is not Euler's number $\euler$, which is upright, nor the expectation $\E{\cdot}$, which is a capital.
+ESL writes the prediction error only inside a loss, as $Y - f(X)$, and ISL writes the residual $e_i$, so neither book gives the error a symbol of its own [@hastie2009esl, Section 2.4].
+Every error also carries a label, which says what is judged.
 The macro `\esterr{a}{b}` prints $\esterr{a}{b}$, the error of the estimate $a$ for the estimand $b$.
 When the estimate's own notation names its estimand,
 as a hat does,
@@ -651,6 +661,10 @@ Write `\prederri{i}`, never `\prederr_i`, which would hang the index after the p
 Earlier versions printed $\varepsilon_{\text{pred}}$, with an upright label;
 we dropped it for the shorter form that names what is judged (Ezra, 2026-11-29: "why not put yhat in the subscript of the glyph", then "daytb" on putting the index in the subscript and the prediction in parentheses).
 The older macros `\err` and `\eps` print the bare $\varepsilon$, the same symbol as the noise.
+They are deprecated for both meanings, and so are `\veps`, `\epsp` and `\epsf`:
+write `\noise`, `\Noise` or `\vnoise` for the noise, and `\erf`, `\esterr`, `\prederr` or `\vprederr` for an error.
+Their rows in `interpretations.tsv` say "deprecated, use", the form that gha's `check-literal-math-letters` reads,
+so a caller that passes this file in `LML_DEPRECATED_FILES` fails a new use of any of them.
 
 The macro `\sqprederr` prints $\sqprederr$, the squared prediction error, and `\sqprederrf{g}` prints $\sqprederrf{g}$.
 The squared prediction error is a concept of its own, the quantity whose expectation is the expected squared prediction error,
@@ -884,8 +898,9 @@ the distance by which an average may miss its mean,
 as $\tol$, from the macro `\tol`.
 Hoeffding's inequality then reads
 $\Pf{\abs{\erf{\est{\theta}}} > \tol} \le 2 \e{-2 \tol^2 n}$.
-The estimation error $\erf{\est{\theta}}$ already prints $\varepsilon$,
-so writing the tolerance as `\tolout` would put two epsilons with different meanings in one line.
+We chose $\tol$ when the estimation error $\erf{\est{\theta}}$ still printed $\varepsilon$,
+so that the tolerance and the error were not two epsilons in one line.
+The error now prints $\errsym$, but $\varepsilon$ is still the noise, so the tolerance stays $\tol$.
 Wikipedia's statement of Hoeffding's inequality also writes the tolerance as $t$
 [@wikipedia_hoeffdings_inequality].
 Keep `\tolout` for the $\varepsilon$ of an $\varepsilon$-$\delta$ statement,
