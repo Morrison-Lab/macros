@@ -17,8 +17,8 @@ macros,symbol,interpretation
 \aVar,\aVar{a},asymptotic variance aVar(·)
 \avgcrossent,\avgcrossent,"average cross-entropy per example, the sum over the N examples divided by N (prints \smean{\crossentropy})"
 \avgcrossentbase,\avgcrossentbase{a},"average cross-entropy per example with the base of the logarithm as the argument (prints \avgcrossent with that subscript, as in \avgcrossentbase{b})"
-\avgfit,\avgfit,"average fit: the population mean over training sets of the fitted model, written as the population mean with the model as subscript (mu_h; no bar or hat)"
-\avgfitf,\avgfitf{a},"average fit at input x: the population expectation over training sets of the fitted model's value at x, mu_h(x)"
+\avgfit,\avgfit,"average fit: the population mean over training sets of the prediction, written as the population mean with the prediction as subscript (prints \popmean_{\predval}; no bar, and no hat on the mean)"
+\avgfitf,\avgfitf{a},"average fit at the covariate value given as the argument: the population mean over training sets of the prediction at that value (prints \avgfit\paren{x}, the same quantity as \Epredvalf{x})"
 \avgiN,\avgiN,average over i from 1 to N: one over N times the sum
 \avgin,\avgin,average over i from 1 to n: one over n times the sum
 \avgiNf,\avgiNf{a},average over i from 1 to N of the argument (·)
@@ -431,7 +431,7 @@ macros,symbol,interpretation
 \epredfn,\epredfn,"estimated prediction function, such as one fitted from training data; replaces the deprecated \hf"
 \epredfnf,\epredfnf{a},estimated prediction function applied to the argument; replaces the deprecated \hfx
 \Epredval,\Epredval,expected predicted value when no covariate value is salient: the population expectation over training sets of \predval
-\Epredvalf,\Epredvalf{a},"expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model's prediction at that value (prints the expectation over the training set of \fitted\paren{x}; the same quantity \avgfitf prints as mu_h(x), written as an expectation of a prediction rather than as a function in a model family; unlike \Epredval, it names the covariate value)"
+\Epredvalf,\Epredvalf{a},"expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model's prediction at that value (prints the expectation over the training set of \fitted\paren{x}; the same quantity \avgfitf prints as the population mean with the prediction as subscript, written here as an expectation of a prediction; unlike \Epredval, it names the covariate value)"
 \eprev \eprob \erisk \eprobs,\eprev,estimated prevalence π̂ (alias for \eprob)
 \eprevfactorf,\eprevfactorf{a},estimated prevalence factor function θ̂_π(·)
 \eprevratiof,\eprevratiof{a},estimated prevalence ratio function ϙ̂_π(·)

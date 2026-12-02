@@ -59,7 +59,8 @@ Six differences cause most of the confusion when you read across sources:
 -   **Prediction of the fitted model, averaged over data sets**: these notes write the prediction at $x$ as $\predvalf{x}$, as ISL and ESL do ($\hat{f}(x)$).
     Where $x$ is fixed and its dependence is not the point, as in the [bias--variance decomposition](https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-bias-variance), they drop the argument and write $\predval$.
     Either way the prediction is a random variable, because it depends on the training set.
-    The [average fit](https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-average-fit) $\avgfitf{x}$ is the population expectation of that prediction over training sets, written with no bar and no hat.
+    The [average fit](https://morrison-lab.github.io/lds/chapters/big-ideas.html#eq-average-fit) $\avgfitf{x}$ is the population expectation of that prediction over training sets, written as the population mean with the prediction as subscript, with no bar.
+    ESL and Bishop write the expectation itself, and *Learning from Data* writes $\bar{g}(x)$.
 -   **Target**: Bishop calls the output $t$ for *target*, and every other source calls it $y$.
 -   **Subscripts and parentheses**: which arguments go in a subscript and which in parentheses varies,
     as in $f_\theta(x)$ versus $f(x; \theta)$.
