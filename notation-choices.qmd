@@ -435,7 +435,10 @@ Three short symbols name the pieces of the expected squared error in predicting 
     The macro `\varsymf` is a variance operator for any random variable, in the style of the expectation $\E{\cdot}$.
 -   The residual variance is $\resvar$, from the macro `\resvar`.
     It is the variance of the noise given the inputs, so it is the existing variance parameter $\varpar$.
-    When the noise variance depends on $\predvar$, the residual variance is a function of $\predvar$.
+    When the noise variance depends on $\predvar$, the residual variance is a function of $\predvar$,
+    written $\resvarf{\predvar}$ with the macro `\resvarf`.
+    A result that holds at one input, such as the bias-variance decomposition at $\predvar$, writes $\resvarf{\predvar}$,
+    and $\resvar$ is the case where the residual variance is the same at every input.
     Many sources call it the irreducible error.
     We avoid that name because the residual variance is a variance and not an error, and because it is irreducible only given the inputs:
     a further input that predicts the outcome can reduce the average residual variance.
@@ -444,7 +447,7 @@ Three short symbols name the pieces of the expected squared error in predicting 
 With these symbols, the expected squared error splits into three pieces, where the expectation is over the training data and over $\Outvar$:
 
 $$
-\E{\sqf{\Outvar - \epredfnf{\predvar}}} = \sqf{\biassymf{\epredfnf{\predvar}}} + \varsymf{\epredfnf{\predvar}} + \resvar.
+\E{\sqf{\Outvar - \epredfnf{\predvar}}} = \sqf{\biassymf{\epredfnf{\predvar}}} + \varsymf{\epredfnf{\predvar}} + \resvarf{\predvar}.
 $$
 
 A derivation that does not manipulate a piece can write its short symbol, after the piece is defined in full.

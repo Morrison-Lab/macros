@@ -1253,6 +1253,7 @@ name	interpretation
 \mathbbm	double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)
 \resvar	short symbol for the residual variance, the variance of the noise \Noise given the inputs (alias for \varpar)
 \irrerr	short symbol for the residual variance (alias for \resvar); deprecated, use \resvar
+\resvarf	residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)
 \rvar	a generic value of a random variable in probability expressions (prints x)
 \Rvar	a generic random variable in probability expressions (prints X)
 \learnrate	a learning rate (gradient-descent step size) (prints \alpha)

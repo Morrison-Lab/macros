@@ -993,6 +993,7 @@ macros,symbol,interpretation
 \renyientropyf,\renyientropyf{a}{b},"Rényi entropy of the given order of a random variable, H_α(X)"
 \Resid \resid \Residual \residual,\Resid,residual (alias for \Residual)
 \residv,\residv,residual vector ε̰̂
+\resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
 \rfac \hidval \modmem \cutheight \imgheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
