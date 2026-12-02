@@ -1095,16 +1095,20 @@ We write the set of nonnegative integers, $\set{0, 1, 2, \ldots}$, as $\nonnegin
 and the set of positive integers, $\set{1, 2, 3, \ldots}$, as $\posints$.
 The macros `\nonnegints` and `\posints` print them.
 We do not write $\Nat$ for either set.
+For example, $\sum_{n \in \posints} 2^{-n} = 1$,
+while $\sum_{n \in \nonnegints} 2^{-n} = 2$.
 
 We chose this because sources disagree about whether $\Nat$ holds $0$.
-ISO 80000-2 includes it, and many texts in analysis and number theory start at $1$.
+ISO 80000-2 includes it,
+and many texts in analysis and number theory start at $1$.
 A reader cannot tell from $\Nat$ alone which set a statement means,
 and a statement can be true for one set and false for the other, such as "$n \geq 1$ for every natural number $n$".
 $\nonnegints$ and $\posints$ state the lower bound in the symbol itself.
 
 Other sources write the nonnegative integers as $\Nat_0$, $\Nat \cup \set{0}$ or $\bbZ_{+}$,
 and the positive integers as $\Nat_1$, $\Nat^{*}$, $\Nat^{+}$ or $\bbZ^{+}$.
-$\bbZ^{+}$ and $\bbZ_{+}$ are ambiguous in the same way as $\Nat$: some sources include $0$ in them and some do not.
+$\bbZ^{+}$ and $\bbZ_{+}$ are ambiguous in the same way as $\Nat$:
+some sources include $0$ in them and some do not.
 When you read a formula from another source, check which set its symbol means before you compare it with ours.
 
 ## The power set {#sec-power-set-notation}
