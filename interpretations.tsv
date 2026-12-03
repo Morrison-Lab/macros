@@ -1576,6 +1576,9 @@ name	interpretation
 \nfp	number of false positives in a confusion matrix (prints n_{F\posclass})
 \nfn	number of false negatives in a confusion matrix (prints n_{F\negclass})
 \ntn	number of true negatives in a confusion matrix (prints n_{T\negclass})
+\FPR	false positive rate of a binary classifier (prints FPR, upright)
+\FNR	false negative rate of a binary classifier (prints FNR, upright)
+\PPV	positive predictive value of a binary classifier (prints PPV, upright)
 \given	the conditioning bar "given" (prints |), for conditional expressions such as E[Y | X]
 \condE	conditional expected value E[A | B], \condE{A}{B}
 \condVar	conditional variance Var(A | B), \condVar{A}{B}

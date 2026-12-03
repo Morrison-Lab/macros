@@ -545,6 +545,7 @@ macros,symbol,interpretation
 \fitprocf,\fitprocf{a},"fitting procedure applied to its argument, g(·); write \fitprocf{D} for the model g(D) fitted to the data set D, and \fitprocf{D}\paren{x} for its prediction at x"
 \fittedwo,\fittedwo{a}{b},"fitted value at input x from a fit leaving out fold j, ŷ^(-j)(x); \fittedwo{j}{x}"
 \floor,\floor{a},floor function ⌊·⌋
+\FNR,\FNR,"false negative rate of a binary classifier (prints FNR, upright)"
 \fodds \oddsfactor,\fodds,odds factor (alias for \oddsfactor)
 \foddsf \oddsff,\foddsf{a},odds factor function (alias for \oddsfactorf)
 \fold,\fold{a},cross-validation fold F_j (set of held-out observation indices)
@@ -553,6 +554,7 @@ macros,symbol,interpretation
 \foldmseoff,\foldmseoff{a}{b}{c},"mean squared error on the fold given as the first argument, of the fitting procedure given as the second argument, computed on the data set given as the third argument (prints \foldmseof{j}{g}\paren{D}; the f form of \foldmseof, which leaves the data set implicit)"
 \foldof,\foldof{a},fold κ(i) containing observation i
 \foldsize,\foldsize{a},number of observations n_j in fold j
+\FPR,\FPR,"false positive rate of a binary classifier (prints FPR, upright)"
 \fprev \prevfactor,\fprev,prevalence factor (alias for \prevfactor)
 \fprevf \prevff,\fprevf{a},prevalence factor function (alias for \prevfactorf)
 \frate \ratefactor,\frate,rate factor (alias for \ratefactor)
@@ -937,6 +939,7 @@ macros,symbol,interpretation
 \powerset,\powerset{a},"power set of a set, the set of all its subsets 𝒫(·)"
 \powf,\powf{a}{b},"first argument (·) raised to the power of the second argument, with parentheses around the base"
 \ppi,\ppi{a},potential outcome probability π_a (shorthand for \potprob)
+\PPV,\PPV,"positive predictive value of a binary classifier (prints PPV, upright)"
 \predbar,\predbar,sample mean of the predictor values (prints \bar{\predvar})
 \prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}"
 \prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
