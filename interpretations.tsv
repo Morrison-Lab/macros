@@ -1627,6 +1627,8 @@ name	interpretation
 \distmemof	member of a distribution model family, with its label as the subscript, P with the label below
 \edistmem	fitted distribution model: estimate of a member of a distribution model family (via \est)
 \edistmemof	fitted distribution model with its label as the subscript (via \est)
+\model	model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)
+\fitmodel	fitted model, M-script with a hat: the model \model with its parameters estimated from data (via \est)
 \meanfnof	mean function of the distribution model given as the argument, \mean with the model below: the mean-function component of a distribution model (for the true distribution \popdist it is the same function as \targetfn, though it prints mu with the distribution as the subscript)
 \meanfnoff	mean function of the distribution model in the first argument, applied to the covariate value in the second
 \predval	predicted value of the outcome (alias of \eoutvar)
