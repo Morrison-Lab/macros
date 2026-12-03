@@ -51,6 +51,9 @@ EXPECTED = {
     "landau-exponent": ["BIGOEXPRISES", "LITTLEOEXPRISES", "ASYMUBEXPRISES", "CTRLSTUCK"],
     # An exponent after \modef rises over a tall argument.
     "mode-exponent": ["MODEFEXPRISES", "CTRLSTUCK"],
+    # \FPR, \FNR and \PPV take a subscript and an exponent like the same
+    # letters in \mathrm; a two-letter form is the control.
+    "classification-rates": ["FPRSAMEWIDTH", "FNRSAMEWIDTH", "PPVSAMEWIDTH", "CTRLDIFFWIDTH"],
     # An exponent after \ball rises over a tall argument, and the radius
     # subscript adds width; a body without the radius is the control.
     "ball-exponent": ["BALLEXPRISES", "BALLRADIUSPRINTED", "CTRLSTUCK", "RADIUSCTRLMISSING"],

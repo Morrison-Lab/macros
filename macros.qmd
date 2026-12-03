@@ -1599,6 +1599,9 @@
 \def\nfp{n_{F\posclass}}
 \def\nfn{n_{F\negclass}}
 \def\ntn{n_{T\negclass}}
+\def\FPR{\mathrm{FPR}}
+\def\FNR{\mathrm{FNR}}
+\def\PPV{\mathrm{PPV}}
 \def\given{\mid}
 \providecommand{\condE}[2]{{\E{#1 \given #2}}}
 \providecommand{\condVar}[2]{{\Var{#1 \given #2}}}

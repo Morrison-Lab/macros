@@ -93,6 +93,15 @@ The confusion-matrix counts $\ntp$, $\nfp$, $\nfn$ and $\ntn$ use the same symbo
 Those two sign symbols are class names rather than numbers,
 unlike the numerical labels $+1$ and $-1$ used in some models.
 
+We write a classifier's false positive rate, false negative rate and positive predictive value as the upright abbreviations $\FPR$, $\FNR$ and $\PPV$,
+from the macros `\FPR`, `\FNR` and `\PPV`.
+Each names one number, not a function, so the macros take no argument,
+and a group or class goes in a subscript, as in $\FPR_a$.
+Upright letters keep the abbreviation from reading as a product of three variables (see [Italic and upright](#sec-italic-upright)).
+Other sources write the first two rates as $\alpha$ and $\beta$, the type I and type II error rates of a test,
+or as one minus the specificity and one minus the sensitivity,
+and call the positive predictive value precision.
+
 We write $\negclass$ rather than $\neg \posclass$ for the negative class or a negative test result because $\neg$ is the operator for the complement of an event or the negation of a statement,
 and $\posclass$ and $\negclass$ are paired sign symbols.
 Writing $\neg \posclass$ mixes those two conventions and reads as "not plus" rather than "negative".

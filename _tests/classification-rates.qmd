@@ -1,0 +1,34 @@
+---
+title: "Classification rates with a subscript and an exponent"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+Each rate macro prints its upright abbreviation,
+and a subscript and an exponent attach to it as they do to the same letters written with `\mathrm`.
+
+```{=latex}
+\newsavebox{\withmacro}\newsavebox{\withmathrm}
+\sbox{\withmacro}{$\FPR_a^2$}
+\sbox{\withmathrm}{$\mathrm{FPR}_a^2$}
+\par\ifdim\wd\withmacro=\wd\withmathrm FPRSAMEWIDTH\else FPRDIFFWIDTH\fi
+\sbox{\withmacro}{$\FNR_a^2$}
+\sbox{\withmathrm}{$\mathrm{FNR}_a^2$}
+\par\ifdim\wd\withmacro=\wd\withmathrm FNRSAMEWIDTH\else FNRDIFFWIDTH\fi
+\sbox{\withmacro}{$\PPV_a^2$}
+\sbox{\withmathrm}{$\mathrm{PPV}_a^2$}
+\par\ifdim\wd\withmacro=\wd\withmathrm PPVSAMEWIDTH\else PPVDIFFWIDTH\fi
+```
+
+The control compares a two-letter form, which must differ in width, so the test can fail.
+
+```{=latex}
+\sbox{\withmacro}{$\FPR_a^2$}
+\sbox{\withmathrm}{$\mathrm{FP}_a^2$}
+\par\ifdim\wd\withmacro=\wd\withmathrm CTRLSAMEWIDTH\else CTRLDIFFWIDTH\fi
+```
+
+$\FPR_a^2$, $\FNR_b^2$ and $\PPV_a^2$.
