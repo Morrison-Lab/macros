@@ -22,7 +22,7 @@ An exponent after an f form must rise over a tall argument (the macros#147 brace
 \par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt DEVRISES\else DEVSTUCK\fi
 \sbox{\withexp}{$\popdevf{\frac{a}{b}}^2$}
 \sbox{\withoutexp}{$\popdevf{\frac{a}{b}}$}
-\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt POPDEVRISES\else POPDEVSTUCK\fi
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt POPDEVEXPRISES\else POPDEVEXPSTUCK\fi
 \sbox{\withexp}{$\Pf{\frac{a}{b}}^2$}
 \sbox{\withoutexp}{$\Pf{\frac{a}{b}}$}
 \par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt PROBRISES\else PROBSTUCK\fi
