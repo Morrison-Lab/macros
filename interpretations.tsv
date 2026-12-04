@@ -972,6 +972,7 @@ name	interpretation
 \bbZ	blackboard bold Z (integers)
 \nonnegints	nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})
 \posints	positive integers {1, 2, 3, ...} (prints \bbZ_{> 0})
+\divides	divisibility relation: a \divides b means the integer a divides the integer b (prints \mid, the same bar as \given)
 \bbQ	blackboard bold Q (rational numbers)
 \bbR	blackboard bold R (real numbers)
 \bbC	blackboard bold C (complex numbers)
