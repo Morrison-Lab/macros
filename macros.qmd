@@ -809,6 +809,7 @@
 \def\bbZ{\mathbb{Z}}
 \def\nonnegints{{\bbZ_{\geq 0}}}
 \def\posints{{\bbZ_{> 0}}}
+\def\divides{\mid}
 \def\bbQ{\mathbb{Q}}
 \def\bbR{\mathbb{R}}
 \def\bbC{\mathbb{C}}
