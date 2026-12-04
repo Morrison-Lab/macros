@@ -738,6 +738,7 @@ window.Quarto = {
   <li><a href="#sec-exponential-family-notation" id="toc-sec-exponential-family-notation" class="nav-link" data-scroll-target="#sec-exponential-family-notation">Exponential families</a></li>
   <li><a href="#sec-level-set-preimage" id="toc-sec-level-set-preimage" class="nav-link" data-scroll-target="#sec-level-set-preimage">Level sets and preimages</a></li>
   <li><a href="#sec-confidence-interval-endpoints" id="toc-sec-confidence-interval-endpoints" class="nav-link" data-scroll-target="#sec-confidence-interval-endpoints">The endpoints of a confidence interval</a></li>
+  <li><a href="#sec-fairness-groups" id="toc-sec-fairness-groups" class="nav-link" data-scroll-target="#sec-fairness-groups">Groups in fairness definitions</a></li>
   <li><a href="#sec-modes-of-a-density" id="toc-sec-modes-of-a-density" class="nav-link" data-scroll-target="#sec-modes-of-a-density">The modes of a density</a></li>
   <li><a href="#sec-cross-product-gram" id="toc-sec-cross-product-gram" class="nav-link" data-scroll-target="#sec-cross-product-gram">The cross-product and Gram matrices</a></li>
   <li><a href="#sec-bilinear-quadratic-forms" id="toc-sec-bilinear-quadratic-forms" class="nav-link" data-scroll-target="#sec-bilinear-quadratic-forms">Bilinear and quadratic forms</a></li>
@@ -1270,6 +1271,11 @@ window.Quarto = {
 <li>It packages the two random endpoints into a single random interval, rather than placing the parameter between two random bounds. In <span class="math inline">\(\Pr\paren{\theta \in \cintf{X}}\)</span>, the event <span class="math inline">\(\theta \in \cintf{X}\)</span> is then an event about the random data <span class="math inline">\(X\)</span>, and the probability is over <span class="math inline">\(X\)</span> with <span class="math inline">\(\theta\)</span> held fixed.</li>
 </ul>
 <p>The macro <code>\ci</code> prints the Wald form <span class="math inline">\(\ci\)</span> of one such interval, with the <span class="math inline">\(\pm\)</span> sign in red, and is not a general notation for the interval.</p>
+</section>
+<section id="sec-fairness-groups" class="level2">
+<h2 class="anchored" data-anchor-id="sec-fairness-groups">Groups in fairness definitions</h2>
+<p>Our convention is to write the group of a randomly chosen individual as <span class="math inline">\(\Groupvar\)</span>, with <code>\Groupvar</code>, and a given group as <span class="math inline">\(\groupvar\)</span>, with <code>\groupvar</code>. A group is defined by the individual’s protected attributes, such as race and sex. We read <span class="math inline">\(\Groupvar = \groupvar\)</span> as the event that the individual belongs to group <span class="math inline">\(\groupvar\)</span>. That reading still works when an attribute allows several answers and the groups overlap. A second group is <span class="math inline">\(\groupvar'\)</span>.</p>
+<p>The letter <span class="math inline">\(A\)</span> follows the fairness literature. For example, Hardt, Price and Srebro write <span class="math inline">\(A\)</span> for the protected attribute (<em>Equality of Opportunity in Supervised Learning</em>, NeurIPS 2016). The macros keep “group” apart from “class”, which names a value of the outcome <span class="math inline">\(\Outvar\)</span>.</p>
 </section>
 <section id="sec-modes-of-a-density" class="level2">
 <h2 class="anchored" data-anchor-id="sec-modes-of-a-density">The modes of a density</h2>
