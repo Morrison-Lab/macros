@@ -928,7 +928,7 @@ macros,symbol,interpretation
 \Pois,\Pois,Poisson distribution label
 \Poisson,\Poisson,Poisson distribution label (long form)
 \polydeg \subsetsize,\polydeg,"degree of a polynomial model, d"
-\popdevf,\popdevf{a},"deviation of the argument from its population mean, 𝕕_z"
+\popdevf,\popdevf{a},"deviation of the argument from its population mean (prints \popdev with the argument in parentheses, the way \Var takes its argument)"
 \poprisk,\poprisk,population (true) risk symbol R: the expected loss of a model
 \popriskf,\popriskf{a},"population risk of a model, R(·)"
 \posclass,\posclass,positive class or positive test result in binary classification (prints a plus sign)
