@@ -1344,6 +1344,14 @@ Other sources write $\mathcal{D}$, $\mathcal{D}_{\text{train}}$, or $\mathbf{X}$
 Some texts also write a set of data transformations as $\mathcal{T}$,
 so a page that uses `\trainset` needs another letter for such a set.
 
+A data set is a random variable before it is drawn and a fixed collection once it is observed,
+and the two get different symbols, as the predictor does ($\Predvar$ random, $\predvar$ observed).
+The lowercase macros `\dataset`, `\trainset`, `\valset` and `\testset` print the calligraphic symbols for one observed set.
+The capital macros `\Dataset`, `\Trainset`, `\Valset` and `\Testset` print the sans-serif symbols $\Dataset$, $\Trainset$, $\Valset$ and $\Testset$ for the random set,
+so an average over training sets is taken over $\Trainset$,
+and a model fitted to one observed training set is `\fitmodf{\trainset}`.
+Sources usually use one symbol for both.
+
 ## The predictor and the outcome of the $i$th observation {#sec-ith-observation}
 
 Derivations about a sample write the predictor and the outcome of the $i$th observation hundreds of times, for example in a sum over the observations.

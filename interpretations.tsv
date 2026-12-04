@@ -1463,6 +1463,10 @@ name	interpretation
 \trainset	training set: the labelled data a model is fitted to (prints a calligraphic T)
 \valset	validation set: the held-out observations used to choose among fitted models (prints a calligraphic V)
 \testset	test set: the held-out observations used once, to estimate the risk of the chosen model (prints a calligraphic D with a test subscript)
+\Dataset	data set as a random variable: the collection of observations before it is drawn (prints a sans-serif D); \dataset is one observed data set
+\Trainset	training set as a random variable, such as the set an average fit is taken over (prints a sans-serif T); \trainset is one observed training set
+\Valset	validation set as a random variable (prints a sans-serif V); \valset is one observed validation set
+\Testset	test set as a random variable (prints a sans-serif D with a test subscript); \testset is one observed test set
 \trainidx	index set of the training set (prints I with a train subscript)
 \validx	index set of the validation set (prints I with a val subscript)
 \testidx	index set of the test set (prints I with a test subscript)
