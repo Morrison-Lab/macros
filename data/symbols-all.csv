@@ -578,6 +578,7 @@ macros,symbol,interpretation
 \gram,\gram{a},Gram matrix X′X (alias for \stprod)
 \gray,\gray{a},typeset argument in gray
 \green,\green{a},typeset argument in green
+\groupvar,\groupvar,"group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \growthfn,\growthfn,growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf,\growthfnf{a},"growth function at n points, m_Y(n) (prints \growthfn\paren{n})"
 \h,\h,hazard function symbol h
@@ -1088,7 +1089,7 @@ macros,symbol,interpretation
 \sRMSEf,\sRMSEf{a},sample root mean squared error sRMSE(·) applied to argument (alias for \sRMSE)
 \sRMSEt,\sRMSEt,"sample root mean squared error operator sRMSE, the estimator of pRMSE (no hat form is needed)"
 \ss \irrerr \resvar \varpar,\ss,variance σ²
-\sscp \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A"
+\sscp \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A"
 \ssdev,\ssdev{a},"sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq"
 \SSE,\SSE,"sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS"
 \ssout,\ssout,centered sum of squares of the outcome values (prints S_{\outvar\outvar})

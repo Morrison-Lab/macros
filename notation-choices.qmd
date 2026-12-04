@@ -1371,6 +1371,18 @@ We chose this form for two reasons.
 
 The macro `\ci` prints the Wald form $\ci$ of one such interval, with the $\pm$ sign in red, and is not a general notation for the interval.
 
+## Groups in fairness definitions {#sec-fairness-groups}
+
+Our convention is to write the group of a randomly chosen individual as $\Groupvar$, with `\Groupvar`, and a given group as $\groupvar$, with `\groupvar`.
+A group is defined by the individual's protected attributes, such as race and sex.
+We read $\Groupvar = \groupvar$ as the event that the individual belongs to group $\groupvar$.
+That reading still works when an attribute allows several answers and the groups overlap.
+A second group is $\groupvar'$.
+
+The letter $A$ follows the fairness literature.
+For example, Hardt, Price and Srebro write $A$ for the protected attribute (*Equality of Opportunity in Supervised Learning*, NeurIPS 2016).
+The macros keep "group" apart from "class", which names a value of the outcome $\Outvar$.
+
 ## The modes of a density {#sec-modes-of-a-density}
 
 A mode belongs to a density or mass function, not to the random variable: the function has a largest value at its modes, and a continuous random variable has many densities that differ on a null set.
