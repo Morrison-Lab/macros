@@ -1177,16 +1177,21 @@ When you read a formula from another source, check which set its symbol means be
 
 We write "$a$ divides $b$" for integers $a$ and $b$ as $a \divides b$.
 The macro `\divides` prints it.
-For example, $3 \divides 12$, because $12 = 3 \times 4$.
+For example, $3 \divides 12$,
+because $12 = 3 \times 4$.
 
-We chose this because the divisibility bar and the conditioning bar, $\given$, print the same symbol.
+We chose this
+because the divisibility bar and the conditioning bar, $\given$, print the same symbol.
 The macro names say which one a formula means,
 so a reader of the source can tell $\condPr{A}{B}$ from $3 \divides 12$,
 and a search for `\given` finds conditioning and nothing else.
 
 Other sources print the same bar, typed as a bare `\mid` or a plain `|`.
-Some write $b \equiv 0 \pmod{a}$ instead, which states the same fact as a congruence.
-When you read a formula from another source, check whether its bar means divisibility or conditioning before you compare it with ours.
+Some write $b \equiv 0 \pmod{a}$ instead,
+which states the same fact as a congruence.
+When you read a formula from another source,
+check whether its bar means divisibility or conditioning
+before you compare it with ours.
 
 ## The power set {#sec-power-set-notation}
 
