@@ -511,8 +511,10 @@ The symbol has no bar and no hat, because the average fit is a population mean t
 A div or passage writes the average fit in one of the two forms, $\avgfitf{\predvar}$ or $\Epredvalf{\predvar}$, not both,
 so the reader never has to check that two symbols name one quantity.
 A sentence that states the identity, with both forms on one line, is the exception.
-[`data/equivalent-forms.csv`](https://github.com/Morrison-Lab/macros/blob/main/data/equivalent-forms.csv) lists the forms of each such quantity and the macros that write each form,
-and the diff-scoped `check-mixed-macro-forms` check in [Morrison-Lab/gha](https://github.com/Morrison-Lab/gha) reads it.
+[`data/equivalent-forms.csv`](https://github.com/Morrison-Lab/macros/blob/main/data/equivalent-forms.csv) lists the forms of each such quantity, one row per form:
+the quantity, a name for the form, the macros that write it (separated by spaces), and why the forms are equal.
+A diff-scoped check in Morrison-Lab/gha, `check-mixed-macro-forms`, will read it;
+it is not yet published, and [gha#2315](https://github.com/Morrison-Lab/gha/pull/2315) adds it.
 
 We used two other symbols before this one:
 
