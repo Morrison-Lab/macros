@@ -543,6 +543,8 @@
 \def\vY{\vecf{Y}}
 \def\outvar{y}
 \def\Outvar{Y}
+\def\groupvar{a}
+\def\Groupvar{A}
 \def\signoutvar{\tilde{\outvar}}
 \def\voutvar{\vecf{\outvar}}
 \def\vOutvar{\vecf{\Outvar}}
