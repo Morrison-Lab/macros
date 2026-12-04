@@ -34,6 +34,7 @@ EXPECTED = {
         "EFRISES",
         "VARRISES",
         "DEVRISES",
+        "POPDEVRISES",
         "PROBRISES",
         "SIGRISES",
         "DODDSRISES",
