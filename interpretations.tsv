@@ -199,7 +199,7 @@ name	interpretation
 \deviationf	deviation of the first argument from the reference value in the second, 𝔻_r(z)
 \smeandev	deviation of the sample mean, the sample mean of the deviations (prints \smean{\deviation}, 𝕕 with a bar)
 \popdev	deviation from a population mean, symbol 𝕕 (alias for \deviation; the noise is \Noise, which prints ε)
-\popdevf	deviation of the argument from its population mean, 𝕕_z
+\popdevf	deviation of the argument from its population mean (prints \popdev with the argument in parentheses, the way \Var takes its argument)
 \Deviation	uppercase deviation symbol Δ
 \Devn	uppercase deviation (alias for \Deviation)
 \residual	residual symbol ε̂: the estimate of the noise \Noise (via \est)
