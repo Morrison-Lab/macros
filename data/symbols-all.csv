@@ -530,7 +530,7 @@ macros,symbol,interpretation
 \expit \sigmoid,\expit,expit / logistic function
 \expitf,\expitf{a},expit applied to argument
 \expt,\expt,exp operator symbol
-\ey \efitted,\ey,estimated value of y
+\ey \fitted \efitted,\ey,estimated value of y
 \F \cdf \fmass,\F,cumulative distribution function symbol F
 \f \pdf \fdens,\f,probability density function symbol f
 \factorf,\factorf{a},generic factor function θ(·)
@@ -741,7 +741,7 @@ macros,symbol,interpretation
 \hvarpar,\hvarpar,"an estimated variance (prints \hat{\sigma}^2); deprecated, use \evarpar"
 \hvb \hvcoef \vhcoef,\hvb,"estimated beta vector (β̂-vector); deprecated, use \evb"
 \hvparam,\hvparam,"an estimated parameter vector (prints \hat{\vec{\theta}}); deprecated, use \evparam"
-\hy \yh \fitted,\hy,"fitted / predicted value ŷ; deprecated, use \ey"
+\hy \yh,\hy,"fitted / predicted value ŷ; deprecated, use \ey"
 \icand,\icand,"index of a candidate fitting procedure, l"
 \idmat,\idmat,identity matrix 𝕀
 \ifold,\ifold,"index of a cross-validation fold, j"
