@@ -121,7 +121,7 @@ name	interpretation
 \hl	estimated lambda λ̂; deprecated, use \el
 \hy	fitted / predicted value ŷ; deprecated, use \ey
 \yh	fitted value ŷ (alias for \hy); deprecated, use \ey
-\fitted	fitted or predicted value (alias for \hy)
+\fitted	fitted model or predicted value (alias for \ey; \predvalf{x} prints \fitted\paren{x})
 \V	variance operator symbol Var
 \hs	estimated sigma σ̂; deprecated, use \es
 \hsig	estimated sigma (alias for \hs); deprecated, use \esig
