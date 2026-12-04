@@ -1653,6 +1653,8 @@
 \providecommand{\distmemof}[1]{\distmem_{#1}}
 \def\edistmem{\est{\distmem}}
 \providecommand{\edistmemof}[1]{\edistmem_{#1}}
+\def\model{\mathcal{M}}
+\def\fitmodel{\est{\model}}
 \providecommand{\meanfnof}[1]{\mean_{#1}}
 \providecommand{\meanfnoff}[2]{{\meanfnof{#1}\paren{#2}}}
 \def\predval{\eoutvar}
