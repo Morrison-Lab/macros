@@ -239,6 +239,7 @@ macros,symbol,interpretation
 \cyan,\cyan{a},typeset argument in cyan
 \dapp,\dapp,approximately equal dot notation (≐)
 \darkgray,\darkgray{a},typeset argument in dark gray
+\Dataset,\Dataset,data set as a random variable: the collection of observations before it is drawn (prints a sans-serif D); \dataset is one observed data set
 \dataset,\dataset,"data set: the whole collection of labelled observations that the training, validation and test sets are subsets of (prints a calligraphic D)"
 \dBern,\dBern,Bernoulli distribution operator (statmath prefix)
 \dBernf,\dBernf{a},Bernoulli distribution applied to parameters
@@ -1139,6 +1140,7 @@ macros,symbol,interpretation
 \termvec,\termvec{a},vector t_k of a model term evaluated at every observation
 \testerr,\testerr,"test error (average loss on the test set), over-barred err with subscript test"
 \testidx,\testidx,index set of the test set (prints I with a test subscript)
+\Testset,\Testset,test set as a random variable (prints a sans-serif D with a test subscript); \testset is one observed test set
 \testset,\testset,"test set: the held-out observations used once, to estimate the risk of the chosen model (prints a calligraphic D with a test subscript)"
 \tf,\tf,therefore symbol (∴)
 \th \param \angpar \factor \thresh,\th,Greek letter theta (θ)
@@ -1152,6 +1154,7 @@ macros,symbol,interpretation
 \tr,\tr,matrix trace operator (tr)
 \trainerr,\trainerr,"training error (average loss on the training set), over-barred err"
 \trainidx,\trainidx,index set of the training set (prints I with a train subscript)
+\Trainset,\Trainset,"training set as a random variable, such as the set an average fit is taken over (prints a sans-serif T); \trainset is one observed training set"
 \trainset,\trainset,training set: the labelled data a model is fitted to (prints a calligraphic T)
 \trf,\trf{a},matrix trace applied to argument
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
@@ -1172,6 +1175,7 @@ macros,symbol,interpretation
 \va,\va,vector a (a̰)
 \valerr,\valerr,"validation error (average loss on the validation set), over-barred err with subscript val"
 \validx,\validx,index set of the validation set (prints I with a val subscript)
+\Valset,\Valset,validation set as a random variable (prints a sans-serif V); \valset is one observed validation set
 \valset,\valset,validation set: the held-out observations used to choose among fitted models (prints a calligraphic V)
 \var,\var{a},variance function Var(·)
 \Var \Varf \varf,\Var{a},variance function (alias for \var)
