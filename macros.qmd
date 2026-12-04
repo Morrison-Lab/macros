@@ -225,6 +225,10 @@
 \def\trainset{\mathcal{T}}
 \def\valset{\mathcal{V}}
 \def\testset{\mathcal{D}_{\text{test}}}
+\def\Dataset{\mathsf{D}}
+\def\Trainset{\mathsf{T}}
+\def\Valset{\mathsf{V}}
+\def\Testset{\mathsf{D}_{\text{test}}}
 \def\trainidx{I_{\text{train}}}
 \def\validx{I_{\text{val}}}
 \def\testidx{I_{\text{test}}}
