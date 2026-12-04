@@ -8,15 +8,21 @@
 # repo is d-morrison-owned and gha is Morrison-Lab-owned; inheritance across
 # owners yields an empty token.
 #
-# There is deliberately no `pull_request:` trigger. claude.yml re-dispatches
-# this workflow after the agent pushes commits, so an agent-authored PR is
-# reviewed automatically. Adding a synchronize trigger on top would race that
-# dispatch, and the reusable workflow's cancel-in-progress concurrency would
-# cancel one of the two. A human-authored PR gets a review via `/review` or an
-# `@claude review` mention.
+# The `pull_request:` trigger reviews every PR when it opens and on each push,
+# with the same event types mds and the other notes repositories use.
+# Cloud project threads open PRs under the maintainer's login, so without it
+# their PRs got no review until someone commented `/review`
+# (macros#477 sat about 85 minutes with green CI, macros#480).
+# claude.yml still re-dispatches this workflow after the `@claude` agent
+# pushes, because a GITHUB_TOKEN push fires no `synchronize`.
+# If both runs start, the reusable workflow's cancel-in-progress concurrency
+# keeps the newer one.
+# `/review` or an `@claude review` mention re-runs the review on demand.
 name: Claude Code Review
 
 on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review, reopened]
   issue_comment:
     types: [created]
   workflow_dispatch:
@@ -105,8 +111,8 @@ jobs:
             || echo "::warning::Could not acknowledge the $TRIGGER comment."
 
   review:
-    # workflow_dispatch only; the issue_comment path re-enters through
-    # dispatch-on-comment above.
+    # pull_request and workflow_dispatch; the issue_comment path re-enters
+    # through dispatch-on-comment above.
     if: github.event_name != 'issue_comment'
     permissions:
       contents: read
@@ -120,3 +126,7 @@ jobs:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
     with:
       pr-number: ${{ inputs.pr_number }}
+      # A remote Claude session's push fires `synchronize` with `claude` as
+      # the actor, and a dispatched review's actor is `github-actions[bot]`;
+      # without both, the action rejects the run as a non-human actor.
+      allowed-bots: 'github-actions[bot],claude'
