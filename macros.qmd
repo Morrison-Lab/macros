@@ -281,7 +281,7 @@
 \providecommand{\deviationf}[2]{{\devsym_{#2}\paren{#1}}}
 \def\smeandev{\smean{\deviation}}
 \def\popdev{\deviation}
-\providecommand{\popdevf}[1]{\popdev_{#1}}
+\providecommand{\popdevf}[1]{{\popdev\paren{#1}}}
 \def\Deviation{\Delta}
 \def\Devn{\Deviation}
 \providecommand{\devof}[2]{{\paren{#1 - #2}}}
