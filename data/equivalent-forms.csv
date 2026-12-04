@@ -1,0 +1,3 @@
+"quantity","form","macros","why_equal"
+"average fit","population mean with the prediction as subscript","\avgfit \avgfitf","the average fit is defined as the population mean over training sets of the prediction (notation-choices.qmd, The average fit)"
+"average fit","expectation of the prediction over training sets","\Epredval \Epredvalf","the same definition, written as an expectation"

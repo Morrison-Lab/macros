@@ -508,6 +508,14 @@ The macro `\avgfit` prints $\avgfit$, without the argument.
 The subscript names the random quantity being averaged, the prediction, which varies with the training set.
 The symbol has no bar and no hat, because the average fit is a population mean that nothing estimates.
 
+A div or passage writes the average fit in one of the two forms, $\avgfitf{\predvar}$ or $\Epredvalf{\predvar}$, not both,
+so the reader never has to check that two symbols name one quantity.
+A sentence that states the identity, with both forms on one line, is the exception.
+[`data/equivalent-forms.csv`](https://github.com/Morrison-Lab/macros/blob/main/data/equivalent-forms.csv) lists the forms of each such quantity, one row per form:
+the quantity, a name for the form, the macros that write it (separated by spaces), and why the forms are equal.
+A diff-scoped check in Morrison-Lab/gha, `check-mixed-macro-forms`, will read it;
+it is not yet published, and [gha#2315](https://github.com/Morrison-Lab/gha/pull/2315) adds it.
+
 We used two other symbols before this one:
 
 -   A bar over the model, $\bar{h}(x)$, as *Learning from Data* writes $\bar{g}(x)$ [@abumostafa2012learning, Section 2.3.1].
