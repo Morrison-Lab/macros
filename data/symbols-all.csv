@@ -540,6 +540,7 @@ macros,symbol,interpretation
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
 \fhaz \hazfactor,\fhaz,hazard factor (alias for \hazfactor)
 \fhazf \hazff,\fhazf{a},hazard factor function (alias for \hazfactorf)
+\fitmodel,\fitmodel,"fitted model, M-script with a hat: the model \model with its parameters estimated from data (via \est)"
 \fitmodf \candfitted,\fitmodf{a},"fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D"
 \fitmodvalf,\fitmodvalf{a}{b},"prediction at the covariate value given as the second argument, from the model that the fitting procedure fits to the data set given as the first argument (prints \fitmodf{D}\paren{x}, that is the fitted model ŷ_D applied to x; the counterpart of \predvalf for a data set other than the full training set, such as the observations outside a fold; unlike \candpredvalf, which indexes a candidate procedure rather than a data set; unlike \predval and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the fit to that data set)"
 \fitprocf,\fitprocf{a},"fitting procedure applied to its argument, g(·); write \fitprocf{D} for the model g(D) fitted to the data set D, and \fitprocf{D}\paren{x} for its prediction at x"
@@ -834,6 +835,7 @@ macros,symbol,interpretation
 \mnnwtof,\mnnwtof{a},the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
+\model,\model,"model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
 \modelfam,\modelfam,mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam)
 \modmemf,\modmemf{a},"generic member of a mean-function model family applied to its argument, h(·)"
 \modmemof,\modmemof{a},"member (or fit) h of the mean-function model family given as the argument, h with the family as subscript"

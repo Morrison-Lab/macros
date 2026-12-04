@@ -1171,6 +1171,23 @@ The macro `\powerset` prints it, and `\powersetsym` prints the symbol alone.
 A set with $n$ elements has $2^n$ subsets, which is why other sources write the power set as $2^A$.
 Some write it with a plain $P(A)$, or with Weierstrass's $\wp(A)$.
 
+## A model and its fitted model {#sec-model-fitted-model}
+
+We write a model as a whole as $\model$, with a calligraphic M, through the macro `\model`.
+It names every assumption the model makes at once.
+For a linear model, those are a Gaussian outcome distribution,
+conditionally independent observations,
+constant variance,
+a linear mean function
+and the identity link.
+The fitted model, the same model with its parameters estimated from data, is $\fitmodel$, through `\fitmodel`, which puts the estimate hat of `\est` on $\model$.
+The distribution model family $\distfam$ is the set of distributions that meet the assumptions of $\model$,
+and the fitted distribution model $\edistmem$ is the member of $\distfam$ that $\fitmodel$ picks out.
+@james2021islr [Algorithm 6.1] write $\model_0, \ldots, \model_p$ for the best models of each size in best subset selection;
+a subscript on `\model` prints the same symbols.
+Other sources write a statistical model as a pair of a sample space and a set of distributions,
+or name the model only through its family of distributions.
+
 ## The sum of the elements of a vector {#sec-sum-of-elements}
 
 Our convention is to write the sum of the elements of a vector $\vy$ as $\sumof{\vy}$, which prints $s_{\vy}$.
