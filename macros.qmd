@@ -1359,6 +1359,7 @@
 \def\hcovmat{\hat{\Sigma}}
 \def\ecovmat{\est{\covmat}}
 \def\concmat{\matr{K}}
+\def\mapmat{\matr{A}}
 \def\precmat{\concmat}
 \def\corpar{\rho}
 \def\noise{\varepsilon}

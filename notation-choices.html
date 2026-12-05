@@ -707,6 +707,7 @@ window.Quarto = {
   <li><a href="#sec-average-fit" id="toc-sec-average-fit" class="nav-link" data-scroll-target="#sec-average-fit">The average fit</a></li>
   <li><a href="#sec-single-variance-symbol" id="toc-sec-single-variance-symbol" class="nav-link" data-scroll-target="#sec-single-variance-symbol">One symbol for a variance</a></li>
   <li><a href="#sec-concentration-matrix" id="toc-sec-concentration-matrix" class="nav-link" data-scroll-target="#sec-concentration-matrix">The concentration matrix</a></li>
+  <li><a href="#sec-map-matrix" id="toc-sec-map-matrix" class="nav-link" data-scroll-target="#sec-map-matrix">The matrix of a linear or affine map</a></li>
   <li><a href="#sec-noise-deviation-error" id="toc-sec-noise-deviation-error" class="nav-link" data-scroll-target="#sec-noise-deviation-error">Noise, deviation and error</a></li>
   <li><a href="#sec-deviation-difference" id="toc-sec-deviation-difference" class="nav-link" data-scroll-target="#sec-deviation-difference">A deviation and a difference</a></li>
   <li><a href="#sec-italic-upright" id="toc-sec-italic-upright" class="nav-link" data-scroll-target="#sec-italic-upright">Italic and upright</a></li>
@@ -1009,6 +1010,11 @@ window.Quarto = {
 </ul></li>
 </ul>
 <p><span class="math inline">\(\kappa\)</span> also prints a condition number (<code>\condnum</code>), a conditional survival probability (<code>\condsurv</code>), and a fold assignment (<code>\foldassign</code>). Those belong to linear algebra, survival analysis, and cross-validation, which rarely share a page with a concentration. The italic <span class="math inline">\(K\)</span> of <code>\npatterns</code> and <code>\kolm</code> is a count or a statistic; the bold upright <span class="math inline">\(\concmat\)</span> is a matrix, and <code>\matr</code> makes every other matrix bold in the same way.</p>
+</section>
+<section id="sec-map-matrix" class="level2">
+<h2 class="anchored" data-anchor-id="sec-map-matrix">The matrix of a linear or affine map</h2>
+<p>We write the matrix of a linear or affine map as <span class="math inline">\(\mapmat\)</span> (<code>\mapmat</code>). The matrix picks out one map from the family, so it is a parameter, and we write every parameter with a Greek letter (<a href="#sec-network-weights">the network weights entry</a>). Its letter is a capital Alpha, the Greek form of <span class="math inline">\(A\)</span>. TeX has no separate glyph for a capital Alpha and prints it as an upright <span class="math inline">\(A\)</span>, so <span class="math inline">\(\mapmat\)</span> prints the same bold upright <span class="math inline">\(A\)</span> as <span class="math inline">\(\matr{A}\)</span>.</p>
+<p>We did not use a Greek letter that looks different from <span class="math inline">\(A\)</span>, such as <span class="math inline">\(\matr{\Gamma}\)</span>. The symbol then keeps the letter <span class="math inline">\(A\)</span> that the mds notes already use for this matrix.</p>
 </section>
 <section id="sec-noise-deviation-error" class="level2">
 <h2 class="anchored" data-anchor-id="sec-noise-deviation-error">Noise, deviation and error</h2>
