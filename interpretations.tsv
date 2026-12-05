@@ -572,7 +572,7 @@ name	interpretation
 \sumjpf	sum over j from 1 to p of the argument (·)
 \prodin	product over i from 1 to n
 \prodinf	product over i from 1 to n of the argument (·)
-\prodto	product over the first argument from 1 to the second
+\prodto	product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
 \lp	linear predictor x′β
 \lpdp	linear predictor at x (dot product x⃗·β⃗)
 \lincomp	linear combination symbol η

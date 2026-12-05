@@ -983,7 +983,7 @@ macros,symbol,interpretation
 \probt,\probt,prob operator label
 \prodin,\prodin,product over i from 1 to n
 \prodinf,\prodinf{a},product over i from 1 to n of the argument (·)
-\prodto,\prodto{a}{b},product over the first argument from 1 to the second
+\prodto,\prodto{a}{b},product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
 \prr \prevratio,\prr,prevalence ratio (alias for \prevratio)
 \prrf,\prrf{a},prevalence ratio function (alias for \prevratiof)
 \Prunder,\Prunder{a}{b},"probability of an event when the distribution is indexed by the first argument, such as a parameter or a distribution, \Prunder{\theta}{A} (prints Pr_θ(A))"
