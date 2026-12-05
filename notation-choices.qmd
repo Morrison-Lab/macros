@@ -1134,12 +1134,12 @@ The name reads as the probability that a fake is real.
 Goodfellow and coauthors write the first loss as $\log(1 - D(G(z)))$
 and the second as maximizing $\log D(G(z))$,
 each in full [@goodfellow2014generative].
-The one-letter name keeps the derivatives short:
+The one-letter name keeps the derivatives of the two losses short, as in @eq-fakerealprob-derivatives:
 
 $$
 \deriv{\fakerealprob} \logf{1 - \fakerealprob} = -\frac{1}{1 - \fakerealprob},
 \qquad
-\deriv{\fakerealprob} \logf{\fakerealprob} = \frac{1}{\fakerealprob}.
+\deriv{\fakerealprob} \paren{-\logf{\fakerealprob}} = -\frac{1}{\fakerealprob}.
 $$ {#eq-fakerealprob-derivatives}
 
 ## A scalar latent variable {#sec-scalar-latent}
