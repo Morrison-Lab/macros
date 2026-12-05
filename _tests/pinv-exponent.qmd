@@ -1,0 +1,34 @@
+---
+title: "Plus sign of the Moore-Penrose inverse"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+The plus sign of `\pinvp` must rise over a tall argument, as the exponent of `\inv` does.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\pinvp{\frac{a}{b}}$}
+\sbox{\withoutexp}{$\paren{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt PINVPRISES\else PINVPSTUCK\fi
+```
+
+`\pinv` takes a subscript and a further exponent after its plus sign.
+
+```{=latex}
+\sbox{\withexp}{$\pinv{A}_{2}^{2}$}
+\sbox{\withoutexp}{$\pinv{A}$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax>1pt PINVSCRIPTSPRINTED\else PINVSCRIPTSMISSING\fi
+```
+
+The rejected form is the control: a plus sign placed right after the closing delimiter must not rise, so the test can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{\paren{#1}^{+}}
+\sbox{\withexp}{$\unbracedcontrol{\frac{a}{b}}$}
+\sbox{\withoutexp}{$\paren{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```

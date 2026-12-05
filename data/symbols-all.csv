@@ -915,6 +915,8 @@ macros,symbol,interpretation
 \pf,\pf{a},probability density/mass p(·)
 \phaz,\phaz,expected hazard E[λ] (Poisson hazard)
 \pink,\pink{a},typeset argument in pink
+\pinv,\pinv{a},Moore-Penrose inverse (pseudoinverse) of the argument (prints A^{+})
+\pinvp,\pinvp{a},Moore-Penrose inverse of the parenthesized argument (prints (A)^{+})
 \plim,\plim,probability limit operator (plim)
 \plimf,\plimf{a},probability limit applied to argument
 \pMAE,\pMAE{a},population mean absolute error pMAE(·) applied to argument
