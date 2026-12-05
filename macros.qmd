@@ -93,6 +93,7 @@
 \def\pmean{\mu}
 \def\popmean{\mu}
 \def\vm{\vec \m}
+\def\vs{\vec \s}
 \def\s{\sigma}
 \def\l{\lambda}
 \def\gl{\lambda}
@@ -390,6 +391,20 @@
 \providecommand{\softmaxf}[1]{{\softmax\paren{#1}}}
 \def\posenc{\operatorname{PE}}
 \providecommand{\posencf}[1]{{\posenc\paren{#1}}}
+\def\disc{{D}}
+\providecommand{\discf}[1]{{\disc\paren{#1}}}
+\def\optdisc{\disc^{*}}
+\providecommand{\optdiscf}[1]{{\optdisc\paren{#1}}}
+\def\gen{G}
+\providecommand{\genf}[1]{{\gen\paren{#1}}}
+\def\ganval{V}
+\providecommand{\ganvalf}[2]{{\ganval\paren{#1, #2}}}
+\def\gendens{\p_{g}}
+\providecommand{\gendensf}[1]{{\gendens\paren{#1}}}
+\def\cumkeep{\bar{\a}}
+\def\noisepred{\noise_{\vth}}
+\providecommand{\noisepredf}[2]{{\noisepred\paren{#1, #2}}}
+\def\hadamard{\odot}
 \providecommand{\logitf}[1]{{\logit\cb{#1}}}
 \providecommand{\E}[1]{{\mathbb{E}\sb{#1}}}
 \def\Ef{\E}
@@ -639,6 +654,7 @@
 \providecommand{\sumjpf}[1]{{\sumjp \paren{#1}}}
 \def\prodin{\prod_{i=1}^n}
 \providecommand{\prodinf}[1]{{\prodin \paren{#1}}}
+\providecommand{\prodto}[2]{\prod_{#1=1}^{#2}}
 \def\avgin{\frac{1}{n}\sumin}
 \providecommand{\avginf}[1]{{\avgin \paren{#1}}}
 \def\avgiN{\frac{1}{N}\sumiN}
