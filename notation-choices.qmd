@@ -893,6 +893,19 @@ The subscript is an upright $\mathrm{F}$, because it is a name and not an index.
 Writing `\norm{W}_F^2` by hand puts the subscript and the exponent on the closing delimiter, where they do not rise over a tall argument.
 The macros wrap the delimited group in braces to avoid that.
 
+## The Moore--Penrose inverse {#sec-moore-penrose-notation}
+
+The Moore--Penrose inverse (pseudoinverse) of a matrix $A$ is the matrix that satisfies the four Penrose conditions.
+Our convention is to write it as `\pinv{A}`, which prints $\pinv{A}$,
+and, for an argument that needs parentheses, as `\pinvp{\tp{A} A}`, which prints $\pinvp{\tp{A} A}$.
+The superscript plus sign follows the multiplicative inverse $\invn{A}$,
+which the Moore--Penrose inverse equals when $A$ is invertible.
+
+Other sources differ.
+Some write a dagger, $A^{\dagger}$, for the same matrix,
+and some write $A^{-}$ for a generalized inverse that need not satisfy all four conditions.
+Check which inverse a source means before you use one of its identities.
+
 ## The open ball {#sec-open-ball-notation}
 
 We write the open ball of radius $r$ around a point $\vx$,

@@ -391,6 +391,8 @@ name	interpretation
 \ef	e^(·) exponential notation (alias for \e)
 \inv	multiplicative inverse (·)^{−1} with parentheses
 \invf	multiplicative inverse (alias for \inv)
+\pinv	Moore-Penrose inverse (pseudoinverse) of the argument (prints A^{+})
+\pinvp	Moore-Penrose inverse of the parenthesized argument (prints (A)^{+})
 \invp	multiplicative inverse (alias for \inv)
 \invcb	inverse with curly braces {·}^{−1}
 \invsb	inverse with square brackets [·]^{−1}

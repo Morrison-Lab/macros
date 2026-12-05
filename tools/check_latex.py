@@ -52,6 +52,9 @@ EXPECTED = {
     "landau-exponent": ["BIGOEXPRISES", "LITTLEOEXPRISES", "ASYMUBEXPRISES", "CTRLSTUCK"],
     # An exponent after \modef rises over a tall argument.
     "mode-exponent": ["MODEFEXPRISES", "CTRLSTUCK"],
+    # The plus sign of \pinvp rises over a tall argument, and \pinv takes
+    # scripts after its plus sign; a plus sign after \paren is the control.
+    "pinv-exponent": ["PINVPRISES", "PINVSCRIPTSPRINTED", "CTRLSTUCK"],
     # \FPR, \FNR and \PPV take a subscript and an exponent like the same
     # letters in \mathrm; a two-letter form is the control.
     "classification-rates": ["FPRSAMEWIDTH", "FNRSAMEWIDTH", "PPVSAMEWIDTH", "CTRLDIFFWIDTH"],
