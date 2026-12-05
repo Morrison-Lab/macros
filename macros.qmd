@@ -480,6 +480,8 @@
 \providecommand{\invcb}[1]{{\cb{#1}}^{-1}}
 \providecommand{\invsb}[1]{{\sb{#1}}^{-1}}
 \providecommand{\invn}[1]{{#1^{-1}}}
+\providecommand{\pinv}[1]{{{#1}^{+}}}
+\providecommand{\pinvp}[1]{{{\paren{#1}}^{+}}}
 \def\oinf{I}
 \def\oinfm{\mat{I}}
 \def\Nat{\mathbb{N}}

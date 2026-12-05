@@ -715,6 +715,7 @@ window.Quarto = {
   <li><a href="#sec-feature-names" id="toc-sec-feature-names" class="nav-link" data-scroll-target="#sec-feature-names">Covariates, features and the feature matrix</a></li>
   <li><a href="#sec-extreme-eigenvalues" id="toc-sec-extreme-eigenvalues" class="nav-link" data-scroll-target="#sec-extreme-eigenvalues">The largest and smallest eigenvalues</a></li>
   <li><a href="#sec-frobenius-norm" id="toc-sec-frobenius-norm" class="nav-link" data-scroll-target="#sec-frobenius-norm">The Frobenius norm</a></li>
+  <li><a href="#sec-moore-penrose-notation" id="toc-sec-moore-penrose-notation" class="nav-link" data-scroll-target="#sec-moore-penrose-notation">The Moore–Penrose inverse</a></li>
   <li><a href="#sec-open-ball-notation" id="toc-sec-open-ball-notation" class="nav-link" data-scroll-target="#sec-open-ball-notation">The open ball</a></li>
   <li><a href="#sec-tolerance-notation" id="toc-sec-tolerance-notation" class="nav-link" data-scroll-target="#sec-tolerance-notation">The tolerance in a probability bound</a></li>
   <li><a href="#sec-probability-notation" id="toc-sec-probability-notation" class="nav-link" data-scroll-target="#sec-probability-notation">Probability notation</a></li>
@@ -1071,6 +1072,11 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="sec-frobenius-norm">The Frobenius norm</h2>
 <p>The Frobenius norm of a matrix is the square root of the sum of its squared entries. Our convention is to write it as <code>\normF{W}</code>, which prints <span class="math inline">\(\normF{W}\)</span>, and its square as <code>\normFsq{W}</code>, which prints <span class="math inline">\(\normFsq{W}\)</span>. A weight-decay penalty on a weight matrix is then <span class="math inline">\(\normFsq{W}\)</span>.</p>
 <p>The macros follow <code>\norm</code> and <code>\normsq</code>, so the same call form works for every norm. The subscript is an upright <span class="math inline">\(\mathrm{F}\)</span>, because it is a name and not an index. Writing <code>\norm{W}_F^2</code> by hand puts the subscript and the exponent on the closing delimiter, where they do not rise over a tall argument. The macros wrap the delimited group in braces to avoid that.</p>
+</section>
+<section id="sec-moore-penrose-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-moore-penrose-notation">The Moore–Penrose inverse</h2>
+<p>The Moore–Penrose inverse (pseudoinverse) of a matrix <span class="math inline">\(A\)</span> is the matrix that satisfies the four Penrose conditions. Our convention is to write it as <code>\pinv{A}</code>, which prints <span class="math inline">\(\pinv{A}\)</span>, and, for an argument that needs parentheses, as <code>\pinvp{\tp{A} A}</code>, which prints <span class="math inline">\(\pinvp{\tp{A} A}\)</span>. The superscript plus sign follows the multiplicative inverse <span class="math inline">\(\invn{A}\)</span>, which the Moore–Penrose inverse equals when <span class="math inline">\(A\)</span> is invertible.</p>
+<p>Other sources differ. Some write a dagger, <span class="math inline">\(A^{\dagger}\)</span>, for the same matrix, and some write <span class="math inline">\(A^{-}\)</span> for a generalized inverse that need not satisfy all four conditions. Check which inverse a source means before you use one of its identities.</p>
 </section>
 <section id="sec-open-ball-notation" class="level2">
 <h2 class="anchored" data-anchor-id="sec-open-ball-notation">The open ball</h2>
