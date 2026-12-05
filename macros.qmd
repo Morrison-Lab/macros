@@ -399,7 +399,7 @@
 \providecommand{\genf}[1]{{\gen\paren{#1}}}
 \def\ganval{V}
 \providecommand{\ganvalf}[2]{{\ganval\paren{#1, #2}}}
-\def\fakeprob{{d}}
+\def\fakerealprob{{d}}
 \def\gendens{\p_{g}}
 \providecommand{\gendensf}[1]{{\gendens\paren{#1}}}
 \def\cumkeep{\bar{\a}}

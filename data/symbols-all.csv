@@ -538,7 +538,7 @@ macros,symbol,interpretation
 \f \pdf \fdens,\f,probability density function symbol f
 \factorf,\factorf{a},generic factor function θ(·)
 \factorial,\factorial{a},factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
-\fakeprob,\fakeprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
+\fakerealprob,\fakerealprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
 \fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor (alias for \cuhazfactor)
 \featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function)"
 \ff,\ff{a},generic factor function (shorthand for \factorf)

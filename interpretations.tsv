@@ -314,7 +314,7 @@ name	interpretation
 \genf	a GAN's generator applied to a noise draw (prints G(·))
 \ganval	a GAN's value function, which the discriminator maximizes and the generator minimizes (prints V)
 \ganvalf	a GAN's value for a discriminator and a generator (prints V(·, ·))
-\fakeprob	the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)
+\fakerealprob	the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)
 \gendens	density of a GAN generator's made-up points (prints \p_g)
 \gendensf	density of a GAN generator's made-up points at a point (prints \p_g(·))
 \cumkeep	a diffusion model's cumulative signal factor, the product of one minus each noise level so far (prints alpha with a bar over it)
