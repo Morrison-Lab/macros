@@ -399,6 +399,7 @@
 \providecommand{\genf}[1]{{\gen\paren{#1}}}
 \def\ganval{V}
 \providecommand{\ganvalf}[2]{{\ganval\paren{#1, #2}}}
+\def\fakeprob{{d}}
 \def\gendens{\p_{g}}
 \providecommand{\gendensf}[1]{{\gendens\paren{#1}}}
 \def\cumkeep{\bar{\a}}
@@ -583,6 +584,7 @@
 \def\vresid{\vecf{\resid}}
 \def\vprederr{{\vecf{\errsym}\paren{\veoutvar}}}
 \def\vz{\vecf{z}}
+\def\latent{z}
 \def\vZ{\vecf{Z}}
 \def\vD{\vecf{D}}
 \def\vd{\vecf{d}}

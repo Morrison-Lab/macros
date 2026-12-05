@@ -1126,6 +1126,16 @@ and write the real density as $\pf{\vx}$, with the general density macro `\pf`.
 Some sources write the generator's density as $p_{\theta}$ or $q$.
 The macros name the roles, so a page can change the letters in one place.
 
+To differentiate the generator's loss in the discriminator's output on one made-up point, we name that output $\fakeprob = \discf{\genf{\vz}}$, with `\fakeprob`, and write the two losses as $\logf{1 - \fakeprob}$ and $-\logf{\fakeprob}$.
+Goodfellow and coauthors write $\log(1 - D(G(z)))$ and $\log D(G(z))$ in full [@goodfellow2014generative];
+the one-letter name keeps a derivative such as $\deriv{\fakeprob} \logf{\fakeprob}$ short.
+
+## A scalar latent variable {#sec-scalar-latent}
+
+We write a latent code as the vector $\vz$, with `\vz`, and a scalar latent variable, such as one entry of a variational autoencoder's code, as $\latent$, with `\latent`.
+Most sources use $z$ for both and mark the vector in bold;
+our vector mark follows [The vector mark](#sec-vector-mark).
+
 ## The symbols of a diffusion model {#sec-diffusion-symbols}
 
 A diffusion model adds noise to a data point over steps $t = 1, \dots, T$, with noise level $\b_t$ at step $t$.

@@ -538,6 +538,7 @@ macros,symbol,interpretation
 \f \pdf \fdens,\f,probability density function symbol f
 \factorf,\factorf{a},generic factor function θ(·)
 \factorial,\factorial{a},factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
+\fakeprob,\fakeprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
 \fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor (alias for \cuhazfactor)
 \featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function)"
 \ff,\ff{a},generic factor function (shorthand for \factorf)
@@ -797,6 +798,7 @@ macros,symbol,interpretation
 \Koppa \Qoppa \Ratio,\Koppa,archaic Greek letter Koppa Ϙ (uppercase; capital quotient/ratio symbol)
 \koppa \qoppa \ratio,\koppa,archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios)
 \l \gl \lam \eigval \regpar \tuning \lagmult \lebesgue \nuisance,\l,Greek letter lambda (λ)
+\latent,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z)"
 \lds,\lds,lower ellipsis (…)
 \lev \leverage,\lev{a},leverage h_i of observation i (diagonal of the hat matrix)
 \levelsetof,\levelsetof{a}{b},"level set of the function given as the second argument at the value given as the first, the preimage of that single value (prints f^{-1}({c}))"
