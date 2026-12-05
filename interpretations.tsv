@@ -91,6 +91,7 @@ name	interpretation
 \pmean	population mean symbol (alias for \mean)
 \popmean	population mean symbol (alias for \mean)
 \vm	mean vector (μ-vector)
+\vs	vector of standard deviations (prints \vecf{\s})
 \s	Greek letter sigma (σ)
 \l	Greek letter lambda (λ)
 \gl	Greek letter lambda (alias for \l)
@@ -305,6 +306,20 @@ name	interpretation
 \softmaxf	softmax applied to a vector of scores (prints softmax(·))
 \posenc	positional encoding symbol (prints PE)
 \posencf	positional encoding of a position (prints PE(·))
+\disc	a GAN's discriminator, the network that gives the probability that a point is real (prints D)
+\discf	a GAN's discriminator applied to a point (prints D(·))
+\optdisc	the discriminator that maximizes a GAN's value for a fixed generator (prints \disc^*)
+\optdiscf	the optimal discriminator applied to a point (prints \disc^*(·))
+\gen	a GAN's generator, the network that maps noise to a made-up point (prints G)
+\genf	a GAN's generator applied to a noise draw (prints G(·))
+\ganval	a GAN's value function, which the discriminator maximizes and the generator minimizes (prints V)
+\ganvalf	a GAN's value for a discriminator and a generator (prints V(·, ·))
+\gendens	density of a GAN generator's made-up points (prints \p_g)
+\gendensf	density of a GAN generator's made-up points at a point (prints \p_g(·))
+\cumkeep	a diffusion model's cumulative signal factor, the product of one minus each noise level so far (prints alpha with a bar over it)
+\noisepred	a diffusion model's noise-prediction network (prints \noise_{\vth})
+\noisepredf	the noise-prediction network applied to a noisy point and a step (prints \noise_{\vth}(·, ·))
+\hadamard	entrywise (Hadamard) product of two vectors or matrices (prints ⊙)
 \logitf	logit applied to argument
 \E	expected value (prints \Expp, with the argument in square brackets)
 \Ef	expected value (alias for \E)
@@ -557,6 +572,7 @@ name	interpretation
 \sumjpf	sum over j from 1 to p of the argument (·)
 \prodin	product over i from 1 to n
 \prodinf	product over i from 1 to n of the argument (·)
+\prodto	product over the first argument from 1 to the second
 \lp	linear predictor x′β
 \lpdp	linear predictor at x (dot product x⃗·β⃗)
 \lincomp	linear combination symbol η
