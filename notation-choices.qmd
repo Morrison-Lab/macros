@@ -615,6 +615,18 @@ The italic $K$ of `\npatterns` and `\kolm` is a count or a statistic;
 the bold upright $\concmat$ is a matrix,
 and `\matr` makes every other matrix bold in the same way.
 
+## The matrix of a linear or affine map {#sec-map-matrix}
+
+We write the matrix of a linear or affine map as $\mapmat$ (`\mapmat`).
+The matrix picks out one map from the family, so it is a parameter,
+and we write every parameter with a Greek letter ([the network weights entry](#sec-network-weights)).
+Its letter is a capital Alpha, the Greek form of $A$.
+TeX has no separate glyph for a capital Alpha and prints it as an upright $A$,
+so $\mapmat$ prints the same bold upright $A$ as $\matr{A}$.
+
+We did not use a Greek letter that looks different from $A$, such as $\matr{\Gamma}$,
+so that the symbol keeps the letter $A$ that the mds notes already use for this matrix.
+
 ## Noise, deviation and error {#sec-noise-deviation-error}
 
 The [noise](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-noise) is a [deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation).

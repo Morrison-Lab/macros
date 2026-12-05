@@ -1261,6 +1261,7 @@ name	interpretation
 \ecovmat	an estimated covariance matrix (forward-looking form) (prints \est{\covmat})
 \concmat	a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{K})
 \precmat	a precision matrix; alias of \concmat (prints \concmat)
+\mapmat	the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints \matr{A})
 \corpar	a correlation parameter (prints \rho)
 \noise	a realized value of the noise (prints ε, the same symbol as \Noise, following ISL and ESL)
 \Noise	the noise: a latent random variable, the deviation \devof{\Outvar}{\truemeanf{\predvar}} of an outcome from its mean given the input (prints ε, following ISL and ESL; \noise prints the same symbol for a realized value)
