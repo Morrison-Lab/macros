@@ -834,6 +834,7 @@ macros,symbol,interpretation
 \M \Mu \gM \nmodels,\M,"uppercase M symbol (italic variable, alias for mean/moment)"
 \maelr,\maelr{a},mean absolute error function MAE(·)
 \magenta,\magenta{a},typeset argument in magenta
+\mapmat,\mapmat,"the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints \matr{A})"
 \mat \matr,\mat{a},matrix notation (alias for \matr)
 \mathbbm,\mathbbm{a},"double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)"
 \mathscr,\mathscr{a},script font operator (fallback to \mathcal)
