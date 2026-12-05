@@ -1126,7 +1126,7 @@ and write the real density as $\pf{\vx}$, with the general density macro `\pf`.
 Some sources write the generator's density as $p_{\theta}$ or $q$.
 The macros name the roles, so a page can change the letters in one place.
 
-To differentiate the generator's loss in the discriminator's output on one made-up point, we name that output $\fakerealprob = \discf{\genf{\vz}}$, with `\fakerealprob`, and write the two losses as $\logf{1 - \fakerealprob}$ and $-\logf{\fakerealprob}$.
+For the generator's two usual losses on one made-up point, the minimax loss and the non-saturating loss, we name the discriminator's output on that point $\fakerealprob = \discf{\genf{\vz}}$, with `\fakerealprob`, and write the two losses as $\logf{1 - \fakerealprob}$ and $-\logf{\fakerealprob}$.
 Goodfellow and coauthors write $\log(1 - D(G(z)))$ and $\log D(G(z))$ in full [@goodfellow2014generative];
 the one-letter name keeps a derivative such as $\deriv{\fakerealprob} \logf{\fakerealprob}$ short.
 
