@@ -21,6 +21,12 @@ and a subscript and an exponent attach to it as they do to the same letters writ
 \sbox{\withmacro}{$\PPV_a^2$}
 \sbox{\withmathrm}{$\mathrm{PPV}_a^2$}
 \par\ifdim\wd\withmacro=\wd\withmathrm PPVSAMEWIDTH\else PPVDIFFWIDTH\fi
+\sbox{\withmacro}{$\TPR_a^2$}
+\sbox{\withmathrm}{$\mathrm{TPR}_a^2$}
+\par\ifdim\wd\withmacro=\wd\withmathrm TPRSAMEWIDTH\else TPRDIFFWIDTH\fi
+\sbox{\withmacro}{$\TNR_a^2$}
+\sbox{\withmathrm}{$\mathrm{TNR}_a^2$}
+\par\ifdim\wd\withmacro=\wd\withmathrm TNRSAMEWIDTH\else TNRDIFFWIDTH\fi
 ```
 
 The control compares a two-letter form, which must differ in width, so the test can fail.
@@ -31,4 +37,4 @@ The control compares a two-letter form, which must differ in width, so the test 
 \par\ifdim\wd\withmacro=\wd\withmathrm CTRLSAMEWIDTH\else CTRLDIFFWIDTH\fi
 ```
 
-$\FPR_a^2$, $\FNR_b^2$ and $\PPV_a^2$.
+$\FPR_a^2$, $\FNR_b^2$, $\PPV_a^2$, $\TPR_a^2$ and $\TNR_b^2$.
