@@ -93,12 +93,15 @@ The confusion-matrix counts $\ntp$, $\nfp$, $\nfn$ and $\ntn$ use the same symbo
 Those two sign symbols are class names rather than numbers,
 unlike the numerical labels $+1$ and $-1$ used in some models.
 
-We write a classifier's false positive rate, false negative rate and positive predictive value as the upright abbreviations $\FPR$, $\FNR$ and $\PPV$,
-from the macros `\FPR`, `\FNR` and `\PPV`.
+We write a classifier's true positive rate, true negative rate, false positive rate, false negative rate and positive predictive value as the upright abbreviations $\TPR$, $\TNR$, $\FPR$, $\FNR$ and $\PPV$,
+from the macros `\TPR`, `\TNR`, `\FPR`, `\FNR` and `\PPV`.
 Each names one number, not a function, so the macros take no argument,
 and a group or class goes in a subscript, as in $\FPR_a$.
 Upright letters keep the abbreviation from reading as a product of three variables (see [Italic and upright](#sec-italic-upright)).
-Other sources write the first two rates as $\alpha$ and $\beta$, the type I and type II error rates of a test,
+Other sources call the true positive rate recall or sensitivity, written $R$,
+and the true negative rate specificity.
+We keep the abbreviation, because $R$ with a hat would read as the estimated risk $\eR$.
+Other sources also write the false positive and false negative rates as $\alpha$ and $\beta$, the type I and type II error rates of a test,
 or as one minus the specificity and one minus the sensitivity,
 and call the positive predictive value precision.
 

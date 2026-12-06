@@ -1607,6 +1607,8 @@ name	interpretation
 \FPR	false positive rate of a binary classifier (prints FPR, upright)
 \FNR	false negative rate of a binary classifier (prints FNR, upright)
 \PPV	positive predictive value of a binary classifier (prints PPV, upright)
+\TPR	true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)
+\TNR	true negative rate (specificity) of a binary classifier (prints TNR, upright)
 \given	the conditioning bar "given" (prints |), for conditional expressions such as E[Y | X]
 \condE	conditional expected value E[A | B], \condE{A}{B}
 \condVar	conditional variance Var(A | B), \condVar{A}{B}

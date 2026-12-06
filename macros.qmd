@@ -1630,6 +1630,8 @@
 \def\FPR{\mathrm{FPR}}
 \def\FNR{\mathrm{FNR}}
 \def\PPV{\mathrm{PPV}}
+\def\TPR{\mathrm{TPR}}
+\def\TNR{\mathrm{TNR}}
 \def\given{\mid}
 \providecommand{\condE}[2]{{\E{#1 \given #2}}}
 \providecommand{\condVar}[2]{{\Var{#1 \given #2}}}
