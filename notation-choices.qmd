@@ -146,6 +146,12 @@ and $\eoutvar$ names its output for one observation.
 A macro keeps the rule apart from other uses of the letter $c$,
 such as a constant that cancels in a derivation.
 
+We write a generic class label, one of the values the outcome can take, as $\classlabel$,
+from the macro `\classlabel`,
+so the set of features that $\classrule$ assigns to that class is $\setbuild{\vx}{\classrulef{\vx} = \classlabel}$.
+The macro keeps the class label apart from other uses of the letter $k$,
+such as the number of cross-validation folds, $\nfolds$.
+
 Other sources use other letters.
 Hastie, Tibshirani and Friedman write the class as $G$,
 and the class a rule predicts at $x$ as $\hat{G}(x)$ [@hastie2009esl, Section 2.4, Equations 2.21 to 2.23].

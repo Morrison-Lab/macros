@@ -1611,6 +1611,7 @@ name	interpretation
 \TNR	true negative rate (specificity) of a binary classifier (prints TNR, upright)
 \classrule	a classification rule, which maps features to a class (prints c)
 \classrulef	classification rule applied to an argument: the predicted class (prints c(·))
+\classlabel	a class label: one of the values the outcome can take in a classification problem (prints k)
 \given	the conditioning bar "given" (prints |), for conditional expressions such as E[Y | X]
 \condE	conditional expected value E[A | B], \condE{A}{B}
 \condVar	conditional variance Var(A | B), \condVar{A}{B}
