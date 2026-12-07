@@ -878,7 +878,7 @@ macros,symbol,interpretation
 \newpredval,\newpredval,"covariate value of a new observation (fixed), x with subscript star"
 \newpredvar,\newpredvar,"covariate of a new observation (random), X with subscript star"
 \nfn,\nfn,number of false negatives in a confusion matrix (prints n_{F\negclass})
-\nfolds,\nfolds,"number of cross-validation folds, k"
+\nfolds \classlabel,\nfolds,"number of cross-validation folds, k"
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
 \nheld \nreps,\nheld,"number of observations in a held-out set, m"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
