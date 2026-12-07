@@ -1634,6 +1634,7 @@
 \def\TNR{\mathrm{TNR}}
 \def\classrule{c}
 \providecommand{\classrulef}[1]{{\classrule\paren{#1}}}
+\def\classlabel{k}
 \def\given{\mid}
 \providecommand{\condE}[2]{{\E{#1 \given #2}}}
 \providecommand{\condVar}[2]{{\Var{#1 \given #2}}}
