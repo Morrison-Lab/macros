@@ -134,6 +134,21 @@ If the output is a probability, a correct prediction is an output above $0.5$ wi
 Both numerical codings ($0/1$ and $\pm 1$) and the sign symbols ($\posclass$ and $\negclass$) describe the same two classes.
 Other sources pick one coding and use it everywhere, so check which one a formula assumes before comparing it with ours.
 
+## The classification rule {#sec-classification-rule}
+
+We write a classification rule, the function that maps features to a class, as $\classrule$,
+from the macro `\classrule`,
+and the class it predicts at features $\predvar$ as $\classrulef{\predvar}$,
+from the macro `\classrulef`.
+So the predicted class is $\eoutvar = \classrulef{\predvar}$:
+$\classrule$ names the rule, and $\eoutvar$ names its output for one observation.
+A macro keeps the rule apart from other uses of the letter $c$,
+such as a constant that cancels in a derivation.
+
+Other sources use other letters.
+Hastie, Tibshirani and Friedman write a fitted classification rule as $\hat{G}(x)$ [@hastie2009esl, Section 2.4].
+James, Witten, Hastie and Tibshirani mostly write the predicted class $\hat{y}$ without naming the rule [@james2021islr, Section 2.2.3].
+
 ## The intercept {#sec-intercept}
 
 A linear model for an outcome adds up the inputs times their coefficients, and then adds one more number that does not multiply any input.

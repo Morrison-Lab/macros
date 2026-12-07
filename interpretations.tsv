@@ -1609,6 +1609,8 @@ name	interpretation
 \PPV	positive predictive value of a binary classifier (prints PPV, upright)
 \TPR	true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)
 \TNR	true negative rate (specificity) of a binary classifier (prints TNR, upright)
+\classrule	a classification rule, which maps features to a class (prints c)
+\classrulef	classification rule applied to an argument: the predicted class (prints c(·))
 \given	the conditioning bar "given" (prints |), for conditional expressions such as E[Y | X]
 \condE	conditional expected value E[A | B], \condE{A}{B}
 \condVar	conditional variance Var(A | B), \condVar{A}{B}
