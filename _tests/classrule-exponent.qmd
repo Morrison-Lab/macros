@@ -1,0 +1,32 @@
+---
+title: "Exponent after the classification rule"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after the classification rule applied to a tall argument must rise over it,
+and a subscript and an exponent attach to the bare rule as they do to the letter $c$.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\classrulef{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\classrulef{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CLASSRULEFEXPRISES\else CLASSRULEFEXPSTUCK\fi
+\sbox{\withexp}{$\classrule_k^2$}
+\sbox{\withoutexp}{$c_k^2$}
+\par\ifdim\wd\withexp=\wd\withoutexp CLASSRULESAMEWIDTH\else CLASSRULEDIFFWIDTH\fi
+```
+
+The rejected form is the control: an unbraced body must not rise, so the test can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{c\paren{#1}}
+\sbox{\withexp}{$\unbracedcontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\unbracedcontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```
+
+$\classrule$, $\classrulef{\predvar}$ and $\classrulef{\frac{a}{b}}^2$.

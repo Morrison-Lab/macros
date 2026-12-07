@@ -178,6 +178,8 @@ macros,symbol,interpretation
 \ciup,\ciup,upper endpoint statistic of a confidence interval (prints U)
 \ciupf,\ciupf{a},upper endpoint statistic of a confidence interval as a function of the data (prints U\paren{x})
 \ckolmf,\ckolmf{a}{b},"conditional Kolmogorov complexity of a string given an input, K(x | n)"
+\classrule,\classrule,"a classification rule, which maps features to a class (prints c)"
+\classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
 \clusterassign,\clusterassign,"cluster-assignment function (the encoder) of a clustering method such as k-means, C"
 \clusterassignf,\clusterassignf{a},"cluster assigned to the argument, C applied to it"
 \cmean,\cmean,"conditional population mean function of the outcome given the predictor, the subscripted \truemean with the subscript \Outvar \given \Predvar and no argument"
