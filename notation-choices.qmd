@@ -141,13 +141,16 @@ from the macro `\classrule`,
 and the class it predicts at features $\predvar$ as $\classrulef{\predvar}$,
 from the macro `\classrulef`.
 So the predicted class is $\eoutvar = \classrulef{\predvar}$:
-$\classrule$ names the rule, and $\eoutvar$ names its output for one observation.
+$\classrule$ names the rule,
+and $\eoutvar$ names its output for one observation.
 A macro keeps the rule apart from other uses of the letter $c$,
 such as a constant that cancels in a derivation.
 
 Other sources use other letters.
-Hastie, Tibshirani and Friedman write a fitted classification rule as $\hat{G}(x)$ [@hastie2009esl, Section 2.4].
-James, Witten, Hastie and Tibshirani mostly write the predicted class $\hat{y}$ without naming the rule [@james2021islr, Section 2.2.3].
+Hastie, Tibshirani and Friedman write the class as $G$,
+and the class a rule predicts at $x$ as $\hat{G}(x)$ [@hastie2009esl, Section 2.4, Equations 2.21 to 2.23].
+James, Witten, Hastie and Tibshirani write the predicted class label for observation $i$ as $\hat{y}_i$,
+without a letter for the rule [@james2021islr, Section 2.2.3, Equation 2.8].
 
 ## The intercept {#sec-intercept}
 
