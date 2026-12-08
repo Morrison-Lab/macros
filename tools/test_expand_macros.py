@@ -13,7 +13,8 @@ demo page does):
   no conversion warning;
 - in EPUB, formula k starts with the number k, and the numbers must come out
   in order, one per formula, so each expansion lands on its own formula;
-- a formula that ends in an escaped dollar or a % comment keeps working;
+- a formula that ends in an escaped dollar, a % comment or a control space
+  keeps working;
 - \\hse keeps its "se" (texmath drops the argument of
   `\\mathop{\\widehat{...}}\\nolimits`, so the filter rewrites it), a plain
   `\\mathop{\\sum}\\limits` stays an operator, and \\vbeta keeps its tilde under
@@ -40,6 +41,7 @@ FORMULAS = [
     "6 + 5\\$\n",
     "7 + \\E{X} % a comment\n",
     r"8 + \mathop{\sum}\limits_{i=1}^n x_i",
+    "9 + \\E{X} a\\ \n",
 ]
 
 # Alternate inline and display math; a formula that spans lines is display.

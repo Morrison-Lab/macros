@@ -107,8 +107,19 @@ end
 -- blank lines inside are closed up and trailing white space is dropped.
 local MARKER = "EXPANDMACROSFORMULA"
 
+-- `text` without trailing white space, except the space of a final control
+-- space (`\ `), which is kept.
+local function trim_end(text)
+  local trimmed = text:gsub("%s+$", "")
+  local backslashes = #trimmed:match("\\*$")
+  if backslashes % 2 == 1 then
+    trimmed = trimmed .. " "
+  end
+  return trimmed
+end
+
 local function batch_entry(i, text)
-  local body = text:gsub("\n%s*\n", "\n"):gsub("%s+$", "")
+  local body = trim_end((text:gsub("\n%s*\n", "\n")))
   return MARKER .. i .. "\n\n$$" .. body .. "\n$$"
 end
 
@@ -160,8 +171,9 @@ function Pandoc(doc)
       if not one or #one ~= 1 then
         return nil
       end
-      local text = replace_mathop(one[1]:gsub("%s+$", ""))
-      if text ~= m.text then
+      local text = replace_mathop(trim_end(one[1]))
+      -- A formula with nothing to expand keeps its own text.
+      if text ~= trim_end(m.text) then
         m.text = text
         return m
       end

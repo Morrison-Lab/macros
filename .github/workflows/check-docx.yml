@@ -4,7 +4,8 @@
 # that macro in macros.qmd must re-run this check. See tools/test_docx_vecf.py.
 #
 # It also converts a page that does not include macros.qmd to EPUB and Word
-# with expand-macros.lua, which a book that loads the macros only through
+# with expand-macros.lua and docx-vecf.lua (whose EPUB branch keeps the tilde
+# under the letter), which a book that loads the macros only through
 # include-in-header needs. See tools/test_expand_macros.py.
 name: Check Word output
 

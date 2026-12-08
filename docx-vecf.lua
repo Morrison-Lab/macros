@@ -1,5 +1,5 @@
--- Word fallback for the vector mark (\vecf and the macros built on it, such
--- as \vx and \vbeta).
+-- Word and EPUB fallback for the vector mark (\vecf and the macros built on
+-- it, such as \vx and \vbeta).
 --
 -- Pandoc's math converter (texmath) turns TeX into native Word math, and it
 -- cannot read the tilde-under that \vecf draws with \smash, \raise and
@@ -23,6 +23,9 @@
 -- Use it in a page's front matter:
 --   format:
 --     docx:
+--       filters:
+--         - latex-macros/docx-vecf.lua
+--     epub:
 --       filters:
 --         - latex-macros/docx-vecf.lua
 --
