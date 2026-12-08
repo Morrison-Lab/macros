@@ -42,6 +42,7 @@ FORMULAS = [
     "7 + \\E{X} % a comment\n",
     r"8 + \mathop{\sum}\limits_{i=1}^n x_i",
     "9 + \\E{X} a\\ \n",
+    r"10 + \begin{aligned} a &= \tbinom{3}{2} \\ &= \dbinom{3}{1} \end{aligned}",
 ]
 
 # Alternate inline and display math; a formula that spans lines is display.

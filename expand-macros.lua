@@ -100,6 +100,13 @@ local function replace_mathop(text)
   return table.concat(out)
 end
 
+-- texmath does not know \tbinom or \dbinom, so a formula that uses one stays
+-- raw TeX in EPUB and Word, with a "Could not convert TeX math" warning.
+-- \binom is the same binomial coefficient, and texmath converts it.
+local function replace_binom(text)
+  return (text:gsub("\\[td]binom%f[%A]", "\\binom"))
+end
+
 -- Each formula goes into the batch as display math, which may start or end
 -- with a space and may span lines, after a numbered marker paragraph. The
 -- closing $$ goes on a line of its own, so a formula that ends in `\$` or in a
@@ -171,7 +178,7 @@ function Pandoc(doc)
       if not one or #one ~= 1 then
         return nil
       end
-      local text = replace_mathop(trim_end(one[1]))
+      local text = replace_binom(replace_mathop(trim_end(one[1])))
       if text ~= m.text then
         m.text = text
         return m
