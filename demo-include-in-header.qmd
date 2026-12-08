@@ -72,7 +72,7 @@ This inserts the macro definitions for each output format:
   Instead, the `docx` entry above runs two Lua filters:
   `expand-macros.lua` expands the macros from `macros.qmd` in each formula,
   and `docx-vecf.lua` rewrites the vector mark into a form Word can show.
-  An `epub` entry with the same two filters does the same for EPUB.
+  An `epub` entry with the same two filters (see the README) would do the same for EPUB.
 
 ## Example math
 
