@@ -745,7 +745,10 @@ window.Quarto = {
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">center</span><span class="kw">:</span><span class="at"> </span><span class="ch">false</span></span>
 <span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
 <span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros-header.html</span><span class="co">   # loader that reads macros.qmd</span></span>
-<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">docx</span><span class="kw">:</span><span class="at"> default</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">docx</span><span class="kw">:</span></span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">filters</span><span class="kw">:</span></span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> expand-macros.lua</span><span class="co">      # expands the macros for Pandoc's own math converter</span></span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> docx-vecf.lua</span><span class="co">          # vector mark Word can show</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <blockquote class="blockquote">
 <p><strong>Note (HTML/RevealJS):</strong> <code>macros-header.html</code> is a small loader script (not a second macro-definition file). It reads <code>macros.qmd</code>, converts macro definitions to a MathJax config object, and sets <code>MathJax.tex.macros</code> before typesetting. For RevealJS, it also forces the built-in Reveal math plugin to use MathJax 3. This requires <code>macros.qmd</code> to be published as a static resource in the site output. <a href="demo-include-in-header-slides.html">View the RevealJS slides output</a>.</p>
 </blockquote>
@@ -771,7 +774,7 @@ window.Quarto = {
 <li><strong>PDF</strong>: <code>macros.qmd</code> goes into the LaTeX preamble via <code>include-in-header</code> — macros work, including <code>\providecommand</code> (note that LaTeX’s font-encoding initialization restores <code>\v</code> as a text caron accent at <code>\begin{document}</code>, so <code>\v{x}</code> produces a text accent error in math mode under <code>include-in-header</code> unless re-asserted in the preamble; use <code>\vec{x}</code> or <code>\vecf{x}</code> for robust cross-format vector notation).</li>
 <li><strong>HTML</strong>: <code>macros-header.html</code> is inserted via <code>include-in-header</code> and loads macros from <code>macros.qmd</code> into <code>MathJax.tex.macros</code>.</li>
 <li><strong>RevealJS</strong>: <code>macros-header.html</code> does the same loader step and switches the Reveal math plugin to MathJax 3, so slide math uses the same <code>macros.qmd</code> source.</li>
-<li><strong>docx</strong>: Word documents do not use a LaTeX preamble or MathJax header, so <code>include-in-header</code> has no effect on math rendering for docx. The <code>docx: default</code> entry above produces docx output without macro support.</li>
+<li><strong>docx</strong>: Word documents do not use a LaTeX preamble or MathJax header, so <code>include-in-header</code> has no effect on math rendering for docx. Instead, the <code>docx</code> entry above runs two Lua filters: <code>expand-macros.lua</code> expands the macros from <code>macros.qmd</code> in each formula, and <code>docx-vecf.lua</code> rewrites the vector mark into a form Word can show. An <code>epub</code> entry with the same two filters (see the README) would do the same for EPUB.</li>
 </ul>
 <section id="example-math" class="level2">
 <h2 class="anchored" data-anchor-id="example-math">Example math</h2>
@@ -906,7 +909,7 @@ window.Quarto = {
 </tbody>
 </table>
 <blockquote class="blockquote">
-<p><strong>Note (docx):</strong> as described above, the <code>include-in-header</code> strategy does not load macros for docx output, so the color macros (like all other macros) are unavailable there. For docx, use the <a href="./demo-shortcode.html">include shortcode strategy</a> instead.</p>
+<p><strong>Note (docx):</strong> in Word output the filters expand the color macros, but Pandoc’s Word math has no color, so the symbols print in black.</p>
 </blockquote>
 
 
