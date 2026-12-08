@@ -14,7 +14,10 @@ format:
     center: false
     include-in-header:
       - macros-header.html
-  docx: default
+  docx:
+    filters:
+      - expand-macros.lua
+      - docx-vecf.lua
 ---
 
 This page demonstrates the `include-in-header` strategy for loading macros. The YAML front matter of this file includes:
@@ -33,7 +36,10 @@ format:
     center: false
     include-in-header:
       - macros-header.html   # loader that reads macros.qmd
-  docx: default
+  docx:
+    filters:
+      - expand-macros.lua      # expands the macros for Pandoc's own math converter
+      - docx-vecf.lua          # vector mark Word can show
 ```
 
 > **Note (HTML/RevealJS):** `macros-header.html` is a small loader script (not a second macro-definition file). It reads `macros.qmd`, converts macro definitions to a MathJax config object, and sets `MathJax.tex.macros` before typesetting. For RevealJS, it also forces the built-in Reveal math plugin to use MathJax 3. This requires `macros.qmd` to be published as a static resource in the site output. [View the RevealJS slides output](demo-include-in-header-slides.html).
@@ -62,7 +68,11 @@ This inserts the macro definitions for each output format:
 - **PDF**: `macros.qmd` goes into the LaTeX preamble via `include-in-header` — macros work, including `\providecommand` (note that LaTeX's font-encoding initialization restores `\v` as a text caron accent at `\begin{document}`, so `\v{x}` produces a text accent error in math mode under `include-in-header` unless re-asserted in the preamble; use `\vec{x}` or `\vecf{x}` for robust cross-format vector notation).
 - **HTML**: `macros-header.html` is inserted via `include-in-header` and loads macros from `macros.qmd` into `MathJax.tex.macros`.
 - **RevealJS**: `macros-header.html` does the same loader step and switches the Reveal math plugin to MathJax 3, so slide math uses the same `macros.qmd` source.
-- **docx**: Word documents do not use a LaTeX preamble or MathJax header, so `include-in-header` has no effect on math rendering for docx. The `docx: default` entry above produces docx output without macro support.
+- **docx**: Word documents do not use a LaTeX preamble or MathJax header, so `include-in-header` has no effect on math rendering for docx.
+  Instead, the `docx` entry above runs two Lua filters:
+  `expand-macros.lua` expands the macros from `macros.qmd` in each formula,
+  and `docx-vecf.lua` rewrites the vector mark into a form Word can show.
+  An `epub` entry with the same two filters (see the README) would do the same for EPUB.
 
 ## Example math
 
@@ -144,4 +154,4 @@ cat(':::\n::::\n')
 | Combined | `\red{x} + \blue{y} = \green{z}` | $\red{x} + \blue{y} = \green{z}$ |
 | Nested macros | `X_i \sim_{\red{\ind}} \blue{\Normal}(\orange{\mu_i}, \green{\ss})` | $X_i \sim_{\red{\ind}} \blue{\Normal}(\orange{\mu_i}, \green{\ss})$ |
 
-> **Note (docx):** as described above, the `include-in-header` strategy does not load macros for docx output, so the color macros (like all other macros) are unavailable there. For docx, use the [include shortcode strategy](demo-shortcode.qmd) instead.
+> **Note (docx):** in Word output the filters expand the color macros, but Pandoc's Word math has no color, so the symbols print in black.

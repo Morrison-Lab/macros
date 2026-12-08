@@ -2,6 +2,11 @@
 # docx-vecf.lua, and checks that the filter gives each vector an over-tilde
 # (#337). The filter matches the exact expansion of \vecf, so a change to
 # that macro in macros.qmd must re-run this check. See tools/test_docx_vecf.py.
+#
+# It also converts a page that does not include macros.qmd to EPUB and Word
+# with expand-macros.lua and docx-vecf.lua (whose EPUB branch keeps the tilde
+# under the letter), which a book that loads the macros only through
+# include-in-header needs. See tools/test_expand_macros.py.
 name: Check Word output
 
 on:
@@ -9,14 +14,20 @@ on:
     paths:
       - macros.qmd
       - docx-vecf.lua
+      - expand-macros.lua
+      - brace-group.lua
       - tools/test_docx_vecf.py
+      - tools/test_expand_macros.py
       - .github/workflows/check-docx.yml
   push:
     branches: [main]
     paths:
       - macros.qmd
       - docx-vecf.lua
+      - expand-macros.lua
+      - brace-group.lua
       - tools/test_docx_vecf.py
+      - tools/test_expand_macros.py
       - .github/workflows/check-docx.yml
 
 permissions:
@@ -26,7 +37,7 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - uses: quarto-dev/quarto-actions/setup@v2
@@ -34,3 +45,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Check the Word fallback for the vector mark
         run: python3 tools/test_docx_vecf.py
+      - name: Check macro expansion for EPUB and Word
+        run: python3 tools/test_expand_macros.py
