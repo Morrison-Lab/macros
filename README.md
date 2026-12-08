@@ -96,6 +96,28 @@ format:
 >
 > **Note on `\exp`:** `macros.qmd` redefines the built-in `\exp` to take one argument and wrap it in curly braces, so `\exp{x}` prints exp{x}. A bare `\exp` followed by a delimiter therefore breaks: `\exp(x)` renders as exp{(}x), and `\exp\left( ... \right)` fails the LaTeX compile with `Missing delimiter (. inserted)`. Never write a bare `\exp` (see [macros#107](https://github.com/Morrison-Lab/macros/issues/107)). Write `\expf{...}` for the braced form, or `\expt` followed by your own delimiters, such as `\expt\left( ... \right)` or `\expt(x)`, for parentheses. `\dexpf{...}` is the derivative.
 
+#### EPUB and Word output
+
+EPUB and Word have neither MathJax nor a LaTeX preamble, so Pandoc converts the math itself and knows only standard LaTeX.
+With only `include-in-header`, every formula that uses a macro prints as raw TeX, and Pandoc warns `Could not convert TeX math` for each one.
+Add the Lua filter `expand-macros.lua`, which expands the macros in each formula from `macros.qmd`, and then `docx-vecf.lua`, which rewrites the vector mark into a form Pandoc can convert.
+Send EPUB math out as MathML, because EPUB's default plain-text math cannot show fractions:
+
+```yaml
+format:
+  epub:
+    html-math-method: mathml
+    filters:
+      - macros/expand-macros.lua
+      - macros/docx-vecf.lua
+  docx:
+    filters:
+      - macros/expand-macros.lua
+      - macros/docx-vecf.lua
+```
+
+Do not add these filters to HTML or PDF, which already load the macros.
+
 #### Via the Quarto `include` shortcode
 
 Alternatively, you can load the macros inline using Quarto's [`include` shortcode](https://quarto.org/docs/authoring/includes.html). Place the following block at the top of your `.qmd` file (after the YAML front matter):

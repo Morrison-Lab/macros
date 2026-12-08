@@ -8,9 +8,13 @@
 -- It cannot read any under-accent (\underset, \underline, \underbrace) either,
 -- and converts only over-accents such as \tilde, which Word draws natively.
 --
--- So in Word output only, this filter rewrites each expanded tilde-under
--- vector to the over-accent \tilde{...}. The tilde sits above the letter
--- instead of below it. HTML, slides and PDF keep the tilde-under.
+-- So in Word output, this filter rewrites each expanded tilde-under vector to
+-- the over-accent \tilde{...}. The tilde sits above the letter instead of
+-- below it.
+--
+-- EPUB output with `html-math-method: mathml` meets the same \smash, but
+-- MathML can draw an under-accent, so there the filter keeps the tilde under
+-- the letter as \underset{\sim}{...}. HTML, slides and PDF are not changed.
 --
 -- Pandoc's markdown reader expands the \providecommand definitions of a page
 -- that includes macros.qmd, so Math elements reach this filter with \vecf
@@ -21,6 +25,10 @@
 --     docx:
 --       filters:
 --         - latex-macros/docx-vecf.lua
+--
+-- A book or website that loads the macros through include-in-header, not the
+-- include shortcode, lists expand-macros.lua before this filter, so that the
+-- Math elements are expanded first (see expand-macros.lua).
 
 -- The tilde-under vector as the reader expands it:
 -- VECF_OPEN <arg>} VPHANTOM <arg>}}
@@ -28,30 +36,14 @@ local VECF_OPEN = "\\mathord{\\smash[b]{\\underset{\\raise.3ex"
   .. "\\hbox{$\\scriptstyle\\sim$}}{"
 local VPHANTOM = "}\\vphantom{"
 
--- Index just past the brace group whose "{" is at `open`, or nil.
-local function group_end(text, open)
-  local depth = 0
-  local i = open
-  while i <= #text do
-    local c = text:sub(i, i)
-    if c == "\\" then
-      i = i + 1
-    elseif c == "{" then
-      depth = depth + 1
-    elseif c == "}" then
-      depth = depth - 1
-      if depth == 0 then
-        return i + 1
-      end
-    end
-    i = i + 1
-  end
-  return nil
-end
+-- brace-group.lua sits beside this filter.
+local DIR = debug.getinfo(1, "S").source:match("^@?(.*[/\\])") or "./"
+local group_end = dofile(DIR .. "brace-group.lua").group_end
 
--- Replace each expanded tilde-under vector with \tilde{<arg>}, matching
--- braces so an argument such as \hat{\Noise} is handled.
-local function replace_vecf(text)
+-- Replace each expanded tilde-under vector with \tilde{<arg>}, or with
+-- \underset{\sim}{<arg>} when `under` is true, matching braces so an argument
+-- such as \hat{\Noise} is handled.
+local function replace_vecf(text, under)
   local out = {}
   local pos = 1
   while true do
@@ -88,7 +80,9 @@ local function replace_vecf(text)
         inner = arg:sub(2, -2)
       end
       local base, scripts = inner:match("^(\\%a+)([_^].*)$")
-      if has_accent or in_accent then
+      if under then
+        table.insert(out, "\\mathord{\\underset{\\sim}{" .. arg .. "}}")
+      elseif has_accent or in_accent then
         table.insert(out, arg)
       elseif base then
         table.insert(out, "\\tilde{" .. base .. "}" .. scripts)
@@ -105,10 +99,11 @@ local function replace_vecf(text)
 end
 
 function Math(m)
-  if not string.match(FORMAT, "docx") then
+  local under = string.match(FORMAT, "epub") ~= nil
+  if not under and not string.match(FORMAT, "docx") then
     return nil
   end
-  local text = replace_vecf(m.text)
+  local text = replace_vecf(m.text, under)
   if text ~= m.text then
     m.text = text
     return m
