@@ -12,7 +12,7 @@
 -- the over-accent \tilde{...}. The tilde sits above the letter instead of
 -- below it.
 --
--- EPUB output with `html-math-method: mathml` meets the same \smash, but
+-- EPUB output with MathML (Quarto's EPUB default) meets the same \smash, but
 -- MathML can draw an under-accent, so there the filter keeps the tilde under
 -- the letter as \underset{\sim}{...}. HTML, slides and PDF are not changed.
 --
@@ -37,8 +37,13 @@ local VECF_OPEN = "\\mathord{\\smash[b]{\\underset{\\raise.3ex"
 local VPHANTOM = "}\\vphantom{"
 
 -- brace-group.lua sits beside this filter.
-local DIR = debug.getinfo(1, "S").source:match("^@?(.*[/\\])") or "./"
-local group_end = dofile(DIR .. "brace-group.lua").group_end
+local SELF = debug.getinfo(1, "S").source:match("^@(.+)$")
+if not SELF then
+  error("docx-vecf.lua: run it as a filter file, so it can find brace-group.lua beside it")
+end
+local group_end = dofile(
+  pandoc.path.join({ pandoc.path.directory(SELF), "brace-group.lua" })
+).group_end
 
 -- Replace each expanded tilde-under vector with \tilde{<arg>}, or with
 -- \underset{\sim}{<arg>} when `under` is true, matching braces so an argument

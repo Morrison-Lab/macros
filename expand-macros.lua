@@ -20,7 +20,6 @@
 -- matter, before docx-vecf.lua (which needs the expanded text):
 --   format:
 --     epub:
---       html-math-method: mathml
 --       filters:
 --         - macros/expand-macros.lua
 --         - macros/docx-vecf.lua
@@ -33,10 +32,14 @@
 -- is not meant for them.
 
 -- This filter's own directory, which holds macros.qmd and brace-group.lua.
-local DIR = debug.getinfo(1, "S").source:match("^@?(.*[/\\])") or "./"
-local group_end = dofile(DIR .. "brace-group.lua").group_end
+local SELF = debug.getinfo(1, "S").source:match("^@(.+)$")
+if not SELF then
+  error("expand-macros.lua: run it as a filter file, so it can find macros.qmd beside it")
+end
+local DIR = pandoc.path.directory(SELF)
+local group_end = dofile(pandoc.path.join({ DIR, "brace-group.lua" })).group_end
 
-local MACROS_FILE = DIR .. "macros.qmd"
+local MACROS_FILE = pandoc.path.join({ DIR, "macros.qmd" })
 
 local function read_definitions()
   local file = io.open(MACROS_FILE, "r")
@@ -48,19 +51,32 @@ local function read_definitions()
   return text
 end
 
--- texmath drops the argument of \mathop when it holds an accent: the macros
--- \ph and \hse print `\mathop{\hat{...}}\nolimits`, and texmath gives an empty
--- operator, with no warning, so the hat and its letter vanish from EPUB and
--- Word. \operatorname{...} keeps them and keeps the operator spacing, so each
--- braced \mathop (with the \nolimits after it, if any) becomes one.
+-- texmath drops the argument of \mathop when it is an accented symbol: the
+-- macros \ph and \hse print `\mathop{\hat{...}}\nolimits`, and texmath gives an
+-- empty operator, with no warning, so the hat and its letter vanish from EPUB
+-- and Word. \operatorname{...} keeps the hat and the letter (texmath then
+-- leaves out the operator spacing), so each \mathop whose argument starts with
+-- an accent becomes one, with the \nolimits after it, if any, dropped. Any
+-- other \mathop, such as \mathop{\sum}\limits, is left alone.
 local MATHOP = "\\mathop{"
 local NOLIMITS = "\\nolimits"
+local ACCENTS = {
+  hat = true, widehat = true, tilde = true, widetilde = true, bar = true,
+  overline = true, dot = true, ddot = true, check = true, breve = true,
+  acute = true, grave = true, vec = true,
+}
+
+local function starts_with_accent(arg)
+  local name = arg:match("^%s*\\(%a+)")
+  return name ~= nil and ACCENTS[name] == true
+end
 
 local function replace_mathop(text)
   local out = {}
   local pos = 1
+  local from = 1
   while true do
-    local s = text:find(MATHOP, pos, true)
+    local s = text:find(MATHOP, from, true)
     if not s then
       break
     end
@@ -69,33 +85,52 @@ local function replace_mathop(text)
     if not stop then
       break
     end
-    table.insert(out, text:sub(pos, s - 1))
-    table.insert(out, "\\operatorname" .. text:sub(open, stop - 1))
-    pos = stop
-    if text:sub(pos, pos + #NOLIMITS - 1) == NOLIMITS
-      and not text:sub(pos + #NOLIMITS, pos + #NOLIMITS):match("%a") then
-      pos = pos + #NOLIMITS
+    if starts_with_accent(text:sub(open + 1, stop - 2)) then
+      table.insert(out, text:sub(pos, s - 1))
+      table.insert(out, "\\operatorname" .. text:sub(open, stop - 1))
+      pos = stop
+      if text:sub(pos, pos + #NOLIMITS - 1) == NOLIMITS
+        and not text:sub(pos + #NOLIMITS, pos + #NOLIMITS):match("%a") then
+        pos = pos + #NOLIMITS
+      end
     end
+    from = stop
   end
   table.insert(out, text:sub(pos))
   return table.concat(out)
 end
 
--- Every formula is sent as display math, which may start or end with a space
--- and may span lines. A blank line would end the paragraph, so it is closed up.
-local function as_display(text)
-  return "$$" .. text:gsub("\n%s*\n", "\n") .. "$$"
+-- Each formula goes into the batch as display math, which may start or end
+-- with a space and may span lines, after a numbered marker paragraph. The
+-- closing $$ goes on a line of its own, so a formula that ends in `\$` or in a
+-- `%` comment cannot swallow it. A blank line would end the paragraph, so
+-- blank lines inside are closed up and trailing white space is dropped.
+local MARKER = "EXPANDMACROSFORMULA"
+
+local function batch_entry(i, text)
+  local body = text:gsub("\n%s*\n", "\n"):gsub("%s+$", "")
+  return MARKER .. i .. "\n\n$$" .. body .. "\n$$"
 end
 
--- The Math elements of a document read from `markdown`, in order.
-local function read_math(markdown)
-  local found = {}
-  pandoc.read(markdown, "markdown"):walk({
-    Math = function(m)
-      table.insert(found, m.text)
-    end,
-  })
-  return found
+-- The Math texts that follow each marker in `doc`: result[i] holds those
+-- after marker i.
+local function math_by_marker(doc)
+  local result = {}
+  local current = nil
+  for _, block in ipairs(doc.blocks) do
+    local n = block.t == "Para" and pandoc.utils.stringify(block):match("^" .. MARKER .. "(%d+)$")
+    if n then
+      current = tonumber(n)
+      result[current] = {}
+    elseif current then
+      block:walk({
+        Math = function(m)
+          table.insert(result[current], m.text)
+        end,
+      })
+    end
+  end
+  return result
 end
 
 function Pandoc(doc)
@@ -109,30 +144,23 @@ function Pandoc(doc)
     return nil
   end
 
-  local definitions = read_definitions()
-  local blocks = {}
+  local entries = { read_definitions() }
   for i, text in ipairs(formulas) do
-    blocks[i] = as_display(text)
+    table.insert(entries, batch_entry(i, text))
   end
-  local expanded = read_math(definitions .. "\n\n" .. table.concat(blocks, "\n\n"))
-
-  -- One formula that does not come back as one Math element (for example,
-  -- one that contains `$$`) would shift every later formula, so in that case
-  -- each formula is read on its own.
-  if #expanded ~= #formulas then
-    expanded = {}
-    for i, text in ipairs(formulas) do
-      local one = read_math(definitions .. "\n\n" .. as_display(text))
-      -- Unexpanded math is left for Pandoc to warn about, as before.
-      expanded[i] = #one == 1 and one[1] or text
-    end
-  end
+  local found = math_by_marker(pandoc.read(table.concat(entries, "\n\n"), "markdown"))
 
   local i = 0
   return doc:walk({
     Math = function(m)
       i = i + 1
-      local text = replace_mathop(expanded[i])
+      -- A formula that did not come back as exactly one Math element is left
+      -- as it was, for Pandoc to warn about.
+      local one = found[i]
+      if not one or #one ~= 1 then
+        return nil
+      end
+      local text = replace_mathop(one[1]:gsub("%s+$", ""))
       if text ~= m.text then
         m.text = text
         return m

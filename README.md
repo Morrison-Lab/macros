@@ -101,12 +101,11 @@ format:
 EPUB and Word have neither MathJax nor a LaTeX preamble, so Pandoc converts the math itself and knows only standard LaTeX.
 With only `include-in-header`, every formula that uses a macro prints as raw TeX, and Pandoc warns `Could not convert TeX math` for each one.
 Add the Lua filter `expand-macros.lua`, which expands the macros in each formula from `macros.qmd`, and then `docx-vecf.lua`, which rewrites the vector mark into a form Pandoc can convert.
-Send EPUB math out as MathML, because EPUB's default plain-text math cannot show fractions:
+Quarto already sends EPUB math out as MathML, which `docx-vecf.lua` relies on to keep the vector tilde under the letter:
 
 ```yaml
 format:
   epub:
-    html-math-method: mathml
     filters:
       - macros/expand-macros.lua
       - macros/docx-vecf.lua
