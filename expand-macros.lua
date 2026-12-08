@@ -172,8 +172,7 @@ function Pandoc(doc)
         return nil
       end
       local text = replace_mathop(trim_end(one[1]))
-      -- A formula with nothing to expand keeps its own text.
-      if text ~= trim_end(m.text) then
+      if text ~= m.text then
         m.text = text
         return m
       end
