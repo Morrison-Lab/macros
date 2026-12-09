@@ -255,7 +255,8 @@
 \def\imgheight{h}
 \def\imgwidth{w}
 \def\poolsize{q}
-\def\hatmat{H}
+\def\hatmat{\matr{H}}
+\providecommand{\hatmatof}[1]{{\hatmat}_{#1}}
 \providecommand{\leverage}[1]{h_{#1}}
 \def\avgleverage{\smean{h}}
 \def\cutheight{h}
