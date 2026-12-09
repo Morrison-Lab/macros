@@ -1450,7 +1450,8 @@ name	interpretation
 \imgheight	height of an image or feature map, in pixels
 \imgwidth	width of an image or feature map, in pixels
 \poolsize	side length q of a square pooling block, in pixels
-\hatmat	hat matrix H, which maps observed responses to fitted responses
+\hatmat	hat matrix, which maps observed responses to fitted responses (prints bold H)
+\hatmatof	hat matrix of the design matrix given as the argument (prints \hatmat with the design matrix as a subscript)
 \leverage	leverage of the observation given as the argument, h with the observation as subscript
 \avgleverage	mean leverage, h-bar
 \cutheight	height h at which a dendrogram is cut

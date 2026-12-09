@@ -598,7 +598,8 @@ macros,symbol,interpretation
 \H \entropy \crossentropy \renyientropy,\H,cumulative hazard function symbol H
 \hadamard,\hadamard,entrywise (Hadamard) product of two vectors or matrices (prints ⊙)
 \hamdist,\hamdist{a}{b},"Hamming distance: number of positions where two strings differ, Delta(x, y)"
-\hatmat,\hatmat,"hat matrix H, which maps observed responses to fitted responses"
+\hatmat,\hatmat,"hat matrix, which maps observed responses to fitted responses (prints bold H)"
+\hatmatof,\hatmatof{a},hat matrix of the design matrix given as the argument (prints \hatmat with the design matrix as a subscript)
 \hATT,\hATT,"estimated average treatment effect on the treated ATT̂; deprecated, use \eATT"
 \hATTf,\hATTf{a},"estimated average treatment effect on the treated function ATT̂(·); deprecated, use \eATTf"
 \haz \rate,\haz,hazard function symbol λ (alias for \rate)

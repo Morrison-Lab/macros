@@ -887,6 +887,25 @@ Some write the design matrix as $X$.
 Bishop writes the design matrix as $\Phi$, with entries $\Phi_{nj} = \phi_j(x_n)$ built from the basis functions $\phi_j$ [@bishop2006prml, Section 3.1.1, Equation 3.16, p. 142].
 Check which letter a source uses for each of the three objects before you compare formulas.
 
+## The hat matrix {#sec-hat-matrix-notation}
+
+We write the hat matrix of a design matrix $\mX$ as $\hatmatof{\mX}$ (`\hatmatof{\mX}`),
+and as $\hatmat$ (`\hatmat`) when the design matrix is clear from context.
+The hat matrix is a matrix,
+so it is bold, like $\mX$ and every other matrix here.
+The subscript names the design matrix it is built from.
+It matches $\matr{P}_{\mX}$, the mds notation for the [projection matrix onto the column space](https://morrison-lab.github.io/mds/linear-algebra-projections.html#def-column-space-projector) of $\mX$,
+which the hat matrix equals.
+It also tells two hat matrices apart
+when two models are compared, such as a model and a smaller model nested in it.
+
+Earlier versions printed an italic $H$,
+which reads as a scalar.
+
+Other sources differ.
+Many regression texts write the hat matrix as $H$ with no subscript,
+and some write $P$, the letter for a projection matrix.
+
 ## Covariates, features and the feature matrix {#sec-feature-names}
 
 A [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) is a variable as it was measured.
