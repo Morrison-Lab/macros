@@ -193,6 +193,7 @@ macros,symbol,interpretation
 \colorterma,\colorterma{a},"first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)"
 \colortermb,\colortermb{a},"second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)"
 \colortermc,\colortermc{a},"third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)"
+\compose,\compose,"composition of functions or relations: g \compose f applies f first, then g (prints a small circle)"
 \concmat \precmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{K})"
 \condcdf,\condcdf{a}{b},"conditional cumulative distribution function F(A | B), \condcdf{A}{B}"
 \condCov,\condCov{a}{b}{c},"conditional covariance Cov(A, B | C), \condCov{A}{B}{C}"
@@ -864,6 +865,7 @@ macros,symbol,interpretation
 \MSEf,\MSEf{a},mean squared error MSE(·) applied to argument (alias for \MSE)
 \mselr,\mselr{a},mean squared error function MSE(·)
 \MSEt,\MSEt,mean squared error operator MSE
+\mult,\mult,"multiplication of numbers, as in a \mult b (prints a times sign)"
 \mutinfo,\mutinfo,mutual information symbol I (blackboard bold)
 \mutinfoatf,\mutinfoatf{a}{b}{c},"mutual information of two random variables under the conditional distribution given one value z of a third, I_z(X; Y)"
 \mutinfof,\mutinfof{a}{b},"mutual information of two random variables, I(X; Y)"
@@ -1018,6 +1020,7 @@ macros,symbol,interpretation
 \regbetasum,\regbetasum,expanded regression sum β₁x₁+⋯+βₚxₚ
 \Regcoef \ballsym,\Regcoef,"uppercase regression coefficient symbol B (italic, because a coefficient is a variable)"
 \reglincomb,\reglincomb,regression linear combination x̰·β̰
+\relates,\relates{a}{b}{c},"relation statement: \relates{R}{a}{b} means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)"
 \relu,\relu,rectified linear unit function symbol (prints ReLU)
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
 \renyientropyf,\renyientropyf{a}{b},"Rényi entropy of the given order of a random variable, H_α(X)"
@@ -1125,6 +1128,8 @@ macros,symbol,interpretation
 \statf,\statf{a},"a statistic evaluated at a sample, \statf{\vx} (prints T(x))"
 \StdResid \stdresid \StdResidual \stdresidual,\StdResid,standardized residual (alias)
 \stprod,\stprod{a},Gram matrix X′X: the column-column product of X with itself (prints \ccprod{X}{X})
+\successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
+\successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
 \sumiN,\sumiN,sum over i from 1 to N
 \sumin,\sumin,sum over i from 1 to n
 \sumiNf,\sumiNf{a},sum over i from 1 to N of the argument (·)
