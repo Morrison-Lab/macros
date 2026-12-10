@@ -1,0 +1,28 @@
+---
+title: "Exponent and subscript after the successor and relation macros"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after `\successorf` must rise over a tall argument,
+and `\relates`, `\compose` and `\mult` must typeset with a subscript and an exponent.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\successorf{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\successorf{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt SUCCEXPRISES\else SUCCEXPSTUCK\fi
+\par $\successorf{n}_1^2$, $\relates{R}{a_1}{b^2}$, $\relates{R}{a}{b}^2$, $(g \compose f)_1^2$, $a \mult b_1^2$
+```
+
+The rejected form is the control: an unbraced body must not rise, so the test can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{\mathrm{P}\paren{#1}}
+\sbox{\withexp}{$\unbracedcontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\unbracedcontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```

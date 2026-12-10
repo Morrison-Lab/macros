@@ -1312,7 +1312,7 @@ When you read a formula from another source, check which set its symbol means be
 We write "$a$ divides $b$" for integers $a$ and $b$ as $a \divides b$.
 The macro `\divides` prints it.
 For example, $3 \divides 12$,
-because $12 = 3 \times 4$.
+because $12 = 3 \mult 4$.
 
 We chose this
 because the divisibility bar and the conditioning bar, $\given$, print the same symbol.
@@ -1326,6 +1326,63 @@ which states the same fact as a congruence.
 When you read a formula from another source,
 check whether its bar means divisibility or conditioning
 before you compare it with ours.
+
+## The successor function {#sec-successor}
+
+We write the successor of a nonnegative integer $n$, the integer $n + 1$, as $\successorf{n}$.
+The macro `\successorf` prints it, and `\successor` prints the function's name alone.
+For example, $\successorf{2} = 3$,
+and every nonnegative integer is either $0$ or $\successorf{n}$ for some $n \in \nonnegints$.
+
+We chose this because the Peano axioms and the Lean Natural Number Game build the nonnegative integers from $0$ and this one function,
+so a proof that follows them has to name the step from $n$ to $n + 1$ without already using addition.
+The name `succ` matches the one Lean and the game use, so a student can move between the page and the game.
+
+Other sources write the successor as $S(n)$, $s(n)$, $n'$, $n^{+}$ or $\sigma(n)$.
+When you read a formula from another source, check which of these it uses before you compare it with ours.
+
+## Multiplication {#sec-multiplication}
+
+We write the product of numbers $a$ and $b$ as $a \mult b$.
+The macro `\mult` prints it.
+For example, $3 \mult 4 = 12$,
+and $a \mult \successorf{b} = a \mult b + a$ for nonnegative integers $a$ and $b$.
+
+We chose this because a statement about multiplication itself, such as a rule that defines it, is easier to read with the operation printed.
+The macro name says the formula means multiplication of numbers,
+so a search for `\mult` does not also find the Cartesian product of sets, which prints the same cross.
+
+Other sources write the product as $ab$, $a \cdot b$ or $a * b$.
+When you read a formula from another source, check whether its cross means multiplication or a Cartesian product before you compare it with ours.
+
+## Composition {#sec-composition}
+
+We write the composition of functions or relations $f$ and $g$, which applies $f$ first and then $g$, as $g \compose f$.
+The macro `\compose` prints it.
+For example, if $f(x) = x + 1$ and $g(x) = 2x$, then $(g \compose f)(3) = g(4) = 8$.
+
+We chose this because it is the most common order in mathematics texts,
+and it matches the order of $g(f(x))$.
+The macro name says the formula means composition,
+so a search for `\compose` does not also find a degree sign or a ring operator.
+
+Other sources write the composition of relations in the other order, as $f ; g$ or $f \compose g$ meaning "first $f$, then $g$",
+and some write $gf$ with no symbol.
+When you read a formula from another source, check which function or relation it applies first before you compare it with ours.
+
+## Relation statements {#sec-relates}
+
+We write "$a$ is related to $b$ by the relation $R$" as $\relates{R}{a}{b}$.
+The macro `\relates` prints it, with the relation's name spaced as a relation symbol.
+For example, for the relation $R$ on $\set{1, 2, 3}$ whose pairs are $(1, 2)$ and $(2, 3)$,
+$\relates{R}{1}{2}$ holds and $\relates{R}{2}{1}$ does not.
+
+We chose this because it is how texts on relations write a statement about a relation named by a letter,
+and the macro gives the letter the spacing of a relation such as $<$ rather than of a product.
+Without that spacing, $a R b$ prints like the product of three numbers.
+
+Other sources write the same statement as $(a, b) \in R$ or $R(a, b)$.
+When you read a formula from another source, check which of these it uses before you compare it with ours.
 
 ## The power set {#sec-power-set-notation}
 

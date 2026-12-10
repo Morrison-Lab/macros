@@ -49,6 +49,7 @@ EXPECTED = {
     ],
     # An exponent after \setbuild and \setdiff rises over a tall argument.
     "set-notation-exponent": ["SETBUILDEXPRISES", "SETDIFFEXPRISES", "CTRLSTUCK"],
+    "successor-exponent": ["SUCCEXPRISES", "CTRLSTUCK"],
     "landau-exponent": ["BIGOEXPRISES", "LITTLEOEXPRISES", "ASYMUBEXPRISES", "CTRLSTUCK"],
     # An exponent after \modef rises over a tall argument.
     "mode-exponent": ["MODEFEXPRISES", "CTRLSTUCK"],
