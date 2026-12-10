@@ -548,6 +548,8 @@ macros,symbol,interpretation
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
 \fhaz \hazfactor,\fhaz,hazard factor (alias for \hazfactor)
 \fhazf \hazff,\fhazf{a},hazard factor function (alias for \hazfactorf)
+\fib,\fib,"Fibonacci sequence: \fibf{n} is its entry with index n, where each entry after the first two is the sum of the two before it (prints F)"
+\fibf,\fibf{a},entry of the Fibonacci sequence with the given index: \fibf{n} = \fibf{n-1} + \fibf{n-2} (prints F_n)
 \fitmodel,\fitmodel,"fitted model, M-script with a hat: the model \model with its parameters estimated from data (via \est)"
 \fitmodf \candfitted,\fitmodf{a},"fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D"
 \fitmodvalf,\fitmodvalf{a}{b},"prediction at the covariate value given as the second argument, from the model that the fitting procedure fits to the data set given as the first argument (prints \fitmodf{D}\paren{x}, that is the fitted model ŷ_D applied to x; the counterpart of \predvalf for a data set other than the full training set, such as the observations outside a fold; unlike \candpredvalf, which indexes a candidate procedure rather than a data set; unlike \predval and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the fit to that data set)"
@@ -1274,6 +1276,8 @@ macros,symbol,interpretation
 \vZ,\vZ,random vector Z (Z̰)
 \vz,\vz,vector z (z̰)
 \vzero,\vzero,zero vector
+\walkedge,\walkedge{a},"edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)"
+\walkvertex,\walkvertex{a},"vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)"
 \white,\white{a},typeset argument in white
 \xbar,\xbar,sample mean x̄
 \xderiv,\xderiv{a}{b},cross partial derivative ∂²/∂x∂y
