@@ -741,6 +741,8 @@ window.Quarto = {
   <li><a href="#sec-successor" id="toc-sec-successor" class="nav-link" data-scroll-target="#sec-successor">The successor function</a></li>
   <li><a href="#sec-multiplication" id="toc-sec-multiplication" class="nav-link" data-scroll-target="#sec-multiplication">Multiplication</a></li>
   <li><a href="#sec-composition" id="toc-sec-composition" class="nav-link" data-scroll-target="#sec-composition">Composition</a></li>
+  <li><a href="#sec-fibonacci" id="toc-sec-fibonacci" class="nav-link" data-scroll-target="#sec-fibonacci">The Fibonacci sequence</a></li>
+  <li><a href="#sec-walk-notation" id="toc-sec-walk-notation" class="nav-link" data-scroll-target="#sec-walk-notation">Walks in a graph</a></li>
   <li><a href="#sec-relates" id="toc-sec-relates" class="nav-link" data-scroll-target="#sec-relates">Relation statements</a></li>
   <li><a href="#sec-power-set-notation" id="toc-sec-power-set-notation" class="nav-link" data-scroll-target="#sec-power-set-notation">The power set</a></li>
   <li><a href="#sec-model-fitted-model" id="toc-sec-model-fitted-model" class="nav-link" data-scroll-target="#sec-model-fitted-model">A model and its fitted model</a></li>
@@ -1268,6 +1270,18 @@ window.Quarto = {
 <p>We write the composition of functions or relations <span class="math inline">\(f\)</span> and <span class="math inline">\(g\)</span>, which applies <span class="math inline">\(f\)</span> first and then <span class="math inline">\(g\)</span>, as <span class="math inline">\(g \compose f\)</span>. The macro <code>\compose</code> prints it. For example, if <span class="math inline">\(f(x) = x + 1\)</span> and <span class="math inline">\(g(x) = 2x\)</span>, then <span class="math inline">\((g \compose f)(3) = g(4) = 8\)</span>.</p>
 <p>We chose this because it is the most common order in mathematics texts, and it matches the order of <span class="math inline">\(g(f(x))\)</span>. The macro name says the formula means composition, so a search for <code>\compose</code> does not also find a degree sign or a ring operator.</p>
 <p>Other sources write the composition of relations in the other order, as <span class="math inline">\(f ; g\)</span> or <span class="math inline">\(f \compose g\)</span> meaning “first <span class="math inline">\(f\)</span>, then <span class="math inline">\(g\)</span>”, and some write <span class="math inline">\(gf\)</span> with no symbol. When you read a formula from another source, check which function or relation it applies first before you compare it with ours.</p>
+</section>
+<section id="sec-fibonacci" class="level2">
+<h2 class="anchored" data-anchor-id="sec-fibonacci">The Fibonacci sequence</h2>
+<p>We write the entry with index <span class="math inline">\(n\)</span> of the Fibonacci sequence as <span class="math inline">\(\fibf{n}\)</span>. The macro <code>\fibf</code> prints it, and <code>\fib</code> prints the sequence’s letter alone. Each entry after the first two is the sum of the two before it: <span class="math inline">\(\fibf{n} = \fibf{n-1} + \fibf{n-2}\)</span>.</p>
+<p>We chose this because <span class="math inline">\(F\)</span> with a subscript is how most discrete mathematics texts write the sequence, so a student can check a formula here against the textbook. The macro name says the formula means the Fibonacci sequence, so a search for <code>\fibf</code> does not also find a cumulative distribution function or a field, which also print <span class="math inline">\(F\)</span>.</p>
+<p>Sources disagree about where the sequence starts. Some set <span class="math inline">\(\fibf{0} = 0\)</span> and <span class="math inline">\(\fibf{1} = 1\)</span>, and others set <span class="math inline">\(\fibf{1} = \fibf{2} = 1\)</span> and have no <span class="math inline">\(\fibf{0}\)</span>. Some write the entries as <span class="math inline">\(f_n\)</span> or <span class="math inline">\(\mathrm{fib}(n)\)</span>. When you read a formula from another source, check which first entries it uses before you compare it with ours.</p>
+</section>
+<section id="sec-walk-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-walk-notation">Walks in a graph</h2>
+<p>We write a walk of length <span class="math inline">\(n\)</span> in a graph as <span class="math inline">\(\walkvertex{0}, \walkedge{1}, \walkvertex{1}, \ldots, \walkedge{n}, \walkvertex{n}\)</span>, where the edge <span class="math inline">\(\walkedge{i}\)</span> joins the vertices <span class="math inline">\(\walkvertex{i-1}\)</span> and <span class="math inline">\(\walkvertex{i}\)</span>. The macros <code>\walkvertex</code> and <code>\walkedge</code> print a vertex and an edge of the walk.</p>
+<p>We chose this because the alternating list of vertices and edges is how discrete mathematics texts define a walk, and it still names each step when the graph has two edges between the same vertices. The macro names say the letters are steps of a walk, so a search for <code>\walkvertex</code> does not also find a vector <span class="math inline">\(v\)</span> or the number <span class="math inline">\(e\)</span>.</p>
+<p>Other sources list only the vertices, as <span class="math inline">\(v_0, v_1, \ldots, v_n\)</span>, or write a walk as a sequence of edges. When you read a formula from another source, check whether it lists edges as well as vertices before you compare it with ours.</p>
 </section>
 <section id="sec-relates" class="level2">
 <h2 class="anchored" data-anchor-id="sec-relates">Relation statements</h2>
