@@ -1,0 +1,28 @@
+---
+title: "Exponent and subscript after the Fibonacci and walk macros"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after `\fibf` must typeset beside its subscript, as on $F_n^2$, and widen the box.
+A second subscript after `\fibf`, `\walkvertex` or `\walkedge` must compile, which an unbraced body would make a double-subscript error.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\fibf{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\fibf{\frac{a}{b}}$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax>1.5pt FIBEXPRISES\else FIBEXPSTUCK\fi
+\par $\fibf{n}_1^2$, $\walkvertex{i}^2$, $\walkedge{i-1}_1^2$, $\fib$
+```
+
+The control is the one the other exponent tests use: an exponent after an unbraced delimited body must not rise, so the measurement can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{\mathrm{P}\paren{#1}}
+\sbox{\withexp}{$\unbracedcontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\unbracedcontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```

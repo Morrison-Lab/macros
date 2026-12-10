@@ -1370,6 +1370,39 @@ Other sources write the composition of relations in the other order, as $f ; g$ 
 and some write $gf$ with no symbol.
 When you read a formula from another source, check which function or relation it applies first before you compare it with ours.
 
+## The Fibonacci sequence {#sec-fibonacci}
+
+We write the entry with index $n$ of the Fibonacci sequence as $\fibf{n}$.
+The macro `\fibf` prints it, and `\fib` prints the sequence's letter alone.
+Each entry after the first two is the sum of the two before it:
+$\fibf{n} = \fibf{n-1} + \fibf{n-2}$.
+
+We chose this because $F$ with a subscript is how most discrete mathematics texts write the sequence,
+so a student can check a formula here against the textbook.
+The macro name says the formula means the Fibonacci sequence,
+so a search for `\fibf` does not also find a cumulative distribution function or a field, which also print $F$.
+
+Sources disagree about where the sequence starts.
+Some set $\fibf{0} = 0$ and $\fibf{1} = 1$,
+and others set $\fibf{1} = \fibf{2} = 1$ and have no $\fibf{0}$.
+Some write the entries as $f_n$ or $\mathrm{fib}(n)$.
+When you read a formula from another source, check which first entries it uses before you compare it with ours.
+
+## Walks in a graph {#sec-walk-notation}
+
+We write a walk of length $n$ in a graph as $\walkvertex{0}, \walkedge{1}, \walkvertex{1}, \ldots, \walkedge{n}, \walkvertex{n}$,
+where the edge $\walkedge{i}$ joins the vertices $\walkvertex{i-1}$ and $\walkvertex{i}$.
+The macros `\walkvertex` and `\walkedge` print a vertex and an edge of the walk.
+
+We chose this because the alternating list of vertices and edges is how discrete mathematics texts define a walk,
+and it still names each step when the graph has two edges between the same vertices.
+The macro names say the letters are steps of a walk,
+so a search for `\walkvertex` does not also find a vector $v$ or the number $e$.
+
+Other sources list only the vertices, as $v_0, v_1, \ldots, v_n$,
+or write a walk as a sequence of edges.
+When you read a formula from another source, check whether it lists edges as well as vertices before you compare it with ours.
+
 ## Relation statements {#sec-relates}
 
 We write "$a$ is related to $b$ by the relation $R$" as $\relates{R}{a}{b}$.

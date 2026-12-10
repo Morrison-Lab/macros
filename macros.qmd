@@ -840,6 +840,10 @@
 \def\mult{\times}
 \def\compose{\circ}
 \providecommand{\relates}[3]{{#2} \mathrel{#1} {#3}}
+\def\fib{F}
+\providecommand{\fibf}[1]{{\fib_{#1}}}
+\providecommand{\walkvertex}[1]{{v_{#1}}}
+\providecommand{\walkedge}[1]{{e_{#1}}}
 \def\bbQ{\mathbb{Q}}
 \def\bbR{\mathbb{R}}
 \def\bbC{\mathbb{C}}
