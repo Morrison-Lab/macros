@@ -996,7 +996,7 @@ because $\mathcal{H}$ is also the model family `\modelfam`.
 A page that needs both can then change how one of them prints in this file,
 without editing the notes.
 Hastie, Tibshirani and Friedman write the hyperplane as $L$, an affine set
-[@hastie2009esl, sec. 4.5].
+[@hastie2009esl, Section 4.5].
 
 ## The tolerance in a probability bound {#sec-tolerance-notation}
 
