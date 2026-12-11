@@ -1,0 +1,31 @@
+---
+title: "Tree height and size with a subscript and an exponent"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+`\treeheight` and `\treesize` print the letters $h$ and $n$,
+and a subscript and an exponent attach to them as they do to the bare letters.
+
+```{=latex}
+\newsavebox{\withmacro}\newsavebox{\withletter}
+\sbox{\withmacro}{$\treeheight_a^2$}
+\sbox{\withletter}{$h_a^2$}
+\par\ifdim\wd\withmacro=\wd\withletter TREEHEIGHTSAMEWIDTH\else TREEHEIGHTDIFFWIDTH\fi
+\sbox{\withmacro}{$\treesize_a^2$}
+\sbox{\withletter}{$n_a^2$}
+\par\ifdim\wd\withmacro=\wd\withletter TREESIZESAMEWIDTH\else TREESIZEDIFFWIDTH\fi
+```
+
+The control compares two letters with one, which must differ in width, so the test can fail.
+
+```{=latex}
+\sbox{\withmacro}{$\treeheight_a^2$}
+\sbox{\withletter}{$hh_a^2$}
+\par\ifdim\wd\withmacro=\wd\withletter CTRLSAMEWIDTH\else CTRLDIFFWIDTH\fi
+```
+
+$\treeheight_a^2$, $\treesize + 1$ and $\treeheight \leq \treesize - 1$.

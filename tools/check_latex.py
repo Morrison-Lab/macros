@@ -51,6 +51,9 @@ EXPECTED = {
     "set-notation-exponent": ["SETBUILDEXPRISES", "SETDIFFEXPRISES", "CTRLSTUCK"],
     "successor-exponent": ["SUCCEXPRISES", "CTRLSTUCK"],
     "fib-walk-exponent": ["FIBEXPRISES", "CTRLSTUCK"],
+    # \treeheight and \treesize take scripts like the bare letters h and n;
+    # two letters are the control.
+    "tree-height-size": ["TREEHEIGHTSAMEWIDTH", "TREESIZESAMEWIDTH", "CTRLDIFFWIDTH"],
     "landau-exponent": ["BIGOEXPRISES", "LITTLEOEXPRISES", "ASYMUBEXPRISES", "CTRLSTUCK"],
     # An exponent after \modef rises over a tall argument.
     "mode-exponent": ["MODEFEXPRISES", "CTRLSTUCK"],
