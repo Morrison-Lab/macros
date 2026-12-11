@@ -1699,3 +1699,6 @@ name	interpretation
 \logpartitionf	log-partition function of an exponential family at its argument (prints A(#1))
 \setbuild	set-builder notation: the set of elements satisfying a condition, {condition : property}
 \setdiff	set difference A \ B: the elements of A that are not in B
+\union	set union (prints a cup, ∪)
+\setdiffop	set difference operator alone, for naming the operation (prints \setminus)
+\setcomp	complement of a set in its universal set (prints A^{c})

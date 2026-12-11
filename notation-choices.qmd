@@ -1743,3 +1743,18 @@ and on the website several of them fall below a contrast of 2 on a dark page
 so prefer these three for recurring terms.
 Other sources color terms with raw `\textcolor{red}{...}` or `\color{blue}`,
 or with `\class{...}` and a style sheet, which MathJax supports but LaTeX does not.
+
+## Set operations {#sec-set-operations}
+
+The set operations have role-named macros, so a set expression reads the same in every repository.
+`\and` prints the intersection $A \and B$, `\union` prints the union $A \union B$,
+and `\setdiff{A}{B}` prints the difference $\setdiff{A}{B}$.
+`\setdiffop` prints the difference symbol $\setdiffop$ alone, for a sentence that names the operations rather than applying them.
+`\setcomp{A}` prints the complement $\setcomp{A}$ of $A$ in its universal set.
+Its body braces the argument, so `\setcomp{\paren{A \union B}}` raises the $c$ over the closing parenthesis.
+
+We write the complement with a superscript $c$ because the mcs notes do, in their definition of the complement and in De Morgan's laws.
+The union macro is not named `\or`, the counterpart of `\and`, because TeX already uses `\or` inside `\ifcase`.
+
+Other sources differ.
+Many write the complement as $\overline{A}$ or $A'$, and some write the difference as $A - B$.

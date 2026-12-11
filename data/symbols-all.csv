@@ -1081,7 +1081,9 @@ macros,symbol,interpretation
 \seq,\seq{a}{b},"sequence (colon range) from first to second argument, e.g. 1:n"
 \set,\set{a},set notation {·}
 \setbuild,\setbuild{a}{b},"set-builder notation: the set of elements satisfying a condition, {condition : property}"
+\setcomp,\setcomp{a},complement of a set in its universal set (prints A^{c})
 \setdiff,\setdiff{a}{b},set difference A \ B: the elements of A that are not in B
+\setdiffop,\setdiffop,"set difference operator alone, for naming the operation (prints \setminus)"
 \SEtilde,\SEtilde{a},standard error with tilde applied to argument
 \SEtildef,\SEtildef{a},standard error with tilde applied to argument (alias for \SEtilde)
 \SEtildet,\SEtildet,standard error operator with tilde
@@ -1202,6 +1204,7 @@ macros,symbol,interpretation
 \ub,\ub{a},underbrace shorthand (alias for \underbrace)
 \ubf \dims,\ubf{a}{b},underbrace with subscript label \underbrace{·}_{label}
 \ubound,\ubound,an upper bound of a set (u)
+\union,\union,"set union (prints a cup, ∪)"
 \V,\V,variance operator symbol Var
 \v \vec,\v{a},vector shorthand (alias for \vecf)
 \va,\va,vector a (a̰)
