@@ -600,6 +600,8 @@ macros,symbol,interpretation
 \h,\h,hazard function symbol h
 \H \entropy \crossentropy \renyientropy,\H,cumulative hazard function symbol H
 \hadamard,\hadamard,entrywise (Hadamard) product of two vectors or matrices (prints ⊙)
+\halfspaceneg,\halfspaceneg,negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
+\halfspacepos,\halfspacepos,positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})
 \hamdist,\hamdist{a}{b},"Hamming distance: number of positions where two strings differ, Delta(x, y)"
 \hatmat,\hatmat,"hat matrix, which maps observed responses to fitted responses (prints bold H)"
 \hatmatof,\hatmatof{a},hat matrix of the design matrix given as the argument (prints \hatmat with the design matrix as a subscript)
@@ -857,7 +859,7 @@ macros,symbol,interpretation
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
 \model,\model,"model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
-\modelfam,\modelfam,mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam)
+\modelfam \hyperplane,\modelfam,mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam)
 \modmemf,\modmemf{a},"generic member of a mean-function model family applied to its argument, h(·)"
 \modmemof,\modmemof{a},"member (or fit) h of the mean-function model family given as the argument, h with the family as subscript"
 \ModResid \modresid \ModResidual \modresidual,\ModResid,modified residual (alias)

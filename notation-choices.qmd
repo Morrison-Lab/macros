@@ -982,6 +982,22 @@ which names the set instead of restating its defining inequality.
 Other sources write $B(\vx, r)$,
 and some write $N_r(\vx)$ for a neighborhood.
 
+## A hyperplane and its half-spaces {#sec-hyperplane-notation}
+
+We write a hyperplane,
+the set of points $\vx$ where an affine function $\dprod{\vcoef}{\vx} + \coef{0}$ is zero,
+as $\hyperplane$, from the macro `\hyperplane`.
+Its open half-spaces,
+where the function is positive and where it is negative,
+are $\halfspacepos$ and $\halfspaceneg$,
+from `\halfspacepos` and `\halfspaceneg`.
+The macros name the role, not the letter,
+because $\mathcal{H}$ is also the model family `\modelfam`.
+A page that needs both can then change how one of them prints in this file,
+without editing the notes.
+Hastie, Tibshirani and Friedman write the hyperplane as $L$, an affine set
+[@hastie2009esl, sec. 4.5].
+
 ## The tolerance in a probability bound {#sec-tolerance-notation}
 
 We write the tolerance in a concentration bound,

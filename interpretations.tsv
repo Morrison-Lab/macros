@@ -1434,6 +1434,9 @@ name	interpretation
 \censvalhist	a censoring-history value through time k (prints \bar{c}_k)
 \eventnocens	event indicator at time m under the intervention that eliminates censoring (prints D^{\bar{c}=0}_m)
 \modelfam	mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam)
+\hyperplane	hyperplane: the set of points where an affine function is zero (prints \mathcal{H})
+\halfspacepos	positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})
+\halfspaceneg	negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
 \growthfn	growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf	growth function at n points, m_Y(n) (prints \growthfn\paren{n})
 \vcdim	Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
