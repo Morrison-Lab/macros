@@ -743,6 +743,7 @@ window.Quarto = {
   <li><a href="#sec-composition" id="toc-sec-composition" class="nav-link" data-scroll-target="#sec-composition">Composition</a></li>
   <li><a href="#sec-fibonacci" id="toc-sec-fibonacci" class="nav-link" data-scroll-target="#sec-fibonacci">The Fibonacci sequence</a></li>
   <li><a href="#sec-walk-notation" id="toc-sec-walk-notation" class="nav-link" data-scroll-target="#sec-walk-notation">Walks in a graph</a></li>
+  <li><a href="#sec-tree-height-size" id="toc-sec-tree-height-size" class="nav-link" data-scroll-target="#sec-tree-height-size">The height and size of a tree</a></li>
   <li><a href="#sec-relates" id="toc-sec-relates" class="nav-link" data-scroll-target="#sec-relates">Relation statements</a></li>
   <li><a href="#sec-power-set-notation" id="toc-sec-power-set-notation" class="nav-link" data-scroll-target="#sec-power-set-notation">The power set</a></li>
   <li><a href="#sec-model-fitted-model" id="toc-sec-model-fitted-model" class="nav-link" data-scroll-target="#sec-model-fitted-model">A model and its fitted model</a></li>
@@ -1283,6 +1284,12 @@ window.Quarto = {
 <p>We write a walk of length <span class="math inline">\(n\)</span> in a graph as <span class="math inline">\(\walkvertex{0}, \walkedge{1}, \walkvertex{1}, \ldots, \walkedge{n}, \walkvertex{n}\)</span>, where the edge <span class="math inline">\(\walkedge{i}\)</span> joins the vertices <span class="math inline">\(\walkvertex{i-1}\)</span> and <span class="math inline">\(\walkvertex{i}\)</span>. The macros <code>\walkvertex</code> and <code>\walkedge</code> print a vertex and an edge of the walk.</p>
 <p>We chose this because the alternating list of vertices and edges is how discrete mathematics texts define a walk, and it still names each step when the graph has two edges between the same vertices. The macro names say the letters are steps of a walk, so a search for <code>\walkvertex</code> does not also find a vector <span class="math inline">\(v\)</span> or the number <span class="math inline">\(e\)</span>.</p>
 <p>Other sources list only the vertices, as <span class="math inline">\(v_0, v_1, \ldots, v_n\)</span>, or write a walk as a sequence of edges. When you read a formula from another source, check whether it lists edges as well as vertices before you compare it with ours.</p>
+</section>
+<section id="sec-tree-height-size" class="level2">
+<h2 class="anchored" data-anchor-id="sec-tree-height-size">The height and size of a tree</h2>
+<p>We write the height of a rooted tree as <span class="math inline">\(\treeheight\)</span> and the number of its vertices as <span class="math inline">\(\treesize\)</span>. The macros <code>\treeheight</code> and <code>\treesize</code> print them. The height is the largest level of any vertex, with the root at level 0, so a tree with one vertex has height 0, and a tree whose vertices form one path down from the root has <span class="math inline">\(\treeheight = \treesize - 1\)</span>.</p>
+<p>We chose <span class="math inline">\(h\)</span> and <span class="math inline">\(n\)</span> because discrete mathematics and data structures texts use those letters for a tree’s height and size, so a student can check a bound here, such as <span class="math inline">\(\treeheight + 1\)</span> comparisons for a search, against the textbook. The macro names say the letters belong to a tree, so a search for <code>\treesize</code> does not also find a sample size, and a search for <code>\treeheight</code> does not also find a dendrogram’s cut height, which also print <span class="math inline">\(n\)</span> and <span class="math inline">\(h\)</span>.</p>
+<p>Some sources count the height in vertices rather than edges, so the tree with one vertex has height 1, and some give the empty tree height <span class="math inline">\(-1\)</span>. When you read a bound from another source, check how it counts levels before you compare it with ours.</p>
 </section>
 <section id="sec-relates" class="level2">
 <h2 class="anchored" data-anchor-id="sec-relates">Relation statements</h2>
