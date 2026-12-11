@@ -1409,7 +1409,7 @@ We write the height of a rooted tree as $\treeheight$ and the number of its vert
 The macros `\treeheight` and `\treesize` print them.
 The height is the largest level of any vertex, with the root at level 0,
 so a tree with one vertex has height 0,
-and a tree whose vertices form one path has $\treeheight = \treesize - 1$.
+and a tree whose vertices form one path down from the root has $\treeheight = \treesize - 1$.
 
 We chose $h$ and $n$ because discrete mathematics and data structures texts use those letters for a tree's height and size,
 so a student can check a bound here, such as $\treeheight + 1$ comparisons for a search, against the textbook.
