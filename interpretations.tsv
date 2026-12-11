@@ -1002,6 +1002,8 @@ name	interpretation
 \fibf	entry of the Fibonacci sequence with the given index: \fibf{n} = \fibf{n-1} + \fibf{n-2} (prints F_n)
 \walkvertex	vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)
 \walkedge	edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)
+\treeheight	height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)
+\treesize	size of a tree: the number of its vertices (prints n)
 \bbQ	blackboard bold Q (rational numbers)
 \bbR	blackboard bold R (real numbers)
 \bbC	blackboard bold C (complex numbers)

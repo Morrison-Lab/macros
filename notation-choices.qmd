@@ -1403,6 +1403,24 @@ Other sources list only the vertices, as $v_0, v_1, \ldots, v_n$,
 or write a walk as a sequence of edges.
 When you read a formula from another source, check whether it lists edges as well as vertices before you compare it with ours.
 
+## The height and size of a tree {#sec-tree-height-size}
+
+We write the height of a rooted tree as $\treeheight$ and the number of its vertices as $\treesize$.
+The macros `\treeheight` and `\treesize` print them.
+The height is the largest level of any vertex, with the root at level 0,
+so a tree with one vertex has height 0,
+and a tree whose vertices form one path has $\treeheight = \treesize - 1$.
+
+We chose $h$ and $n$ because discrete mathematics and data structures texts use those letters for a tree's height and size,
+so a student can check a bound here, such as $\treeheight + 1$ comparisons for a search, against the textbook.
+The macro names say the letters belong to a tree,
+so a search for `\treesize` does not also find a sample size,
+and a search for `\treeheight` does not also find a dendrogram's cut height, which also print $n$ and $h$.
+
+Some sources count the height in vertices rather than edges, so the tree with one vertex has height 1,
+and some give the empty tree height $-1$.
+When you read a bound from another source, check how it counts levels before you compare it with ours.
+
 ## Relation statements {#sec-relates}
 
 We write "$a$ is related to $b$ by the relation $R$" as $\relates{R}{a}{b}$.

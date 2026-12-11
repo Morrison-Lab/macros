@@ -889,7 +889,7 @@ macros,symbol,interpretation
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
-\nobs,\nobs,sample size n: the number of observations or training examples
+\nobs \treesize,\nobs,sample size n: the number of observations or training examples
 \noisepred,\noisepred,a diffusion model's noise-prediction network (prints \noise_{\vth})
 \noisepredf,\noisepredf{a}{b},"the noise-prediction network applied to a noisy point and a step (prints \noise_{\vth}(·, ·))"
 \nonnegints,\nonnegints,"nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})"
@@ -1029,7 +1029,7 @@ macros,symbol,interpretation
 \Resid \resid \Residual \residual,\Resid,residual (alias for \Residual)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
-\rfac \hidval \modmem \cutheight \imgheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h)"
+\rfac \hidval \modmem \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
 \riskr \rrisk \riskratio,\riskr,risk ratio (alias for \riskratio)
