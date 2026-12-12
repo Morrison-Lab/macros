@@ -810,8 +810,10 @@ The big-O `\bigO{g}` ($\bigO{g}$) and the little-o `\littleo{g}` ($\littleo{g}$)
 The letter stands for a class of functions that depends on $g$, so it is not the name of a specific function such as $\sin$, and it is not an operator.
 Algorithms and statistics textbooks print these symbols in italic too.
 The asymptotic lower bound `\asymlb{g}` ($\asymlb{g}$) and tight bound `\asymtb{g}` ($\asymtb{g}$) print an upright capital Omega and Theta,
-because LaTeX sets capital Greek letters upright by default and the algorithms textbooks print them that way.
-Their names say the role, as `\asymub` does for the upper bound,
+because LaTeX sets capital Greek letters upright by default,
+and the algorithms textbooks print them that way.
+Their names say the role,
+as `\asymub` does for the upper bound,
 so a page that means "lower bound" does not have to spell the Greek letter.
 
 ## Math-mode fonts {#sec-math-fonts}
@@ -1785,16 +1787,20 @@ or with `\class{...}` and a style sheet, which MathJax supports but LaTeX does n
 ## The remainder {#sec-remainder}
 
 We write the remainder of an integer $a$ on division by a positive integer $n$ as $\remainderf{a}{n}$, with the macro `\remainderf{a}{n}`.
-It prints the binary operator `\bmod`, which LaTeX spaces as an operator between its two arguments.
+It prints the binary operator `\bmod`,
+which LaTeX spaces as an operator between its two arguments.
 For example, $\remainderf{17}{5} = 2$.
 Some sources write the remainder as a function, $\operatorname{rem}(a, n)$ or `a % n` in code.
-Number theory texts also write $a \equiv b \pmod{n}$ for congruence, where `\pmod` names the modulus of a relation, not a remainder.
+Number theory texts also write $a \equiv b \pmod{n}$ for congruence,
+where `\pmod` names the modulus of a relation, not a remainder.
 The macro is only for the remainder.
 
 ## Complexity classes {#sec-complexity-classes}
 
 The complexity classes print in upright roman letters: `\classP` ($\classP$), `\classNP` ($\classNP$), and `\dtimeclassf{T(n)}` ($\dtimeclassf{T(n)}$), with `\dtimeclass` ($\dtimeclass$) for the name alone.
-Each is the name of a specific set of problems, like a named function such as $\sin$, so it is upright, as in Arora and Barak's *Computational Complexity* and most complexity texts.
+Each is the name of a specific set of problems, like a named function such as $\sin$,
+so it is upright,
+as in Arora and Barak's *Computational Complexity* and most complexity texts.
 Some texts print the classes in sans-serif or calligraphic letters, such as $\mathsf{P}$ or $\mathcal{P}$.
 
 ## Set operations {#sec-set-operations}
