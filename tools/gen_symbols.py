@@ -129,6 +129,38 @@ def read_interpretations(path):
     return out
 
 
+ALIAS_RE = re.compile(r"\b(alias|same as|shorthand)\b", re.IGNORECASE)
+PARENS_RE = re.compile(r"\([^()]*\)")
+
+
+def meaning_key(meaning):
+    """A meaning without its parentheses, so "x (alias for \\y)" matches "x"."""
+    text = meaning.split(";")[0]
+    while PARENS_RE.search(text):
+        text = PARENS_RE.sub("", text)
+    return " ".join(text.lower().split())
+
+
+def group_interpretation(names, interp):
+    """Join the distinct meanings of a group's names, shortest name first.
+
+    Macros that print the same text can mean different things (\\featmap and
+    \\divergence both print D), so the row keeps every meaning instead of the
+    shortest name's alone (macros#485).
+    A meaning that calls its name an alias is the meaning of another name,
+    usually one in the same group, so it is left out when the group has a
+    meaning that does not, and two meanings that agree once their
+    parentheses are dropped are one meaning.
+    """
+    meanings = [interp.get(name, "") for name in names]
+    meanings = [m for m in meanings if m]
+    own = [m for m in meanings if not ALIAS_RE.search(m)]
+    chosen = {}
+    for meaning in own or meanings[:1]:
+        chosen.setdefault(meaning_key(meaning), meaning)
+    return "; or ".join(chosen.values())
+
+
 def build_rows(defs, interp):
     groups = defaultdict(list)
     for name in sorted(defs):
@@ -144,7 +176,7 @@ def build_rows(defs, interp):
             {
                 "macros": " ".join(BS + n for n in names),
                 "symbol": SYMBOL_OVERRIDES.get(first, BS + first + placeholders),
-                "interpretation": interp.get(first, ""),
+                "interpretation": group_interpretation(names, interp),
             }
         )
     rows.sort(key=lambda r: r["macros"].lower())

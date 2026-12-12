@@ -70,6 +70,40 @@ def test_non_letter_names_and_multiline_bodies_are_parsed():
     assert "deriv{y}" in defs["multi"][1]
 
 
+def test_grouped_names_keep_every_meaning():
+    # macros#485: two macros that print D with different meanings.
+    defs = make([BS + "def" + BS + "fm{D}", BS + "def" + BS + "div{D}"])
+    rows = g.build_rows(defs, {"fm": "a feature map", "div": "a divergence"})
+    assert len(rows) == 1, rows
+    assert rows[0]["interpretation"] == "a feature map; or a divergence", rows
+
+
+def test_alias_meaning_gives_way_to_its_target():
+    defs = make(
+        [BS + "def" + BS + "x{" + BS + "alpha}", BS + "def" + BS + "y{" + BS + "x}"]
+    )
+    interp = {
+        "x": "Greek letter alpha",
+        "y": "Greek letter alpha (alias for " + BS + "x)",
+    }
+    rows = g.build_rows(defs, interp)
+    assert rows[0]["interpretation"] == "Greek letter alpha", rows
+
+
+def test_an_alias_meaning_alone_is_kept():
+    defs = make(
+        [BS + "def" + BS + "x{" + BS + "alpha}", BS + "def" + BS + "y{" + BS + "x}"]
+    )
+    rows = g.build_rows(defs, {"y": "alpha (alias)"})
+    assert rows[0]["interpretation"] == "alpha (alias)", rows
+
+
+def test_meanings_that_differ_only_in_parentheses_are_one():
+    defs = make([BS + "def" + BS + "p{q}", BS + "def" + BS + "r{q}"])
+    rows = g.build_rows(defs, {"p": "real numbers (R)", "r": "real numbers"})
+    assert rows[0]["interpretation"] == "real numbers (R)", rows
+
+
 def test_every_definition_line_in_macros_qmd_is_parsed():
     text = g.MACROS.read_text(encoding="utf-8")
     defs = g.parse_definitions(text)
