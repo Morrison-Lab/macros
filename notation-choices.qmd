@@ -296,7 +296,7 @@ A PDF needs the `bbm` package for the lowercase letters, so list `macros-pdf-hea
 
 ## Surprisal and the Kullback--Leibler divergence {#sec-surprisal-kl-notation}
 
-The [surprisal](https://morrison-lab.github.io/ids/entropy.html#def-surprisal) of an outcome $x$ is written $\surprisalf{x}$.
+The [surprisal](https://morrison-lab.github.io/pds/entropy.html#def-surprisal) of an outcome $x$ is written $\surprisalf{x}$.
 That form leaves the distribution implicit.
 To name the distribution that measures the surprisal, write it as a subscript with $\surprisalunderf{q}{x}$, which is $-\log q(x)$.
 The surprisal of a value of a discrete random variable may instead be written with a capital letter, as $\Surprisalf{x} = -\log \P(X = x)$, or $\Surprisalunderf{q}{x}$ for a named probability mass function $q$, keeping the lowercase $\surprisal$ for the surprisal measured by a density.
@@ -340,7 +340,7 @@ Some sources define the total variation distance as the sum $\sum_k \abs{p_k - q
 The [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy) of $q$ relative to $p$ is written $\crossentropyf{p}{q}$, again with $p$ first, and it uses the same letter as the entropy because $\crossentropyf{p}{p}$ is the entropy.
 It is not symmetric either, so check the order of the arguments in a source before comparing a formula with ours.
 
-The [mutual information](https://morrison-lab.github.io/ids/entropy.html#def-mutual-information) of $X$ and $Y$ is written $\mutinfof{X}{Y}$, with a semicolon between the arguments, and the mutual information given $Z$ is $\cmutinfof{X}{Y}{Z}$.
+The [mutual information](https://morrison-lab.github.io/itds/entropy.html#def-mutual-information) of $X$ and $Y$ is written $\mutinfof{X}{Y}$, with a semicolon between the arguments, and the mutual information given $Z$ is $\cmutinfof{X}{Y}{Z}$.
 The mutual information under the conditional distribution given one value $z$ of $Z$ is $\mutinfoatf{z}{X}{Y}$,
 with the value as a subscript,
 so $\cmutinfof{X}{Y}{Z}$ is the average of $\mutinfoatf{z}{X}{Y}$ over the values $z$ of $Z$.
@@ -349,7 +349,7 @@ Cover and Thomas write an italic $I(X; Y)$ with the same semicolon [@cover2006el
 We print the letter in blackboard bold, like the entropy, by the rule in [the section on functions of a distribution](#sec-distribution-function-notation).
 It prints the same letter as the identity matrix `\idmat`, which takes no argument in parentheses, so the surrounding text says which one a formula means.
 
-The [Rényi entropy](https://morrison-lab.github.io/ids/entropy.html#def-renyi-entropy) of order $\alpha$ is written $\renyientropyf{\alpha}{X}$, with the order as a subscript on the entropy letter, so that $\renyientropyf{2}{X}$ is the collision entropy.
+The [Rényi entropy](https://morrison-lab.github.io/itds/entropy.html#def-renyi-entropy) of order $\alpha$ is written $\renyientropyf{\alpha}{X}$, with the order as a subscript on the entropy letter, so that $\renyientropyf{2}{X}$ is the collision entropy.
 Rényi's paper writes the order as a subscript in the same position [@renyi1961measures].
 It uses the same blackboard letter as the Shannon entropy $\entropyf{X}$, which is the limit of the Rényi entropy as the order tends to $1$, and the subscript tells the two apart.
 
