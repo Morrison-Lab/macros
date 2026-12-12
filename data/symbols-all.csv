@@ -891,8 +891,10 @@ macros,symbol,interpretation
 \newpredval,\newpredval,"covariate value of a new observation (fixed), x with subscript star"
 \newpredvar,\newpredvar,"covariate of a new observation (random), X with subscript star"
 \nfn,\nfn,number of false negatives in a confusion matrix (prints n_{F\negclass})
+\nfnof,\nfnof{a},"number of false negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfn with the class as a parenthesized superscript)"
 \nfolds \classlabel,\nfolds,"number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
+\nfpof,\nfpof{a},"number of false positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfp with the class as a parenthesized superscript)"
 \nheld \nreps,\nheld,"number of observations in a held-out set, m; or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
@@ -909,7 +911,9 @@ macros,symbol,interpretation
 \noutvars \poolsize \quadmodel,\noutvars,"number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \nparams,\nparams,number p* of parameters: the columns of the design matrix after any feature map
 \ntn,\ntn,number of true negatives in a confusion matrix (prints n_{T\negclass})
+\ntnof,\ntnof{a},"number of true negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \ntn with the class as a parenthesized superscript)"
 \ntp,\ntp,number of true positives in a confusion matrix (prints n_{T\posclass})
+\ntpof,\ntpof{a},"number of true positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \ntp with the class as a parenthesized superscript)"
 \nulldeviance,\nulldeviance,null deviance: the deviance of the intercept-only model
 \objfn,\objfn,objective function that a fitting procedure minimizes over a model family (prints \mathcal{J})
 \objfnf,\objfnf{a},"value of the objective function at a candidate model, the argument (prints \objfn applied to the argument)"
