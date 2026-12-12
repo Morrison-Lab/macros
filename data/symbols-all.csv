@@ -1,7 +1,7 @@
 macros,symbol,interpretation
 \',\',transpose superscript ⊤
 \1,\1{a},indicator function 1_{·} (upright subscript style)
-\a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \siglevel \learnrate \attnweight,\a,Greek letter alpha (alias for \ga)
+\a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
 \abs,\abs{a},absolute value |·|
 \aCov,\aCov{a},asymptotic covariance aCov(·)
 \all,\all,universal quantifier (∀)
@@ -9,7 +9,7 @@ macros,symbol,interpretation
 \amin \argmin,\amin,arg min operator
 \and,\and,set intersection (∩)
 \angb,\angb{a},angle brackets ⟨·⟩ sized to their contents
-\arcoef \corpar \convrate \overdisp,\arcoef,autoregressive coefficient ρ
+\arcoef \corpar \convrate \overdisp,\arcoef,autoregressive coefficient ρ; or a correlation parameter (prints \rho); or the per-step contraction factor of gradient descent (prints \rho); or the negative binomial overdispersion parameter (prints \rho)
 \armijo,\armijo,the Armijo sufficient-decrease constant of a backtracking line search (prints c_1)
 \asymlb,\asymlb{a},"big-Omega asymptotic lower bound applied to its argument (prints Omega(g), upright Greek capital)"
 \asymtb,\asymtb{a},"big-Theta asymptotic tight bound applied to its argument (prints Theta(g), upright Greek capital)"
@@ -30,13 +30,13 @@ macros,symbol,interpretation
 \avgonf,\avgonf{a}{b},average over the observations in an index set of the second argument (·)
 \avgto,\avgto{a}{b},average over the first argument from 1 to the second: one over the second argument times the sum
 \avgtof,\avgtof{a}{b}{c},average over the first argument from 1 to the second of the third argument (·)
-\b \gb \shapeb \combwtb \highend \regcoef \quantlevel \typetwoerr \recallweight,\b,Greek letter beta (β)
+\b \gb \shapeb \combwtb \highend \regcoef \quantlevel \typetwoerr \recallweight,\b,Greek letter beta (β); or the second shape parameter of a Beta distribution (prints \beta); or a second scalar weight in a linear combination (prints \beta); or the upper endpoint of an interval (prints \beta); or regression coefficient symbol β; or a quantile level (prints \beta); or the probability of a type II error (prints \beta); or the F-beta weight on recall (prints \beta)
 \ba,\ba a\ea,begin aligned math environment
 \ball,\ball{a}{b},"open ball, the points whose distance from a center is less than a radius (arguments: center, radius; prints B_r(x))"
 \basemeasuref,\basemeasuref{a},base measure of an exponential family at its argument (same as \rfacf; prints h(#1))
 \bbC,\bbC,blackboard bold C (complex numbers)
 \bbQ,\bbQ,blackboard bold Q (rational numbers)
-\bbR \reals,\bbR,blackboard bold R (real numbers)
+\bbR \reals,\bbR,blackboard bold R (real numbers); or real numbers ℝ
 \bbZ,\bbZ,blackboard bold Z (integers)
 \Ber,\Ber,Bernoulli distribution label
 \Bernoulli,\Bernoulli,Bernoulli distribution label (long form)
@@ -155,14 +155,14 @@ macros,symbol,interpretation
 \candproc,\candproc{a},"candidate fitting procedure with the index given as the argument, g with that subscript"
 \candproctuned,\candproctuned{a},"fitting procedure with the label given as the argument as a superscript, such as CV for the cross-validation choice procedure"
 \candproctunedf,\candproctunedf{a}{b},"fitted model that the tuned procedure with the label given as the first argument fits to the data set given as the second argument (prints \candproctuned{\text{CV}}\paren{D}; the f form of \candproctuned, which names the procedure and leaves the data set implicit)"
-\card \strlen,\card{a},cardinality (number of elements) of a finite set |·|
+\card \strlen,\card{a},"cardinality (number of elements) of a finite set |·|; or length of a string (number of symbols), |p|"
 \cb,\cb{a},auto-sized curly braces around argument
 \cbl,\cbl{a},left curly brace (open only)
 \cbmat,\cbmat{a},matrix wrapped in auto-sized curly braces
 \cbr,\cbr{a},"right curly brace after the argument (close only), auto-sized to span the argument"
 \ccp \cpf,\ccp{a}{b},column-column matrix product A′B (alias for \ccprod)
-\cd \dpr,\cd,centered dot multiplication symbol (·)
-\cdev \devn \devval \popdev \deviation,\cdev,"deviation from conditional mean (alias for \popdev, symbol 𝕕; the noise is \Noise, which prints ε)"
+\cd \dpr,\cd,centered dot multiplication symbol (·); or dot product symbol (·)
+\cdev \devn \devval \popdev \deviation,\cdev,"observed deviation, double-struck lowercase d 𝕕 (a value, as 𝔼 is the operator and x the value; the PDF needs bbm, see macros-pdf-header.tex); or observed deviation 𝕕 (double-struck lowercase d, via \devval; the operator is \devsym, 𝔻)"
 \cdff,\cdff{a},cumulative distribution function F(·) applied to argument
 \cds,\cds,centered ellipsis (⋯)
 \ceil,\ceil{a},ceiling function (alias for \ceiling)
@@ -172,7 +172,7 @@ macros,symbol,interpretation
 \cent,\cent{a},mark for the centered version of the argument (the data with its mean subtracted)
 \ci,\ci,full confidence interval expression
 \ciid,\ciid,conditionally i.i.d. label
-\cilo \loss \ncand \expcodelen,\cilo,lower endpoint statistic of a confidence interval (prints L)
+\cilo \loss \ncand \expcodelen,\cilo,"lower endpoint statistic of a confidence interval (prints L); or loss function symbol (L); or number of candidate fitting procedures, L; or expected code length symbol L, the expected value of \codelenf{X}"
 \cilof,\cilof{a},lower endpoint statistic of a confidence interval as a function of the data (prints L\paren{x})
 \cintf,\cintf{a},"confidence interval as the closed interval of its endpoint statistics (prints \sb{\cilof{x}, \ciupf{x}})"
 \cirad,\cirad,confidence interval radius expression
@@ -193,7 +193,7 @@ macros,symbol,interpretation
 \codeparams,\codeparams{a}{b}{c}{d},"parameters of a linear code: block length, message length, minimum distance, alphabet size, [n, k, d]_q"
 \Coef,\Coef{a},uppercase regression coefficient for covariate (B_x)
 \coef,\coef{a},regression coefficient for covariate (β_x)
-\coll \scrC \collection,\coll,collection of sets symbol 𝒞
+\coll \scrC \collection,\coll,collection of sets symbol 𝒞; or script C symbol 𝒞
 \colorterma,\colorterma{a},"first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)"
 \colortermb,\colortermb{a},"second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)"
 \colortermc,\colortermc{a},"third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)"
@@ -223,17 +223,17 @@ macros,symbol,interpretation
 \covh,\covh{a},estimated covariance function Ĉov(·)
 \covhf \hcovf,\covhf{a},estimated covariance function (alias)
 \covhist,\covhist{a},covariate history through time k (prints \bar{L}_k)
-\covmat \codealph,\covmat,a covariance matrix (prints \Sigma)
+\covmat \codealph,\covmat,"a covariance matrix (prints \Sigma); or alphabet of a block code (the set of symbols codewords use), Sigma"
 \Covs,\Covs{a}{b},"bivariate covariance Cov(·,·)"
 \Covt,\Covt,covariance operator symbol Cov
 \covvalhist,\covvalhist{a},a covariate-history value through time k (prints \bar{l}_k)
 \cprob,\cprob{a},"complementary probability, the probability 1 - p of the complement (prints p^{\mathsf{c}})"
-\cR \Range \range \riskset,\cR,range / codomain symbol ℛ
+\cR \Range \range \riskset,\cR,range / codomain symbol ℛ; or risk set symbol ℛ (survival analysis)
 \crossentropyf,\crossentropyf{a}{b},"cross-entropy of the second distribution relative to the first, H(p, q)"
 \cuhaz \cumhaz,\cuhaz,cumulative hazard symbol Λ
 \cuhazfactorf,\cuhazfactorf{a},cumulative hazard factor function θ_Λ(·)
 \cuhazff \fcuhazf,\cuhazff{a},cumulative hazard factor function (shorthand for \cuhazfactorf)
-\cuhazr \rcuhaz \cuhazratio,\cuhazr,cumulative hazard ratio (alias for \cuhazratio)
+\cuhazr \rcuhaz \cuhazratio,\cuhazr,cumulative hazard ratio ϙ_Λ (ratio symbol with cumulative-hazard subscript)
 \cuhazratiof,\cuhazratiof{a},cumulative hazard ratio function ϙ_Λ(·)
 \cuhazrf \rcuhazf,\cuhazrf{a},cumulative hazard ratio function (alias for \cuhazratiof)
 \cum,\cum{a},cumulative-exposure operator cum(·)
@@ -258,7 +258,7 @@ macros,symbol,interpretation
 \dderiv,\dderiv{a},second partial derivative ∂²/∂(·)²
 \dderivf,\dderivf{a}{b},second partial derivative ∂²f/∂x²
 \defEInf,\defEInf,definitional expression for expected information ℐ
-\defeq \eqdef,\defeq,equals-by-definition (alias for \eqdef)
+\defeq \eqdef,\defeq,equals-by-definition symbol (≝)
 \defHess,\defHess,definitional expression for Hessian matrix ℓ″
 \defHR,\defHR,definitional expression for hazard ratio
 \defLik,\defLik,definitional expression for likelihood ℒ(θ)
@@ -271,12 +271,12 @@ macros,symbol,interpretation
 \derivff,\derivff{a}{b},partial derivative ∂f/∂x (reversed argument order)
 \derivfnd,\derivfnd{a}{b},"alias for \derivf (numerator first, denominator second)"
 \derivfslash,\derivfslash{a}{b},partial derivative ∂f/∂x written with a slash (prints \partial f / \partial x)
-\design \mdesign,\design,a design matrix built from a feature map (prints bold D) (alias for \mdesign)
+\design \mdesign,\design,a design matrix built from a feature map (prints bold D); the matrix form of \vdesign
 \detf,\detf{a},"determinant of its argument, det(·)"
 \deviance,\deviance,"deviance of a fitted model: twice the gap between the saturated model's log-likelihood and its own (prints the upright name dev, because an abbreviation is a name)"
 \deviationf,\deviationf{a}{b},"deviation of the first argument from the reference value in the second, 𝔻_r(z)"
-\Devn \diff \mahal \change \degmat \subdiv \estimand \mbackerr \Deviation,\Devn,uppercase deviation (alias for \Deviation)
-\devnv \deviationv,\devnv,deviation vector (alias for \deviationv)
+\Devn \diff \mahal \change \degmat \subdiv \estimand \mbackerr \Deviation,\Devn,difference operator Δ; or the Mahalanobis distance function (prints \Delta); or a change or difference (prints \Delta); or the degree matrix of a similarity graph (prints \Delta); or a subdivision of a region into rectangles (prints \Delta); or a quantity of interest in Bayesian model averaging (prints \Delta); or a batch matrix of backpropagation error signals (prints \Delta); or uppercase deviation symbol Δ
+\devnv \deviationv,\devnv,deviation vector (the vec accent applied to 𝕕)
 \devof,\devof{a}{b},deviation of the first argument from the reference value in the second (prints the first minus the second inside parentheses; see notation-choices for compound references)
 \devsq,\devsq{a}{b},squared deviation of the first argument from the reference value in the second (𝔻_r(z))²
 \devsym,\devsym,"deviation operator 𝔻 for any random variable, X minus its mean (blackboard bold like \varsym and \Expp; the design matrix \mdesign is bold D, and the observed value 𝕕 is \deviation)"
@@ -307,9 +307,9 @@ macros,symbol,interpretation
 \disc,\disc,"a GAN's discriminator, the network that gives the probability that a point is real (prints D)"
 \discf,\discf{a},a GAN's discriminator applied to a point (prints D(·))
 \dist,\dist,distributes as relation (∼)
-\distfam \powersetsym,\distfam,"probability distribution model family P-script: a set of probability distribution models, each a candidate for the distribution of the outcome given the covariate (distribution level)"
+\distfam \powersetsym,\distfam,"probability distribution model family P-script: a set of probability distribution models, each a candidate for the distribution of the outcome given the covariate (distribution level); or power set symbol 𝒫"
 \distfamof,\distfamof{a},"distribution model family with its label as the subscript, P-script with the label below"
-\distmem \popdist \nnetparams,\distmem,generic member P of a distribution model family: a probability distribution model for the outcome given the covariate; the mean-function model it contains is \meanfnof{\distmem}
+\distmem \popdist \nnetparams,\distmem,generic member P of a distribution model family: a probability distribution model for the outcome given the covariate; the mean-function model it contains is \meanfnof{\distmem}; or population distribution P that the data are drawn from; or number P of parameters (weights and biases) in a neural network
 \distmemof,\distmemof{a},"member of a distribution model family, with its label as the subscript, P with the label below"
 \distop,\distop{a},"blackboard bold distribution/function symbol (the shared form of \p, \f, \F, \h, \H, \S, \Q, \entropy and \surprisal)"
 \divergencef,\divergencef{a}{b},"divergence of the second distribution from the first, D(p ‖ q)"
@@ -319,7 +319,7 @@ macros,symbol,interpretation
 \dlogf,\dlogf{a},derivative of log applied to argument
 \dMN,\dMN,Multinomial/Matrix-Normal distribution operator
 \dMNf,\dMNf{a},Multinomial/Matrix-Normal distribution applied to parameters
-\dN \Normal,\dN,Normal distribution operator (statmath prefix)
+\dN \Normal,\dN,Normal distribution operator (statmath prefix); or Normal distribution label N
 \dNf,\dNf{a},Normal distribution applied to parameters
 \doddsf,\doddsf{a},derivative of odds function odds′{·}
 \doddsinvf,\doddsinvf{a},derivative of inverse odds function
@@ -327,7 +327,7 @@ macros,symbol,interpretation
 \dPo,\dPo,Poisson distribution operator (statmath prefix)
 \dPof,\dPof{a},Poisson distribution applied to parameters
 \dprod,\dprod{a}{b},dot product of two arguments a·b
-\dsim \ddist,\dsim,approximately distributes as (alias for \ddist)
+\dsim \ddist,\dsim,approximately distributes as (∿)
 \dsn,\dsn{a},"sequence x₁, …, xₙ"
 \dsvn,\dsvn{a}{b},"paired sequence X₁=x₁, …, Xₙ=xₙ (alias)"
 \dt,\dt,Student-t distribution operator
@@ -363,11 +363,11 @@ macros,symbol,interpretation
 \ecort,\ecort,estimated correlation operator
 \ecovf,\ecovf{a},estimated covariance function (alias)
 \ecovmat,\ecovmat,an estimated covariance matrix (forward-looking form) (prints \est{\covmat})
-\eCovt \ecovt,\eCovt,estimated covariance operator (alias)
+\eCovt \ecovt,\eCovt,estimated covariance operator
 \ecuhaz \ecumhaz,\ecuhaz,estimated cumulative hazard Λ̂
 \ecuhazfactorf,\ecuhazfactorf{a},estimated cumulative hazard factor function θ̂_Λ(·)
 \ecuhazff \efcuhazf,\ecuhazff{a},estimated cumulative hazard factor function (shorthand for \ecuhazfactorf)
-\ecuhazr \ercuhaz \ecuhazratio,\ecuhazr,estimated cumulative hazard ratio (alias for \ecuhazratio)
+\ecuhazr \ercuhaz \ecuhazratio,\ecuhazr,"estimated cumulative hazard ratio ϙ̂_Λ (\eratio subscripted by \cuhaz, so the hat covers only the main symbol)"
 \ecuhazratiof,\ecuhazratiof{a},estimated cumulative hazard ratio function ϙ̂_Λ(·)
 \ecuhazrf \ercuhazf,\ecuhazrf{a},estimated cumulative hazard ratio function (alias for \ecuhazratiof)
 \edf,\edf,estimated degrees of freedom (forward-looking form) (prints \est{\df})
@@ -382,32 +382,32 @@ macros,symbol,interpretation
 \Ef \Exp \Expf,\Ef{a},expected value (alias for \E)
 \efactor,\efactor,generic estimated factor θ̂ (hat-wrapped \factor)
 \efactorf,\efactorf{a},generic estimated factor function θ̂(·)
-\efcuhaz \ecuhazfactor,\efcuhaz,estimated cumulative hazard factor (alias for \ecuhazfactor)
+\efcuhaz \ecuhazfactor,\efcuhaz,"estimated cumulative hazard factor θ̂_Λ (\efactor subscripted by \cuhaz, so the hat covers only the main symbol)"
 \eff,\eff{a},generic estimated factor function (shorthand for \efactorf)
-\efhaz \ehazfactor,\efhaz,estimated hazard factor (alias for \ehazfactor)
+\efhaz \ehazfactor,\efhaz,"estimated hazard factor θ̂_λ (\efactor subscripted by \haz, so the hat covers only the main symbol)"
 \efhazf \ehazff,\efhazf{a},estimated hazard factor function (alias for \ehazfactorf)
-\efodds \eoddsfactor,\efodds,estimated odds factor (alias for \eoddsfactor)
+\efodds \eoddsfactor,\efodds,"estimated odds factor θ̂_ω (\efactor subscripted by \odds, so the hat covers only the main symbol)"
 \efoddsf \eoddsff,\efoddsf{a},estimated odds factor function (alias for \eoddsfactorf)
-\efprev \eprevfactor,\efprev,estimated prevalence factor (alias for \eprevfactor)
+\efprev \eprevfactor,\efprev,"estimated prevalence factor θ̂_π (\efactor subscripted by \prev, so the hat covers only the main symbol)"
 \efprevf \eprevff,\efprevf{a},estimated prevalence factor function (alias for \eprevfactorf)
-\efrate \eratefactor,\efrate,estimated rate factor (alias for \eratefactor)
+\efrate \eratefactor,\efrate,"estimated rate factor θ̂_λ (\efactor subscripted by \rate, so the hat covers only the main symbol)"
 \efratef \erateff,\efratef{a},estimated rate factor function (alias for \eratefactorf)
-\efrisk \eriskfactor,\efrisk,estimated risk factor (alias for \eriskfactor)
+\efrisk \eriskfactor,\efrisk,"estimated risk factor θ̂_π (\efactor subscripted by \risk, so the hat covers only the main symbol)"
 \efriskf \eriskff,\efriskf{a},estimated risk factor function (alias for \eriskfactorf)
-\efsurv \esurvfactor,\efsurv,estimated survival factor (alias for \esurvfactor)
+\efsurv \esurvfactor,\efsurv,"estimated survival factor θ̂_S (\efactor subscripted by \surv, so the hat covers only the main symbol)"
 \efsurvf \esurvff,\efsurvf{a},estimated survival factor function (alias for \esurvfactorf)
 \Ehat,\Ehat,expectation operator with hat
 \Ehatf,\Ehatf{a},expectation with hat applied to subscript
-\ehaz \erate,\ehaz,estimated hazard λ̂ (alias for \erate)
+\ehaz \erate,\ehaz,estimated rate λ̂
 \ehazfactorf,\ehazfactorf{a},estimated hazard factor function θ̂_λ(·)
 \ehazrf \erhazf,\ehazrf{a},estimated hazard ratio function (alias for \ehrf)
-\ehr \ehazr \erhaz \ehazratio,\ehr,estimated hazard ratio (alias for \ehazratio)
+\ehr \ehazr \erhaz \ehazratio,\ehr,"estimated hazard ratio ϙ̂_λ (\eratio subscripted by \haz, so the hat covers only the main symbol)"
 \ehrf,\ehrf{a},estimated hazard ratio function ϙ̂_λ(·)
 \eigvalmax,\eigvalmax,the largest eigenvalue of a matrix (prints \eigval_{\max})
 \eigvalmaxf,\eigvalmaxf{a},the largest eigenvalue of a given matrix (prints \eigvalmax followed by its argument in parentheses)
 \eigvalmin,\eigvalmin,the smallest eigenvalue of a matrix (prints \eigval_{\min})
 \eigvalminf,\eigvalminf{a},the smallest eigenvalue of a given matrix (prints \eigvalmin followed by its argument in parentheses)
-\EInf \FInf \einf \einfm,\EInf,expected information (alias for \einf)
+\EInf \FInf \einf \einfm,\EInf,expected (Fisher) information symbol ℐ; or expected information matrix symbol
 \einff,\einff{a},expected information function ℐ(·)
 \eintcoef,\eintcoef,estimated regression intercept (β̂_0)
 \ek \ekappa,\ek,estimated kappa κ̂
@@ -416,11 +416,11 @@ macros,symbol,interpretation
 \el,\el,estimated lambda λ̂
 \emean,\emean,an estimated mean (forward-looking form) (prints \est{\mean})
 \emodmem,\emodmem,fitted model: estimate of a member of a mean-function model family (via \est)
-\emodmemat \emodmemof,\emodmemat{a},"fitted model indexed by the input value, which is the subscript (stochastic-process style), h-hat_x (via \est)"
+\emodmemat \emodmemof,\emodmemat{a},"fitted model indexed by the input value, which is the subscript (stochastic-process style), h-hat_x (via \est); or fitted model with its mean-function model family as subscript (via \est)"
 \emodmematf,\emodmematf{a}{b},"fitted model indexed by the input value in the subscript, applied to the data set in parentheses, h-hat_x(D) (via \est)"
 \emodmemf,\emodmemf{a},"fitted model applied to its argument (via \est), h-hat(·)"
 \emp,\emp,"empirical estimator label (""emp"" subscript)"
-\emprisk \epoprisk,\emprisk,empirical risk R̂ (alias for \epoprisk)
+\emprisk \epoprisk,\emprisk,estimated population risk R̂ (via \est); the empirical risk
 \empriskf,\empriskf{a},empirical risk function R̂(·) (alias for \epopriskf)
 \eMSE,\eMSE{a},estimated mean squared error applied to argument (composable \Est form)
 \eMSEf,\eMSEf{a},estimated mean squared error applied to argument (alias for \eMSE)
@@ -434,7 +434,7 @@ macros,symbol,interpretation
 \eorf,\eorf{a},estimated odds ratio function ϙ̂_ω(·)
 \eoutvar \predval,\eoutvar,"predicted outcome, through \est (prints ŷ)"
 \ep,\ep,estimated probability density (hat p)
-\Ep \Expp,\Ep,expectation operator (alias for \Expp)
+\Ep \Expp,\Ep,expectation operator 𝔼 (no argument; blackboard bold)
 \eparam,\eparam,an estimated parameter (forward-looking form) (prints \est{\param})
 \epe,\epe{a}{b}{c},"expected prediction error at input x of fitting procedure g trained on n observations, EPE^g_n(x); \epe{g}{n}{x}"
 \epl,\epl{a}{b}{c},"expected prediction loss at input x of fitting procedure g trained on n observations, for any loss, EPL^g_n(x); \epl{g}{n}{x}"
@@ -445,12 +445,12 @@ macros,symbol,interpretation
 \epredfnf,\epredfnf{a},estimated prediction function applied to the argument; replaces the deprecated \hfx
 \Epredval,\Epredval,expected predicted value when no covariate value is salient: the population expectation over training sets of \predval
 \Epredvalf,\Epredvalf{a},"expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model's prediction at that value (prints the expectation over the training set of \fitted\paren{x}; the same quantity \avgfitf prints as the population mean with the prediction as subscript, written here as an expectation of a prediction; unlike \Epredval, it names the covariate value)"
-\eprev \eprob \erisk \eprobs,\eprev,estimated prevalence π̂ (alias for \eprob)
+\eprev \eprob \erisk \eprobs,\eprev,estimated probability π̂
 \eprevfactorf,\eprevfactorf{a},estimated prevalence factor function θ̂_π(·)
 \eprevratiof,\eprevratiof{a},estimated prevalence ratio function ϙ̂_π(·)
-\eprr \eprevratio,\eprr,estimated prevalence ratio (alias for \eprevratio)
+\eprr \eprevratio,\eprr,"estimated prevalence ratio ϙ̂_π (\eratio subscripted by \prev, so the hat covers only the main symbol)"
 \eprrf,\eprrf{a},estimated prevalence ratio function (alias for \eprevratiof)
-\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,"the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant"
+\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,"the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant; or the noise: a latent random variable, the deviation \devof{\Outvar}{\truemeanf{\predvar}} of an outcome from its mean given the input (prints ε, following ISL and ESL; \noise prints the same symbol for a realized value); or a realized value of the noise (prints ε, the same symbol as \Noise, following ISL and ESL); or an AdaBoost weighted training error (prints \varepsilon); or an output tolerance (the epsilon of an epsilon-delta statement) (prints \varepsilon); or a residual written as epsilon (prints \varepsilon); or a random-walk proposal increment (prints \varepsilon); or machine epsilon (prints \varepsilon); or a small positive constant (a small step, cutoff or half-width) (prints \varepsilon)"
 \epsf,\epsf{a},"the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf"
 \epsp,\epsp{a},"the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf"
 \eQ,\eQ,estimated quantile function Q̂
@@ -461,7 +461,7 @@ macros,symbol,interpretation
 \equantilef,\equantilef{a},estimated quantile function applied to argument (alias for \eQf)
 \eR,\eR,"Gelman-Rubin convergence diagnostic (potential scale reduction factor, R-hat)"
 \eratefactorf,\eratefactorf{a},estimated rate factor function θ̂_λ(·)
-\erater \errate \erateratio,\erater,estimated rate ratio (alias for \erateratio)
+\erater \errate \erateratio,\erater,"estimated rate ratio ϙ̂_λ (\eratio subscripted by \rate, so the hat covers only the main symbol)"
 \erateratiof,\erateratiof{a},estimated rate ratio function ϙ̂_λ(·)
 \eraterf \erratef,\eraterf{a},estimated rate ratio function (alias for \erateratiof)
 \eRatio,\eRatio,estimated capital ratio Ϙ̂ (estimator-wrapped \Ratio)
@@ -470,9 +470,9 @@ macros,symbol,interpretation
 \eratiof,\eratiof{a},generic estimated ratio function ϙ̂(·)
 \eRD,\eRD,estimated risk difference RD̂ (via \Est)
 \eregcoef,\eregcoef,an estimated unsubscripted regression coefficient (forward-looking form) (prints \est{\regcoef})
-\erf \prederrf,\erf{a},"error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand"
+\erf \prederrf,\erf{a},"error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand; or prediction error of the predictor in the argument (prints the error symbol \errsym followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}"
 \eriskfactorf,\eriskfactorf{a},estimated risk factor function θ̂_π(·)
-\eriskr \errisk \eriskratio,\eriskr,estimated risk ratio (alias for \eriskratio)
+\eriskr \errisk \eriskratio,\eriskr,"estimated risk ratio ϙ̂_π (\eratio subscripted by \risk, so the hat covers only the main symbol)"
 \eriskratiof,\eriskratiof{a},estimated risk ratio function ϙ̂_π(·)
 \eriskrf \erriskf,\eriskrf{a},estimated risk ratio function (alias for \eriskratiof)
 \eRMSE,\eRMSE{a},estimated root mean squared error applied to argument (composable \Est form)
@@ -480,9 +480,9 @@ macros,symbol,interpretation
 \eRMSEt,\eRMSEt,estimated root mean squared error operator (composable \Est form)
 \eror,\eror,"estimated odds ratio ϙ̂_ω (\eratio subscripted by \odds, so the hat covers only the main symbol)"
 \eRR,\eRR,estimated risk ratio RR̂ (via \Est)
-\errcov \universe \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega)
+\errcov \universe \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega); or a universal set (prints \Omega); or a sample space (prints \Omega)
 \errsym,\errsym,"the error symbol, double-struck lowercase e 𝕖, for an error: an estimate or prediction minus its estimand (\esterr, \erf, \prederrf); distinct from the noise \Noise, which prints ε, and from Euler's number \euler (the PDF needs bbm, see macros-pdf-header.tex)"
-\ersurv \esurvr \esurvratio,\ersurv,estimated survival ratio (alias for \esurvratio)
+\ersurv \esurvr \esurvratio,\ersurv,"estimated survival ratio ϙ̂_S (\eratio subscripted by \surv, so the hat covers only the main symbol)"
 \ersurvf \esurvrf,\ersurvf{a},estimated survival ratio function (alias for \esurvratiof)
 \es \esig,\es,estimated sigma σ̂
 \eS \eSig \eSigma,\eS,estimated covariance matrix Σ̂
@@ -515,7 +515,7 @@ macros,symbol,interpretation
 \estmeanf,\estmeanf{a},"estimate of the mean function value at the covariate value given as the argument (prints \emuf{x}, the estimated mean function applied to x; the value that the fitted model's prediction \predvalf{x} estimates, here named by its role as an estimator of \truemeanf{x} rather than as a prediction)"
 \esttmp,\esttmp{a},alternative estimate notation (·̂*)
 \esttmpl,\esttmpl,alternative estimate of lambda
-\eSurv \esurv,\eSurv,estimated survival function (alias for \esurv)
+\eSurv \esurv,\eSurv,estimated survival function
 \eSurvf,\eSurvf{a},estimated survival function Ŝ(·) applied to argument
 \esurvfactorf,\esurvfactorf{a},estimated survival factor function θ̂_S(·)
 \esurvratiof,\esurvratiof{a},estimated survival ratio function ϙ̂_S(·)
@@ -539,7 +539,7 @@ macros,symbol,interpretation
 \Expfc,\Expfc{a}{b},conditional expected value (prints \Expp with the conditioning subscript c and the argument in square brackets)
 \expfn,\expfn{a},exponential function (alias for \exp)
 \expgenerr,\expgenerr{a}{b},"expected generalization error of fitting procedure g trained on n observations, averaged over training sets, Err^g(n); \expgenerr{g}{n}"
-\expit \sigmoid,\expit,expit / logistic function
+\expit \sigmoid,\expit,expit / logistic function; or logistic (sigmoid) function symbol (expit)
 \expitf,\expitf{a},expit applied to argument
 \expt,\expt,exp operator symbol
 \ey \fitted \efitted,\ey,estimated value of y
@@ -548,22 +548,22 @@ macros,symbol,interpretation
 \factorf,\factorf{a},generic factor function θ(·)
 \factorial,\factorial{a},factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
 \fakerealprob,\fakerealprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
-\fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor (alias for \cuhazfactor)
-\featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function)"
+\fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor θ_Λ (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
+\featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function); or generic divergence symbol D"
 \ff,\ff{a},generic factor function (shorthand for \factorf)
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
-\fhaz \hazfactor,\fhaz,hazard factor (alias for \hazfactor)
+\fhaz \hazfactor,\fhaz,hazard factor θ_λ (factor symbol with hazard subscript; hazard multiplier for a covariate pattern vs. baseline)
 \fhazf \hazff,\fhazf{a},hazard factor function (alias for \hazfactorf)
 \fib,\fib,"Fibonacci sequence: \fibf{n} is its entry with index n, where each entry after the first two is the sum of the two before it (prints F)"
 \fibf,\fibf{a},entry of the Fibonacci sequence with the given index: \fibf{n} = \fibf{n-1} + \fibf{n-2} (prints F_n)
 \fitmodel,\fitmodel,"fitted model, M-script with a hat: the model \model with its parameters estimated from data (via \est)"
-\fitmodf \candfitted,\fitmodf{a},"fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D"
+\fitmodf \candfitted,\fitmodf{a},"fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D; or fitted model of the candidate procedure with the index given as the argument, the prediction function that the candidate fits to the training set (prints \fitted_{l}, where the subscript is the candidate index, not an observation index; the candidate counterpart of \fitted, which names the fitted model of the single fitting procedure; unlike \candproc, which is the procedure and takes a data set, this is the model that results and takes a covariate value)"
 \fitmodvalf,\fitmodvalf{a}{b},"prediction at the covariate value given as the second argument, from the model that the fitting procedure fits to the data set given as the first argument (prints \fitmodf{D}\paren{x}, that is the fitted model ŷ_D applied to x; the counterpart of \predvalf for a data set other than the full training set, such as the observations outside a fold; unlike \candpredvalf, which indexes a candidate procedure rather than a data set; unlike \predval and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the fit to that data set)"
 \fitprocf,\fitprocf{a},"fitting procedure applied to its argument, g(·); write \fitprocf{D} for the model g(D) fitted to the data set D, and \fitprocf{D}\paren{x} for its prediction at x"
 \fittedwo,\fittedwo{a}{b},"fitted value at input x from a fit leaving out fold j, ŷ^(-j)(x); \fittedwo{j}{x}"
 \floor,\floor{a},floor function ⌊·⌋
 \FNR,\FNR,"false negative rate of a binary classifier (prints FNR, upright)"
-\fodds \oddsfactor,\fodds,odds factor (alias for \oddsfactor)
+\fodds \oddsfactor,\fodds,odds factor θ_ω (factor symbol with odds subscript; odds for a covariate pattern vs. baseline)
 \foddsf \oddsff,\foddsf{a},odds factor function (alias for \oddsfactorf)
 \fold,\fold{a},cross-validation fold F_j (set of held-out observation indices)
 \foldmse,\foldmse{a},mean squared error MSE_j on fold j
@@ -572,20 +572,20 @@ macros,symbol,interpretation
 \foldof,\foldof{a},fold κ(i) containing observation i
 \foldsize,\foldsize{a},number of observations n_j in fold j
 \FPR,\FPR,"false positive rate of a binary classifier (prints FPR, upright)"
-\fprev \prevfactor,\fprev,prevalence factor (alias for \prevfactor)
+\fprev \prevfactor,\fprev,prevalence factor θ_π (factor symbol with prevalence subscript; prevalence for a covariate pattern vs. baseline)
 \fprevf \prevff,\fprevf{a},prevalence factor function (alias for \prevfactorf)
-\frate \ratefactor,\frate,rate factor (alias for \ratefactor)
+\frate \ratefactor,\frate,rate factor θ_λ (factor symbol with rate subscript; rate for a covariate pattern vs. baseline)
 \fratef \rateff,\fratef{a},rate factor function (alias for \ratefactorf)
-\frisk \riskfactor,\frisk,risk factor (alias for \riskfactor)
+\frisk \riskfactor,\frisk,risk factor θ_π (factor symbol with risk subscript; risk for a covariate pattern vs. baseline)
 \friskf \riskff,\friskf{a},risk factor function (alias for \riskfactorf)
-\fsurv \survfactor,\fsurv,survival factor (alias for \survfactor)
+\fsurv \survfactor,\fsurv,survival factor θ_S (factor symbol with survival subscript; survival for a covariate pattern vs. baseline)
 \fsurvf \survff,\fsurvf{a},survival factor function (alias for \survfactorf)
-\g \gg \resp \decay,\g,Greek letter gamma (γ)
+\g \gg \resp \decay,\g,Greek letter gamma (γ); or a mixture component's responsibility for a point (prints \gamma); or a multiplicative learning-rate decay factor (prints \gamma)
 \gammafn,\gammafn,the gamma function (prints \Gamma)
 \ganval,\ganval,"a GAN's value function, which the discriminator maximizes and the generator minimizes (prints V)"
 \ganvalf,\ganvalf{a}{b},"a GAN's value for a discriminator and a generator (prints V(·, ·))"
 \Gaus,\Gaus,Gaussian distribution label
-\gd \kron \step \event \tolin \backerr \errfrac \keepind \failprob \truthind \mahaldist,\gd,Greek letter delta (δ)
+\gd \kron \step \event \tolin \backerr \errfrac \keepind \failprob \truthind \mahaldist,\gd,"Greek letter delta (δ); or Kronecker delta; write \kron_{ij} (prints \delta); or an optimization step (scalar) (prints \delta); or an event indicator (1 = event, 0 = censored) (prints \delta); or an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta); or a backpropagation error signal (prints \delta); or fraction of a received word's positions that are corrupted, delta; or dropout keep indicator: 1 if dropout keeps a unit and 0 if it drops it (prints \delta); or failure probability delta of a probabilistic bound (one minus the confidence level); or a 0/1 truth indicator written delta(condition) (prints \delta); or a Mahalanobis distance value (prints \delta)"
 \gen,\gen,"a GAN's generator, the network that maps noise to a made-up point (prints G)"
 \gendens,\gendens,density of a GAN generator's made-up points (prints \p_g)
 \gendensf,\gendensf{a},density of a GAN generator's made-up points at a point (prints \p_g(·))
@@ -593,7 +593,7 @@ macros,symbol,interpretation
 \genf,\genf{a},a GAN's generator applied to a noise draw (prints G(·))
 \gensalg,\gensalg{a},sigma-algebra generated by argument σ(·)
 \gensigmaalg,\gensigmaalg{a},generated sigma-algebra (alias for \gensalg)
-\given \divides,\given,"the conditioning bar ""given"" (prints |), for conditional expressions such as E[Y | X]"
+\given \divides,\given,"the conditioning bar ""given"" (prints |), for conditional expressions such as E[Y | X]; or divisibility relation: a \divides b means the integer a divides the integer b (prints \mid, the same bar as \given)"
 \grad,\grad,gradient operator ∇
 \gradf,\gradf{a},"gradient of a function, ∇f"
 \gradwrt,\gradwrt{a}{b},"gradient with respect to a variable, ∇_θ f"
@@ -604,7 +604,7 @@ macros,symbol,interpretation
 \growthfn,\growthfn,growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf,\growthfnf{a},"growth function at n points, m_Y(n) (prints \growthfn\paren{n})"
 \h,\h,hazard function symbol h
-\H \entropy \crossentropy \renyientropy,\H,cumulative hazard function symbol H
+\H \entropy \crossentropy \renyientropy,\H,cumulative hazard function symbol H; or Shannon entropy symbol H; or cross-entropy symbol H (prints \entropy); or Rényi entropy symbol (prints \entropy; give it the order as a subscript)
 \hadamard,\hadamard,entrywise (Hadamard) product of two vectors or matrices (prints ⊙)
 \halfspaceneg,\halfspaceneg,negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
 \halfspacepos,\halfspacepos,positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})
@@ -613,7 +613,7 @@ macros,symbol,interpretation
 \hatmatof,\hatmatof{a},hat matrix of the design matrix given as the argument (prints \hatmat with the design matrix as a subscript)
 \hATT,\hATT,"estimated average treatment effect on the treated ATT̂; deprecated, use \eATT"
 \hATTf,\hATTf{a},"estimated average treatment effect on the treated function ATT̂(·); deprecated, use \eATTf"
-\haz \rate,\haz,hazard function symbol λ (alias for \rate)
+\haz \rate,\haz,rate / hazard symbol λ
 \hazfactorf,\hazfactorf{a},hazard factor function θ_λ(·)
 \hazrf \rhazf,\hazrf{a},hazard ratio function (alias for \hrf)
 \hb,\hb,"estimated beta coefficient β̂; deprecated, use \eb"
@@ -632,11 +632,11 @@ macros,symbol,interpretation
 \hCors,\hCors{a}{b},"estimated bivariate correlation; deprecated, use \eCors"
 \hcort,\hcort,"estimated correlation operator; deprecated, use \ecort"
 \hcovmat,\hcovmat,"an estimated covariance matrix (prints \hat{\Sigma}); deprecated, use \ecovmat"
-\hCovt \hcovt,\hCovt,"estimated covariance operator (alias); deprecated, use \eCovt"
+\hCovt \hcovt,\hCovt,"estimated covariance operator; deprecated, use \ecovt"
 \hcuhaz \hcumhaz,\hcuhaz,"estimated cumulative hazard Λ̂; deprecated, use \ecuhaz"
 \hcuhazfactorf,\hcuhazfactorf{a},"estimated cumulative hazard factor function θ̂_Λ(·); deprecated, use \ecuhazfactorf"
 \hcuhazff \hfcuhazf,\hcuhazff{a},"estimated cumulative hazard factor function (shorthand for \hcuhazfactorf); deprecated, use \ecuhazff"
-\hcuhazr \hrcuhaz \hcuhazratio,\hcuhazr,"estimated cumulative hazard ratio (alias for \hcuhazratio); deprecated, use \ecuhazr"
+\hcuhazr \hrcuhaz \hcuhazratio,\hcuhazr,"estimated cumulative hazard ratio ϙ̂_Λ (\hratio subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazratio"
 \hcuhazratiof,\hcuhazratiof{a},"estimated cumulative hazard ratio function ϙ̂_Λ(·); deprecated, use \ecuhazratiof"
 \hcuhazrf \hrcuhazf,\hcuhazrf{a},"estimated cumulative hazard ratio function (alias for \hcuhazratiof); deprecated, use \ecuhazrf"
 \hdf,\hdf,"estimated degrees of freedom (prints the hat of the upright name df); deprecated, use \edf"
@@ -657,25 +657,25 @@ macros,symbol,interpretation
 \hf,\hf,"fitted prediction function (f̂); deprecated, use \epredfn"
 \hfactor,\hfactor,"generic estimated factor θ̂ (hat-wrapped \factor); deprecated, use \efactor"
 \hfactorf,\hfactorf{a},"generic estimated factor function θ̂(·); deprecated, use \efactorf"
-\hfcuhaz \hcuhazfactor,\hfcuhaz,"estimated cumulative hazard factor (alias for \hcuhazfactor); deprecated, use \efcuhaz"
+\hfcuhaz \hcuhazfactor,\hfcuhaz,"estimated cumulative hazard factor θ̂_Λ (\hfactor subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazfactor"
 \hff,\hff{a},"generic estimated factor function (shorthand for \hfactorf); deprecated, use \eff"
-\hfhaz \hhazfactor,\hfhaz,"estimated hazard factor (alias for \hhazfactor); deprecated, use \efhaz"
+\hfhaz \hhazfactor,\hfhaz,"estimated hazard factor θ̂_λ (\hfactor subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazfactor"
 \hfhazf \hhazff,\hfhazf{a},"estimated hazard factor function (alias for \hhazfactorf); deprecated, use \efhazf"
-\hfodds \hoddsfactor,\hfodds,"estimated odds factor (alias for \hoddsfactor); deprecated, use \efodds"
+\hfodds \hoddsfactor,\hfodds,"estimated odds factor θ̂_ω (\hfactor subscripted by \odds, so the hat covers only the main symbol); deprecated, use \eoddsfactor"
 \hfoddsf \hoddsff,\hfoddsf{a},"estimated odds factor function (alias for \hoddsfactorf); deprecated, use \efoddsf"
-\hfprev \hprevfactor,\hfprev,"estimated prevalence factor (alias for \hprevfactor); deprecated, use \efprev"
+\hfprev \hprevfactor,\hfprev,"estimated prevalence factor θ̂_π (\hfactor subscripted by \prev, so the hat covers only the main symbol); deprecated, use \eprevfactor"
 \hfprevf \hprevff,\hfprevf{a},"estimated prevalence factor function (alias for \hprevfactorf); deprecated, use \efprevf"
-\hfrate \hratefactor,\hfrate,"estimated rate factor (alias for \hratefactor); deprecated, use \efrate"
+\hfrate \hratefactor,\hfrate,"estimated rate factor θ̂_λ (\hfactor subscripted by \rate, so the hat covers only the main symbol); deprecated, use \eratefactor"
 \hfratef \hrateff,\hfratef{a},"estimated rate factor function (alias for \hratefactorf); deprecated, use \efratef"
-\hfrisk \hriskfactor,\hfrisk,"estimated risk factor (alias for \hriskfactor); deprecated, use \efrisk"
+\hfrisk \hriskfactor,\hfrisk,"estimated risk factor θ̂_π (\hfactor subscripted by \risk, so the hat covers only the main symbol); deprecated, use \eriskfactor"
 \hfriskf \hriskff,\hfriskf{a},"estimated risk factor function (alias for \hriskfactorf); deprecated, use \efriskf"
-\hfsurv \hsurvfactor,\hfsurv,"estimated survival factor (alias for \hsurvfactor); deprecated, use \efsurv"
+\hfsurv \hsurvfactor,\hfsurv,"estimated survival factor θ̂_S (\hfactor subscripted by \surv, so the hat covers only the main symbol); deprecated, use \esurvfactor"
 \hfsurvf \hsurvff,\hfsurvf{a},"estimated survival factor function (alias for \hsurvfactorf); deprecated, use \efsurvf"
 \hfx,\hfx{a},"fitted prediction function applied to its argument, f̂(·); deprecated, use \epredfnf"
-\hhaz \hrate,\hhaz,"estimated hazard λ̂ (alias for \hrate); deprecated, use \ehaz"
+\hhaz \hrate,\hhaz,"estimated rate λ̂; deprecated, use \erate"
 \hhazfactorf,\hhazfactorf{a},"estimated hazard factor function θ̂_λ(·); deprecated, use \ehazfactorf"
 \hhazrf \hrhazf,\hhazrf{a},"estimated hazard ratio function (alias for \hhrf); deprecated, use \ehazrf"
-\hhr \hhazr \hrhaz \hhazratio,\hhr,"estimated hazard ratio (alias for \hhazratio); deprecated, use \ehr"
+\hhr \hhazr \hrhaz \hhazratio,\hhr,"estimated hazard ratio ϙ̂_λ (\hratio subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazratio"
 \hhrf,\hhrf{a},"estimated hazard ratio function ϙ̂_λ(·); deprecated, use \ehrf"
 \hidvalof,\hidvalof{a},"value of the hidden unit given as the argument, h with the unit as subscript"
 \hintcoef,\hintcoef,"estimated regression intercept (β̂_0); deprecated, use \eintcoef"
@@ -690,31 +690,31 @@ macros,symbol,interpretation
 \hMSE,\hMSE{a},"estimated mean squared error applied to argument (legacy \hat form); deprecated, use \eMSE"
 \hMSEf,\hMSEf{a},"estimated mean squared error applied to argument (alias for \hMSE); deprecated, use \eMSEf"
 \hMSEt,\hMSEt,"estimated mean squared error operator MSÊ (legacy \hat form); deprecated, use \eMSEt"
-\hmu \hmean,\hmu,"estimated mean μ̂; deprecated, use \emu"
+\hmu \hmean,\hmu,"estimated mean μ̂; deprecated, use \emu; or an estimated mean (prints \hat{\mu}); deprecated, use \emean"
 \hmuf,\hmuf{a},"estimated mean function μ̂(·); deprecated, use \emuf"
 \hnuisance,\hnuisance,"an estimated nuisance parameter (prints \hat{\lambda}); deprecated, use \enuisance"
 \hodds,\hodds,"estimated odds ω̂; deprecated, use \eodds"
 \hoddsfactorf,\hoddsfactorf{a},"estimated odds factor function θ̂_ω(·); deprecated, use \eoddsfactorf"
 \horf,\horf{a},"estimated odds ratio function ϙ̂_ω(·); deprecated, use \eorf"
-\hp \ph,\hp,"estimated probability (alias for \ph); deprecated, use \ep"
+\hp \ph,\hp,"estimated probability p-hat; deprecated, use \ep"
 \hparam,\hparam,"an estimated parameter (prints \hat{\theta}); deprecated, use \eparam"
 \hpoprisk,\hpoprisk,"estimated population risk R̂ (hat-wrapped \poprisk); the empirical risk; deprecated, use \epoprisk"
 \hpopriskf,\hpopriskf{a},"estimated population risk function R̂(·) (hat-wrapped \popriskf); deprecated, use \epopriskf"
 \hPr,\hPr{a},"estimated probability with brackets Pr̂[·]; deprecated, use \ePr"
 \hprecision,\hprecision,"an estimated precision (prints \hat{\conc}); deprecated, use \eprecision"
-\hprev \hprob \hrisk \hprobs,\hprev,"estimated prevalence π̂ (alias for \hprob); deprecated, use \eprev"
+\hprev \hprob \hrisk \hprobs,\hprev,"estimated probability π̂; deprecated, use \eprob"
 \hprevfactorf,\hprevfactorf{a},"estimated prevalence factor function θ̂_π(·); deprecated, use \eprevfactorf"
 \hprevratiof,\hprevratiof{a},"estimated prevalence ratio function ϙ̂_π(·); deprecated, use \eprevratiof"
-\hprr \hprevratio,\hprr,"estimated prevalence ratio (alias for \hprevratio); deprecated, use \eprr"
+\hprr \hprevratio,\hprr,"estimated prevalence ratio ϙ̂_π (\hratio subscripted by \prev, so the hat covers only the main symbol); deprecated, use \eprevratio"
 \hprrf,\hprrf{a},"estimated prevalence ratio function (alias for \hprevratiof); deprecated, use \eprrf"
 \hQ,\hQ,"estimated quantile function Q̂; deprecated, use \eQ"
 \hQf,\hQf{a},"estimated quantile function Q̂(·) applied to argument; deprecated, use \eQf"
 \hquantile,\hquantile,"estimated quantile function (alias for \hQ); deprecated, use \equantile"
 \hquantilef,\hquantilef{a},"estimated quantile function applied to argument (alias for \hQf); deprecated, use \equantilef"
 \hR,\hR,"Gelman-Rubin convergence diagnostic (potential scale reduction factor, R-hat); deprecated, use \eR"
-\hr \hazr \rhaz \hazratio,\hr,hazard ratio (alias for \hazratio)
+\hr \hazr \rhaz \hazratio,\hr,hazard ratio ϙ_λ (ratio symbol with hazard subscript)
 \hratefactorf,\hratefactorf{a},"estimated rate factor function θ̂_λ(·); deprecated, use \eratefactorf"
-\hrater \hrrate \hrateratio,\hrater,"estimated rate ratio (alias for \hrateratio); deprecated, use \erater"
+\hrater \hrrate \hrateratio,\hrater,"estimated rate ratio ϙ̂_λ (\hratio subscripted by \rate, so the hat covers only the main symbol); deprecated, use \erateratio"
 \hrateratiof,\hrateratiof{a},"estimated rate ratio function ϙ̂_λ(·); deprecated, use \erateratiof"
 \hraterf \hrratef,\hraterf{a},"estimated rate ratio function (alias for \hrateratiof); deprecated, use \eraterf"
 \hRatio,\hRatio,"estimated capital ratio Ϙ̂ (hat-wrapped \Ratio); deprecated, use \eRatio"
@@ -725,7 +725,7 @@ macros,symbol,interpretation
 \hregcoef,\hregcoef,"an estimated unsubscripted regression coefficient (prints \hat{\beta}); deprecated, use \eregcoef"
 \hrf,\hrf{a},hazard ratio function ϙ_λ(·)
 \hriskfactorf,\hriskfactorf{a},"estimated risk factor function θ̂_π(·); deprecated, use \eriskfactorf"
-\hriskr \hrrisk \hriskratio,\hriskr,"estimated risk ratio (alias for \hriskratio); deprecated, use \eriskr"
+\hriskr \hrrisk \hriskratio,\hriskr,"estimated risk ratio ϙ̂_π (\hratio subscripted by \risk, so the hat covers only the main symbol); deprecated, use \eriskratio"
 \hriskratiof,\hriskratiof{a},"estimated risk ratio function ϙ̂_π(·); deprecated, use \eriskratiof"
 \hriskrf \hrriskf,\hriskrf{a},"estimated risk ratio function (alias for \hriskratiof); deprecated, use \eriskrf"
 \hRMSE,\hRMSE{a},"estimated root mean squared error applied to argument (legacy \hat form); deprecated, use \eRMSE"
@@ -733,7 +733,7 @@ macros,symbol,interpretation
 \hRMSEt,\hRMSEt,"estimated root mean squared error operator (legacy \hat form); deprecated, use \eRMSEt"
 \hror,\hror,"estimated odds ratio ϙ̂_ω (\hratio subscripted by \odds, so the hat covers only the main symbol); deprecated, use \eror"
 \hRR,\hRR,"estimated risk ratio RR̂; deprecated, use \eRR"
-\hrsurv \hsurvr \hsurvratio,\hrsurv,"estimated survival ratio (alias for \hsurvratio); deprecated, use \ersurv"
+\hrsurv \hsurvr \hsurvratio,\hrsurv,"estimated survival ratio ϙ̂_S (\hratio subscripted by \surv, so the hat covers only the main symbol); deprecated, use \esurvratio"
 \hrsurvf \hsurvrf,\hrsurvf{a},"estimated survival ratio function (alias for \hsurvratiof); deprecated, use \ersurvf"
 \hs \hsig,\hs,"estimated sigma σ̂; deprecated, use \es"
 \hS \hSig \hSigma,\hS,"estimated covariance matrix Σ̂; deprecated, use \eS"
@@ -752,7 +752,7 @@ macros,symbol,interpretation
 \hskmf,\hskmf{a},"Kaplan-Meier survival function estimator Ŝ_KM(·) applied to argument; deprecated, use \eskmf"
 \hsnaa,\hsnaa,"Nelson-Aalen survival function estimator Ŝ_NA; deprecated, use \esnaa"
 \hsnaaf,\hsnaaf{a},"Nelson-Aalen survival function estimator Ŝ_NA(·) applied to argument; deprecated, use \esnaaf"
-\hSurv \hsurv,\hSurv,"estimated survival function (alias for \hsurv); deprecated, use \eSurv"
+\hSurv \hsurv,\hSurv,"estimated survival function; deprecated, use \esurv"
 \hSurvf,\hSurvf{a},"estimated survival function Ŝ(·) applied to argument; deprecated, use \eSurvf"
 \hsurvfactorf,\hsurvfactorf{a},"estimated survival factor function θ̂_S(·); deprecated, use \esurvfactorf"
 \hsurvratiof,\hsurvratiof{a},"estimated survival ratio function ϙ̂_S(·); deprecated, use \esurvratiof"
@@ -782,7 +782,7 @@ macros,symbol,interpretation
 \indist,\indist,convergence in distribution arrow
 \indold,\indold,independence symbol (legacy Unicode)
 \inprob,\inprob,convergence in probability arrow
-\inputdim \ninputvars,\inputdim,"alias for \ninputvars, kept for existing uses"
+\inputdim \ninputvars,\inputdim,"number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
 \Intcoef,\Intcoef,uppercase regression intercept (B_0)
 \intcoef,\intcoef,regression intercept (β_0)
 \interest,\interest,a parameter of interest (prints \psi)
@@ -801,29 +801,29 @@ macros,symbol,interpretation
 \iterpoint,\iterpoint{a}{b},point that an iterative algorithm has reached after the given number of steps; takes the point's symbol and the step index (prints #1^{(#2)})
 \jsdiv,\jsdiv,Jensen–Shannon divergence symbol D_JS
 \jsdivf,\jsdivf{a}{b},"Jensen–Shannon divergence of two distributions, D_JS(p ‖ q)"
-\k \cs \conc \condnum \condsurv \precision \foldassign,\k,Greek letter kappa (κ)
+\k \cs \conc \condnum \condsurv \precision \foldassign,\k,"Greek letter kappa (κ); or conditional survival probability Pr(T>t|T≥t); or a concentration (precision, reciprocal variance) (prints \kappa); or a condition number (prints \kappa); or the cross-validation fold-assignment function (prints \kappa)"
 \keepindof,\keepindof{a},"dropout keep indicator of the unit given as the argument, \delta with the unit as subscript"
 \kerngaus,\kerngaus,Gaussian distribution kernel exponent
 \kldiv,\kldiv,Kullback–Leibler divergence symbol D_KL
 \kldivf,\kldivf{a}{b},"Kullback–Leibler divergence of the second distribution from the first, D_KL(p ‖ q)"
 \km,\km,"Kaplan-Meier estimator label (""KM"" subscript)"
-\kolm \npatterns,\kolm,Kolmogorov complexity symbol K
+\kolm \npatterns,\kolm,Kolmogorov complexity symbol K; or number K of distinct covariate patterns in a dataset
 \kolmf,\kolmf{a},"Kolmogorov complexity of a string, K(x)"
-\Koppa \Qoppa \Ratio,\Koppa,archaic Greek letter Koppa Ϙ (uppercase; capital quotient/ratio symbol)
-\koppa \qoppa \ratio,\koppa,archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios)
-\l \gl \lam \eigval \regpar \tuning \lagmult \lebesgue \nuisance,\l,Greek letter lambda (λ)
+\Koppa \Qoppa \Ratio,\Koppa,archaic Greek letter Koppa Ϙ (uppercase; capital quotient/ratio symbol); or capital ratio symbol Ϙ (\Koppa)
+\koppa \qoppa \ratio,\koppa,"archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios); or generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)"
+\l \gl \lam \eigval \regpar \tuning \lagmult \lebesgue \nuisance,\l,Greek letter lambda (λ); or an eigenvalue (prints \lambda); or a regularization penalty (tuning) parameter (prints \lambda); or a generic tuning parameter (prints \lambda); or a Lagrange multiplier (prints \lambda); or Lebesgue measure (prints \lambda); or a nuisance parameter (prints \lambda)
 \latent,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z)"
 \lds,\lds,lower ellipsis (…)
-\lev \leverage,\lev{a},leverage h_i of observation i (diagonal of the hat matrix)
+\lev \leverage,\lev{a},"leverage h_i of observation i (diagonal of the hat matrix); or leverage of the observation given as the argument, h with the observation as subscript"
 \levelsetof,\levelsetof{a}{b},"level set of the function given as the second argument at the value given as the first, the preimage of that single value (prints f^{-1}({c}))"
 \lightgray,\lightgray{a},typeset argument in light gray
 \Lik,\Lik,likelihood script symbol (ℒ)
-\lik \llik \logl \lbound \loglik \codelen \layeridx,\lik,log-likelihood (alias for \llik)
+\lik \llik \logl \lbound \loglik \codelen \layeridx,\lik,log-likelihood symbol (ℓ); or a lower bound of a set (ℓ); or codeword length symbol ℓ; or index ℓ of a layer of a neural network
 \Likf,\Likf{a},likelihood function ℒ(·)
 \likf \loglf \loglikf,\likf{a},log-likelihood function ℓ(·) (alias for \llikf)
 \likgaus,\likgaus,Gaussian likelihood expression
 \lime,\lime{a},typeset argument in lime green
-\linefn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi)
+\linefn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
 \lingrad,\lingrad,"linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})"
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
 \littleo,\littleo{a},"little-o asymptotic negligibility applied to its argument (prints o(g), italic)"
@@ -832,7 +832,7 @@ macros,symbol,interpretation
 \llikf,\llikf{a},log-likelihood function ℓ(·)
 \lnf,\lnf{a},"natural log function applied to its argument, ln(·)"
 \logf,\logf{a},log{·} function applied to argument
-\loghaz \lincomp \logodds \lograte \natparam,\loghaz,log-hazard symbol η
+\loghaz \lincomp \logodds \lograte \natparam,\loghaz,log-hazard symbol η; or linear combination symbol η; or log-odds symbol η; or log-rate symbol η; or natural parameter of an exponential family (prints \eta)
 \logit,\logit,logit function
 \logitf,\logitf{a},logit applied to argument
 \logoddsf,\logoddsf{a},log-odds function η(·)
@@ -842,14 +842,14 @@ macros,symbol,interpretation
 \lossf,\lossf{a},"loss function applied to its arguments, L(·)"
 \lp,\lp{a},linear predictor x′β
 \lpdp,\lpdp,linear predictor at x (dot product x⃗·β⃗)
-\lpnorm \obsloss,\lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p)"
-\lrstat \rvrate \Eigvals \penaltygrid,\lrstat,a likelihood-ratio test statistic (prints \Lambda)
-\m \gm \mean \pmean \measure \popmean \targetfn \truemean \strongconv \truemeanfn \coordfactor,\m,Greek letter mu / population mean (μ)
-\M \Mu \gM \nmodels,\M,"uppercase M symbol (italic variable, alias for mean/moment)"
+\lpnorm \obsloss,\lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p); or loss on one observation, ℓ_i (argument: the observation index)"
+\lrstat \rvrate \Eigvals \penaltygrid,\lrstat,a likelihood-ratio test statistic (prints \Lambda); or a random event rate (prints \Lambda); or a diagonal matrix of eigenvalues (prints \Lambda); or a grid of candidate penalty values (prints \Lambda)
+\m \gm \mean \pmean \measure \popmean \targetfn \truemean \strongconv \truemeanfn \coordfactor,\m,Greek letter mu / population mean (μ); or population mean symbol μ; or a measure (prints \mu); or target function \mu: the true relationship between inputs and outcomes; or true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn; or a strong-convexity constant (prints \mu); or the per-coordinate contraction factor of gradient descent (prints \mu)
+\M \Mu \gM \nmodels,\M,number M of models (classifiers) in a model family
 \maelr,\maelr{a},mean absolute error function MAE(·)
 \magenta,\magenta{a},typeset argument in magenta
 \mapmat,\mapmat,"the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints \matr{A})"
-\mat \matr,\mat{a},matrix notation (alias for \matr)
+\mat \matr,\mat{a},matrix notation (bold style)
 \mathbbm,\mathbbm{a},"double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)"
 \mathscr,\mathscr{a},script font operator (fallback to \mathcal)
 \matvecf,\matvecf{a},matrix vectorization applied to argument (alias for \vctf)
@@ -858,17 +858,17 @@ macros,symbol,interpretation
 \meanfnoff,\meanfnoff{a}{b},"mean function of the distribution model in the first argument, applied to the covariate value in the second"
 \med,\med,median operator symbol
 \medf,\medf{a},median function med(·)
-\midpt \sdest \sdprior \schedlen \sdbetween \clipthresh,\midpt,an intermediate point in a mean-value or Taylor remainder (prints \tau)
+\midpt \sdest \sdprior \schedlen \sdbetween \clipthresh,\midpt,an intermediate point in a mean-value or Taylor remainder (prints \tau); or the standard deviation of an estimator (prints \tau); or the standard deviation of a Gaussian prior (prints \tau); or the number of updates a learning-rate schedule runs over (prints \tau); or a between-group standard deviation (prints \tau); or a gradient-clipping threshold (prints \tau)
 \minf,\minf{a},"minimum of a comma-separated list, min(·)"
 \mnnwt,\mnnwt,"a weight matrix of a neural network, one column per unit of the layer it feeds (prints bold \Omega)"
 \mnnwtof,\mnnwtof{a},the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
 \model,\model,"model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
-\modelfam \hyperplane,\modelfam,mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam)
+\modelfam \hyperplane,\modelfam,mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam); or hyperplane: the set of points where an affine function is zero (prints \mathcal{H})
 \modmemf,\modmemf{a},"generic member of a mean-function model family applied to its argument, h(·)"
 \modmemof,\modmemof{a},"member (or fit) h of the mean-function model family given as the argument, h with the family as subscript"
-\ModResid \modresid \ModResidual \modresidual,\ModResid,modified residual (alias)
+\ModResid \modresid \ModResidual \modresidual,\ModResid,modified residual ε̂*
 \moutvar,\moutvar,"outcome matrix: the outcome vectors of all n observations, one per row (prints bold Y, like \mpredvar prints bold X)"
 \mpredvar,\mpredvar,"input matrix: the predictor vectors of all n observations, one per row (prints bold X, like \mX, the usual textbook form)"
 \MSE,\MSE{a},mean squared error MSE(·) applied to argument
@@ -881,9 +881,9 @@ macros,symbol,interpretation
 \mutinfof,\mutinfof{a}{b},"mutual information of two random variables, I(X; Y)"
 \mX,\mX,predictor matrix X (bold): the matrix of covariate values; the design matrix built from a feature map is \mdesign
 \mx,\mx,design matrix x lowercase (bold)
-\NA \naa,\NA,"not-available / missing-value placeholder (text ""NA"")"
-\Nat \bbN,\Nat,"natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints"
-\NB \NegBin,\NB,Negative Binomial distribution label
+\NA \naa,\NA,"not-available / missing-value placeholder (text ""NA""); or Nelson-Aalen estimator label (""NA"" subscript)"
+\Nat \bbN,\Nat,"natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints; or blackboard bold N (natural numbers); whether it holds 0 varies by source, so prefer \nonnegints or \posints"
+\NB \NegBin,\NB,Negative Binomial distribution label; or Negative Binomial label (long form)
 \ndist,\ndist{a},Normal distribution expression N(·)
 \negclass,\negclass,negative class or negative test result in binary classification (prints a minus sign)
 \newoutval,\newoutval,"outcome value of a new observation (fixed), y with subscript star"
@@ -891,13 +891,13 @@ macros,symbol,interpretation
 \newpredval,\newpredval,"covariate value of a new observation (fixed), x with subscript star"
 \newpredvar,\newpredvar,"covariate of a new observation (random), X with subscript star"
 \nfn,\nfn,number of false negatives in a confusion matrix (prints n_{F\negclass})
-\nfolds \classlabel,\nfolds,"number of cross-validation folds, k"
+\nfolds \classlabel,\nfolds,"number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
-\nheld \nreps,\nheld,"number of observations in a held-out set, m"
+\nheld \nreps,\nheld,"number of observations in a held-out set, m; or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
-\nobs \treesize,\nobs,sample size n: the number of observations or training examples
+\nobs \treesize,\nobs,sample size n: the number of observations or training examples; or size of a tree: the number of its vertices (prints n)
 \noisepred,\noisepred,a diffusion model's noise-prediction network (prints \noise_{\vth})
 \noisepredf,\noisepredf{a}{b},"the noise-prediction network applied to a noisy point and a step (prints \noise_{\vth}(·, ·))"
 \nonnegints,\nonnegints,"nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})"
@@ -906,7 +906,7 @@ macros,symbol,interpretation
 \normF,\normF{a},Frobenius norm ‖·‖_F
 \normFsq,\normFsq{a},squared Frobenius norm ‖·‖_F²
 \normsq,\normsq{a},squared norm ‖·‖²
-\noutvars \poolsize \quadmodel,\noutvars,"number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes"
+\noutvars \poolsize \quadmodel,\noutvars,"number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \nparams,\nparams,number p* of parameters: the columns of the design matrix after any feature map
 \ntn,\ntn,number of true negatives in a confusion matrix (prints n_{T\negclass})
 \ntp,\ntp,number of true positives in a confusion matrix (prints n_{T\posclass})
@@ -920,11 +920,11 @@ macros,symbol,interpretation
 \oddsinv,\oddsinv,inverse odds operator
 \oddsinvf,\oddsinvf{a},inverse odds function
 \oddst,\oddst,odds operator label
-\oinf \obsidx,\oinf,observed information symbol I
+\oinf \obsidx,\oinf,"observed information symbol I; or index set of the observations of a data set, I"
 \oinff,\oinff{a},observed information function I(·)
 \oinfm,\oinfm,observed information matrix symbol
 \olive,\olive{a},typeset argument in olive
-\om \nnwt \odds \outcome,\om,Greek letter omega (ω)
+\om \nnwt \odds \outcome,\om,Greek letter omega (ω); or a weight of a neural network: the number multiplying one input of a unit (prints \omega); or odds symbol ω; or an outcome (sample point) (prints \omega)
 \omu,\omu{a},observed outcome mean μ(a) (shorthand for \obsmean)
 \opi,\opi{a},observed outcome probability π(a) (shorthand for \obsprob)
 \oprod,\oprod{a}{b},outer product x y′
@@ -963,7 +963,7 @@ macros,symbol,interpretation
 \pmu,\pmu{a},potential outcome mean μ_a (shorthand for \potmean)
 \Pois,\Pois,Poisson distribution label
 \Poisson,\Poisson,Poisson distribution label (long form)
-\polydeg \subsetsize,\polydeg,"degree of a polynomial model, d"
+\polydeg \subsetsize,\polydeg,"degree of a polynomial model, d; or number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)"
 \popdevf,\popdevf{a},"deviation of the argument from its population mean (prints \popdev with the argument in parentheses, the way \Var takes its argument)"
 \poprisk,\poprisk,population (true) risk symbol R: the expected loss of a model
 \popriskf,\popriskf{a},"population risk of a model, R(·)"
@@ -971,7 +971,7 @@ macros,symbol,interpretation
 \posenc,\posenc,positional encoding symbol (prints PE)
 \posencf,\posencf{a},positional encoding of a position (prints PE(·))
 \posints,\posints,"positive integers {1, 2, 3, ...} (prints \bbZ_{> 0})"
-\potmean \meanfnof,\potmean{a},potential outcome mean μ_a (e.g. E[Y_a])
+\potmean \meanfnof,\potmean{a},"potential outcome mean μ_a (e.g. E[Y_a]); or mean function of the distribution model given as the argument, \mean with the model below: the mean-function component of a distribution model (for the true distribution \popdist it is the same function as \targetfn, though it prints mu with the distribution as the subscript)"
 \potout,\potout{a},potential outcome Y_a (outcome under intervened exposure a)
 \potprob,\potprob{a},potential outcome probability π_a (e.g. Pr(Y_a=1) for binary Y)
 \powerset,\powerset{a},"power set of a set, the set of all its subsets 𝒫(·)"
@@ -989,7 +989,7 @@ macros,symbol,interpretation
 \predvalf,\predvalf{a},"prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints \fitted\paren{x}, the fitted prediction function applied to x; unlike \predval, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the training-set fit)"
 \predvari,\predvari,predictor value of the i-th observation (prints \predvar_{\iobs}); \predvari^2 prints its square
 \preimage,\preimage{a}{b},"preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))"
-\prev \prob \risk \probs \prevalence \stationary,\prev,prevalence symbol π (used as the subscript for \prevratio)
+\prev \prob \risk \probs \prevalence \stationary,\prev,prevalence symbol π (used as the subscript for \prevratio); or probability symbol π; or risk symbol π (used as the subscript for \riskratio); or the prevalence of the positive class (prints \pi); or the stationary distribution of a Markov chain (prints \pi)
 \prevfactorf,\prevfactorf{a},prevalence factor function θ_π(·)
 \prevratiof,\prevratiof{a},prevalence ratio function ϙ_π(·)
 \Prf,\Prf{a},Pr(·) probability expression
@@ -1002,7 +1002,7 @@ macros,symbol,interpretation
 \prodin,\prodin,product over i from 1 to n
 \prodinf,\prodinf{a},product over i from 1 to n of the argument (·)
 \prodto,\prodto{a}{b},product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
-\prr \prevratio,\prr,prevalence ratio (alias for \prevratio)
+\prr \prevratio,\prr,prevalence ratio ϙ_π (ratio symbol with prevalence subscript)
 \prrf,\prrf{a},prevalence ratio function (alias for \prevratiof)
 \Prunder,\Prunder{a}{b},"probability of an event when the distribution is indexed by the first argument, such as a parameter or a distribution, \Prunder{\theta}{A} (prints Pr_θ(A))"
 \pt,\pt{a},parenthesized transpose (x)′
@@ -1020,7 +1020,7 @@ macros,symbol,interpretation
 \rarityf,\rarityf{a},"rarity of an outcome, the reciprocal of its probability, r(x) = 1/P(X=x)"
 \rarityunderf,\rarityunderf{a}{b},"rarity of an outcome under a named distribution, r_q(x) = 1/q(x)"
 \ratefactorf,\ratefactorf{a},rate factor function θ_λ(·)
-\rater \rrate \rateratio,\rater,rate ratio (alias for \rateratio)
+\rater \rrate \rateratio,\rater,rate ratio ϙ_λ (ratio symbol with rate subscript)
 \rateratiof,\rateratiof{a},rate ratio function ϙ_λ(·)
 \raterf \rratef,\raterf{a},rate ratio function (alias for \rateratiof)
 \Ratiof,\Ratiof{a},capital ratio function Ϙ(·)
@@ -1028,38 +1028,38 @@ macros,symbol,interpretation
 \RD,\RD,risk difference label RD
 \red,\red{a},typeset argument in red
 \regbetasum,\regbetasum,expanded regression sum β₁x₁+⋯+βₚxₚ
-\Regcoef \ballsym,\Regcoef,"uppercase regression coefficient symbol B (italic, because a coefficient is a variable)"
+\Regcoef \ballsym,\Regcoef,"uppercase regression coefficient symbol B (italic, because a coefficient is a variable); or open ball symbol B"
 \reglincomb,\reglincomb,regression linear combination x̰·β̰
 \relates,\relates{a}{b}{c},"relation statement: \relates{R}{a}{b} means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)"
 \relu,\relu,rectified linear unit function symbol (prints ReLU)
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
 \remainderf,\remainderf{a}{b},remainder of the first argument on division by the second: \remainderf{a}{n} is a mod n (prints a \bmod n)
 \renyientropyf,\renyientropyf{a}{b},"Rényi entropy of the given order of a random variable, H_α(X)"
-\Resid \resid \Residual \residual,\Resid,residual (alias for \Residual)
+\Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
-\rfac \hidval \modmem \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h)"
+\rfac \hidval \modmem \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or generic member h of a mean-function model family; or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
-\riskr \rrisk \riskratio,\riskr,risk ratio (alias for \riskratio)
+\riskr \rrisk \riskratio,\riskr,risk ratio ϙ_π (ratio symbol with risk subscript)
 \riskratiof,\riskratiof{a},risk ratio function ϙ_π(·)
 \riskrf \rriskf,\riskrf{a},risk ratio function (alias for \riskratiof)
 \risksetf,\risksetf{a},risk set at time t: ℛ(t)
 \riskt,\riskt,risk operator label
-\RMSE \rmselr,\RMSE{a},root mean squared error RMSE(·) applied to argument
+\RMSE \rmselr,\RMSE{a},"root mean squared error RMSE(·) applied to argument; or root mean squared error function RMSE(·), counterpart of \mselr"
 \RMSEf,\RMSEf{a},root mean squared error RMSE(·) applied to argument (alias for \RMSE)
 \RMSEt,\RMSEt,root mean squared error operator RMSE
 \ror,\ror,odds ratio ϙ_ω (ratio symbol with odds subscript)
 \RR,\RR,risk ratio label RR
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
-\rsurv \survr \survratio,\rsurv,survival ratio (alias for \survratio)
+\rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
 \rsurvf \survrf,\rsurvf{a},survival ratio function (alias for \survratiof)
-\Rvar \Predvar,\Rvar,a generic random variable in probability expressions (prints X)
-\rvar \predvar,\rvar,a generic value of a random variable in probability expressions (prints x)
+\Rvar \Predvar,\Rvar,"a generic random variable in probability expressions (prints X); or predictor variable, random variable (prints X)"
+\rvar \predvar,\rvar,"a generic value of a random variable in probability expressions (prints x); or predictor variable, observed value (prints x)"
 \rvarbar,\rvarbar,sample mean of a generic variable (prints \bar{\rvar})
-\s \gs \sdpar \singval \bandwidth,\s,Greek letter sigma (σ)
-\S \Surv \surv \Surprisal,\S,survival function symbol S
-\salg \scrS \salgS \sigmaalg \sigmaalgebra,\salg,sigma-algebra on S symbol 𝒮
+\s \gs \sdpar \singval \bandwidth,\s,Greek letter sigma (σ); or a standard-deviation parameter (prints \sigma); or a singular value (prints \sigma); or a kernel bandwidth (prints \sigma)
+\S \Surv \surv \Surprisal,\S,survival function symbol S; or surprisal symbol S for a value of a discrete random variable (prints \distop{S})
+\salg \scrS \salgS \sigmaalg \sigmaalgebra,\salg,sigma-algebra on S symbol 𝒮; or script S symbol 𝒮
 \samplemean,\samplemean{a}{b},"sample mean of n random variables, X̄_n (arguments: the variable and the sample size)"
 \satdeviance,\satdeviance,deviance relative to the saturated model: twice the difference between the saturated model's and the fitted model's maximized log-likelihoods
 \satllik,\satllik,maximized log-likelihood of the saturated model
@@ -1073,9 +1073,9 @@ macros,symbol,interpretation
 \scorei \scorevi,\scorei,per-observation score vector ℓ′_i
 \scorev,\scorev,score vector
 \scrA,\scrA,script A symbol 𝒜
-\scrB \Borel \borel \borelalg,\scrB,script B symbol ℬ
-\scrF \events \eventspace,\scrF,script F symbol ℱ
-\scrT \salgT,\scrT,script T symbol 𝒯
+\scrB \Borel \borel \borelalg,\scrB,script B symbol ℬ; or Borel sigma-algebra symbol ℬ
+\scrF \events \eventspace,\scrF,script F symbol ℱ; or event space / events sigma-algebra symbol ℱ
+\scrT \salgT,\scrT,script T symbol 𝒯; or sigma-algebra on T symbol 𝒯
 \SD,\SD{a},standard deviation function SD(·)
 \sd,\sd{a},standard deviation function sd(·)
 \SDf,\SDf{a},standard deviation function (alias for \SD)
@@ -1097,17 +1097,17 @@ macros,symbol,interpretation
 \SEtildef,\SEtildef{a},standard error with tilde applied to argument (alias for \SEtilde)
 \SEtildet,\SEtildet,standard error operator with tilde
 \Sf,\Sf{a},survival function S(·) applied to argument
-\sfac \fitproc,\sfac,"the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g)"
+\sfac \fitproc,\sfac,"the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g"
 \sfacf,\sfacf{a}{b},"the statistic factor evaluated at a statistic value and a parameter, \sfacf{t}{\param} (prints g(t ; \theta))"
 \sigmoidf,\sigmoidf{a},"logistic (sigmoid) function applied to its argument, expit(·)"
-\sign \signt,\sign,sign operator (alias for \signt)
+\sign \signt,\sign,sign operator symbol
 \signf,\signf{a},sign function sign{·}
 \signoutvar,\signoutvar,"binary outcome coded -1 or +1, 2y - 1 for a 0/1 outcome y (prints a tilde over y)"
 \siid \simiid \distiid,\siid,i.i.d. distributed relation
 \simind,\simind,independently distributed relation
 \sinf,\sinf{a},"sine function applied to its argument, sin(·)"
 \siprod,\siprod{a},"self inner product ⟨x, x⟩"
-\slack \ciradsym,\slack,an SVM slack variable (prints \xi)
+\slack \ciradsym,\slack,an SVM slack variable (prints \xi); or confidence interval radius symbol (ξ)
 \sMAE,\sMAE{a},sample mean absolute error sMAE(·) applied to argument
 \sMAEf,\sMAEf{a},sample mean absolute error sMAE(·) applied to argument (alias for \sMAE)
 \sMAEt,\sMAEt,"sample mean absolute error operator sMAE, the estimator of pMAE (no hat form is needed)"
@@ -1128,8 +1128,8 @@ macros,symbol,interpretation
 \sRMSE,\sRMSE{a},sample root mean squared error sRMSE(·) applied to argument
 \sRMSEf,\sRMSEf{a},sample root mean squared error sRMSE(·) applied to argument (alias for \sRMSE)
 \sRMSEt,\sRMSEt,"sample root mean squared error operator sRMSE, the estimator of pRMSE (no hat form is needed)"
-\ss \irrerr \resvar \varpar,\ss,variance σ²
-\sscp \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A"
+\ss \irrerr \resvar \varpar,\ss,variance σ²; or a variance parameter (prints \sigma^2)
+\sscp \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A; or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)"
 \ssdev,\ssdev{a},"sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq"
 \SSE,\SSE,"sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS"
 \ssout,\ssout,centered sum of squares of the outcome values (prints S_{\outvar\outvar})
@@ -1139,7 +1139,7 @@ macros,symbol,interpretation
 \starf,\starf{a},starred / optimal version of argument
 \stat,\stat,"a statistic, a function of the sample (prints T)"
 \statf,\statf{a},"a statistic evaluated at a sample, \statf{\vx} (prints T(x))"
-\StdResid \stdresid \StdResidual \stdresidual,\StdResid,standardized residual (alias)
+\StdResid \stdresid \StdResidual \stdresidual,\StdResid,standardized residual ε̂′
 \stprod,\stprod{a},Gram matrix X′X: the column-column product of X with itself (prints \ccprod{X}{X})
 \successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
 \successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
@@ -1160,7 +1160,7 @@ macros,symbol,interpretation
 \Sumof,\Sumof{a},sum of the elements of a vector of random variables (prints S_{#1})
 \sumof,\sumof{a},sum of the elements of a vector of values (prints s_{#1})
 \Sumsym,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S)
-\sumsym \nevents \steplen,\sumsym,symbol for the sum of the elements of a vector of values (prints s)
+\sumsym \nevents \steplen,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or scalar length of a step of an iterative algorithm, such as gradient descent (prints s)"
 \sumto,\sumto{a}{b},sum over the first argument from 1 to the second
 \sumtof,\sumtof{a}{b}{c},sum over the first argument from 1 to the second of the third argument (·)
 \surprisal,\surprisal,surprisal symbol s
@@ -1171,7 +1171,7 @@ macros,symbol,interpretation
 \survf,\survf{a},survival function applied to argument (alias for \Sf)
 \survfactorf,\survfactorf{a},survival factor function θ_S(·)
 \survratiof,\survratiof{a},survival ratio function ϙ_S(·)
-\svfrac \nullity \measureb \shrinkage,\svfrac,the nu-SVM bound on the fraction of margin errors (prints \nu)
+\svfrac \nullity \measureb \shrinkage,\svfrac,the nu-SVM bound on the fraction of margin errors (prints \nu); or the nullity of a matrix (prints \nu); or a second measure (prints \nu); or the gradient-boosting shrinkage factor (prints \nu)
 \tanhf,\tanhf{a},"hyperbolic tangent function applied to its argument, tanh(·)"
 \targeterr,\targeterr,error of the fitted target function: target function minus its fitted counterpart (the deviation operator 𝔻 subscripted by the target function)
 \targeterrf,\targeterrf{a},error of the fitted target function at a point (via \targeterr)
@@ -1184,15 +1184,15 @@ macros,symbol,interpretation
 \Testset,\Testset,test set as a random variable (prints a sans-serif D with a test subscript); \testset is one observed test set
 \testset,\testset,"test set: the held-out observations used once, to estimate the risk of the chosen model (prints a calligraphic D with a test subscript)"
 \tf,\tf,therefore symbol (∴)
-\th \param \angpar \factor \thresh,\th,Greek letter theta (θ)
-\Th \Param \Paramspace \unitthresh,\Th,uppercase Theta (Θ)
+\th \param \angpar \factor \thresh,\th,"Greek letter theta (θ); or a generic parameter (prints \theta); or an angle (prints \theta); or generic factor symbol θ (base for \hazfactor, \riskfactor, and similar factor macros; compares one covariate pattern to the baseline; subscript denotes the factor type); or a classification threshold (prints \theta)"
+\Th \Param \Paramspace \unitthresh,\Th,uppercase Theta (Θ); or a parameter as a random variable (prints \Theta); or a parameter space (prints \Theta); or a neuron's firing threshold (prints \Theta)
 \thmADistMLE,\thmADistMLE,asymptotic normal distribution of the MLE
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
-\tol \iter,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t)"
+\tol \iter,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent"
 \tp,\tp{a},transpose of argument x′
 \TPR,\TPR,"true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)"
-\tprod \ccprod,\tprod{a}{b},transpose-based product x′y
+\tprod \ccprod,\tprod{a}{b},"transpose-based product x′y; or column-column (cross-product) matrix product A′B: entry (i, j) is column i of A dotted with column j of B (prints \tp{A} B)"
 \tprodf,\tprodf{a}{b},transpose-based product (alias for \tprod)
 \tr,\tr,matrix trace operator (tr)
 \trainerr,\trainerr,"training error (average loss on the training set), over-barred err"
@@ -1211,11 +1211,11 @@ macros,symbol,interpretation
 \tvdist,\tvdist,total variation distance symbol d_TV
 \tvdistf,\tvdistf{a}{b},"total variation distance between two distributions, d_TV(p, q)"
 \ub,\ub{a},underbrace shorthand (alias for \underbrace)
-\ubf \dims,\ubf{a}{b},underbrace with subscript label \underbrace{·}_{label}
+\ubf \dims,\ubf{a}{b},"underbrace with subscript label \underbrace{·}_{label}; or underbrace annotation labeling an expression with its dimensions, e.g. \dims{X}{n \times p}"
 \ubound,\ubound,an upper bound of a set (u)
 \union,\union,"set union (prints a cup, ∪)"
 \V,\V,variance operator symbol Var
-\v \vec,\v{a},vector shorthand (alias for \vecf)
+\v \vec,\v{a},vector notation (undertilde style)
 \va,\va,vector a (a̰)
 \valerr,\valerr,"validation error (average loss on the validation set), over-barred err with subscript val"
 \validx,\validx,index set of the validation set (prints I with a val subscript)
@@ -1229,7 +1229,7 @@ macros,symbol,interpretation
 \Varr \Vart,\Varr,variance operator symbol Var
 \varsym,\varsym,"short variance operator 𝕍 for any random variable (no argument, blackboard bold like \Expp)"
 \varsymf,\varsymf{a},"short variance operator applied to a random variable, like \E (prints \varsym with its argument in square brackets)"
-\vb \vbeta \vcoef,\vb,beta vector (alias for \vbeta)
+\vb \vbeta \vcoef,\vb,beta coefficient vector
 \vc,\vc{a},bold vector notation for argument
 \vcdim,\vcdim,Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
 \vcdimf,\vcdimf{a},"VC dimension of a model family, d_VC(·)"
@@ -1241,13 +1241,13 @@ macros,symbol,interpretation
 \vct \matvec,\vct,matrix vectorization operator (vec)
 \vctf,\vctf{a},matrix vectorization applied to argument
 \vd,\vd,exposure vector d lowercase (d̰)
-\vD \vdesign \vfeatmap,\vD,exposure/treatment vector D (D̰)
-\vdelta \stepvec \vbackerr,\vdelta,"vector δ, such as backpropagated errors (δ̰)"
+\vD \vdesign \vfeatmap,\vD,"exposure/treatment vector D (D̰); or the design vector for one input: the feature-map outputs (prints \vecf{D}, with the vector mark and no bold)"
+\vdelta \stepvec \vbackerr,\vdelta,"vector δ, such as backpropagated errors (δ̰); or an optimization step (vector) (prints \vecf{\delta}); or a vector of backpropagation error signals (prints \vecf{\delta})"
 \ve,\ve,residual vector e (ḛ)
 \vecf,\vecf{a},vector notation (alias for \vec)
 \veoutvar \vpredval,\veoutvar,vector of predicted outcomes (prints a tilde under ŷ)
-\veps \vlsresid,\veps,"the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors"
-\vepsilon \vhidgrad,\vepsilon,vector ϵ (ϵ̰); see also \veps for an error vector
+\veps \vlsresid,\veps,"the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors; or a vector of residuals written as epsilon (prints \vec{\varepsilon})"
+\vepsilon \vhidgrad,\vepsilon,vector ϵ (ϵ̰); see also \veps for an error vector; or the gradient of the loss with respect to a hidden layer's output (prints \vecf{\epsilon})
 \vg,\vg,"vector g, such as a gradient (g̰)"
 \vh,\vh,"vector h, such as hidden-unit values (h̰)"
 \vhidval,\vhidval,"vector of hidden-unit values (or a recurrent network's hidden state), h̰"
@@ -1265,7 +1265,7 @@ macros,symbol,interpretation
 \voutvar,\voutvar,vector of observed outcomes (prints y̰)
 \vp,\vp,"vector p, such as a probability distribution (p̰)"
 \vphi,\vphi,"vector φ, such as features (φ̰)"
-\vpi \vprob,\vpi,vector of probabilities π (π̰)
+\vpi \vprob,\vpi,vector of probabilities π (π̰); or a vector of probabilities (prints \vecf{\pi})
 \vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (prints \vecf{\errsym} followed by \veoutvar in parentheses)"
 \vPredvar,\vPredvar,random vector of predictors (prints X̰)
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
@@ -1275,7 +1275,7 @@ macros,symbol,interpretation
 \vs,\vs,vector of standard deviations (prints \vecf{\s})
 \vT,\vT,time vector T (T̰)
 \vt,\vt,time vector t lowercase (t̰)
-\vth \vparam,\vth,theta parameter vector
+\vth \vparam,\vth,theta parameter vector; or a generic parameter vector (prints \vec{\theta})
 \vu,\vu,vector u (ṵ)
 \vv,\vv,vector v (v̰)
 \vw,\vw,weight vector w (w̰)
