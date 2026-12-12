@@ -995,6 +995,7 @@ name	interpretation
 \divides	divisibility relation: a \divides b means the integer a divides the integer b (prints \mid, the same bar as \given)
 \successor	successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)
 \successorf	successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
+\remainderf	remainder of the first argument on division by the second: \remainderf{a}{n} is a mod n (prints a \bmod n)
 \mult	multiplication of numbers, as in a \mult b (prints a times sign)
 \compose	composition of functions or relations: g \compose f applies f first, then g (prints a small circle)
 \relates	relation statement: \relates{R}{a}{b} means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)
@@ -1535,6 +1536,12 @@ name	interpretation
 \asymub	big-O asymptotic upper bound applied to its argument (prints O(g), italic; same as \bigO)
 \bigO	big-O asymptotic upper bound applied to its argument (prints O(g), italic)
 \littleo	little-o asymptotic negligibility applied to its argument (prints o(g), italic)
+\asymlb	big-Omega asymptotic lower bound applied to its argument (prints Omega(g), upright Greek capital)
+\asymtb	big-Theta asymptotic tight bound applied to its argument (prints Theta(g), upright Greek capital)
+\classP	complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright)
+\classNP	complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
+\dtimeclass	deterministic time class symbol alone (prints DTIME upright)
+\dtimeclassf	deterministic time class of a time bound: the problems some algorithm solves in time O(t(n)) (prints \dtimeclass\paren{t})
 \entropy	Shannon entropy symbol H
 \entropyf	Shannon entropy of a random variable, H(X)
 \surprisal	surprisal symbol s
