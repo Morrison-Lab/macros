@@ -1653,6 +1653,10 @@
 \def\nfp{n_{F\posclass}}
 \def\nfn{n_{F\negclass}}
 \def\ntn{n_{T\negclass}}
+\providecommand{\ntpof}[1]{{\ntp^{(#1)}}}
+\providecommand{\nfpof}[1]{{\nfp^{(#1)}}}
+\providecommand{\nfnof}[1]{{\nfn^{(#1)}}}
+\providecommand{\ntnof}[1]{{\ntn^{(#1)}}}
 \def\FPR{\mathrm{FPR}}
 \def\FNR{\mathrm{FNR}}
 \def\PPV{\mathrm{PPV}}
