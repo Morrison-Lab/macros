@@ -11,6 +11,8 @@ macros,symbol,interpretation
 \angb,\angb{a},angle brackets ⟨·⟩ sized to their contents
 \arcoef \corpar \convrate \overdisp,\arcoef,autoregressive coefficient ρ
 \armijo,\armijo,the Armijo sufficient-decrease constant of a backtracking line search (prints c_1)
+\asymlb,\asymlb{a},"big-Omega asymptotic lower bound applied to its argument (prints Omega(g), upright Greek capital)"
+\asymtb,\asymtb{a},"big-Theta asymptotic tight bound applied to its argument (prints Theta(g), upright Greek capital)"
 \ATT,\ATT,average treatment effect on the treated label ATT
 \ATTf,\ATTf{a},average treatment effect on the treated function ATT(·)
 \aug,\aug{a},mark for the augmented version of the argument (extended with additional entries)
@@ -178,6 +180,8 @@ macros,symbol,interpretation
 \ciup,\ciup,upper endpoint statistic of a confidence interval (prints U)
 \ciupf,\ciupf{a},upper endpoint statistic of a confidence interval as a function of the data (prints U\paren{x})
 \ckolmf,\ckolmf{a}{b},"conditional Kolmogorov complexity of a string given an input, K(x | n)"
+\classNP,\classNP,complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
+\classP,\classP,complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright)
 \classrule,\classrule,"a classification rule, which maps features to a class (prints c)"
 \classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
 \clusterassign,\clusterassign,"cluster-assignment function (the encoder) of a clustering method such as k-means, C"
@@ -328,6 +332,8 @@ macros,symbol,interpretation
 \dsvn,\dsvn{a}{b},"paired sequence X₁=x₁, …, Xₙ=xₙ (alias)"
 \dt,\dt,Student-t distribution operator
 \dtf,\dtf{a},Student-t distribution applied to parameters
+\dtimeclass,\dtimeclass,deterministic time class symbol alone (prints DTIME upright)
+\dtimeclassf,\dtimeclassf{a},deterministic time class of a time bound: the problems some algorithm solves in time O(t(n)) (prints \dtimeclass\paren{t})
 \dW,\dW,Wishart distribution operator
 \dWeib,\dWeib,Weibull distribution operator
 \dWeibf,\dWeibf{a},Weibull distribution applied to parameters
@@ -1027,6 +1033,7 @@ macros,symbol,interpretation
 \relates,\relates{a}{b}{c},"relation statement: \relates{R}{a}{b} means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)"
 \relu,\relu,rectified linear unit function symbol (prints ReLU)
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
+\remainderf,\remainderf{a}{b},remainder of the first argument on division by the second: \remainderf{a}{n} is a mod n (prints a \bmod n)
 \renyientropyf,\renyientropyf{a}{b},"Rényi entropy of the given order of a random variable, H_α(X)"
 \Resid \resid \Residual \residual,\Resid,residual (alias for \Residual)
 \residv,\residv,residual vector ε̰̂
