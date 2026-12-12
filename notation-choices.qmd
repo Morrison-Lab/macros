@@ -1429,6 +1429,7 @@ When you read a formula from another source, check whether it lists edges as wel
 
 We write the height of a rooted tree as $\treeheight$ and the number of its vertices as $\treesize$.
 The macros `\treeheight` and `\treesize` print them.
+When a passage compares several trees, write the height of a tree $T$ as $\treeheightf{T}$, which `\treeheightf` prints.
 The height is the largest level of any vertex, with the root at level 0,
 so a tree with one vertex has height 0,
 and a tree whose vertices form one path down from the root has $\treeheight = \treesize - 1$.

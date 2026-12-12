@@ -1004,6 +1004,7 @@ name	interpretation
 \walkvertex	vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)
 \walkedge	edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)
 \treeheight	height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)
+\treeheightf	height of the rooted tree T: h(T) (prints \treeheight\paren{T})
 \treesize	size of a tree: the number of its vertices (prints n)
 \bbQ	blackboard bold Q (rational numbers)
 \bbR	blackboard bold R (real numbers)
