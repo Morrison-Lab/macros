@@ -1199,6 +1199,7 @@ macros,symbol,interpretation
 \trainidx,\trainidx,index set of the training set (prints I with a train subscript)
 \Trainset,\Trainset,"training set as a random variable, such as the set an average fit is taken over (prints a sans-serif T); \trainset is one observed training set"
 \trainset,\trainset,training set: the labelled data a model is fitted to (prints a calligraphic T)
+\treeheightf,\treeheightf{a},height of the rooted tree T: h(T) (prints \treeheight\paren{T})
 \trf,\trf{a},matrix trace applied to argument
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)

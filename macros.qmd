@@ -852,6 +852,7 @@
 \providecommand{\walkvertex}[1]{{v_{#1}}}
 \providecommand{\walkedge}[1]{{e_{#1}}}
 \def\treeheight{h}
+\providecommand{\treeheightf}[1]{{\treeheight\paren{#1}}}
 \def\treesize{n}
 \def\bbQ{\mathbb{Q}}
 \def\bbR{\mathbb{R}}
