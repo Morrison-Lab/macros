@@ -92,10 +92,11 @@ from the macros `\posclass` and `\negclass`,
 and we use the same symbols for the event that a binary classifier or diagnostic test returns a positive or negative result.
 The confusion-matrix counts $\ntp$, $\nfp$, $\nfn$ and $\ntn$ use the same symbols in their subscripts.
 With more than two classes, the one-vs-rest reduction gives each class $c$ its own four counts.
-We write them $\ntpof{c}$, $\nfpof{c}$, $\nfnof{c}$ and $\ntnof{c}$,
+We denote them $\ntpof{c}$, $\nfpof{c}$, $\nfnof{c}$ and $\ntnof{c}$,
 from the macros `\ntpof`, `\nfpof`, `\nfnof` and `\ntnof`,
 with the class as a parenthesized superscript, because the subscript already names the kind of count.
-Other sources write the class as a subscript, as in $TP_c$, or drop the class from the symbol and say which class in the text.
+Other sources write the class as a subscript, as in $TP_c$,
+or drop the class from the symbol and say which class in the text.
 Those two sign symbols are class names rather than numbers,
 unlike the numerical labels $+1$ and $-1$ used in some models.
 
