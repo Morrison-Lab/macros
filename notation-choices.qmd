@@ -1429,7 +1429,6 @@ When you read a formula from another source, check whether it lists edges as wel
 
 We write the height of a rooted tree as $\treeheight$ and the number of its vertices as $\treesize$.
 The macros `\treeheight` and `\treesize` print them.
-When a passage compares several trees, write the height of a tree $T$ as $\treeheightf{T}$, which `\treeheightf` prints.
 The height is the largest level of any vertex, with the root at level 0,
 so a tree with one vertex has height 0,
 and a tree whose vertices form one path down from the root has $\treeheight = \treesize - 1$.
@@ -1439,6 +1438,13 @@ so a student can check a bound here, such as $\treeheight + 1$ comparisons for a
 The macro names say the letters belong to a tree,
 so a search for `\treesize` does not also find a sample size,
 and a search for `\treeheight` does not also find a dendrogram's cut height, which also print $n$ and $h$.
+
+When a passage compares several trees,
+we denote the height of a tree $T$ by $\treeheightf{T}$.
+The macro `\treeheightf` prints it.
+A bare $\treeheight$ would not say which tree is meant,
+as in a bound that relates the height of a tree to the heights of its subtrees.
+Some sources write $\operatorname{height}(T)$ instead.
 
 Some sources count the height in vertices rather than edges, so the tree with one vertex has height 1,
 and some give the empty tree height $-1$.
