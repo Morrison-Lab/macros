@@ -1435,7 +1435,7 @@ name	interpretation
 \censhist	censoring history through time k (prints \bar{C}_k)
 \censvalhist	a censoring-history value through time k (prints \bar{c}_k)
 \eventnocens	event indicator at time m under the intervention that eliminates censoring (prints D^{\bar{c}=0}_m)
-\modelfam	mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is \distfam)
+\modelfam	model family (hypothesis class) H: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is \distfam)
 \hyperplane	hyperplane: the set of points where an affine function is zero (prints \mathcal{H})
 \halfspacepos	positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})
 \halfspaceneg	negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
@@ -1444,7 +1444,7 @@ name	interpretation
 \vcdim	Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
 \vcdimf	VC dimension of a model family, d_VC(·)
 \failprob	failure probability delta of a probabilistic bound (one minus the confidence level)
-\bestmod	best-in-family model h*: the member of the mean-function model family closest to the target function
+\bestmod	best-in-family model h*: the member of the model family closest to the target function
 \bestmodf	best-in-family model applied to its argument, h*(·)
 \avgfit	average fit: the population mean over training sets of the prediction, written as the population mean with the prediction as subscript (prints \popmean_{\predval}; no bar, and no hat on the mean)
 \avgfitf	average fit at the covariate value given as the argument: the population mean over training sets of the prediction at that value (prints \avgfit\paren{x}, the same quantity as \Epredvalf{x})
@@ -1473,9 +1473,9 @@ name	interpretation
 \cutheight	height h at which a dendrogram is cut
 \clusterassign	cluster-assignment function (the encoder) of a clustering method such as k-means, C
 \clusterassignf	cluster assigned to the argument, C applied to it
-\modmem	generic member h of a mean-function model family
-\modmemf	generic member of a mean-function model family applied to its argument, h(·)
-\modmemof	member (or fit) h of the mean-function model family given as the argument, h with the family as subscript
+\modmem	generic member h of a model family: one prediction function, such as a regression function, a classifier or a score function
+\modmemf	generic member of a model family applied to its argument, h(·)
+\modmemof	member (or fit) h of the model family given as the argument, h with the family as subscript
 \nobs	sample size n: the number of observations or training examples
 \nmodels	number M of models (classifiers) in a model family
 \ninputvars	number p of input variables (predictors): the columns of the data matrix, not the number of inputs
@@ -1516,12 +1516,12 @@ name	interpretation
 \cmeanf	conditional population mean of the outcome given the predictor at x, \cmeanf{x}; the same as \truemeansubf{\Outvar \given \Predvar}{x} and \condE{\Outvar}{\Predvar = x}
 \hmodmem	fitted model (hat-wrapped \modmem), legacy form; deprecated, use \emodmem
 \hmodmemf	fitted model applied to its argument (hat-wrapped), h-hat(·); deprecated, use \emodmemf
-\hmodmemof	fitted model with its mean-function model family as subscript (hat-wrapped); deprecated, use \emodmemof
+\hmodmemof	fitted model with its model family as subscript (hat-wrapped); deprecated, use \emodmemof
 \htargetfn	estimated target function: fitted counterpart of the target function (hat-wrapped), legacy form; deprecated, use \etargetfn
 \htargetfnf	estimated target function applied to its argument (hat-wrapped), \mu-hat(·); deprecated, use \etargetfnf
-\emodmem	fitted model: estimate of a member of a mean-function model family (via \est)
+\emodmem	fitted model: estimate of a member of a model family (via \est)
 \emodmemf	fitted model applied to its argument (via \est), h-hat(·)
-\emodmemof	fitted model with its mean-function model family as subscript (via \est)
+\emodmemof	fitted model with its model family as subscript (via \est)
 \emodmemat	fitted model indexed by the input value, which is the subscript (stochastic-process style), h-hat_x (via \est)
 \emodmematf	fitted model indexed by the input value in the subscript, applied to the data set in parentheses, h-hat_x(D) (via \est)
 \etargetfn	estimated target function: fitted counterpart of the target function (via \est), \mu-hat

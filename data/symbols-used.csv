@@ -39,7 +39,7 @@ symbol,meaning
 \avgiN,average over i from 1 to N: one over N times the sum
 \avgin,average over i from 1 to n: one over n times the sum
 \bestmodf{a},"best-in-family model applied to its argument, h*(·)"
-\bestmod,best-in-family model h*: the member of the mean-function model family closest to the target function
+\bestmod,best-in-family model h*: the member of the model family closest to the target function
 \vbeta,beta coefficient vector
 \bias{a},bias function
 \Covs{a}{b},"bivariate covariance Cov(·,·)"
@@ -117,7 +117,7 @@ symbol,meaning
 \tr,matrix trace operator (tr)
 \avgleverage,"mean leverage, h-bar"
 \vm,mean vector (μ-vector)
-\modmemof{a},"member (or fit) h of the mean-function model family given as the argument, h with the family as subscript"
+\modmemof{a},"member (or fit) h of the model family given as the argument, h with the family as subscript"
 \inv{a},multiplicative inverse (·)^{−1} with parentheses
 \lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p)"
 \ndist{a},Normal distribution expression N(·)
