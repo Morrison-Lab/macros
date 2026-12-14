@@ -1720,7 +1720,7 @@ Table&nbsp;9: Other symbols used in these notes
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\bestmod\)</span></td>
-<td style="text-align: left;">best-in-family model h*: the member of the mean-function model family closest to the target function</td>
+<td style="text-align: left;">best-in-family model h*: the member of the model family closest to the target function</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vbeta\)</span></td>
@@ -2032,7 +2032,7 @@ Table&nbsp;9: Other symbols used in these notes
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\modmemof{a}\)</span></td>
-<td style="text-align: left;">member (or fit) h of the mean-function model family given as the argument, h with the family as subscript</td>
+<td style="text-align: left;">member (or fit) h of the model family given as the argument, h with the family as subscript</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\inv{a}\)</span></td>
@@ -2664,7 +2664,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\bestmod\)</span></td>
 <td style="text-align: left;"><code>\bestmod</code></td>
-<td style="text-align: left;">best-in-family model h*: the member of the mean-function model family closest to the target function</td>
+<td style="text-align: left;">best-in-family model h*: the member of the model family closest to the target function</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\bestmodf{a}\)</span></td>
@@ -4539,12 +4539,12 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\emodmem\)</span></td>
 <td style="text-align: left;"><code>\emodmem</code></td>
-<td style="text-align: left;">fitted model: estimate of a member of a mean-function model family (via <code>\est</code>)</td>
+<td style="text-align: left;">fitted model: estimate of a member of a model family (via <code>\est</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\emodmemat{a}\)</span></td>
 <td style="text-align: left;"><code>\emodmemat \emodmemof</code></td>
-<td style="text-align: left;">fitted model indexed by the input value, which is the subscript (stochastic-process style), h-hat_x (via <code>\est</code>); or fitted model with its mean-function model family as subscript (via <code>\est</code>)</td>
+<td style="text-align: left;">fitted model indexed by the input value, which is the subscript (stochastic-process style), h-hat_x (via <code>\est</code>); or fitted model with its model family as subscript (via <code>\est</code>)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\emodmematf{a}{b}\)</span></td>
@@ -5894,7 +5894,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\hmodmemof{a}\)</span></td>
 <td style="text-align: left;"><code>\hmodmemof</code></td>
-<td style="text-align: left;">fitted model with its mean-function model family as subscript (hat-wrapped); deprecated, use <code>\emodmemof</code></td>
+<td style="text-align: left;">fitted model with its model family as subscript (hat-wrapped); deprecated, use <code>\emodmemof</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\hMSE{a}\)</span></td>
@@ -6789,17 +6789,17 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\modelfam\)</span></td>
 <td style="text-align: left;"><code>\modelfam \hyperplane</code></td>
-<td style="text-align: left;">mean-function model family (hypothesis class) H: the set of mean-function models that training chooses from (mean-function level; the distribution level is <code>\distfam</code>); or hyperplane: the set of points where an affine function is zero (prints <code>\mathcal{H}</code>)</td>
+<td style="text-align: left;">model family (hypothesis class) H: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is <code>\distfam</code>); or hyperplane: the set of points where an affine function is zero (prints <code>\mathcal{H}</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\modmemf{a}\)</span></td>
 <td style="text-align: left;"><code>\modmemf</code></td>
-<td style="text-align: left;">generic member of a mean-function model family applied to its argument, h(·)</td>
+<td style="text-align: left;">generic member of a model family applied to its argument, h(·)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\modmemof{a}\)</span></td>
 <td style="text-align: left;"><code>\modmemof</code></td>
-<td style="text-align: left;">member (or fit) h of the mean-function model family given as the argument, h with the family as subscript</td>
+<td style="text-align: left;">member (or fit) h of the model family given as the argument, h with the family as subscript</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\ModResid\)</span></td>
@@ -7674,7 +7674,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rfac\)</span></td>
 <td style="text-align: left;"><code>\rfac \hidval \modmem \cutheight \imgheight \treeheight \basemeasure</code></td>
-<td style="text-align: left;">the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or generic member h of a mean-function model family; or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)</td>
+<td style="text-align: left;">the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or generic member h of a model family: one prediction function, such as a regression function, a classifier or a score function; or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rfacf{a}\)</span></td>
