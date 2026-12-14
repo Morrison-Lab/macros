@@ -895,6 +895,9 @@ name	interpretation
 \eclassprior	estimated class prior π̂ (prints \est{\pi}); write \eclassprior_k for the prior of class k
 \eprob	estimated probability π̂
 \eprobs	estimated probability symbol π̂ (alias for \eprob)
+\eprobf	probability prediction function: the estimated probability π̂ applied to the input given as the argument (prints \eprob\paren{x})
+\decfn	score, or decision, function symbol η̂, whose sign or threshold gives the predicted label; for logistic regression it is the estimated log-odds (prints \est{\logodds})
+\decfnf	score, or decision, function applied to the input given as the argument (prints \decfn\paren{x})
 \ePr	estimated probability with brackets Pr̂[·] (via \Est)
 \erisk	estimated risk π̂ (alias for \eprob)
 \eprev	estimated prevalence π̂ (alias for \eprob)

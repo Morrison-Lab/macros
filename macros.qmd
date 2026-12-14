@@ -1248,6 +1248,9 @@
 \def\eclassprior{\est{\pi}}
 \def\eprob{\est{\prob}}
 \def\eprobs{\eprob}
+\providecommand{\eprobf}[1]{{\eprob\paren{#1}}}
+\def\decfn{\est{\logodds}}
+\providecommand{\decfnf}[1]{{\decfn\paren{#1}}}
 \providecommand{\ePr}[1]{{\mathop{\Est{\Pr}}\nolimits\sb{#1}}}
 \def\erisk{\eprob}
 \def\eprev{\eprob}
