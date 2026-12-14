@@ -257,6 +257,8 @@ macros,symbol,interpretation
 \dBinf,\dBinf{a},Binomial distribution applied to parameters
 \dderiv,\dderiv{a},second partial derivative ∂²/∂(·)²
 \dderivf,\dderivf{a}{b},second partial derivative ∂²f/∂x²
+\decfn,\decfn,"score, or decision, function symbol η̂, whose sign or threshold gives the predicted label; for logistic regression it is the estimated log-odds (prints \est{\logodds})"
+\decfnf,\decfnf{a},"score, or decision, function applied to the input given as the argument (prints \decfn\paren{x})"
 \defEInf,\defEInf,definitional expression for expected information ℐ
 \defeq \eqdef,\defeq,equals-by-definition symbol (≝)
 \defHess,\defHess,definitional expression for Hessian matrix ℓ″
@@ -448,6 +450,7 @@ macros,symbol,interpretation
 \eprev \eprob \erisk \eprobs,\eprev,estimated probability π̂
 \eprevfactorf,\eprevfactorf{a},estimated prevalence factor function θ̂_π(·)
 \eprevratiof,\eprevratiof{a},estimated prevalence ratio function ϙ̂_π(·)
+\eprobf,\eprobf{a},probability prediction function: the estimated probability π̂ applied to the input given as the argument (prints \eprob\paren{x})
 \eprr \eprevratio,\eprr,"estimated prevalence ratio ϙ̂_π (\eratio subscripted by \prev, so the hat covers only the main symbol)"
 \eprrf,\eprrf{a},estimated prevalence ratio function (alias for \eprevratiof)
 \eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst,\eps,"the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant; or the noise: a latent random variable, the deviation \devof{\Outvar}{\truemeanf{\predvar}} of an outcome from its mean given the input (prints ε, following ISL and ESL; \noise prints the same symbol for a realized value); or a realized value of the noise (prints ε, the same symbol as \Noise, following ISL and ESL); or an AdaBoost weighted training error (prints \varepsilon); or an output tolerance (the epsilon of an epsilon-delta statement) (prints \varepsilon); or a residual written as epsilon (prints \varepsilon); or a random-walk proposal increment (prints \varepsilon); or machine epsilon (prints \varepsilon); or a small positive constant (a small step, cutoff or half-width) (prints \varepsilon)"

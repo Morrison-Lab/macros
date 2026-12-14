@@ -1495,6 +1495,22 @@ a subscript on `\model` prints the same symbols.
 Other sources write a statistical model as a pair of a sample space and a set of distributions,
 or name the model only through its family of distributions.
 
+## The prediction functions of a classifier {#sec-classifier-prediction-functions}
+
+A fitted classifier has three prediction functions, and we write each with its own symbol.
+The label prediction function is $\predvalf{x}$, through `\predvalf`, the same $\hat{y}(x)$ that a fitted regression model uses.
+The probability prediction function is $\eprobf{x}$, through `\eprobf`, the estimated probability $\eprob$ applied to $x$.
+The score, or decision, function is $\decfnf{x}$, through `\decfnf`;
+its sign, or its value against a threshold, gives the predicted label.
+For logistic regression the score is the estimated log-odds,
+which is why it reuses the log-odds symbol $\logodds$ under the estimate hat of `\est`.
+The macro is named for its role, not its letter, because `\scoref` already prints the statistical score $\scoref{\theta}$.
+The generic member $h$ of a model family $\mathcal{H}$ stays for pages that search over the family.
+
+Other sources write all three functions as $h$ or $f$,
+write the score function as $g$ or $\delta$,
+or write the probability as $\hat{p}(x)$.
+
 ## The sum of the elements of a vector {#sec-sum-of-elements}
 
 Our convention is to write the sum of the elements of a vector $\vy$ as $\sumof{\vy}$, which prints $s_{\vy}$.
