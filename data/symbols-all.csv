@@ -172,7 +172,7 @@ macros,symbol,interpretation
 \cent,\cent{a},mark for the centered version of the argument (the data with its mean subtracted)
 \ci,\ci,full confidence interval expression
 \ciid,\ciid,conditionally i.i.d. label
-\cilo \loss \ncand \expcodelen,\cilo,"lower endpoint statistic of a confidence interval (prints L); or loss function symbol (L); or number of candidate fitting procedures, L; or expected code length symbol L, the expected value of \codelenf{X}"
+\cilo \loss \ncand \genset \expcodelen,\cilo,"lower endpoint statistic of a confidence interval (prints L); or loss function symbol (L); or number of candidate fitting procedures, L; or a set written by a generative description, when it is compared with another description (prints L); or expected code length symbol L, the expected value of \codelenf{X}"
 \cilof,\cilof{a},lower endpoint statistic of a confidence interval as a function of the data (prints L\paren{x})
 \cintf,\cintf{a},"confidence interval as the closed interval of its endpoint statistics (prints \sb{\cilof{x}, \ciupf{x}})"
 \cirad,\cirad,confidence interval radius expression
@@ -274,7 +274,7 @@ macros,symbol,interpretation
 \derivff,\derivff{a}{b},partial derivative ∂f/∂x (reversed argument order)
 \derivfnd,\derivfnd{a}{b},"alias for \derivf (numerator first, denominator second)"
 \derivfslash,\derivfslash{a}{b},partial derivative ∂f/∂x written with a slash (prints \partial f / \partial x)
-\design \mdesign,\design,a design matrix built from a feature map (prints bold D); the matrix form of \vdesign
+\design \dirmat \mdesign,\design,a direction matrix: its columns are linearly independent direction vectors that span a hyperplane or affine subspace's directions (prints \matr{D}); or a design matrix built from a feature map (prints bold D); the matrix form of \vdesign
 \detf,\detf{a},"determinant of its argument, det(·)"
 \deviance,\deviance,"deviance of a fitted model: twice the gap between the saturated model's log-likelihood and its own (prints the upright name dev, because an abbreviation is a name)"
 \deviationf,\deviationf{a}{b},"deviation of the first argument from the reference value in the second, 𝔻_r(z)"
@@ -312,7 +312,7 @@ macros,symbol,interpretation
 \dist,\dist,distributes as relation (∼)
 \distfam \powersetsym,\distfam,"probability distribution model family P-script: a set of probability distribution models, each a candidate for the distribution of the outcome given the covariate (distribution level); or power set symbol 𝒫"
 \distfamof,\distfamof{a},"distribution model family with its label as the subscript, P-script with the label below"
-\distmem \popdist \nnetparams,\distmem,generic member P of a distribution model family: a probability distribution model for the outcome given the covariate; the mean-function model it contains is \meanfnof{\distmem}; or population distribution P that the data are drawn from; or number P of parameters (weights and biases) in a neural network
+\distmem \popdist \settest \nnetparams,\distmem,generic member P of a distribution model family: a probability distribution model for the outcome given the covariate; the mean-function model it contains is \meanfnof{\distmem}; or population distribution P that the data are drawn from; or the test that picks out an implicit description's elements (prints P); or number P of parameters (weights and biases) in a neural network
 \distmemof,\distmemof{a},"member of a distribution model family, with its label as the subscript, P with the label below"
 \distop,\distop{a},"blackboard bold distribution/function symbol (the shared form of \p, \f, \F, \h, \H, \S, \Q, \entropy and \surprisal)"
 \divergencef,\divergencef{a}{b},"divergence of the second distribution from the first, D(p ‖ q)"
@@ -848,7 +848,7 @@ macros,symbol,interpretation
 \lpnorm \obsloss,\lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p); or loss on one observation, ℓ_i (argument: the observation index)"
 \lrstat \rvrate \Eigvals \penaltygrid,\lrstat,a likelihood-ratio test statistic (prints \Lambda); or a random event rate (prints \Lambda); or a diagonal matrix of eigenvalues (prints \Lambda); or a grid of candidate penalty values (prints \Lambda)
 \m \gm \mean \pmean \measure \popmean \targetfn \truemean \strongconv \truemeanfn \coordfactor,\m,Greek letter mu / population mean (μ); or population mean symbol μ; or a measure (prints \mu); or target function \mu: the true relationship between inputs and outcomes; or true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn; or a strong-convexity constant (prints \mu); or the per-coordinate contraction factor of gradient descent (prints \mu)
-\M \Mu \gM \nmodels,\M,number M of models (classifiers) in a model family
+\M \Mu \gM \impset \nmodels,\M,"a set written by an implicit description, when it is compared with another description (prints M); or number M of models (classifiers) in a model family"
 \maelr,\maelr{a},mean absolute error function MAE(·)
 \magenta,\magenta{a},typeset argument in magenta
 \mapmat,\mapmat,"the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints \matr{A})"
@@ -911,7 +911,6 @@ macros,symbol,interpretation
 \normF,\normF{a},Frobenius norm ‖·‖_F
 \normFsq,\normFsq{a},squared Frobenius norm ‖·‖_F²
 \normsq,\normsq{a},squared norm ‖·‖²
-\noutvars \poolsize \quadmodel,\noutvars,"number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \nparams,\nparams,number p* of parameters: the columns of the design matrix after any feature map
 \ntn,\ntn,number of true negatives in a confusion matrix (prints n_{T\negclass})
 \ntnof,\ntnof{a},"number of true negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \ntn with the class as a parenthesized superscript)"
@@ -943,7 +942,7 @@ macros,symbol,interpretation
 \orf,\orf{a},odds ratio function ϙ_ω(·)
 \outbar,\outbar,sample mean of the outcome values (prints \bar{\outvar})
 \Outvar,\Outvar,"outcome variable, random variable (prints Y)"
-\outvar,\outvar,"outcome variable, observed value (prints y)"
+\outvar \vcoord,\outvar,"outcome variable, observed value (prints y); or the vertical (second) coordinate of a point of the plane (prints y)"
 \outvari,\outvari,outcome value of the i-th observation (prints \outvar_{\iobs}); \outvari^2 prints its square
 \P \mass \pmass,\P,probability operator ℙ (blackboard bold)
 \p \pr \dens \pdens,\p,probability density/mass function symbol p
@@ -956,6 +955,7 @@ macros,symbol,interpretation
 \pink,\pink{a},typeset argument in pink
 \pinv,\pinv{a},Moore-Penrose inverse (pseudoinverse) of the argument (prints A^{+})
 \pinvp,\pinvp{a},Moore-Penrose inverse of the parenthesized argument (prints (A)^{+})
+\planept \noutvars \poolsize \quadmodel,\planept,"a generic point of the plane, an ordered pair (prints q); or number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \plim,\plim,probability limit operator (plim)
 \plimf,\plimf{a},probability limit applied to argument
 \pMAE,\pMAE{a},population mean absolute error pMAE(·) applied to argument
@@ -991,7 +991,7 @@ macros,symbol,interpretation
 \prederrif,\prederrif{a}{b},"prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol \errsym with the index as its subscript, followed by the predictor in parentheses)"
 \predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
-\predfn,\predfn,"symbol for a prediction function, which maps predictor values to a predicted outcome"
+\predfn \setrule,\predfn,"symbol for a prediction function, which maps predictor values to a predicted outcome; or the rule that builds a generative description's elements (prints f)"
 \predfnf,\predfnf{a},prediction function applied to the argument
 \predvalf,\predvalf{a},"prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints \fitted\paren{x}, the fitted prediction function applied to x; unlike \predval, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the training-set fit)"
 \predvari,\predvari,predictor value of the i-th observation (prints \predvar_{\iobs}); \predvari^2 prints its square
@@ -1061,8 +1061,8 @@ macros,symbol,interpretation
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
 \rsurvf \survrf,\rsurvf{a},survival ratio function (alias for \survratiof)
+\rvar \hcoord \predvar \setelem,\rvar,"a generic value of a random variable in probability expressions (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic element of a set (prints x)"
 \Rvar \Predvar,\Rvar,"a generic random variable in probability expressions (prints X); or predictor variable, random variable (prints X)"
-\rvar \predvar,\rvar,"a generic value of a random variable in probability expressions (prints x); or predictor variable, observed value (prints x)"
 \rvarbar,\rvarbar,sample mean of a generic variable (prints \bar{\rvar})
 \s \gs \sdpar \singval \bandwidth,\s,Greek letter sigma (σ); or a standard-deviation parameter (prints \sigma); or a singular value (prints \sigma); or a kernel bandwidth (prints \sigma)
 \S \Surv \surv \Surprisal,\S,survival function symbol S; or surprisal symbol S for a value of a discrete random variable (prints \distop{S})
@@ -1103,6 +1103,8 @@ macros,symbol,interpretation
 \SEtilde,\SEtilde{a},standard error with tilde applied to argument
 \SEtildef,\SEtildef{a},standard error with tilde applied to argument (alias for \SEtilde)
 \SEtildet,\SEtildet,standard error operator with tilde
+\setrulef,\setrulef{a},the element that the rule builds from a parameter value (prints \setrule followed by its argument in parentheses)
+\settestf,\settestf{a},"the test applied to an element, true or false (prints \settest followed by its argument in parentheses)"
 \Sf,\Sf{a},survival function S(·) applied to argument
 \sfac \fitproc,\sfac,"the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g"
 \sfacf,\sfacf{a}{b},"the statistic factor evaluated at a statistic value and a parameter, \sfacf{t}{\param} (prints g(t ; \theta))"
@@ -1136,7 +1138,7 @@ macros,symbol,interpretation
 \sRMSEf,\sRMSEf{a},sample root mean squared error sRMSE(·) applied to argument (alias for \sRMSE)
 \sRMSEt,\sRMSEt,"sample root mean squared error operator sRMSE, the estimator of pRMSE (no hat form is needed)"
 \ss \irrerr \resvar \varpar,\ss,variance σ²; or a variance parameter (prints \sigma^2)
-\sscp \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A; or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)"
+\sscp \ambset \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A; or the known set whose elements an implicit description tests (prints A); or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)"
 \ssdev,\ssdev{a},"sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq"
 \SSE,\SSE,"sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS"
 \ssout,\ssout,centered sum of squares of the outcome values (prints S_{\outvar\outvar})
@@ -1144,7 +1146,7 @@ macros,symbol,interpretation
 \sspredout,\sspredout,centered sum of cross-products of the predictor and outcome values (prints S_{\predvar\outvar})
 \ssqf,\ssqf{a},σ²(·) variance as a function
 \starf,\starf{a},starred / optimal version of argument
-\stat,\stat,"a statistic, a function of the sample (prints T)"
+\stat \setparamset,\stat,"a statistic, a function of the sample (prints T); or the set a generative description's parameter ranges over (prints T)"
 \statf,\statf{a},"a statistic evaluated at a sample, \statf{\vx} (prints T(x))"
 \StdResid \stdresid \StdResidual \stdresidual,\StdResid,standardized residual ε̂′
 \stprod,\stprod{a},Gram matrix X′X: the column-column product of X with itself (prints \ccprod{X}{X})
@@ -1166,7 +1168,7 @@ macros,symbol,interpretation
 \sumnf,\sumnf{a}{b},sum over the first argument from 1 to n of the second argument (·)
 \Sumof,\Sumof{a},sum of the elements of a vector of random variables (prints S_{#1})
 \sumof,\sumof{a},sum of the elements of a vector of values (prints s_{#1})
-\Sumsym,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S)
+\Sumsym \descset,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)
 \sumsym \nevents \steplen,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or scalar length of a step of an iterative algorithm, such as gradient descent (prints s)"
 \sumto,\sumto{a}{b},sum over the first argument from 1 to the second
 \sumtof,\sumtof{a}{b}{c},sum over the first argument from 1 to the second of the third argument (·)
@@ -1196,7 +1198,7 @@ macros,symbol,interpretation
 \thmADistMLE,\thmADistMLE,asymptotic normal distribution of the MLE
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
-\tol \iter,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent"
+\tol \iter \setparam,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or a parameter of a generative description (prints t)"
 \tp,\tp{a},transpose of argument x′
 \TPR,\TPR,"true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)"
 \tprod \ccprod,\tprod{a}{b},"transpose-based product x′y; or column-column (cross-product) matrix product A′B: entry (i, j) is column i of A dotted with column j of B (prints \tp{A} B)"
