@@ -559,6 +559,9 @@
 \def\hcoord{x}
 \def\vcoord{y}
 \def\dirmat{\matr{D}}
+\def\vshift{\vecf{s}}
+\def\colspacesym{\mathcal{C}}
+\providecommand{\colspace}[1]{{\colspacesym\paren{#1}}}
 \providecommand{\factorial}[1]{{{#1}!}}
 \providecommand{\binomial}[2]{{\binom{#1}{#2}}}
 \def\sumsym{s}

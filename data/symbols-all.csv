@@ -197,6 +197,8 @@ macros,symbol,interpretation
 \colorterma,\colorterma{a},"first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)"
 \colortermb,\colortermb{a},"second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)"
 \colortermc,\colortermc{a},"third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)"
+\colspace,\colspace{a},"column space of a matrix, the set of all its products with vectors (prints \colspacesym followed by its argument in parentheses)"
+\colspacesym,\colspacesym,column space symbol (prints \mathcal{C})
 \compose,\compose,"composition of functions or relations: g \compose f applies f first, then g (prints a small circle)"
 \concmat \precmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{K})"
 \condcdf,\condcdf{a}{b},"conditional cumulative distribution function F(A | B), \condcdf{A}{B}"
@@ -1283,6 +1285,7 @@ macros,symbol,interpretation
 \vr,\vr,vector r (r̰)
 \vresid,\vresid,"vector of residuals, observed minus predicted outcomes (the negative of the prediction errors \prederr) (prints ε̰̂)"
 \vs,\vs,vector of standard deviations (prints \vecf{\s})
+\vshift,\vshift,a displacement from a chosen point of an affine subspace to another of its points (prints \vecf{s})
 \vT,\vT,time vector T (T̰)
 \vt,\vt,time vector t lowercase (t̰)
 \vth \vparam,\vth,theta parameter vector; or a generic parameter vector (prints \vec{\theta})

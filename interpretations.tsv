@@ -1458,6 +1458,9 @@ name	interpretation
 \halfspaceneg	negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
 \vnormal	a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v})
 \dirmat	a direction matrix: its columns are linearly independent direction vectors that span a hyperplane or affine subspace's directions (prints \matr{D})
+\vshift	a displacement from a chosen point of an affine subspace to another of its points (prints \vecf{s})
+\colspacesym	column space symbol (prints \mathcal{C})
+\colspace	column space of a matrix, the set of all its products with vectors (prints \colspacesym followed by its argument in parentheses)
 \coorddim	dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p)
 \growthfn	growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf	growth function at n points, m_Y(n) (prints \growthfn\paren{n})

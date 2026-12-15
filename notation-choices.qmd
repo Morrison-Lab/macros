@@ -1023,6 +1023,10 @@ for a point $\vx_0$ of it and a matrix $\dirmat$, from `\dirmat`,
 whose $\coorddim - 1$ linearly independent columns span its directions.
 Many texts write that matrix as $V$,
 which here would read as the normal vector $\vnormal$ or a variance.
+The columns span the column space $\colspace{\dirmat}$, from `\colspace` (symbol `\colspacesym`),
+which other texts also write as $\operatorname{col}(A)$ or $\operatorname{im}(A)$.
+A point of the hyperplane is $\vx_0 + \vshift$, from `\vshift`,
+for a displacement $\vshift$ in the hyperplane through the origin with the same normal vector.
 
 The hyperplane sits in $\reals^{\coorddim}$, from `\coorddim`,
 the number of entries of each vector of a real coordinate space.
