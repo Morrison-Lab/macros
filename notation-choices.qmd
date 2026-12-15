@@ -1010,6 +1010,22 @@ without editing the notes.
 Hastie, Tibshirani and Friedman write the hyperplane as $L$, an affine set
 [@hastie2009esl, Section 4.5].
 
+A normal vector of a hyperplane,
+a nonzero vector orthogonal to the difference of every two of its points,
+is $\vnormal$, from `\vnormal`.
+The vector of coefficients $\vcoef$ is one normal vector,
+so a page that states the general definition needs a second name.
+[Wikipedia's "Normal (geometry)"](https://en.wikipedia.org/wiki/Normal_(geometry)) writes a normal vector as a bold n,
+which here would read as a count.
+
+The hyperplane sits in $\reals^{\coorddim}$, from `\coorddim`,
+the number of entries of each vector of a real coordinate space.
+It prints $p$, as `\ninputvars` does,
+but it is a separate macro because a linear algebra page has no input variables:
+the vectors are points, not inputs to a model.
+Many texts write $\reals^n$ instead,
+which here would read as the number of observations $\nobs$.
+
 ## The tolerance in a probability bound {#sec-tolerance-notation}
 
 We write the tolerance in a concentration bound,

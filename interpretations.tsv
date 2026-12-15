@@ -1442,6 +1442,8 @@ name	interpretation
 \hyperplane	hyperplane: the set of points where an affine function is zero (prints \mathcal{H})
 \halfspacepos	positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})
 \halfspaceneg	negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
+\vnormal	a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v})
+\coorddim	dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p)
 \growthfn	growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf	growth function at n points, m_Y(n) (prints \growthfn\paren{n})
 \vcdim	Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
