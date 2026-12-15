@@ -207,6 +207,7 @@ macros,symbol,interpretation
 \condpopriskf,\condpopriskf{a}{b},"conditional (pointwise) risk of a model at an input, R(f | x): the expected loss given the input; its average over the input is the population risk"
 \condPr,\condPr{a}{b},"conditional probability Pr(A | B), \condPr{A}{B}"
 \condVar,\condVar{a}{b},"conditional variance Var(A | B), \condVar{A}{B}"
+\coorddim \inputdim \ninputvars,\coorddim,"dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p); or number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
 \Cor,\Cor{a},correlation function Cor(·)
 \Corf,\Corf{a},correlation function (alias for \Cor)
 \Corr,\Corr{a},correlation Corr(·) applied to argument
@@ -785,7 +786,6 @@ macros,symbol,interpretation
 \indist,\indist,convergence in distribution arrow
 \indold,\indold,independence symbol (legacy Unicode)
 \inprob,\inprob,convergence in probability arrow
-\inputdim \ninputvars,\inputdim,"number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
 \Intcoef,\Intcoef,uppercase regression intercept (B_0)
 \intcoef,\intcoef,regression intercept (β_0)
 \interest,\interest,a parameter of interest (prints \psi)
@@ -1285,7 +1285,7 @@ macros,symbol,interpretation
 \vt,\vt,time vector t lowercase (t̰)
 \vth \vparam,\vth,theta parameter vector; or a generic parameter vector (prints \vec{\theta})
 \vu,\vu,vector u (ṵ)
-\vv,\vv,vector v (v̰)
+\vv \vnormal,\vv,vector v (v̰); or a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v})
 \vw,\vw,weight vector w (w̰)
 \vX,\vX,random vector X (X̰)
 \vx,\vx,vector x (x̰)
