@@ -1510,8 +1510,10 @@ An implicit description writes a set as $\descset = \set{\setelem \in \ambset : 
 the elements of a known set $\ambset$, from `\ambset`, that pass a test $\settest$, from `\settest` and `\settestf`.
 A generative description writes it as $\descset = \set{\setrulef{\setparam} : \setparam \in \setparamset}$:
 what a rule $\setrule$, from `\setrule` and `\setrulef`, builds from each parameter $\setparam$ in a set $\setparamset$.
-The described set is $\descset$, from `\descset`, and a generic element is $\setelem$, from `\setelem`.
-The macros name the roles so that a page can tell the parameter $\setparam$ from a time, or the test $\settest$ from a probability.
+The described set is $\descset$, from `\descset`.
+A generic element is $\setelem$, from `\setelem`.
+The macros name the roles,
+so that a page can tell the parameter $\setparam$ from a time, or the test $\settest$ from a probability.
 
 When a page compares a generative description with an implicit one of the same set,
 it writes them as $\genset$ and $\impset$, from `\genset` and `\impset`,

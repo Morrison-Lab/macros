@@ -68,6 +68,15 @@ EXPECTED = {
     "classification-rates": ["FPRSAMEWIDTH", "FNRSAMEWIDTH", "PPVSAMEWIDTH", "CTRLDIFFWIDTH"],
     # An exponent after \ball rises over a tall argument, and the radius
     # subscript adds width; a body without the radius is the control.
+    # An exponent after the set-description f forms and \colspace rises over
+    # a tall argument, and the role letters compile with scripts.
+    "set-descriptions-exponent": [
+        "SETTESTEXPRISES",
+        "SETRULEEXPRISES",
+        "COLSPACEEXPRISES",
+        "SCRIPTSCOMPILE",
+        "CTRLSTUCK",
+    ],
     "ball-exponent": ["BALLEXPRISES", "BALLRADIUSPRINTED", "CTRLSTUCK", "RADIUSCTRLMISSING"],
     # An exponent after a recurring-term color rises over a tall argument,
     # and the color does not change the width; a singly braced body is the control.
