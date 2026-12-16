@@ -66,8 +66,6 @@ EXPECTED = {
     # \FPR, \FNR and \PPV take a subscript and an exponent like the same
     # letters in \mathrm; a two-letter form is the control.
     "classification-rates": ["FPRSAMEWIDTH", "FNRSAMEWIDTH", "PPVSAMEWIDTH", "CTRLDIFFWIDTH"],
-    # An exponent after \ball rises over a tall argument, and the radius
-    # subscript adds width; a body without the radius is the control.
     # An exponent after the set-description f forms and \colspace rises over
     # a tall argument, and the role letters compile with scripts.
     "set-descriptions-exponent": [
@@ -77,6 +75,8 @@ EXPECTED = {
         "SCRIPTSCOMPILE",
         "CTRLSTUCK",
     ],
+    # An exponent after \ball rises over a tall argument, and the radius
+    # subscript adds width; a body without the radius is the control.
     "ball-exponent": ["BALLEXPRISES", "BALLRADIUSPRINTED", "CTRLSTUCK", "RADIUSCTRLMISSING"],
     # An exponent after a recurring-term color rises over a tall argument,
     # and the color does not change the width; a singly braced body is the control.
