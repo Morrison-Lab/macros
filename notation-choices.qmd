@@ -1030,9 +1030,9 @@ for a displacement $\vshift$ in the hyperplane through the origin with the same 
 The proof that this set is a hyperplane counts the nullity of $\tp{\dirmat}$,
 written $\nullityf{\tp{\dirmat}}$, from `\nullityf` (name `\nullityname`),
 in the same written-out form as $\rankf{\tp{\dirmat}}$ from `\rankf`.
-The lads notes define the nullity in that form.
+The [linear algebra notes](https://morrison-lab.github.io/lads/linear-algebra-rank-nullity.html#def-nullity) define the nullity in that form.
 The short symbol $\nullity$, from `\nullity`, stays for pages that use nullity often;
-some texts write it $\operatorname{null}(A)$ or $\dim \ker A$.
+some texts denote it $\operatorname{null}(A)$ or $\dim \ker A$.
 
 The hyperplane sits in $\reals^{\coorddim}$, from `\coorddim`,
 the number of entries of each vector of a real coordinate space.
