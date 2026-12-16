@@ -919,6 +919,8 @@ macros,symbol,interpretation
 \ntp,\ntp,number of true positives in a confusion matrix (prints n_{T\posclass})
 \ntpof,\ntpof{a},"number of true positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \ntp with the class as a parenthesized superscript)"
 \nulldeviance,\nulldeviance,null deviance: the deviance of the intercept-only model
+\nullityf,\nullityf{a},"matrix nullity applied to argument, written out (prints nullity(...))"
+\nullityname,\nullityname,"matrix nullity operator, written out (prints nullity)"
 \objfn,\objfn,objective function that a fitting procedure minimizes over a model family (prints \mathcal{J})
 \objfnf,\objfnf{a},"value of the objective function at a candidate model, the argument (prints \objfn applied to the argument)"
 \obsmean,\obsmean{a},observed outcome mean μ(a) (given observed exposure a)

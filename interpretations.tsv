@@ -1058,6 +1058,8 @@ name	interpretation
 \diagf	diagonal of matrix applied to argument
 \rank	matrix rank operator (rank)
 \rankf	matrix rank applied to argument
+\nullityname	matrix nullity operator, written out (prints nullity)
+\nullityf	matrix nullity applied to argument, written out (prints nullity(...))
 \vct	matrix vectorization operator (vec)
 \vctf	matrix vectorization applied to argument
 \vcs	matrix strict half-vectorization operator (vecs)

@@ -908,6 +908,8 @@
 \providecommand{\diagf}[1]{{\diag\paren{#1}}}
 \def\rank{\operatorname{rank}}
 \providecommand{\rankf}[1]{{\rank\paren{#1}}}
+\def\nullityname{\operatorname{nullity}}
+\providecommand{\nullityf}[1]{{\nullityname\paren{#1}}}
 \def\vct{\operatorname{vec}}
 \providecommand{\vctf}[1]{{\vct\paren{#1}}}
 \def\vcs{\operatorname{vecs}}
