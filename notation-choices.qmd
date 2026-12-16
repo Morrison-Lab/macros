@@ -1018,6 +1018,22 @@ so a page that states the general definition needs a second name.
 [Wikipedia's "Normal (geometry)"](https://en.wikipedia.org/wiki/Normal_(geometry)) writes a normal vector as a bold n,
 which here would read as a count.
 
+A hyperplane is also the set $\set{\vx_0 + \dirmat \vt : \vt \in \reals^{\coorddim - 1}}$
+for a point $\vx_0$ of it and a matrix $\dirmat$, from `\dirmat`,
+whose $\coorddim - 1$ linearly independent columns span its directions.
+Many texts write that matrix as $V$,
+which here would read as the normal vector $\vnormal$ or a variance.
+The columns span the column space $\colspace{\dirmat}$, from `\colspace` (symbol `\colspacesym`),
+which other texts also write as $\operatorname{col}(A)$ or $\operatorname{im}(A)$.
+A point of the hyperplane is $\vx_0 + \vshift$, from `\vshift`,
+for a displacement $\vshift$ in the hyperplane through the origin with the same normal vector.
+The proof that this set is a hyperplane counts the nullity of $\tp{\dirmat}$,
+written $\nullityf{\tp{\dirmat}}$, from `\nullityf` (name `\nullityname`),
+in the same written-out form as $\rankf{\tp{\dirmat}}$ from `\rankf`.
+The [linear algebra notes](https://morrison-lab.github.io/lads/linear-algebra-rank-nullity.html#def-nullity) define the nullity in that form.
+The short symbol $\nullity$, from `\nullity`, stays for pages that use nullity often;
+some texts denote it $\operatorname{null}(A)$ or $\dim \ker A$.
+
 The hyperplane sits in $\reals^{\coorddim}$, from `\coorddim`,
 the number of entries of each vector of a real coordinate space.
 It prints $p$, as `\ninputvars` does,
@@ -1493,6 +1509,25 @@ The macro `\powerset` prints it, and `\powersetsym` prints the symbol alone.
 `\powerset` names the role, so a reader of the source can tell the power set from the other calligraphic P in these macros, `\distfam`, a family of distributions.
 A set with $n$ elements has $2^n$ subsets, which is why other sources write the power set as $2^A$.
 Some write it with a plain $P(A)$, or with Weierstrass's $\wp(A)$.
+
+## The two descriptions of a set {#sec-set-descriptions}
+
+An implicit description writes a set as $\descset = \set{\setelem \in \ambset : \settestf{\setelem}}$:
+the elements of a known set $\ambset$, from `\ambset`, that pass a test $\settest$, from `\settest` and `\settestf`.
+A generative description writes it as $\descset = \set{\setrulef{\setparam} : \setparam \in \setparamset}$:
+what a rule $\setrule$, from `\setrule` and `\setrulef`, builds from each parameter $\setparam$ in a set $\setparamset$.
+The described set is $\descset$, from `\descset`.
+A generic element is $\setelem$, from `\setelem`.
+The macros name the roles,
+so that a page can tell the parameter $\setparam$ from a time, or the test $\settest$ from a probability.
+
+When a page compares a generative description with an implicit one of the same set,
+it writes them as $\genset$ and $\impset$, from `\genset` and `\impset`,
+so that neither letter suggests that one form is the set's own name.
+A point of the plane in such an example is $\planept$, from `\planept`,
+with horizontal and vertical coordinates $\hcoord$ and $\vcoord$, from `\hcoord` and `\vcoord`.
+These print $x$ and $y$, as `\setelem` and `\outvar` can,
+but a page about a line in the plane uses them as coordinates, not as an element or an outcome.
 
 ## A model and its fitted model {#sec-model-fitted-model}
 

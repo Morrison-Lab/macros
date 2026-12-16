@@ -448,6 +448,20 @@ name	interpretation
 \card	cardinality (number of elements) of a finite set |·|
 \powersetsym	power set symbol 𝒫
 \powerset	power set of a set, the set of all its subsets 𝒫(·)
+\descset	a set that an implicit or generative description describes (prints S)
+\ambset	the known set whose elements an implicit description tests (prints A)
+\settest	the test that picks out an implicit description's elements (prints P)
+\settestf	the test applied to an element, true or false (prints \settest followed by its argument in parentheses)
+\setelem	a generic element of a set (prints x)
+\setrule	the rule that builds a generative description's elements (prints f)
+\setrulef	the element that the rule builds from a parameter value (prints \setrule followed by its argument in parentheses)
+\setparam	a parameter of a generative description (prints t)
+\setparamset	the set a generative description's parameter ranges over (prints T)
+\genset	a set written by a generative description, when it is compared with another description (prints L)
+\impset	a set written by an implicit description, when it is compared with another description (prints M)
+\planept	a generic point of the plane, an ordered pair (prints q)
+\hcoord	the horizontal (first) coordinate of a point of the plane (prints x)
+\vcoord	the vertical (second) coordinate of a point of the plane (prints y)
 \factorial	factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
 \binomial	binomial coefficient, "n choose k" (prints \binom{n}{k})
 \powf	first argument (·) raised to the power of the second argument, with parentheses around the base
@@ -1044,6 +1058,8 @@ name	interpretation
 \diagf	diagonal of matrix applied to argument
 \rank	matrix rank operator (rank)
 \rankf	matrix rank applied to argument
+\nullityname	matrix nullity operator, written out (prints nullity)
+\nullityf	matrix nullity applied to argument, written out (prints nullity(...))
 \vct	matrix vectorization operator (vec)
 \vctf	matrix vectorization applied to argument
 \vcs	matrix strict half-vectorization operator (vecs)
@@ -1443,6 +1459,10 @@ name	interpretation
 \halfspacepos	positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})
 \halfspaceneg	negative open half-space of a hyperplane: the points where the affine function is negative (prints \hyperplane^{-})
 \vnormal	a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v})
+\dirmat	a direction matrix: its columns are linearly independent direction vectors that span a hyperplane or affine subspace's directions (prints \matr{D})
+\vshift	a displacement from a chosen point of an affine subspace to another of its points (prints \vecf{s})
+\colspacesym	column space symbol (prints \mathcal{C})
+\colspace	column space of a matrix, the set of all its products with vectors (prints \colspacesym followed by its argument in parentheses)
 \coorddim	dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p)
 \growthfn	growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf	growth function at n points, m_Y(n) (prints \growthfn\paren{n})

@@ -1,0 +1,41 @@
+---
+title: "Exponent after the set-description and column-space macros"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after the membership test, the rule, the column space and the nullity must rise over a tall argument.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\settestf{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\settestf{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt SETTESTEXPRISES\else SETTESTEXPSTUCK\fi
+\sbox{\withexp}{$\setrulef{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\setrulef{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt SETRULEEXPRISES\else SETRULEEXPSTUCK\fi
+\sbox{\withexp}{$\colspace{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\colspace{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt COLSPACEEXPRISES\else COLSPACEEXPSTUCK\fi
+\sbox{\withexp}{$\nullityf{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\nullityf{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt NULLITYEXPRISES\else NULLITYEXPSTUCK\fi
+```
+
+The role letters and the direction matrix take a subscript and an exponent, and compile.
+
+```{=latex}
+\par$\setrulef{t}_i \quad \dirmat^{-1} \quad \dirmat_{ij}^2 \quad \vshift_j^2 \quad \setparam_i^2 \quad \genset_1 \cup \impset^2 \quad \settestf{\setelem}_k$ SCRIPTSCOMPILE
+```
+
+The rejected form is the control: an unbraced body must not rise, so the test can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{\colspacesym\paren{#1}}
+\sbox{\withexp}{$\unbracedcontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\unbracedcontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```
