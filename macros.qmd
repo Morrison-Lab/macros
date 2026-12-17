@@ -694,6 +694,10 @@
 \providecommand{\avgonf}[2]{{\avgon{#1} \paren{#2}}}
 \providecommand{\lp}[1]{\dprodf{#1}{\vb}}
 \def\lpdp{\lp{\vx}}
+\def\link{g}
+\providecommand{\linkf}[1]{{\link\paren{#1}}}
+\def\invlink{{\link^{-1}}}
+\providecommand{\invlinkf}[1]{{\invlink\paren{#1}}}
 \def\lincomp{\eta}
 \def\odds{\omega}
 \def\OR{\operatorname{OR}}

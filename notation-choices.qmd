@@ -184,6 +184,17 @@ The linear predictor is then $\dprod{\vcoef}{\vpredvar}$ alone.
 Both forms describe the same model.
 When a source writes the linear predictor as $\dprod{\vcoef}{\vpredvar}$, check whether the input vector starts with a constant $1$.
 
+## The link function {#sec-link-function}
+
+A generalized linear model relates the mean of an outcome to the linear predictor through a function called the link function.
+Our convention is to write the link function as $\link$ and its inverse as $\invlink$,
+so the model says $\linkf{\mean} = \dprod{\vcoef}{\vpredvar}$.
+Dobson and Barnett write the link function as $g$ [@dobson4e, Chapter 3],
+and so do Dunn and Smyth [@dunn2018generalized, Chapter 5].
+Some sources name the inverse link instead,
+such as the logistic function for the logit link,
+and call it the mean function or the response function.
+
 ## Counting the layers of a neural network {#sec-counting-layers}
 
 A neural network passes its input through a sequence of layers.
