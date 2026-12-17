@@ -692,6 +692,7 @@ window.Quarto = {
   <li><a href="#sec-binary-labels" id="toc-sec-binary-labels" class="nav-link" data-scroll-target="#sec-binary-labels">Binary labels</a></li>
   <li><a href="#sec-classification-rule" id="toc-sec-classification-rule" class="nav-link" data-scroll-target="#sec-classification-rule">The classification rule</a></li>
   <li><a href="#sec-intercept" id="toc-sec-intercept" class="nav-link" data-scroll-target="#sec-intercept">The intercept</a></li>
+  <li><a href="#sec-link-function" id="toc-sec-link-function" class="nav-link" data-scroll-target="#sec-link-function">The link function</a></li>
   <li><a href="#sec-counting-layers" id="toc-sec-counting-layers" class="nav-link" data-scroll-target="#sec-counting-layers">Counting the layers of a neural network</a></li>
   <li><a href="#sec-dropout-symbols" id="toc-sec-dropout-symbols" class="nav-link" data-scroll-target="#sec-dropout-symbols">Dropout’s rate and keep indicator</a></li>
   <li><a href="#sec-network-weights" id="toc-sec-network-weights" class="nav-link" data-scroll-target="#sec-network-weights">The weights and intercept terms of a neural network</a></li>
@@ -840,6 +841,10 @@ window.Quarto = {
 <p>The number <span class="math inline">\(\coef{0} + \dprod{\vcoef}{\vpredvar}\)</span> is called the linear predictor.</p>
 <p>Writing the intercept separately keeps it visible as its own number. In logistic regression, for example, the logistic function turns the linear predictor into a probability. The intercept then shifts the <a href="https://morrison-lab.github.io/lds/chapters/logistic-regression.html#def-decision-boundary">decision boundary</a>, the set of inputs where the model is undecided between the two classes, while the slopes tilt it.</p>
 <p>Hastie, Tibshirani and Friedman absorb the intercept <span class="citation" data-cites="hastie2009esl">(<a href="#ref-hastie2009esl" role="doc-biblioref">Hastie et al. 2009, sec. 2.3.1</a>, Equation 2.2, p.&nbsp;11)</span>. They include a constant input <span class="math inline">\(1\)</span> in the input vector, and the coefficient vector then also holds the intercept. The linear predictor is then <span class="math inline">\(\dprod{\vcoef}{\vpredvar}\)</span> alone. Both forms describe the same model. When a source writes the linear predictor as <span class="math inline">\(\dprod{\vcoef}{\vpredvar}\)</span>, check whether the input vector starts with a constant <span class="math inline">\(1\)</span>.</p>
+</section>
+<section id="sec-link-function" class="level2">
+<h2 class="anchored" data-anchor-id="sec-link-function">The link function</h2>
+<p>A generalized linear model relates the mean of an outcome to the linear predictor through a function called the link function. Our convention is to write the link function as <span class="math inline">\(\link\)</span> and its inverse as <span class="math inline">\(\invlink\)</span>, so the model says <span class="math inline">\(\linkf{\mean} = \dprod{\vcoef}{\vpredvar}\)</span>. Dobson and Barnett write the link function as <span class="math inline">\(g\)</span> <span class="citation" data-cites="dobson4e">(<a href="#ref-dobson4e" role="doc-biblioref">Dobson and Barnett 2018, chap. 3</a>)</span>, and so do Dunn and Smyth <span class="citation" data-cites="dunn2018generalized">(<a href="#ref-dunn2018generalized" role="doc-biblioref">Dunn and Smyth 2018, chap. 5</a>)</span>. Some sources name the inverse link instead, such as the logistic function for the logit link, and call it the mean function or the response function.</p>
 </section>
 <section id="sec-counting-layers" class="level2">
 <h2 class="anchored" data-anchor-id="sec-counting-layers">Counting the layers of a neural network</h2>
@@ -1485,6 +1490,9 @@ Cover, Thomas M., and Joy A. Thomas. 2006. <em>Elements of Information Theory</e
 </div>
 <div id="ref-dobson4e" class="csl-entry" role="listitem">
 Dobson, Annette J, and Adrian G Barnett. 2018. <em>An Introduction to Generalized Linear Models</em>. 4th ed. CRC press. <a href="https://doi.org/10.1201/9781315182780">https://doi.org/10.1201/9781315182780</a>.
+</div>
+<div id="ref-dunn2018generalized" class="csl-entry" role="listitem">
+Dunn, Peter K, and Gordon K Smyth. 2018. <em>Generalized Linear Models with Examples in <span>R</span></em>. Vol. 53. Springer. <a href="https://doi.org/10.1007/978-1-4419-0118-7">https://doi.org/10.1007/978-1-4419-0118-7</a>.
 </div>
 <div id="ref-goodfellow2014generative" class="csl-entry" role="listitem">
 Goodfellow, Ian, Jean Pouget-Abadie, Mehdi Mirza, et al. 2014. <span>“Generative Adversarial Nets.”</span> <em>Advances in Neural Information Processing Systems</em> 27. <a href="https://papers.nips.cc/paper/5423-generative-adversarial-nets">https://papers.nips.cc/paper/5423-generative-adversarial-nets</a>.
