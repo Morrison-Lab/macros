@@ -1296,6 +1296,23 @@ Our convention is to write the product of two vectors or matrices of the same sh
 The symbol is the usual one for the Hadamard product.
 Some sources write $\circ$ or $\otimes$ instead; we avoid $\otimes$, which also names the Kronecker product.
 
+## Inverse probability weights {#sec-ip-weights}
+
+Our convention is to write an inverse probability weight as $\ipw$, with `\ipw`,
+and a stabilized one as $\sipw$, with `\sipw`.
+The weight of a unit is one over the probability of the exposure it received, given its covariates;
+the stabilized weight multiplies that by the marginal probability of the same exposure.
+A weight computed from a fitted propensity model is an estimate, so it takes the hat:
+$\eipw$, with `\eipw`, and $\esipw$, with `\esipw`.
+A subscript names the unit, as in $\eipw_i$.
+
+The tilde marks stabilization because the stabilized weight is a rescaled version of the same weight,
+and the space above the letter stays free for the hat.
+Hernán and Robins write $W^A$ and $SW^A$ instead [@hernan2020whatif, chap. 12],
+with a superscript naming the exposure;
+other sources write $w$, $w_i$ or $sw_i$.
+We drop the superscript because each of our pages weights for one exposure at a time.
+
 ## A vector of standard deviations {#sec-sd-vector}
 
 We write a vector of standard deviations as $\vs$, with `\vs`, beside the mean vector $\vm$, with `\vm`.
