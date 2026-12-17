@@ -415,6 +415,7 @@ macros,symbol,interpretation
 \EInf \FInf \einf \einfm,\EInf,expected (Fisher) information symbol ℐ; or expected information matrix symbol
 \einff,\einff{a},expected information function ℐ(·)
 \eintcoef,\eintcoef,estimated regression intercept (β̂_0)
+\eipw,\eipw,an estimated inverse probability weight (prints \est{\ipw})
 \ek \ekappa,\ek,estimated kappa κ̂
 \eKoppa \eQoppa,\eKoppa,estimated Koppa Ϙ̂ (estimator-wrapped \Koppa)
 \ekoppa \eqoppa,\ekoppa,estimated koppa ϙ̂ (estimator-wrapped \koppa)
@@ -508,6 +509,7 @@ macros,symbol,interpretation
 \esempf,\esempf{a},empirical survival function estimator Ŝ_emp(·) applied to argument
 \ESEt,\ESEt,"expected squared error operator ESE, of a predicted value or a parameter estimate"
 \eset,\eset,estimated standard error operator ŝe
+\esipw,\esipw,an estimated stabilized inverse probability weight (prints \est{\sipw})
 \eskm,\eskm,Kaplan-Meier survival function estimator Ŝ_KM
 \eskmf,\eskmf{a},Kaplan-Meier survival function estimator Ŝ_KM(·) applied to argument
 \esnaa,\esnaa,Nelson-Aalen survival function estimator Ŝ_NA
@@ -803,6 +805,7 @@ macros,symbol,interpretation
 \iobs,\iobs,"index of an observation, i"
 \iprod,\iprod{a}{b},"inner product ⟨x, y⟩"
 \iprodf,\iprodf{a}{b},inner product (alias for \iprod)
+\ipw,\ipw,an inverse probability weight: one over the probability of the observed exposure given the covariates (prints W)
 \IQR,\IQR,interquartile range operator symbol
 \IQRf,\IQRf{a},interquartile range function IQR(·)
 \iterpoint,\iterpoint{a}{b},point that an iterative algorithm has reached after the given number of steps; takes the point's symbol and the step index (prints #1^{(#2)})
@@ -1123,6 +1126,7 @@ macros,symbol,interpretation
 \simind,\simind,independently distributed relation
 \sinf,\sinf{a},"sine function applied to its argument, sin(·)"
 \siprod,\siprod{a},"self inner product ⟨x, x⟩"
+\sipw,\sipw,a stabilized inverse probability weight: the marginal probability of the observed exposure times \ipw (prints \tilde{\ipw})
 \slack \ciradsym,\slack,an SVM slack variable (prints \xi); or confidence interval radius symbol (ξ)
 \sMAE,\sMAE{a},sample mean absolute error sMAE(·) applied to argument
 \sMAEf,\sMAEf{a},sample mean absolute error sMAE(·) applied to argument (alias for \sMAE)

@@ -628,6 +628,10 @@ name	interpretation
 \pmu	potential outcome mean μ_a (shorthand for \potmean)
 \opi	observed outcome probability π(a) (shorthand for \obsprob)
 \omu	observed outcome mean μ(a) (shorthand for \obsmean)
+\ipw	an inverse probability weight: one over the probability of the observed exposure given the covariates (prints W)
+\sipw	a stabilized inverse probability weight: the marginal probability of the observed exposure times \ipw (prints \tilde{\ipw})
+\eipw	an estimated inverse probability weight (prints \est{\ipw})
+\esipw	an estimated stabilized inverse probability weight (prints \est{\sipw})
 \probit	probit link function
 \oddsf	odds function odds{·}
 \doddsf	derivative of odds function odds′{·}
