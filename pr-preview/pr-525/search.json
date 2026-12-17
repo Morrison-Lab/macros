@@ -557,7 +557,7 @@
     "href": "notation-choices.html#sec-treatment-negative-controls",
     "title": "Notation Choices",
     "section": "Treatment and negative controls",
-    "text": "Treatment and negative controls\nOur convention is to denote the treatment or exposure by \\(\\Trtvar\\), with \\Trtvar, and a value of it by \\(\\trtvar\\), with \\trtvar, matching the treatment history \\(\\trthist{\\tidx}\\). Hernán and Robins also write \\(A\\) (Hernán and Robins 2020, chap. 1); other sources write \\(X\\), \\(T\\), \\(Z\\) or \\(D\\). A negative control outcome is \\(\\Ncout\\), with \\Ncout, a negative control exposure is \\(\\Ncexp\\), with \\Ncexp, and an unmeasured confounder is \\(\\Unmconf\\), with \\Unmconf. Lipsitch and colleagues denote the negative control outcome by \\(N\\) too, but the negative control exposure by \\(B\\) (Lipsitch et al. 2010, fig. 2 and 3)."
+    "text": "Treatment and negative controls\nOur convention is to denote the treatment or exposure by \\(\\Trtvar\\), with \\Trtvar, and a value of it by \\(\\trtvar\\), with \\trtvar, matching the treatment history \\(\\trthist{\\tidx}\\). Hernán and Robins also denote it by \\(A\\) (Hernán and Robins 2020, chap. 1); other sources use \\(X\\), \\(T\\), \\(Z\\) or \\(D\\). A negative control outcome is \\(\\Ncout\\), with \\Ncout, a negative control exposure is \\(\\Ncexp\\), with \\Ncexp, and an unmeasured confounder is \\(\\Unmconf\\), with \\Unmconf. Lipsitch and colleagues denote the negative control outcome by \\(N\\) too, but the negative control exposure by \\(B\\) (Lipsitch et al. 2010, fig. 2 and 3)."
   },
   {
     "objectID": "notation-choices.html#sec-sd-vector",
