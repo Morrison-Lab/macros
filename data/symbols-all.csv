@@ -794,6 +794,8 @@ macros,symbol,interpretation
 \inv,\inv{a},multiplicative inverse (·)^{−1} with parentheses
 \invcb,\invcb{a},inverse with curly braces {·}^{−1}
 \invf \invp,\invf{a},multiplicative inverse (alias for \inv)
+\invlink,\invlink,"inverse link function, which takes the linear predictor back to the mean of the outcome (prints g^{-1})"
+\invlinkf,\invlinkf{a},inverse link function applied to argument (prints g^{-1}(·))
 \invn,\invn{a},inverse of a single symbol with no delimiters (prints \Sigma^{-1} for \invn{\Sigma})
 \invodds,\invodds,inverse odds (alternative notation)
 \invoddsf,\invoddsf{a},inverse odds function (alias)
@@ -831,6 +833,8 @@ macros,symbol,interpretation
 \linefn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
 \lingrad,\lingrad,"linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})"
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
+\link \sfac \fitproc,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g"
+\linkf,\linkf{a},link function applied to argument (prints g(·))
 \littleo,\littleo{a},"little-o asymptotic negligibility applied to its argument (prints o(g), italic)"
 \llexpmean,\llexpmean,log-likelihood expression for exponential mean model
 \llgaus,\llgaus,Gaussian log-likelihood expression
@@ -1110,7 +1114,6 @@ macros,symbol,interpretation
 \setrulef,\setrulef{a},the element that the rule builds from a parameter value (prints \setrule followed by its argument in parentheses)
 \settestf,\settestf{a},"the test applied to an element, true or false (prints \settest followed by its argument in parentheses)"
 \Sf,\Sf{a},survival function S(·) applied to argument
-\sfac \fitproc,\sfac,"the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g"
 \sfacf,\sfacf{a}{b},"the statistic factor evaluated at a statistic value and a parameter, \sfacf{t}{\param} (prints g(t ; \theta))"
 \sigmoidf,\sigmoidf{a},"logistic (sigmoid) function applied to its argument, expit(·)"
 \sign \signt,\sign,sign operator symbol
