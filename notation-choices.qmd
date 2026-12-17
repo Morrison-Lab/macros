@@ -1313,6 +1313,37 @@ with a superscript naming the exposure;
 other sources write $w$, $w_i$ or $sw_i$.
 We drop the superscript because each of our pages weights for one exposure at a time.
 
+## Discrete-time competing events {#sec-competing-events}
+
+Our convention is to denote the index of an interval of follow-up, such as a month, by $\tidx$, with `\tidx`,
+and the last interval at which a risk is evaluated by $\horizon$, with `\horizon`.
+A second index of the same kind, such as the index of a product over earlier intervals, is $\tidxalt$, with `\tidxalt`.
+The indicator that the outcome event has happened by interval $\tidx$ is $\outevent{\tidx}$, with `\outevent`,
+and the indicator for a competing event is $\compevent{\tidx}$, with `\compevent`.
+The outcome under an intervention puts the intervention in a superscript:
+$\outeventunder{\horizon}{\trtvar = 1}$, with `\outeventunder`.
+The cause-specific hazards of the outcome and of the competing event are
+$\cshazf{\tidx}$, with `\cshazf`, and $\compcshazf{\tidx}$, with `\compcshazf`.
+
+The letter $C$ matches `\censhist`: the net risk treats a competing event as censoring and eliminates it,
+which is what $\eventnocens{\horizon}$, with `\eventnocens`, denotes.
+We keep $D$ for the outcome event, as `\eventnocens` already does.
+Young and colleagues denote the outcome by $Y_k$ and the competing event by $D_k$ instead [@young2020competing, sec. 2],
+so check which letter a source gives the event of interest.
+The hazards here are cause-specific, not the subdistribution hazard of Fine and Gray.
+
+## Treatment and negative controls {#sec-treatment-negative-controls}
+
+Our convention is to denote the treatment or exposure by $\Trtvar$, with `\Trtvar`, and a value of it by $\trtvar$, with `\trtvar`,
+matching the treatment history $\trthist{\tidx}$.
+Hernán and Robins also denote it by $A$ [@hernan2020whatif, chap. 1];
+other sources use $X$, $T$, $Z$ or $D$.
+A negative control outcome is $\Ncout$, with `\Ncout`,
+a negative control exposure is $\Ncexp$, with `\Ncexp`,
+and an unmeasured confounder is $\Unmconf$, with `\Unmconf`.
+Lipsitch and colleagues denote the negative control outcome by $N$ too,
+but the negative control exposure by $B$ [@lipsitch2010negative, figs. 2 and 3].
+
 ## A vector of standard deviations {#sec-sd-vector}
 
 We write a vector of standard deviations as $\vs$, with `\vs`, beside the mean vector $\vm$, with `\vm`.

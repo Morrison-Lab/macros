@@ -177,7 +177,7 @@ macros,symbol,interpretation
 \cintf,\cintf{a},"confidence interval as the closed interval of its endpoint statistics (prints \sb{\cilof{x}, \ciupf{x}})"
 \cirad,\cirad,confidence interval radius expression
 \ciradf,\ciradf{a},confidence interval radius with argument
-\ciup,\ciup,upper endpoint statistic of a confidence interval (prints U)
+\ciup \Unmconf,\ciup,upper endpoint statistic of a confidence interval (prints U); or unmeasured confounder (prints U)
 \ciupf,\ciupf{a},upper endpoint statistic of a confidence interval as a function of the data (prints U\paren{x})
 \ckolmf,\ckolmf{a}{b},"conditional Kolmogorov complexity of a string given an input, K(x | n)"
 \classNP,\classNP,complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
@@ -199,6 +199,8 @@ macros,symbol,interpretation
 \colortermc,\colortermc{a},"third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)"
 \colspace,\colspace{a},"column space of a matrix, the set of all its products with vectors (prints \colspacesym followed by its argument in parentheses)"
 \colspacesym,\colspacesym,column space symbol (prints \mathcal{C})
+\compcshazf,\compcshazf{a},cause-specific hazard of the competing event in the interval given as the argument (prints \h^{c}(#1))
+\compevent,\compevent{a},indicator that a competing event has happened by the interval given as the argument (prints C_{#1})
 \compose,\compose,"composition of functions or relations: g \compose f applies f first, then g (prints a small circle)"
 \concmat \precmat,\concmat,"a concentration matrix (precision matrix), the inverse of a covariance matrix (prints \matr{K})"
 \condcdf,\condcdf{a}{b},"conditional cumulative distribution function F(A | B), \condcdf{A}{B}"
@@ -233,6 +235,7 @@ macros,symbol,interpretation
 \cprob,\cprob{a},"complementary probability, the probability 1 - p of the complement (prints p^{\mathsf{c}})"
 \cR \Range \range \riskset,\cR,range / codomain symbol ℛ; or risk set symbol ℛ (survival analysis)
 \crossentropyf,\crossentropyf{a}{b},"cross-entropy of the second distribution relative to the first, H(p, q)"
+\cshazf,\cshazf{a},cause-specific hazard of the outcome event in the interval given as the argument (prints \h(#1))
 \cuhaz \cumhaz,\cuhaz,cumulative hazard symbol Λ
 \cuhazfactorf,\cuhazfactorf{a},cumulative hazard factor function θ_Λ(·)
 \cuhazff \fcuhazf,\cuhazff{a},cumulative hazard factor function (shorthand for \cuhazfactorf)
@@ -608,7 +611,6 @@ macros,symbol,interpretation
 \gram,\gram{a},Gram matrix X′X (alias for \stprod)
 \gray,\gray{a},typeset argument in gray
 \green,\green{a},typeset argument in green
-\groupvar,\groupvar,"group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \growthfn,\growthfn,growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf,\growthfnf{a},"growth function at n points, m_Y(n) (prints \growthfn\paren{n})"
 \h,\h,hazard function symbol h
@@ -777,7 +779,7 @@ macros,symbol,interpretation
 \hy \yh,\hy,"fitted / predicted value ŷ; deprecated, use \ey"
 \icand,\icand,"index of a candidate fitting procedure, l"
 \idmat,\idmat,identity matrix 𝕀
-\ifold,\ifold,"index of a cross-validation fold, j"
+\ifold \tidxalt,\ifold,"index of a cross-validation fold, j; or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j)"
 \iid,\iid,i.i.d. label
 \imgwidth,\imgwidth,"width of an image or feature map, in pixels"
 \inas,\inas,convergence almost surely arrow
@@ -896,6 +898,8 @@ macros,symbol,interpretation
 \NA \naa,\NA,"not-available / missing-value placeholder (text ""NA""); or Nelson-Aalen estimator label (""NA"" subscript)"
 \Nat \bbN,\Nat,"natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints; or blackboard bold N (natural numbers); whether it holds 0 varies by source, so prefer \nonnegints or \posints"
 \NB \NegBin,\NB,Negative Binomial distribution label; or Negative Binomial label (long form)
+\Ncexp,\Ncexp,negative control exposure (prints E)
+\Ncout,\Ncout,negative control outcome (prints N)
 \ndist,\ndist{a},Normal distribution expression N(·)
 \negclass,\negclass,negative class or negative test result in binary classification (prints a minus sign)
 \newoutval,\newoutval,"outcome value of a new observation (fixed), y with subscript star"
@@ -904,10 +908,9 @@ macros,symbol,interpretation
 \newpredvar,\newpredvar,"covariate of a new observation (random), X with subscript star"
 \nfn,\nfn,number of false negatives in a confusion matrix (prints n_{F\negclass})
 \nfnof,\nfnof{a},"number of false negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfn with the class as a parenthesized superscript)"
-\nfolds \classlabel,\nfolds,"number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
 \nfpof,\nfpof{a},"number of false positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfp with the class as a parenthesized superscript)"
-\nheld \nreps,\nheld,"number of observations in a held-out set, m; or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k"
+\nheld \nreps \horizon,\nheld,"number of observations in a held-out set, m; or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k; or the last interval of follow-up at which a risk is evaluated (prints m)"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
@@ -952,6 +955,8 @@ macros,symbol,interpretation
 \orange,\orange{a},typeset argument in orange
 \orf,\orf{a},odds ratio function ϙ_ω(·)
 \outbar,\outbar,sample mean of the outcome values (prints \bar{\outvar})
+\outevent,\outevent{a},indicator that the outcome event has happened by the interval given as the argument (prints D_{#1})
+\outeventunder,\outeventunder{a}{b},indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})
 \Outvar,\Outvar,"outcome variable, random variable (prints Y)"
 \outvar \vcoord,\outvar,"outcome variable, observed value (prints y); or the vertical (second) coordinate of a point of the plane (prints y)"
 \outvari,\outvari,outcome value of the i-th observation (prints \outvar_{\iobs}); \outvari^2 prints its square
@@ -1149,7 +1154,7 @@ macros,symbol,interpretation
 \sRMSEf,\sRMSEf{a},sample root mean squared error sRMSE(·) applied to argument (alias for \sRMSE)
 \sRMSEt,\sRMSEt,"sample root mean squared error operator sRMSE, the estimator of pRMSE (no hat form is needed)"
 \ss \irrerr \resvar \varpar,\ss,variance σ²; or a variance parameter (prints \sigma^2)
-\sscp \ambset \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A; or the known set whose elements an implicit description tests (prints A); or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)"
+\sscp \Trtvar \ambset \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A; or treatment or exposure variable, random variable (prints A); or the known set whose elements an implicit description tests (prints A); or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)"
 \ssdev,\ssdev{a},"sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq"
 \SSE,\SSE,"sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS"
 \ssout,\ssout,centered sum of squares of the outcome values (prints S_{\outvar\outvar})
@@ -1208,6 +1213,7 @@ macros,symbol,interpretation
 \Th \Param \Paramspace \unitthresh,\Th,uppercase Theta (Θ); or a parameter as a random variable (prints \Theta); or a parameter space (prints \Theta); or a neuron's firing threshold (prints \Theta)
 \thmADistMLE,\thmADistMLE,asymptotic normal distribution of the MLE
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
+\tidx \nfolds \classlabel,\tidx,"index of an interval of discrete time, such as a month of follow-up (prints k); or number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
 \tol \iter \setparam,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or a parameter of a generative description (prints t)"
 \tp,\tp{a},transpose of argument x′
@@ -1223,6 +1229,7 @@ macros,symbol,interpretation
 \trf,\trf{a},matrix trace applied to argument
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)
+\trtvar \groupvar,\trtvar,"treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \truemeanf,\truemeanf{a},"true mean function applied to its argument, \mu(·); replaces the deprecated \truemeanfnf"
 \truemeanfnf,\truemeanfnf{a},"true mean function applied to its argument, \mu(·); deprecated, use \truemeanf"
 \truemeansubf,\truemeansubf{a}{b},"true mean function with the subscript given as the first argument, applied to the second argument; with the subscript \Outvar \given \Predvar it is the conditional population mean \condE{\Outvar}{\Predvar = x}"
