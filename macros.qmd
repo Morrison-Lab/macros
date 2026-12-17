@@ -737,6 +737,10 @@
 \def\pmu{\potmean}
 \def\opi{\obsprob}
 \def\omu{\obsmean}
+\def\ipw{W}
+\def\sipw{\tilde{\ipw}}
+\def\eipw{\est{\ipw}}
+\def\esipw{\est{\sipw}}
 \def\probit{\operatorname{probit}}
 \providecommand{\oddsf}[1]{{\oddst\cb{#1}}}
 \providecommand{\doddsf}[1]{{{\oddst}'\cb{#1}}}

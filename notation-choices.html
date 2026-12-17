@@ -734,6 +734,7 @@ window.Quarto = {
   <li><a href="#sec-scalar-latent" id="toc-sec-scalar-latent" class="nav-link" data-scroll-target="#sec-scalar-latent">A scalar latent variable</a></li>
   <li><a href="#sec-diffusion-symbols" id="toc-sec-diffusion-symbols" class="nav-link" data-scroll-target="#sec-diffusion-symbols">The symbols of a diffusion model</a></li>
   <li><a href="#sec-entrywise-product" id="toc-sec-entrywise-product" class="nav-link" data-scroll-target="#sec-entrywise-product">The entrywise product</a></li>
+  <li><a href="#sec-ip-weights" id="toc-sec-ip-weights" class="nav-link" data-scroll-target="#sec-ip-weights">Inverse probability weights</a></li>
   <li><a href="#sec-sd-vector" id="toc-sec-sd-vector" class="nav-link" data-scroll-target="#sec-sd-vector">A vector of standard deviations</a></li>
   <li><a href="#sec-brace-delimited-forms" id="toc-sec-brace-delimited-forms" class="nav-link" data-scroll-target="#sec-brace-delimited-forms">An exponent on a function with built-in delimiters</a></li>
   <li><a href="#sec-inverse-single-symbol" id="toc-sec-inverse-single-symbol" class="nav-link" data-scroll-target="#sec-inverse-single-symbol">The inverse of a single symbol</a></li>
@@ -1225,6 +1226,11 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="sec-entrywise-product">The entrywise product</h2>
 <p>Our convention is to write the product of two vectors or matrices of the same shape, entry by entry, as <span class="math inline">\(\vecf{a} \hadamard \vecf{b}\)</span>, with <code>\hadamard</code>. The symbol is the usual one for the Hadamard product. Some sources write <span class="math inline">\(\circ\)</span> or <span class="math inline">\(\otimes\)</span> instead; we avoid <span class="math inline">\(\otimes\)</span>, which also names the Kronecker product.</p>
 </section>
+<section id="sec-ip-weights" class="level2">
+<h2 class="anchored" data-anchor-id="sec-ip-weights">Inverse probability weights</h2>
+<p>Our convention is to write an inverse probability weight as <span class="math inline">\(\ipw\)</span>, with <code>\ipw</code>, and a stabilized one as <span class="math inline">\(\sipw\)</span>, with <code>\sipw</code>. The weight of a unit is one over the probability of the exposure it received, given its covariates; the stabilized weight multiplies that by the marginal probability of the same exposure. A weight computed from a fitted propensity model is an estimate, so it takes the hat: <span class="math inline">\(\eipw\)</span>, with <code>\eipw</code>, and <span class="math inline">\(\esipw\)</span>, with <code>\esipw</code>. A subscript names the unit, as in <span class="math inline">\(\eipw_i\)</span>.</p>
+<p>The tilde marks stabilization because the stabilized weight is a rescaled version of the same weight, and the space above the letter stays free for the hat. Hernán and Robins write <span class="math inline">\(W^A\)</span> and <span class="math inline">\(SW^A\)</span> instead <span class="citation" data-cites="hernan2020whatif">(<a href="#ref-hernan2020whatif" role="doc-biblioref">Hernán and Robins 2020, chap. 12</a>)</span>, with a superscript naming the exposure; other sources write <span class="math inline">\(w\)</span>, <span class="math inline">\(w_i\)</span> or <span class="math inline">\(sw_i\)</span>. We drop the superscript because each of our pages weights for one exposure at a time.</p>
+</section>
 <section id="sec-sd-vector" class="level2">
 <h2 class="anchored" data-anchor-id="sec-sd-vector">A vector of standard deviations</h2>
 <p>We write a vector of standard deviations as <span class="math inline">\(\vs\)</span>, with <code>\vs</code>, beside the mean vector <span class="math inline">\(\vm\)</span>, with <code>\vm</code>. A variational autoencoder’s encoder gives both, one entry per entry of the code. Some sources write <span class="math inline">\(\boldsymbol{\sigma}\)</span> in bold instead; our vector mark follows <a href="#sec-vector-mark">The vector mark</a>.</p>
@@ -1499,6 +1505,9 @@ Goodfellow, Ian, Jean Pouget-Abadie, Mehdi Mirza, et al. 2014. <span>“Generati
 </div>
 <div id="ref-hastie2009esl" class="csl-entry" role="listitem">
 Hastie, Trevor, Robert Tibshirani, and Jerome Friedman. 2009. <em>The Elements of Statistical Learning: Data Mining, Inference, and Prediction</em>. 2nd ed. Springer. <a href="https://hastie.su.domains/ElemStatLearn/">https://hastie.su.domains/ElemStatLearn/</a>.
+</div>
+<div id="ref-hernan2020whatif" class="csl-entry" role="listitem">
+Hernán, Miguel A., and James M. Robins. 2020. <em>Causal Inference: What If</em>. Chapman &amp; Hall/CRC. <a href="https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/">https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/</a>.
 </div>
 <div id="ref-ho2020denoising" class="csl-entry" role="listitem">
 Ho, Jonathan, Ajay Jain, and Pieter Abbeel. 2020. <span>“Denoising Diffusion Probabilistic Models.”</span> <em>Advances in Neural Information Processing Systems</em> 33: 6840–51. <a href="https://arxiv.org/abs/2006.11239">https://arxiv.org/abs/2006.11239</a>.
