@@ -1336,8 +1336,8 @@ The hazards here are cause-specific, not the subdistribution hazard of Fine and 
 
 Our convention is to denote the treatment or exposure by $\Trtvar$, with `\Trtvar`, and a value of it by $\trtvar$, with `\trtvar`,
 matching the treatment history $\trthist{\tidx}$.
-Hernán and Robins also write $A$ [@hernan2020whatif, chap. 1];
-other sources write $X$, $T$, $Z$ or $D$.
+Hernán and Robins also denote it by $A$ [@hernan2020whatif, chap. 1];
+other sources use $X$, $T$, $Z$ or $D$.
 A negative control outcome is $\Ncout$, with `\Ncout`,
 a negative control exposure is $\Ncexp$, with `\Ncexp`,
 and an unmeasured confounder is $\Unmconf$, with `\Unmconf`.
