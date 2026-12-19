@@ -1668,7 +1668,7 @@
 \def\Epredval{{\Expfc{\trainset}{\predval}}}
 \providecommand{\candfnset}[1]{\mathcal{G}_{#1}}
 \def\ncand{L}
-\def\icand{l}
+\def\icand{\model}
 \def\selcand{\hat{\icand}}
 \def\nfolds{k}
 \def\ifold{j}
