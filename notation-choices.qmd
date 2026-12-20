@@ -1282,6 +1282,30 @@ Additive attention writes the query as a decoder state $\vecf{s}$
 and both the key and the value as one encoder state $\vecf{h}$,
 since there the keys and the values were the same vectors [@bahdanau2015neural, Section 3.1].
 
+## Gates of a recurrent layer {#sec-gate-symbols}
+
+A long short-term memory layer keeps a cell state $\vcellval_t$ beside its hidden state $\vhidval_t$,
+and three gates decide how the cell state changes at each step:
+the forget gate $\vforgetgate_t$, the input gate $\vinputgate_t$ and the output gate $\voutputgate_t$,
+from `\vforgetgate`, `\vinputgate` and `\voutputgate`.
+The candidate state that the input gate admits is $\vcandval_t$, from `\vcandval`.
+A gated recurrent unit has an update gate $\vupdategate_t$ and a reset gate $\vresetgate_t$, from `\vupdategate` and `\vresetgate`.
+Each vector macro is built on a scalar macro for one coordinate, such as `\forgetgate` for $\forgetgate$,
+so the letter is set in one place.
+
+The weights of a gate take the gate's scalar symbol as subscript:
+`\gateinwt{\forgetgate}` prints $\gateinwt{\forgetgate}$ for the weights on the input,
+`\gatehidwt{\forgetgate}` prints $\gatehidwt{\forgetgate}$ for the weights on the previous hidden state,
+and `\gatebias{\forgetgate}` prints $\gatebias{\forgetgate}$ for the intercept vector.
+The weight matrices print bold through `\matr`, as the hidden-to-hidden weight matrix $\hidwt$ does.
+The candidate's weights take the cell symbol, as in $\gateinwt{\cellval}$.
+
+The letters are the initials of the gate names.
+The forget gate was added to the layer after its introduction [@hochreiter1997lstm; @gers2000forget].
+The macros name the role rather than the letter,
+so a page's source can tell the forget gate $\vforgetgate_t$ from a density or a model,
+which the notes once also wrote with $f$ ([lds#4168](https://github.com/Morrison-Lab/lds/issues/4168)).
+
 ## The positional encoding {#sec-posenc-symbol}
 
 A positional encoding maps a token's position $p$ in a sequence to a vector of the model's width, which a Transformer adds to the token's embedding.
