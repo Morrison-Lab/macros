@@ -172,6 +172,7 @@ macros,symbol,interpretation
 \cds,\cds,centered ellipsis (⋯)
 \ceil,\ceil{a},ceiling function (alias for \ceiling)
 \ceiling,\ceiling{a},ceiling function ⌈·⌉
+\cellval \classrule,\cellval,"value of one coordinate of the cell state of a long short-term memory layer (prints c); or a classification rule, which maps features to a class (prints c)"
 \censhist,\censhist{a},censoring history through time k (prints \bar{C}_k)
 \censvalhist,\censvalhist{a},a censoring-history value through time k (prints \bar{c}_k)
 \cent,\cent{a},mark for the centered version of the argument (the data with its mean subtracted)
@@ -191,7 +192,6 @@ macros,symbol,interpretation
 \classfeatdensf,\classfeatdensf{a}{b}{c},"naive Bayes density of input variable #2 in class #1, at the value #3 (prints \classfeatdens{#1}{#2}\paren{#3})"
 \classNP,\classNP,complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
 \classP \projmap,\classP,"complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright); or linear projection map, which takes an input vector to its lower-dimensional projection (prints an upright capital P)"
-\classrule,\classrule,"a classification rule, which maps features to a class (prints c)"
 \classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
 \clusterassign,\clusterassign,"cluster-assignment function (the encoder) of a clustering method such as k-means, C"
 \clusterassignf,\clusterassignf{a},"cluster assigned to the argument, C applied to it"
@@ -609,6 +609,9 @@ macros,symbol,interpretation
 \gammafn,\gammafn,the gamma function (prints \Gamma)
 \ganval \Chisqvar,\ganval,"a GAN's value function, which the discriminator maximizes and the generator minimizes (prints V); or a random variable with a chi-square distribution, as in the t and F constructions (prints V)"
 \ganvalf,\ganvalf{a}{b},"a GAN's value for a discriminator and a generator (prints V(·, ·))"
+\gatebias,\gatebias{a},intercept vector of the gate given as the argument (prints \vecf{b} with the argument as subscript)
+\gatehidwt,\gatehidwt{a},hidden-to-gate weight matrix of the gate given as the argument (prints bold U with the argument as subscript)
+\gateinwt,\gateinwt{a},input-to-gate weight matrix of the gate given as the argument (prints bold W with the argument as subscript)
 \Gaus,\Gaus,Gaussian distribution label
 \gd \kron \step \event \tolin \backerr \errfrac \keepind \failprob \truthind \mahaldist,\gd,"Greek letter delta (δ); or Kronecker delta; write \kron_{ij} (prints \delta); or an optimization step (scalar) (prints \delta); or an event indicator (1 = event, 0 = censored) (prints \delta); or an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta); or a backpropagation error signal (prints \delta); or fraction of a received word's positions that are corrupted, delta; or dropout keep indicator: 1 if dropout keeps a unit and 0 if it drops it (prints \delta); or failure probability delta of a probabilistic bound (one minus the confidence level); or a 0/1 truth indicator written delta(condition) (prints \delta); or a Mahalanobis distance value (prints \delta)"
 \gen,\gen,"a GAN's generator, the network that maps noise to a made-up point (prints G)"
@@ -821,7 +824,7 @@ macros,symbol,interpretation
 \invodds,\invodds,inverse odds (alternative notation)
 \invoddsf,\invoddsf{a},inverse odds function (alias)
 \invsb,\invsb{a},inverse with square brackets [·]^{−1}
-\iobs,\iobs,"index of an observation, i"
+\iobs \inputgate,\iobs,"index of an observation, i; or value of one coordinate of the input gate of a long short-term memory layer (prints i)"
 \iprod,\iprod{a}{b},"inner product ⟨x, y⟩"
 \iprodf,\iprodf{a}{b},inner product (alias for \iprod)
 \ipw,\ipw,an inverse probability weight: one over the probability of the observed exposure given the covariates (prints W)
@@ -841,7 +844,7 @@ macros,symbol,interpretation
 \Koppa \Qoppa \Ratio,\Koppa,archaic Greek letter Koppa Ϙ (uppercase; capital quotient/ratio symbol); or capital ratio symbol Ϙ (\Koppa)
 \koppa \qoppa \ratio,\koppa,"archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios); or generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)"
 \l \gl \lam \eigval \regpar \tuning \lagmult \lebesgue \nuisance,\l,Greek letter lambda (λ); or an eigenvalue (prints \lambda); or a regularization penalty (tuning) parameter (prints \lambda); or a generic tuning parameter (prints \lambda); or a Lagrange multiplier (prints \lambda); or Lebesgue measure (prints \lambda); or a nuisance parameter (prints \lambda)
-\latent,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z)"
+\latent \updategate,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z); or value of one coordinate of the update gate of a gated recurrent unit (prints z)"
 \lds,\lds,lower ellipsis (…)
 \lev \leverage,\lev{a},"leverage h_i of observation i (diagonal of the hat matrix); or leverage of the observation given as the argument, h with the observation as subscript"
 \levelsetof,\levelsetof{a}{b},"level set of the function given as the second argument at the value given as the first, the preimage of that single value (prints f^{-1}({c}))"
@@ -974,6 +977,7 @@ macros,symbol,interpretation
 \outbar,\outbar,sample mean of the outcome values (prints \bar{\outvar})
 \outevent,\outevent{a},indicator that the outcome event has happened by the interval given as the argument (prints D_{#1})
 \outeventunder,\outeventunder{a}{b},indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})
+\outputgate,\outputgate,value of one coordinate of the output gate of a long short-term memory layer (prints o)
 \Outvar,\Outvar,"outcome variable, random variable (prints Y)"
 \outvar \vcoord,\outvar,"outcome variable, observed value (prints y); or the vertical (second) coordinate of a point of the plane (prints y)"
 \outvari,\outvari,outcome value of the i-th observation (prints \outvar_{\iobs}); \outvari^2 prints its square
@@ -1080,6 +1084,7 @@ macros,symbol,interpretation
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
 \remainderf,\remainderf{a}{b},remainder of the first argument on division by the second: \remainderf{a}{n} is a mod n (prints a \bmod n)
 \renyientropyf,\renyientropyf{a}{b},"Rényi entropy of the given order of a random variable, H_α(X)"
+\resetgate,\resetgate,value of one coordinate of the reset gate of a gated recurrent unit (prints r)
 \Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
@@ -1142,7 +1147,7 @@ macros,symbol,interpretation
 \SEtilde,\SEtilde{a},standard error with tilde applied to argument
 \SEtildef,\SEtildef{a},standard error with tilde applied to argument (alias for \SEtilde)
 \SEtildet,\SEtildet,standard error operator with tilde
-\setrule,\setrule,the rule that builds a generative description's elements (prints f)
+\setrule \forgetgate,\setrule,the rule that builds a generative description's elements (prints f); or value of one coordinate of the forget gate of a long short-term memory layer (prints f)
 \setrulef,\setrulef{a},the element that the rule builds from a parameter value (prints \setrule followed by its argument in parentheses)
 \settestf,\settestf{a},"the test applied to an element, true or false (prints \settest followed by its argument in parentheses)"
 \Sf,\Sf{a},survival function S(·) applied to argument
@@ -1267,7 +1272,7 @@ macros,symbol,interpretation
 \tvdistf,\tvdistf{a}{b},"total variation distance between two distributions, d_TV(p, q)"
 \ub,\ub{a},underbrace shorthand (alias for \underbrace)
 \ubf \dims,\ubf{a}{b},"underbrace with subscript label \underbrace{·}_{label}; or underbrace annotation labeling an expression with its dimensions, e.g. \dims{X}{n \times p}"
-\ubound,\ubound,an upper bound of a set (u)
+\ubound \candval,\ubound,an upper bound of a set (u); or value of one coordinate of the candidate state of a gated recurrent layer (prints u)
 \union,\union,"set union (prints a cup, ∪)"
 \V,\V,variance operator symbol Var
 \v \vec,\v{a},vector notation (undertilde style)
@@ -1286,8 +1291,10 @@ macros,symbol,interpretation
 \varsymf,\varsymf{a},"short variance operator applied to a random variable, like \E (prints \varsym with its argument in square brackets)"
 \vb \vbeta \vcoef,\vb,beta coefficient vector
 \vc,\vc{a},bold vector notation for argument
+\vcandval,\vcandval,candidate state vector of a gated recurrent layer (prints \vecf{u})
 \vcdim,\vcdim,Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
 \vcdimf,\vcdimf{a},"VC dimension of a model family, d_VC(·)"
+\vcellval,\vcellval,cell state vector of a long short-term memory layer (prints \vecf{c})
 \vch,\vch,matrix half-vectorization operator (vech)
 \vchf,\vchf{a},matrix half-vectorization applied to argument
 \vconst,\vconst,constant vector c (c̰)
@@ -1303,9 +1310,11 @@ macros,symbol,interpretation
 \veoutvar \vpredval,\veoutvar,vector of predicted outcomes (prints a tilde under ŷ)
 \veps \vlsresid,\veps,"the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors; or a vector of residuals written as epsilon (prints \vec{\varepsilon})"
 \vepsilon \vhidgrad,\vepsilon,vector ϵ (ϵ̰); see also \veps for an error vector; or the gradient of the loss with respect to a hidden layer's output (prints \vecf{\epsilon})
+\vforgetgate,\vforgetgate,forget gate vector of a long short-term memory layer (prints \vecf{f})
 \vg,\vg,"vector g, such as a gradient (g̰)"
 \vh,\vh,"vector h, such as hidden-unit values (h̰)"
 \vhidval,\vhidval,"vector of hidden-unit values (or a recurrent network's hidden state), h̰"
+\vinputgate,\vinputgate,input gate vector of a long short-term memory layer (prints \vecf{i})
 \violet,\violet{a},typeset argument in violet
 \vlagmult,\vlagmult,a vector of Lagrange multipliers (prints \vecf{\lambda})
 \vm,\vm,mean vector (μ-vector)
@@ -1316,6 +1325,7 @@ macros,symbol,interpretation
 \vNoise,\vNoise,a vector of noise random variables (prints \vecf{\Noise})
 \vnoise,\vnoise,a vector of realized noise values (prints \vecf{\noise})
 \vone,\vone,vector of ones
+\voutputgate,\voutputgate,output gate vector of a long short-term memory layer (prints \vecf{o})
 \vOutvar,\vOutvar,random vector of outcomes (prints Y̰)
 \voutvar,\voutvar,vector of observed outcomes (prints y̰)
 \vp,\vp,"vector p, such as a probability distribution (p̰)"
@@ -1326,6 +1336,7 @@ macros,symbol,interpretation
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
 \vq \attnquery,\vq,"vector q, such as a second probability distribution (q̰); or an attention query vector (prints \vecf{q})"
 \vr,\vr,vector r (r̰)
+\vresetgate,\vresetgate,reset gate vector of a gated recurrent unit (prints \vecf{r})
 \vresid,\vresid,"vector of residuals, observed minus predicted outcomes (the negative of the prediction errors \prederr) (prints ε̰̂)"
 \vs,\vs,vector of standard deviations (prints \vecf{\s})
 \vshift,\vshift,a displacement from a chosen point of an affine subspace to another of its points (prints \vecf{s})
@@ -1333,6 +1344,7 @@ macros,symbol,interpretation
 \vt,\vt,time vector t lowercase (t̰)
 \vth \vparam,\vth,theta parameter vector; or a generic parameter vector (prints \vec{\theta})
 \vu,\vu,vector u (ṵ)
+\vupdategate,\vupdategate,update gate vector of a gated recurrent unit (prints \vecf{z})
 \vv \vnormal \attnvalue,\vv,vector v (v̰); or a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v}); or an attention value vector (prints \vecf{v})
 \vw,\vw,weight vector w (w̰)
 \vX,\vX,random vector X (X̰)
