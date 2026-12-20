@@ -43,7 +43,7 @@ macros,symbol,interpretation
 \bestmod,\bestmod,best-in-family model h*: the member of the model family closest to the target function
 \bestmodf,\bestmodf{a},"best-in-family model applied to its argument, h*(·)"
 \bestpredfn,\bestpredfn,"best prediction function m*: the conditional mean of the outcome given the inputs, which minimizes the squared-error risk"
-\bestpredfnf,\bestpredfnf{a},"best prediction function applied to its argument, f*(·)"
+\bestpredfnf,\bestpredfnf{a},best prediction function applied to its argument (prints \bestpredfn\paren{·})
 \bfA,\bfA,bold Roman capital letter A
 \bfa,\bfa,bold Roman lowercase letter a
 \bfalpha,\bfalpha,bold Greek lowercase letter alpha
@@ -425,9 +425,9 @@ macros,symbol,interpretation
 \el,\el,estimated lambda λ̂
 \emean,\emean,an estimated mean (forward-looking form) (prints \est{\mean})
 \emodmem,\emodmem,fitted model: estimate of a member of a model family (via \est)
-\emodmemat \emodmemof,\emodmemat{a},"fitted model indexed by the input value, which is the subscript (stochastic-process style), h-hat_x (via \est); or fitted model with its model family as subscript (via \est)"
-\emodmematf,\emodmematf{a}{b},"fitted model indexed by the input value in the subscript, applied to the data set in parentheses, h-hat_x(D) (via \est)"
-\emodmemf,\emodmemf{a},"fitted model applied to its argument (via \est), h-hat(·)"
+\emodmemat \emodmemof,\emodmemat{a},"fitted model indexed by the input value, which is the subscript (stochastic-process style; prints \emodmem with subscript x); or fitted model with its model family as subscript (via \est)"
+\emodmematf,\emodmematf{a}{b},"fitted model indexed by the input value in the subscript, applied to the data set in parentheses (prints \emodmem_{x}\paren{\dataset})"
+\emodmemf,\emodmemf{a},fitted model applied to its argument (prints \emodmem\paren{·})
 \emp,\emp,"empirical estimator label (""emp"" subscript)"
 \emprisk \epoprisk,\emprisk,estimated population risk R̂ (via \est); the empirical risk
 \empriskf,\empriskf{a},empirical risk function R̂(·) (alias for \epopriskf)
@@ -611,8 +611,8 @@ macros,symbol,interpretation
 \gram,\gram{a},Gram matrix X′X (alias for \stprod)
 \gray,\gray{a},typeset argument in gray
 \green,\green{a},typeset argument in green
-\growthfn,\growthfn,growth function Pi_Y (prints \Pi_{\predfam}): the most labelings of n points that the prediction function family can produce
-\growthfnf,\growthfnf{a},"growth function at n points, m_Y(n) (prints \growthfn\paren{n})"
+\growthfn,\growthfn,"growth function, capital Pi with the prediction function family as subscript (prints \Pi_{\predfam}): the most labelings of n points that the prediction function family can produce"
+\growthfnf,\growthfnf{a},growth function at n points (prints \growthfn\paren{n})
 \h,\h,hazard function symbol h
 \H \entropy \crossentropy \renyientropy,\H,cumulative hazard function symbol H; or Shannon entropy symbol H; or cross-entropy symbol H (prints \entropy); or Rényi entropy symbol (prints \entropy; give it the order as a subscript)
 \hadamard,\hadamard,entrywise (Hadamard) product of two vectors or matrices (prints ⊙)
@@ -695,7 +695,7 @@ macros,symbol,interpretation
 \hkoppa \hqoppa,\hkoppa,"estimated koppa ϙ̂ (hat-wrapped \koppa); deprecated, use \ekoppa"
 \hl,\hl,"estimated lambda λ̂; deprecated, use \el"
 \hmodmem,\hmodmem,"fitted model (hat-wrapped \modmem), legacy form; deprecated, use \emodmem"
-\hmodmemf,\hmodmemf{a},"fitted model applied to its argument (hat-wrapped), h-hat(·); deprecated, use \emodmemf"
+\hmodmemf,\hmodmemf{a},"fitted model applied to its argument (hat-wrapped, prints \hat{\modmem}\paren{·}); deprecated, use \emodmemf"
 \hmodmemof,\hmodmemof{a},"fitted model with its model family as subscript (hat-wrapped); deprecated, use \emodmemof"
 \hMSE,\hMSE{a},"estimated mean squared error applied to argument (legacy \hat form); deprecated, use \eMSE"
 \hMSEf,\hMSEf{a},"estimated mean squared error applied to argument (alias for \hMSE); deprecated, use \eMSEf"
@@ -879,8 +879,8 @@ macros,symbol,interpretation
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
 \modelfam \hyperplane,\modelfam,"model family (hypothesis class) H: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is \distfam); or hyperplane: the set of points where an affine function is zero (prints \mathcal{H})"
-\modmemf,\modmemf{a},"generic member of a model family applied to its argument, h(·)"
-\modmemof,\modmemof{a},"member (or fit) h of the model family given as the argument, h with the family as subscript"
+\modmemf,\modmemf{a},generic member of a model family applied to its argument (prints \modmem\paren{·})
+\modmemof,\modmemof{a},member (or fit) of the model family given as the argument (prints \modmem with the family as subscript)
 \ModResid \modresid \ModResidual \modresidual,\ModResid,modified residual ε̂*
 \moutvar,\moutvar,"outcome matrix: the outcome vectors of all n observations, one per row (prints bold Y, like \mpredvar prints bold X)"
 \mpredvar,\mpredvar,"input matrix: the predictor vectors of all n observations, one per row (prints bold X, like \mX, the usual textbook form)"
@@ -909,7 +909,7 @@ macros,symbol,interpretation
 \nfnof,\nfnof{a},"number of false negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfn with the class as a parenthesized superscript)"
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
 \nfpof,\nfpof{a},"number of false positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfp with the class as a parenthesized superscript)"
-\nheld \nreps \modmem \predfn \horizon,\nheld,"number of observations in a held-out set, m; or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k; or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m); or the last interval of follow-up at which a risk is evaluated (prints m)"
+\nheld \nreps \modmem \predfn \horizon,\nheld,"number of observations in a held-out set (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model)"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"

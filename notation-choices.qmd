@@ -39,9 +39,11 @@ A loss scores this function's predictions, so the [total loss](#sec-compose-symb
 -   Before 2026-12-19 the member of a model family printed $h$, the learning-theory letter for a hypothesis, and the prediction function printed $f$, as in ISL and ESL.
     Two letters for one object broke the [consistency rule](#sec-compose-symbols).
     Readers will still meet $h$ in learning-theory texts and $f$ or $\hat{f}$ in ISL and ESL.
--   The growth function moved from $m_{\predfam}$ to $\growthfn$, as in Mohri, Rostamizadeh and Talwalkar's *Foundations of Machine Learning*, because $m_{\predfam}$ would read as a model indexed by its family.
+-   The growth function moved from $m_{\predfam}$ to $\growthfn$, because $m_{\predfam}$ would read as a model indexed by its family.
 -   Three counts still print $m$: the number of replicates `\nreps`, the forecast horizon `\horizon` and the number of held-out points `\nheld`.
-    None of them appears in the lds notes, and a page that needs one beside a model should pick a different letter for the count.
+    None of them appears in the lds notes (checked 2026-12-19), so the overlap was accepted when $m$ was chosen; each one's row in `interpretations.tsv` points here.
+    A page that needs one of them beside a model should pick a different letter for the count.
+    The letter for the family, and for the model as a whole, is still open in [lds#4167](https://github.com/Morrison-Lab/lds/issues/4167).
 
 ## The vector mark {#sec-vector-mark}
 
