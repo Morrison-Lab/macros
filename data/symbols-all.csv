@@ -1215,6 +1215,8 @@ macros,symbol,interpretation
 \tidx \nfolds \classlabel,\tidx,"index of an interval of discrete time, such as a month of follow-up (prints k); or number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
 \tol \iter \setparam,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or a parameter of a generative description (prints t)"
+\totloss,\totloss,"total loss, the sum of the losses over a data set (prints \sumof{\loss}, s_L)"
+\totlossf,\totlossf{a},"total loss applied to its arguments, s_L(·)"
 \tp,\tp{a},transpose of argument x′
 \TPR,\TPR,"true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)"
 \tprod \ccprod,\tprod{a}{b},"transpose-based product x′y; or column-column (cross-product) matrix product A′B: entry (i, j) is column i of A dotted with column j of B (prints \tp{A} B)"
