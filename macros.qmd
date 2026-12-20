@@ -192,12 +192,12 @@
 \def\halfspaceneg{{\hyperplane^{-}}}
 \def\vnormal{\vecf{v}}
 \def\coorddim{p}
-\def\growthfn{m_{\predfam}}
+\def\growthfn{\Pi_{\predfam}}
 \providecommand{\growthfnf}[1]{{\growthfn\paren{#1}}}
 \def\vcdim{d_{\mathrm{VC}}}
 \providecommand{\vcdimf}[1]{{\vcdim\paren{#1}}}
 \def\failprob{\delta}
-\def\modmem{h}
+\def\modmem{m}
 \providecommand{\modmemf}[1]{{\modmem\paren{#1}}}
 \providecommand{\modmemof}[1]{\modmem_{#1}}
 \def\nobs{n}
@@ -1748,7 +1748,7 @@
 \def\truenulls{\mathcal{I}_0}
 \providecommand{\preimage}[2]{{{#1}^{-1}\paren{#2}}}
 \providecommand{\levelsetof}[2]{{\preimage{#2}{\cb{#1}}}}
-\def\predfn{f}
+\def\predfn{\modmem}
 \def\epredfn{\est{\predfn}}
 \providecommand{\predfnf}[1]{{\predfn\paren{#1}}}
 \providecommand{\epredfnf}[1]{{\epredfn\paren{#1}}}
