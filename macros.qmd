@@ -1441,6 +1441,13 @@
 \def\Rvar{X}
 \def\Stdgauss{Z}
 \def\Chisqvar{V}
+\def\Rmat{\matr{X}}
+\def\rmat{\matr{x}}
+\def\meanmat{\matr{M}}
+\def\rowcov{\matr{U}}
+\def\colcov{\matr{V}}
+\def\nrows{n}
+\def\ncols{p}
 \def\predbar{\smean{\predvar}}
 \def\outbar{\smean{\outvar}}
 \def\rvarbar{\smean{\rvar}}
