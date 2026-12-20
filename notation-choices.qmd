@@ -2081,4 +2081,4 @@ and the F construction takes two independent ones, $\Chisqvar_1$ and $\Chisqvar_
 Most texts write $Z$ for the first, as we do, and $U$, $V$ or $W$ for the second.
 
 The circle constant is $\circconst$, from `\circconst`,
-so a density such as the t density writes $\sqrt{\df \circconst}$ with a macro, as it writes Euler's number $\euler$ with `\euler`.
+so the formula for the t density writes $\sqrt{\df \circconst}$ with a macro, as formulas write Euler's number $\euler$ with `\euler`.
