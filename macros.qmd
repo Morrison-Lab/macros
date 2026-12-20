@@ -1297,6 +1297,8 @@
 \providecommand{\targeterrf}[1]{{\targeterr\paren{#1}}}
 \def\emprisk{\epoprisk}
 \def\empriskf{\epopriskf}
+\def\totloss{C}
+\providecommand{\totlossf}[1]{{\totloss\paren{#1}}}
 \def\eodds{\est{\odds}}
 \def\eATT{\Est{\ATT}}
 \providecommand{\eATTf}[1]{{\eATT\paren{#1}}}

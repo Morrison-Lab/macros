@@ -1710,6 +1710,11 @@ The training symbols below name a role, so the macro names the role and the lett
     A layer index labels layers, not observations or parameters, so we accept the overlap rather than take a letter that is free but unusual.
 -   The objective function that an optimization algorithm lowers is $\objfn$, from the existing macro `\objfn`, and `\objfnf{\vth}` prints $\objfnf{\vth}$.
     Lecture exercises that write a plain $J$ for the cost use `\objfn`, so there is one macro for one concept.
+-   The total loss, the sum of the losses over a data set, is $\totloss$, from `\totloss`, and `\totlossf{\vcoef}` prints $\totlossf{\vcoef}$.
+    It is $n$ times the empirical risk $\emprisk$, which averages the same losses, so the two have the same minimizers.
+    We use $C$ because the lds notes already wrote $C(\vcoef)$ for the total log loss of logistic regression, which is the total loss under the log loss.
+    Other texts write the total as $\RSS$ under squared error, or call it a cost $J$ or an error function $E$.
+    The cluster assignment $\clusterassign$ also prints $C$, but it does not appear in an expression with a total loss, so we accept the overlap.
 
 Some existing macros already cover other symbols that lecture exercises write as a bare letter.
 

@@ -184,7 +184,6 @@ macros,symbol,interpretation
 \classP,\classP,complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright)
 \classrule,\classrule,"a classification rule, which maps features to a class (prints c)"
 \classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
-\clusterassign,\clusterassign,"cluster-assignment function (the encoder) of a clustering method such as k-means, C"
 \clusterassignf,\clusterassignf{a},"cluster assigned to the argument, C applied to it"
 \cmean,\cmean,"conditional population mean function of the outcome given the predictor, the subscripted \truemean with the subscript \Outvar \given \Predvar and no argument"
 \cmeanf,\cmeanf{a},"conditional population mean of the outcome given the predictor at x, \cmeanf{x}; the same as \truemeansubf{\Outvar \given \Predvar}{x} and \condE{\Outvar}{\Predvar = x}"
@@ -1215,6 +1214,8 @@ macros,symbol,interpretation
 \tidx \nfolds \classlabel,\tidx,"index of an interval of discrete time, such as a month of follow-up (prints k); or number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
 \tol \iter \setparam,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or a parameter of a generative description (prints t)"
+\totloss \clusterassign,\totloss,"total loss, the sum of the losses over a data set (prints C); or cluster-assignment function (the encoder) of a clustering method such as k-means, C"
+\totlossf,\totlossf{a},"total loss applied to its arguments, C(·)"
 \tp,\tp{a},transpose of argument x′
 \TPR,\TPR,"true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)"
 \tprod \ccprod,\tprod{a}{b},"transpose-based product x′y; or column-column (cross-product) matrix product A′B: entry (i, j) is column i of A dotted with column j of B (prints \tp{A} B)"
