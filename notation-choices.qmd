@@ -1265,6 +1265,23 @@ Some texts write $\sigma(\vecf{z})$, which collides with the standard deviation 
 Others write "softargmax", the more accurate name, since the function is a smooth version of the indicator of the largest entry rather than of the maximum.
 We keep "softmax", the name readers meet in software and most deep learning texts.
 
+## Queries, keys and values {#sec-attention-qkv-symbols}
+
+In attention, a query vector is scored against key vectors,
+and the softmax of the scores weights the value vectors.
+Our convention is to denote one query, key and value by $\attnquery$, $\attnkey$ and $\attnvalue$,
+with the macros `\attnquery`, `\attnkey` and `\attnvalue`,
+and the matrices whose rows they are by $\matr{Q}$, $\matr{K}$ and $\matr{V}$.
+The letters are the initials of the three names,
+as in the paper that introduced scaled dot-product attention [@vaswani2017attention, Section 3.2].
+The macros name the role rather than the letter,
+so a page's source can tell an attention value $\attnvalue$ from a generic vector $\vecf{v}$,
+even though both print the same.
+
+Additive attention writes the query as a decoder state $\vecf{s}$
+and both the key and the value as one encoder state $\vecf{h}$,
+since there the keys and the values were the same vectors [@bahdanau2015neural, Section 3.1].
+
 ## The positional encoding {#sec-posenc-symbol}
 
 A positional encoding maps a token's position $p$ in a sequence to a vector of the model's width, which a Transformer adds to the token's embedding.
