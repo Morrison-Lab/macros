@@ -731,6 +731,7 @@ window.Quarto = {
   <li><a href="#sec-logistic-function-symbol" id="toc-sec-logistic-function-symbol" class="nav-link" data-scroll-target="#sec-logistic-function-symbol">The logistic function</a></li>
   <li><a href="#sec-relu-symbol" id="toc-sec-relu-symbol" class="nav-link" data-scroll-target="#sec-relu-symbol">The rectified linear unit</a></li>
   <li><a href="#sec-softmax-symbol" id="toc-sec-softmax-symbol" class="nav-link" data-scroll-target="#sec-softmax-symbol">The softmax function</a></li>
+  <li><a href="#sec-attention-qkv-symbols" id="toc-sec-attention-qkv-symbols" class="nav-link" data-scroll-target="#sec-attention-qkv-symbols">Queries, keys and values</a></li>
   <li><a href="#sec-posenc-symbol" id="toc-sec-posenc-symbol" class="nav-link" data-scroll-target="#sec-posenc-symbol">The positional encoding</a></li>
   <li><a href="#sec-gan-symbols" id="toc-sec-gan-symbols" class="nav-link" data-scroll-target="#sec-gan-symbols">The networks and value of a GAN</a></li>
   <li><a href="#sec-scalar-latent" id="toc-sec-scalar-latent" class="nav-link" data-scroll-target="#sec-scalar-latent">A scalar latent variable</a></li>
@@ -1225,6 +1226,11 @@ window.Quarto = {
 <p>The softmax function maps a vector of scores <span class="math inline">\(\vecf{z}\)</span> to the vector whose entry <span class="math inline">\(j\)</span> is <span class="math inline">\(\e{z_j} / \sum_k \e{z_k}\)</span>. Our convention is to print it as the upright name <span class="math inline">\(\softmaxf{\vecf{z}}\)</span>, with <code>\softmax</code> for the bare name and <code>\softmaxf</code> for the name applied to an argument in parentheses. It is upright because a named function is upright (ISO 80000-2), and the name matches PyTorch’s <code>torch.softmax</code> and <code>nn.Softmax</code>.</p>
 <p>Some texts write <span class="math inline">\(\sigma(\vecf{z})\)</span>, which collides with the standard deviation and with the logistic function’s <span class="math inline">\(\sigma\)</span> (see <a href="#sec-logistic-function-symbol">The logistic function</a>). Others write “softargmax”, the more accurate name, since the function is a smooth version of the indicator of the largest entry rather than of the maximum. We keep “softmax”, the name readers meet in software and most deep learning texts.</p>
 </section>
+<section id="sec-attention-qkv-symbols" class="level2">
+<h2 class="anchored" data-anchor-id="sec-attention-qkv-symbols">Queries, keys and values</h2>
+<p>In attention, a query vector is scored against key vectors, and the softmax of the scores weights the value vectors. Our convention is to denote one query, key and value by <span class="math inline">\(\attnquery\)</span>, <span class="math inline">\(\attnkey\)</span> and <span class="math inline">\(\attnvalue\)</span>, with the macros <code>\attnquery</code>, <code>\attnkey</code> and <code>\attnvalue</code>, and the matrices whose rows they are by <span class="math inline">\(\matr{Q}\)</span>, <span class="math inline">\(\matr{K}\)</span> and <span class="math inline">\(\matr{V}\)</span>. The letters are the initials of the three names, as in the paper that introduced scaled dot-product attention <span class="citation" data-cites="vaswani2017attention">(<a href="#ref-vaswani2017attention" role="doc-biblioref">Vaswani et al. 2017, sec. 3.2</a>)</span>. The macros name the role rather than the letter, so a page’s source can tell an attention value <span class="math inline">\(\attnvalue\)</span> from a generic vector <span class="math inline">\(\vecf{v}\)</span>, even though both print the same.</p>
+<p>Additive attention writes the query as a decoder state <span class="math inline">\(\vecf{s}\)</span> and both the key and the value as one encoder state <span class="math inline">\(\vecf{h}\)</span>, since there the keys and the values were the same vectors <span class="citation" data-cites="bahdanau2015neural">(<a href="#ref-bahdanau2015neural" role="doc-biblioref">Bahdanau et al. 2015, sec. 3.1</a>)</span>.</p>
+</section>
 <section id="sec-posenc-symbol" class="level2">
 <h2 class="anchored" data-anchor-id="sec-posenc-symbol">The positional encoding</h2>
 <p>A positional encoding maps a token’s position <span class="math inline">\(p\)</span> in a sequence to a vector of the model’s width, which a Transformer adds to the token’s embedding. Our convention is to print it as <span class="math inline">\(\posencf{p}\)</span>, with <code>\posenc</code> for the bare name and <code>\posencf</code> for the name applied to a position, following the “PE” of the paper that introduced the sinusoidal encoding. Entry <span class="math inline">\(j\)</span> of the vector is <span class="math inline">\(\posencf{p}_j\)</span>.</p>
@@ -1551,6 +1557,9 @@ window.Quarto = {
 <div id="ref-abumostafa2012learning" class="csl-entry" role="listitem">
 Abu-Mostafa, Yaser S., Malik Magdon-Ismail, and Hsuan-Tien Lin. 2012. <em>Learning from Data: A Short Course</em>. AMLBook. <a href="https://amlbook.com/">https://amlbook.com/</a>.
 </div>
+<div id="ref-bahdanau2015neural" class="csl-entry" role="listitem">
+Bahdanau, Dzmitry, Kyunghyun Cho, and Yoshua Bengio. 2015. <span>“Neural Machine Translation by Jointly Learning to Align and Translate.”</span> <em>International Conference on Learning Representations</em>. <a href="https://doi.org/10.48550/arXiv.1409.0473">https://doi.org/10.48550/arXiv.1409.0473</a>.
+</div>
 <div id="ref-bishop2006prml" class="csl-entry" role="listitem">
 Bishop, Christopher M. 2006. <em>Pattern Recognition and Machine Learning</em>. Information Science and Statistics. Springer.
 </div>
@@ -1598,6 +1607,9 @@ Murphy, Kevin P. 2012. <em>Machine Learning: A Probabilistic Perspective</em>. A
 </div>
 <div id="ref-renyi1961measures" class="csl-entry" role="listitem">
 Rényi, Alfréd. 1961. <span>“On Measures of Entropy and Information.”</span> In <em>Proceedings of the Fourth <span>Berkeley</span> Symposium on Mathematical Statistics and Probability, Volume 1: Contributions to the Theory of Statistics</em>, edited by Jerzy Neyman. University of California Press. <a href="https://projecteuclid.org/euclid.bsmsp/1200512181">https://projecteuclid.org/euclid.bsmsp/1200512181</a>.
+</div>
+<div id="ref-vaswani2017attention" class="csl-entry" role="listitem">
+Vaswani, Ashish, Noam Shazeer, Niki Parmar, et al. 2017. <span>“Attention Is All You Need.”</span> <em>Advances in Neural Information Processing Systems</em> 30. <a href="https://doi.org/10.48550/arXiv.1706.03762">https://doi.org/10.48550/arXiv.1706.03762</a>.
 </div>
 <div id="ref-wasserman2004all" class="csl-entry" role="listitem">
 Wasserman, Larry. 2004. <em>All of Statistics: A Concise Course in Statistical Inference</em>. Springer Texts in Statistics. Springer. <a href="https://doi.org/10.1007/978-0-387-21736-9">https://doi.org/10.1007/978-0-387-21736-9</a>.
