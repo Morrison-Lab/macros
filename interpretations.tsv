@@ -403,6 +403,7 @@ name	interpretation
 \dexp	derivative of exponential (exp′)
 \dexpf	derivative of exp applied to argument
 \euler	Euler's number e (roman)
+\circconst	the circle constant, the ratio of a circle's circumference to its diameter (prints \pi)
 \e	e^(·) exponential notation
 \ef	e^(·) exponential notation (alias for \e)
 \inv	multiplicative inverse (·)^{−1} with parentheses
@@ -1084,6 +1085,8 @@ name	interpretation
 \dBernf	Bernoulli distribution applied to parameters
 \dBin	Binomial distribution operator
 \dBinf	Binomial distribution applied to parameters
+\dchisq	chi-square distribution operator; write the degrees of freedom as a subscript, \dchisq_{\df} (prints \chi^2)
+\dchisqf	chi-square distribution applied to parameters (prints \chi^2 with its argument in parentheses)
 \dF	F-distribution operator
 \dFf	F-distribution applied to parameters
 \dGam	Gamma distribution operator
@@ -1323,6 +1326,8 @@ name	interpretation
 \resvarf	residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)
 \rvar	a generic value of a random variable in probability expressions (prints x)
 \Rvar	a generic random variable in probability expressions (prints X)
+\Stdgauss	a random variable with the standard Gaussian distribution N(0, 1) (prints Z)
+\Chisqvar	a random variable with a chi-square distribution, as in the t and F constructions (prints V)
 \learnrate	a learning rate (gradient-descent step size) (prints \alpha)
 \regpar	a regularization penalty (tuning) parameter (prints \lambda)
 \eigval	an eigenvalue (prints \lambda)

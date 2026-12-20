@@ -496,6 +496,7 @@
 \def\dexp{\operatorname{exp}'}
 \providecommand{\dexpf}[1]{{\dexp \cb{#1}}}
 \def\euler{\text{e}}
+\def\circconst{\pi}
 \providecommand{\e}[1]{\euler^{#1}}
 \def\ef{\e}
 \providecommand{\inv}[1]{{\paren{#1}}^{-1}}
@@ -934,6 +935,8 @@
 \providecommand{\dBernf}[1]{{\dBern\paren{#1}}}
 \def\dBin{\operatorname{Bin}}
 \providecommand{\dBinf}[1]{{\dBin\paren{#1}}}
+\def\dchisq{\chi^{2}}
+\providecommand{\dchisqf}[1]{{\dchisq\paren{#1}}}
 \def\dF{\operatorname{F}}
 \providecommand{\dFf}[1]{{\dF\paren{#1}}}
 \def\dGam{\operatorname{Gam}}
@@ -1436,6 +1439,8 @@
 \def\irrerr{\resvar}
 \def\rvar{x}
 \def\Rvar{X}
+\def\Stdgauss{Z}
+\def\Chisqvar{V}
 \def\predbar{\smean{\predvar}}
 \def\outbar{\smean{\outvar}}
 \def\rvarbar{\smean{\rvar}}

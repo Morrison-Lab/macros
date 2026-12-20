@@ -2059,3 +2059,26 @@ Under squared-error loss it is the conditional mean of the outcome given the inp
 and under 0-1 loss it is the Bayes classifier,
 so a classifier page writes the Bayes classifier with the same macro as a regression page writes the conditional mean.
 Other sources write the Bayes classifier as $h^*$, $f^*$ or $C^{\mathrm{Bayes}}$.
+
+## The chi-square, t and F distributions {#sec-chi-square-t-f}
+
+The chi-square distribution is `\dchisq`, which prints $\dchisq$,
+and its degrees of freedom are the subscript `\df`: $\Rvar \sim \dchisq_{\df}$.
+Its body is not braced, so the subscript sits under the 2, as in most texts;
+it takes no further exponent.
+The t and F distributions use the operators $\dt$ of `\dt` and $\dF$ of `\dF` the same way,
+as $\dt_{\df}$ and $\dF_{\df_1, \df_2}$.
+The degrees of freedom print as the upright name $\df$ of `\df`, not as a letter,
+because $k$ already indexes the classes in $\classdens{k}$,
+and $n$ and $p$ are the sample size and the number of inputs.
+Most texts write $\chi^2_k$ or $\chi^2_\nu$, $t_\nu$ and $F_{m, n}$ or $F_{d_1, d_2}$.
+
+The random variables in the constructions of these distributions have role macros.
+A standard Gaussian random variable is $\Stdgauss$, from `\Stdgauss`,
+and a random variable with a chi-square distribution is $\Chisqvar$, from `\Chisqvar`,
+so the t construction reads $\Stdgauss / \sqrt{\Chisqvar / \df}$,
+and the F construction takes two independent ones, $\Chisqvar_1$ and $\Chisqvar_2$.
+Most texts write $Z$ for the first, as we do, and $U$, $V$ or $W$ for the second.
+
+The circle constant is $\circconst$, from `\circconst`,
+so a density such as the t density writes $\sqrt{\df \circconst}$ with a macro, as it writes Euler's number $\euler$ with `\euler`.
