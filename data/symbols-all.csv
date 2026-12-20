@@ -19,6 +19,7 @@ macros,symbol,interpretation
 \asymtb,\asymtb{a},"big-Theta asymptotic tight bound applied to its argument (prints Theta(g), upright Greek capital)"
 \ATT,\ATT,average treatment effect on the treated label ATT
 \ATTf,\ATTf{a},average treatment effect on the treated function ATT(·)
+\attnkey,\attnkey,an attention key vector (prints \vecf{k})
 \aug,\aug{a},mark for the augmented version of the argument (extended with additional entries)
 \aVar,\aVar{a},asymptotic variance aVar(·)
 \avgcrossent,\avgcrossent,"average cross-entropy per example, the sum over the N examples divided by N (prints \smean{\crossentropy})"
@@ -1323,7 +1324,7 @@ macros,symbol,interpretation
 \vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (prints \vecf{\errsym} followed by \veoutvar in parentheses)"
 \vPredvar,\vPredvar,random vector of predictors (prints X̰)
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
-\vq,\vq,"vector q, such as a second probability distribution (q̰)"
+\vq \attnquery,\vq,"vector q, such as a second probability distribution (q̰); or an attention query vector (prints \vecf{q})"
 \vr,\vr,vector r (r̰)
 \vresid,\vresid,"vector of residuals, observed minus predicted outcomes (the negative of the prediction errors \prederr) (prints ε̰̂)"
 \vs,\vs,vector of standard deviations (prints \vecf{\s})
@@ -1332,7 +1333,7 @@ macros,symbol,interpretation
 \vt,\vt,time vector t lowercase (t̰)
 \vth \vparam,\vth,theta parameter vector; or a generic parameter vector (prints \vec{\theta})
 \vu,\vu,vector u (ṵ)
-\vv \vnormal,\vv,vector v (v̰); or a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v})
+\vv \vnormal \attnvalue,\vv,vector v (v̰); or a normal vector of a hyperplane: a nonzero vector orthogonal to the difference of every two of its points (prints \vecf{v}); or an attention value vector (prints \vecf{v})
 \vw,\vw,weight vector w (w̰)
 \vX,\vX,random vector X (X̰)
 \vx,\vx,vector x (x̰)

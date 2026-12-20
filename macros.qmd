@@ -1529,6 +1529,9 @@
 \def\linefn{\phi}
 \def\bandwidth{\sigma}
 \def\attnweight{\alpha}
+\def\attnquery{\vecf{q}}
+\def\attnkey{\vecf{k}}
+\def\attnvalue{\vecf{v}}
 \def\degmat{\Delta}
 \def\penaltygrid{\Lambda}
 \def\prevalence{\pi}
