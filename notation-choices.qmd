@@ -1267,14 +1267,20 @@ We keep "softmax", the name readers meet in software and most deep learning text
 
 ## Queries, keys and values {#sec-attention-qkv-symbols}
 
-In attention, a query vector is scored against key vectors, and the softmax of the scores weights the value vectors.
-Our convention is to print one query, key and value as $\attnquery$, $\attnkey$ and $\attnvalue$,
-written `\attnquery`, `\attnkey` and `\attnvalue`,
-and the matrices whose rows they are as $\matr{Q}$, $\matr{K}$ and $\matr{V}$.
-The letters are the initials of the three names, as in the paper that introduced scaled dot-product attention (Vaswani et al., 2017).
-The macros name the role rather than the letter, so a page can tell an attention value $\attnvalue$ from a generic vector $\vecf{v}$ in the source even though both print the same.
+In attention, a query vector is scored against key vectors,
+and the softmax of the scores weights the value vectors.
+Our convention is to denote one query, key and value by $\attnquery$, $\attnkey$ and $\attnvalue$,
+with the macros `\attnquery`, `\attnkey` and `\attnvalue`,
+and the matrices whose rows they are by $\matr{Q}$, $\matr{K}$ and $\matr{V}$.
+The letters are the initials of the three names,
+as in the paper that introduced scaled dot-product attention [@vaswani2017attention, Section 3.2].
+The macros name the role rather than the letter,
+so a page's source can tell an attention value $\attnvalue$ from a generic vector $\vecf{v}$,
+even though both print the same.
 
-Some sources write the query as $\vecf{s}$ (a decoder state) and the key and value as one vector $\vecf{h}$ (an encoder state), as in additive attention, where the keys and the values were the same vectors.
+Additive attention writes the query as a decoder state $\vecf{s}$
+and both the key and the value as one encoder state $\vecf{h}$,
+since there the keys and the values were the same vectors [@bahdanau2015neural, Section 3.1].
 
 ## The positional encoding {#sec-posenc-symbol}
 
