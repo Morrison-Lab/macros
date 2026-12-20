@@ -282,6 +282,8 @@
 \def\deviance{\operatorname{dev}}
 \def\nulldeviance{\deviance_0}
 \def\satllik{\llik_{\mathrm{sat}}}
+\def\penllik{{\llik_{\regpar}}}
+\providecommand{\penllikf}[1]{{\penllik\paren{#1}}}
 \def\satdeviance{\deviance_{\mathrm{sat}}}
 \def\dicdev{\deviance_{\mathrm{DIC}}}
 \providecommand{\dicdevf}[1]{{\dicdev\paren{#1}}}
@@ -1682,6 +1684,8 @@
 \def\subsetsize{d}
 \def\objfn{\mathcal{J}}
 \providecommand{\objfnf}[1]{{\objfn\paren{#1}}}
+\def\dualobj{{\objfn_{\mathrm{D}}}}
+\providecommand{\dualobjf}[1]{{\dualobj\paren{#1}}}
 \def\optalg{\mathcal{A}}
 \def\seed{\mathfrak{s}}
 \def\sscp{A}
@@ -1708,6 +1712,7 @@
 \def\FPR{\mathrm{FPR}}
 \def\FNR{\mathrm{FNR}}
 \def\PPV{\mathrm{PPV}}
+\providecommand{\PPVf}[1]{{\PPV\paren{#1}}}
 \def\TPR{\mathrm{TPR}}
 \def\TNR{\mathrm{TNR}}
 \def\classrule{c}
@@ -1770,3 +1775,23 @@
 \providecommand{\meanfnoff}[2]{{\meanfnof{#1}\paren{#2}}}
 \def\predval{\eoutvar}
 \def\vpredval{\veoutvar}
+\providecommand{\classdens}[1]{\pdf_{#1}}
+\providecommand{\classdensf}[2]{{\classdens{#1}\paren{#2}}}
+\providecommand{\classfeatdens}[2]{\pdf_{#1 #2}}
+\providecommand{\classfeatdensf}[3]{{\classfeatdens{#1}{#2}\paren{#3}}}
+\def\actfn{\varphi}
+\providecommand{\actfnf}[1]{{\actfn\paren{#1}}}
+\providecommand{\addcomp}[1]{\modmem_{#1}}
+\providecommand{\addcompf}[2]{{\addcomp{#1}\paren{#2}}}
+\providecommand{\eaddcomp}[1]{\emodmem_{#1}}
+\providecommand{\eaddcompf}[2]{{\eaddcomp{#1}\paren{#2}}}
+\providecommand{\piecepoly}[1]{q_{#1}}
+\providecommand{\piecepolyf}[2]{{\piecepoly{#1}\paren{#2}}}
+\providecommand{\weaklearner}[1]{\modmem_{#1}}
+\providecommand{\weaklearnerf}[2]{{\weaklearner{#1}\paren{#2}}}
+\def\projmap{\mathrm{P}}
+\providecommand{\projmapf}[1]{{\projmap\paren{#1}}}
+\def\hidwt{{\matr{W}_{\hidval\hidval}}}
+\def\horizfilter{{K_{\mathrm{horiz}}}}
+\def\genfn{g}
+\providecommand{\genfnf}[1]{{\genfn\paren{#1}}}

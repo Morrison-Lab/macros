@@ -4,6 +4,10 @@ macros,symbol,interpretation
 \a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
 \abs,\abs{a},absolute value |·|
 \aCov,\aCov{a},asymptotic covariance aCov(·)
+\actfn,\actfn,activation function of a neural network unit (prints \varphi)
+\actfnf,\actfnf{a},activation function applied to its argument (prints \actfn\paren{#1})
+\addcomp \modmemof \weaklearner,\addcomp{a},component function of an additive model for the input variable given as the argument (prints \modmem with subscript #1); or member (or fit) of the model family given as the argument (prints \modmem with the family as subscript); or weak learner that boosting fits in the round given as the argument (prints \modmem with subscript #1)
+\addcompf,\addcompf{a}{b},component function #1 of an additive model at the value #2 (prints \addcomp{#1}\paren{#2})
 \all,\all,universal quantifier (∀)
 \am \argmax,\am,arg max operator
 \amin \argmin,\amin,arg min operator
@@ -42,7 +46,7 @@ macros,symbol,interpretation
 \Bernoulli,\Bernoulli,Bernoulli distribution label (long form)
 \bestmod,\bestmod,best-in-family model h*: the member of the model family closest to the target function
 \bestmodf,\bestmodf{a},"best-in-family model applied to its argument, h*(·)"
-\bestpredfn,\bestpredfn,"best prediction function m*: the conditional mean of the outcome given the inputs, which minimizes the squared-error risk"
+\bestpredfn,\bestpredfn,"best prediction function m*: the prediction function that minimizes the risk under the loss in use (the conditional mean of the outcome given the inputs under squared-error loss, the Bayes classifier under 0-1 loss)"
 \bestpredfnf,\bestpredfnf{a},best prediction function applied to its argument (prints \bestpredfn\paren{·})
 \bfA,\bfA,bold Roman capital letter A
 \bfa,\bfa,bold Roman lowercase letter a
@@ -180,8 +184,12 @@ macros,symbol,interpretation
 \ciup \Unmconf,\ciup,upper endpoint statistic of a confidence interval (prints U); or unmeasured confounder (prints U)
 \ciupf,\ciupf{a},upper endpoint statistic of a confidence interval as a function of the data (prints U\paren{x})
 \ckolmf,\ckolmf{a}{b},"conditional Kolmogorov complexity of a string given an input, K(x | n)"
+\classdens,\classdens{a},class-conditional density of the inputs in the class given as the argument (prints \pdf with the class as subscript)
+\classdensf,\classdensf{a}{b},class-conditional density of class #1 at the input #2 (prints \classdens{#1}\paren{#2})
+\classfeatdens,\classfeatdens{a}{b},"naive Bayes density of one input variable within one class: class #1, input variable #2 (prints \pdf with subscript #1#2)"
+\classfeatdensf,\classfeatdensf{a}{b}{c},"naive Bayes density of input variable #2 in class #1, at the value #3 (prints \classfeatdens{#1}{#2}\paren{#3})"
 \classNP,\classNP,complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
-\classP,\classP,complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright)
+\classP \projmap,\classP,"complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright); or linear projection map, which takes an input vector to its lower-dimensional projection (prints an upright capital P)"
 \classrule,\classrule,"a classification rule, which maps features to a class (prints c)"
 \classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
 \clusterassign,\clusterassign,"cluster-assignment function (the encoder) of a clustering method such as k-means, C"
@@ -342,6 +350,8 @@ macros,symbol,interpretation
 \dtf,\dtf{a},Student-t distribution applied to parameters
 \dtimeclass,\dtimeclass,deterministic time class symbol alone (prints DTIME upright)
 \dtimeclassf,\dtimeclassf{a},deterministic time class of a time bound: the problems some algorithm solves in time O(t(n)) (prints \dtimeclass\paren{t})
+\dualobj,\dualobj,"dual objective function of a constrained optimization problem, such as the support vector machine dual (prints \objfn with an upright D subscript)"
+\dualobjf,\dualobjf{a},"dual objective function at its argument, such as the dual variables (prints \dualobj\paren{#1})"
 \dW,\dW,Wishart distribution operator
 \dWeib,\dWeib,Weibull distribution operator
 \dWeibf,\dWeibf{a},Weibull distribution applied to parameters
@@ -349,6 +359,8 @@ macros,symbol,interpretation
 \E,\E{a},"expected value (prints \Expp, with the argument in square brackets)"
 \e,\e{a},e^(·) exponential notation
 \ea,\ba a\ea,end aligned math environment
+\eaddcomp \emodmemat \emodmemof,\eaddcomp{a},"fitted component function of an additive model for the input variable given as the argument (prints \emodmem with subscript #1); or fitted model indexed by the input value, which is the subscript (stochastic-process style; prints \emodmem with subscript x); or fitted model with its model family as subscript (via \est)"
+\eaddcompf,\eaddcompf{a}{b},fitted component function #1 of an additive model at the value #2 (prints \eaddcomp{#1}\paren{#2})
 \eATT,\eATT,estimated average treatment effect on the treated ATT̂ (via \Est)
 \eATTf,\eATTf{a},estimated average treatment effect on the treated function ATT̂(·) (via \Est)
 \eb,\eb,estimated beta coefficient β̂
@@ -425,7 +437,6 @@ macros,symbol,interpretation
 \el,\el,estimated lambda λ̂
 \emean,\emean,an estimated mean (forward-looking form) (prints \est{\mean})
 \emodmem,\emodmem,fitted model: estimate of a member of a model family (via \est)
-\emodmemat \emodmemof,\emodmemat{a},"fitted model indexed by the input value, which is the subscript (stochastic-process style; prints \emodmem with subscript x); or fitted model with its model family as subscript (via \est)"
 \emodmematf,\emodmematf{a}{b},"fitted model indexed by the input value in the subscript, applied to the data set in parentheses (prints \emodmem_{x}\paren{\dataset})"
 \emodmemf,\emodmemf{a},fitted model applied to its argument (prints \emodmem\paren{·})
 \emp,\emp,"empirical estimator label (""emp"" subscript)"
@@ -602,6 +613,7 @@ macros,symbol,interpretation
 \gendensf,\gendensf{a},density of a GAN generator's made-up points at a point (prints \p_g(·))
 \generr,\generr,generalization error operator Err (expected loss of a prediction rule on new data)
 \genf,\genf{a},a GAN's generator applied to a noise draw (prints G(·))
+\genfnf,\genfnf{a},generic function applied to its argument (prints \genfn\paren{#1})
 \gensalg,\gensalg{a},sigma-algebra generated by argument σ(·)
 \gensigmaalg,\gensigmaalg{a},generated sigma-algebra (alias for \gensalg)
 \given \divides,\given,"the conditioning bar ""given"" (prints |), for conditional expressions such as E[Y | X]; or divisibility relation: a \divides b means the integer a divides the integer b (prints \mid, the same bar as \given)"
@@ -688,6 +700,7 @@ macros,symbol,interpretation
 \hhr \hhazr \hrhaz \hhazratio,\hhr,"estimated hazard ratio ϙ̂_λ (\hratio subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazratio"
 \hhrf,\hhrf{a},"estimated hazard ratio function ϙ̂_λ(·); deprecated, use \ehrf"
 \hidvalof,\hidvalof{a},"value of the hidden unit given as the argument, h with the unit as subscript"
+\hidwt,\hidwt,hidden-to-hidden weight matrix of a recurrent neural network (prints bold W with subscript \hidval\hidval)
 \hintcoef,\hintcoef,"estimated regression intercept (β̂_0); deprecated, use \eintcoef"
 \hist,\hist{a}{b},"history of a variable through a time point, as in \hist{X}{k} (prints \bar{X}_{k})"
 \hk \hkappa,\hk,"estimated kappa κ̂; deprecated, use \ek"
@@ -706,6 +719,7 @@ macros,symbol,interpretation
 \hodds,\hodds,"estimated odds ω̂; deprecated, use \eodds"
 \hoddsfactorf,\hoddsfactorf{a},"estimated odds factor function θ̂_ω(·); deprecated, use \eoddsfactorf"
 \horf,\horf{a},"estimated odds ratio function ϙ̂_ω(·); deprecated, use \eorf"
+\horizfilter,\horizfilter,horizontal edge filter of a convolutional layer (prints K with upright subscript horiz)
 \hp \ph,\hp,"estimated probability p-hat; deprecated, use \ep"
 \hparam,\hparam,"an estimated parameter (prints \hat{\theta}); deprecated, use \eparam"
 \hpoprisk,\hpoprisk,"estimated population risk R̂ (hat-wrapped \poprisk); the empirical risk; deprecated, use \epoprisk"
@@ -838,7 +852,7 @@ macros,symbol,interpretation
 \linefn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
 \lingrad,\lingrad,"linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})"
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
-\link \sfac \fitproc,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g"
+\link \sfac \genfn \fitproc,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g"
 \linkf,\linkf{a},link function applied to argument (prints g(·))
 \littleo,\littleo{a},"little-o asymptotic negligibility applied to its argument (prints o(g), italic)"
 \llexpmean,\llexpmean,log-likelihood expression for exponential mean model
@@ -880,7 +894,6 @@ macros,symbol,interpretation
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
 \modelfam \hyperplane,\modelfam,"model family (hypothesis class) H: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is \distfam); or hyperplane: the set of points where an affine function is zero (prints \mathcal{H})"
 \modmemf,\modmemf{a},generic member of a model family applied to its argument (prints \modmem\paren{·})
-\modmemof,\modmemof{a},member (or fit) of the model family given as the argument (prints \modmem with the family as subscript)
 \ModResid \modresid \ModResidual \modresidual,\ModResid,modified residual ε̂*
 \moutvar,\moutvar,"outcome matrix: the outcome vectors of all n observations, one per row (prints bold Y, like \mpredvar prints bold X)"
 \mpredvar,\mpredvar,"input matrix: the predictor vectors of all n observations, one per row (prints bold X, like \mX, the usual textbook form)"
@@ -962,11 +975,15 @@ macros,symbol,interpretation
 \P \mass \pmass,\P,probability operator ℙ (blackboard bold)
 \p \pr \dens \pdens,\p,probability density/mass function symbol p
 \paren,\paren{a},auto-sized parentheses around argument
+\penllik,\penllik,"penalized log-likelihood, the log-likelihood minus a penalty scaled by the regularization parameter (prints \llik with subscript \regpar)"
+\penllikf,\penllikf{a},penalized log-likelihood at its argument (prints \penllik\paren{#1})
 \perplexity,\perplexity,perplexity symbol PP
 \perplexityf,\perplexityf{a},"perplexity of a random variable, PP(X) = b^{H_b(X)}, the geometric mean of the rarities"
 \Pf,\Pf{a},probability (prints \P with the argument in parentheses)
 \pf,\pf{a},probability density/mass p(·)
 \phaz,\phaz,expected hazard E[λ] (Poisson hazard)
+\piecepoly,\piecepoly{a},polynomial that a spline uses on the piece given as the argument (prints q with subscript #1)
+\piecepolyf,\piecepolyf{a}{b},polynomial on spline piece #1 at the value #2 (prints \piecepoly{#1}\paren{#2})
 \pink,\pink{a},typeset argument in pink
 \pinv,\pinv{a},Moore-Penrose inverse (pseudoinverse) of the argument (prints A^{+})
 \pinvp,\pinvp{a},Moore-Penrose inverse of the parenthesized argument (prints (A)^{+})
@@ -1000,6 +1017,7 @@ macros,symbol,interpretation
 \powf,\powf{a}{b},"first argument (·) raised to the power of the second argument, with parentheses around the base"
 \ppi,\ppi{a},potential outcome probability π_a (shorthand for \potprob)
 \PPV,\PPV,"positive predictive value of a binary classifier (prints PPV, upright)"
+\PPVf,\PPVf{a},"positive predictive value as a function of its argument, such as the prevalence (prints \PPV\paren{#1})"
 \predbar,\predbar,sample mean of the predictor values (prints \bar{\predvar})
 \prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}"
 \prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
@@ -1023,6 +1041,7 @@ macros,symbol,interpretation
 \prodin,\prodin,product over i from 1 to n
 \prodinf,\prodinf{a},product over i from 1 to n of the argument (·)
 \prodto,\prodto{a}{b},product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
+\projmapf,\projmapf{a},linear projection map applied to its argument (prints \projmap\paren{#1})
 \prr \prevratio,\prr,prevalence ratio ϙ_π (ratio symbol with prevalence subscript)
 \prrf,\prrf{a},prevalence ratio function (alias for \prevratiof)
 \Prunder,\Prunder{a}{b},"probability of an event when the distribution is indexed by the first argument, such as a parameter or a distribution, \Prunder{\theta}{A} (prints Pr_θ(A))"
@@ -1320,6 +1339,7 @@ macros,symbol,interpretation
 \vzero,\vzero,zero vector
 \walkedge,\walkedge{a},"edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)"
 \walkvertex,\walkvertex{a},"vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)"
+\weaklearnerf,\weaklearnerf{a}{b},weak learner of boosting round #1 at the input #2 (prints \weaklearner{#1}\paren{#2})
 \white,\white{a},typeset argument in white
 \xbar,\xbar,sample mean x̄
 \xderiv,\xderiv{a}{b},cross partial derivative ∂²/∂x∂y
