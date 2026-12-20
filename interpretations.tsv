@@ -1487,7 +1487,7 @@ name	interpretation
 \colspacesym	column space symbol (prints \mathcal{C})
 \colspace	column space of a matrix, the set of all its products with vectors (prints \colspacesym followed by its argument in parentheses)
 \coorddim	dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p)
-\growthfn	growth function m_Y (prints m_{\predfam}): the most labelings of n points that the prediction function family can produce
+\growthfn	growth function Pi_Y (prints \Pi_{\predfam}): the most labelings of n points that the prediction function family can produce
 \growthfnf	growth function at n points, m_Y(n) (prints \growthfn\paren{n})
 \vcdim	Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
 \vcdimf	VC dimension of a model family, d_VC(·)
@@ -1521,7 +1521,7 @@ name	interpretation
 \cutheight	height h at which a dendrogram is cut
 \clusterassign	cluster-assignment function (the encoder) of a clustering method such as k-means, C
 \clusterassignf	cluster assigned to the argument, C applied to it
-\modmem	generic member h of a model family: one prediction function, such as a regression function, a classifier or a score function
+\modmem	generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function
 \modmemf	generic member of a model family applied to its argument, h(·)
 \modmemof	member (or fit) h of the model family given as the argument, h with the family as subscript
 \nobs	sample size n: the number of observations or training examples
@@ -1722,13 +1722,13 @@ name	interpretation
 \truenulls	index set I_0 of the true null hypotheses
 \preimage	preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))
 \levelsetof	level set of the function given as the second argument at the value given as the first, the preimage of that single value (prints f^{-1}({c}))
-\predfn	symbol for a prediction function, which maps predictor values to a predicted outcome
+\predfn	symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m)
 \epredfn	estimated prediction function, such as one fitted from training data; replaces the deprecated \hf
 \predfnf	prediction function applied to the argument
 \epredfnf	estimated prediction function applied to the argument; replaces the deprecated \hfx
 \cent	mark for the centered version of the argument (the data with its mean subtracted)
 \aug	mark for the augmented version of the argument (extended with additional entries)
-\bestpredfn	best prediction function f*: the conditional mean of the outcome given the inputs, which minimizes the squared-error risk
+\bestpredfn	best prediction function m*: the conditional mean of the outcome given the inputs, which minimizes the squared-error risk
 \bestpredfnf	best prediction function applied to its argument, f*(·)
 \predfam	prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)
 \predfamof	prediction function family with its label as the subscript, Y-script with the label below

@@ -27,6 +27,22 @@ and to give each symbol one meaning across the notes (Ezra, 2026-12-19: "as a ge
 Many textbooks pick a fresh letter for each quantity, such as $C$ or $J$ for a cost and $E$ for an error function.
 Those letters are short, but a reader has to learn each one separately, and the same letter often means different things in different chapters.
 
+## One prediction model {#sec-one-prediction-model}
+
+One member of a model family, a single prediction function such as a regression function, a classifier or a score function, is $\modmem$ (the macro `\modmem`), and its fitted version is $\emodmem$.
+The prediction function `\predfn` prints the same letter, because it is the same object (Ezra, 2026-12-19, choosing $m$ "for one prediction model (replacing both h and f)").
+A loss scores this function's predictions, so the [total loss](#sec-compose-symbols) and the empirical risk take it as their argument.
+
+-   It is a plain italic letter, because a calligraphic letter marks a set, such as the family $\modelfam$ it belongs to or the data set $\dataset$.
+-   It is a letter for the function, not $\hat{Y}$, because a hat marks an estimate and a capital marks a random variable:
+    $\hat{y} = \emodmemf{x}$ is one fitted value, and the function itself has no hat until it is fitted.
+-   Before 2026-12-19 the member of a model family printed $h$, the learning-theory letter for a hypothesis, and the prediction function printed $f$, as in ISL and ESL.
+    Two letters for one object broke the [consistency rule](#sec-compose-symbols).
+    Readers will still meet $h$ in learning-theory texts and $f$ or $\hat{f}$ in ISL and ESL.
+-   The growth function moved from $m_{\predfam}$ to $\growthfn$, as in Mohri, Rostamizadeh and Talwalkar's *Foundations of Machine Learning*, because $m_{\predfam}$ would read as a model indexed by its family.
+-   Three counts still print $m$: the number of replicates `\nreps`, the forecast horizon `\horizon` and the number of held-out points `\nheld`.
+    None of them appears in the lds notes, and a page that needs one beside a model should pick a different letter for the count.
+
 ## The vector mark {#sec-vector-mark}
 
 Our convention is a tilde under the letter, as in $\vx$.
@@ -483,11 +499,13 @@ Other sources use other symbols, so check which symbol a source uses for the est
 
 Fix a covariate value $\predvar$, a training sample size, and a fitting procedure.
 The fitted prediction function $\epredfn$ varies from one training data set to the next.
-We follow ISL: the prediction function is $f$, the fitted one is $\epredfn$ (from the macro `\epredfn`), and the fitted value at a point is $\eoutvar$, which prints $\hat{y}$.
+The prediction function is $\predfn$, the fitted one is $\epredfn$ (from the macro `\epredfn`), and the fitted value at a point is $\eoutvar$, which prints $\hat{y}$.
+The prediction function prints the same letter as one member of a model family, `\modmem`: see [One prediction model](#sec-one-prediction-model).
 The macro used to print $g$, so the fitted function printed as $\hat{g}$.
 On 2026-10-22 we chose $f$ provisionally, because it is the symbol in the textbooks.
-On 2026-10-23 we chose to follow ISL's notation, after a request to write the function as $\hat{y}$ was dropped, so the function is $f$ and $\hat{y}$ stays the fitted value.
-ESL also writes the fitted function as $\hat{f}$, and uses $\hat{G}$ for a predicted class.
+On 2026-10-23 we chose to follow ISL's notation, after a request to write the function as $\hat{y}$ was dropped, so the function was $f$ and $\hat{y}$ stayed the fitted value.
+On 2026-12-19 we replaced $f$ with $m$.
+ISL and ESL write the fitted function as $\hat{f}$, and ESL uses $\hat{G}$ for a predicted class.
 The older macros `\hf` and `\hfx{x}` print the same fitted function and are deprecated in favour of `\epredfn` and `\epredfnf{x}`.
 Let $\Outvar$ be a new outcome at $\predvar$, independent of the training data.
 Write $\truemeanf{\predvar}$ for the mean of $\Outvar$.
@@ -584,7 +602,7 @@ We used two other symbols before this one:
     which is the place a bar belongs.
 -   The population mean with the model as its subscript, $\mu_h(x)$, from 2026-10-16 to 2026-12-01.
     Ezra asked for a better notation than the subscript $h$ ([lds#3527](https://github.com/Morrison-Lab/lds/issues/3527)).
-    The letter $h$ names a member of the model family, not the random prediction,
+    The letter $h$, which then named a member of the model family, does not name the random prediction,
     so the symbol can read as a property of one fixed model.
 
 *The Elements of Statistical Learning* writes the expectation itself, $\mathrm{E}\hat{f}(x_0)$, in its bias-variance decomposition [@hastie2009esl, Section 7.3],
@@ -1629,7 +1647,7 @@ its sign, or its value against a threshold, gives the predicted label.
 For logistic regression the score is the estimated log-odds,
 which is why it reuses the log-odds symbol $\logodds$ under the estimate hat of `\est`.
 The macro is named for its role, not its letter, because `\scoref` already prints the statistical score $\scoref{\theta}$.
-The generic member $h$ of a model family $\mathcal{H}$ stays for pages that search over the family.
+The generic member $\modmem$ of a model family $\modelfam$ stays for pages that search over the family.
 
 Other sources write all three functions as $h$ or $f$,
 write the score function as $g$ or $\delta$,
