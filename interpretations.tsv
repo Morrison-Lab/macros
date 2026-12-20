@@ -1328,6 +1328,13 @@ name	interpretation
 \Rvar	a generic random variable in probability expressions (prints X)
 \Stdgauss	a random variable with the standard Gaussian distribution N(0, 1) (prints Z)
 \Chisqvar	a random variable with a chi-square distribution, as in the t and F constructions (prints V)
+\Rmat	a generic random matrix in probability expressions, as in the matrix normal distribution (prints bold X)
+\rmat	a generic value of a random matrix in probability expressions (prints bold x)
+\meanmat	the mean matrix of a matrix normal distribution: the expected value of the random matrix (prints bold M)
+\rowcov	the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U)
+\colcov	the column covariance matrix of a matrix normal distribution, which describes how the columns covary (prints bold V)
+\nrows	the number n of rows of a generic matrix, such as a random matrix
+\ncols	the number p of columns of a generic matrix, such as a random matrix
 \learnrate	a learning rate (gradient-descent step size) (prints \alpha)
 \regpar	a regularization penalty (tuning) parameter (prints \lambda)
 \eigval	an eigenvalue (prints \lambda)

@@ -2082,3 +2082,18 @@ Most texts write $Z$ for the first, as we do, and $U$, $V$ or $W$ for the second
 
 The circle constant is $\circconst$, from `\circconst`,
 so the formula for the t density writes $\sqrt{\df \circconst}$ with a macro, as formulas write Euler's number $\euler$ with `\euler`.
+
+## The matrix normal distribution {#sec-matrix-normal}
+
+A generic random matrix is $\Rmat$, from `\Rmat`, and a value it takes is $\rmat$, from `\rmat`,
+the matrix forms of $\Rvar$ and $\rvar$.
+It has $\nrows$ rows, from `\nrows`, and $\ncols$ columns, from `\ncols`.
+The matrix normal distribution is $\dMNf{\meanmat, \rowcov, \colcov}$:
+its mean matrix is $\meanmat$, from `\meanmat`,
+its row covariance matrix is $\rowcov$, from `\rowcov`,
+and its column covariance matrix is $\colcov$, from `\colcov`.
+These are the letters, and the order, of the
+[Wikipedia article on the matrix normal distribution](https://en.wikipedia.org/wiki/Matrix_normal_distribution),
+which writes $\mathcal{MN}_{n,p}(\mathbf{M}, \mathbf{U}, \mathbf{V})$.
+We print the operator upright, as $\dMN$, like our other distribution operators,
+and keep $\covmat$ for a covariance matrix with no row or column role.

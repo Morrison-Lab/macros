@@ -201,6 +201,7 @@ macros,symbol,interpretation
 \codeparams,\codeparams{a}{b}{c}{d},"parameters of a linear code: block length, message length, minimum distance, alphabet size, [n, k, d]_q"
 \Coef,\Coef{a},uppercase regression coefficient for covariate (B_x)
 \coef,\coef{a},regression coefficient for covariate (β_x)
+\colcov,\colcov,"the column covariance matrix of a matrix normal distribution, which describes how the columns covary (prints bold V)"
 \coll \scrC \collection,\coll,collection of sets symbol 𝒞; or script C symbol 𝒞
 \colorterma,\colorterma{a},"first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)"
 \colortermb,\colortermb{a},"second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)"
@@ -219,7 +220,6 @@ macros,symbol,interpretation
 \condpopriskf,\condpopriskf{a}{b},"conditional (pointwise) risk of a model at an input, R(f | x): the expected loss given the input; its average over the input is the population risk"
 \condPr,\condPr{a}{b},"conditional probability Pr(A | B), \condPr{A}{B}"
 \condVar,\condVar{a}{b},"conditional variance Var(A | B), \condVar{A}{B}"
-\coorddim \inputdim \ninputvars,\coorddim,"dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p); or number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
 \Cor,\Cor{a},correlation function Cor(·)
 \Corf,\Corf{a},correlation function (alias for \Cor)
 \Corr,\Corr{a},correlation Corr(·) applied to argument
@@ -886,6 +886,7 @@ macros,symbol,interpretation
 \maxf,\maxf{a},"maximum of a comma-separated list, max(·)"
 \mcoef,\mcoef,"coefficient matrix of a multivariate linear model, one column per outcome variable (prints bold B)"
 \meanfnoff,\meanfnoff{a}{b},"mean function of the distribution model in the first argument, applied to the covariate value in the second"
+\meanmat,\meanmat,the mean matrix of a matrix normal distribution: the expected value of the random matrix (prints bold M)
 \med,\med,median operator symbol
 \medf,\medf{a},median function med(·)
 \midpt \sdest \sdprior \schedlen \sdbetween \clipthresh,\midpt,an intermediate point in a mean-value or Taylor remainder (prints \tau); or the standard deviation of an estimator (prints \tau); or the standard deviation of a Gaussian prior (prints \tau); or the number of updates a learning-rate schedule runs over (prints \tau); or a between-group standard deviation (prints \tau); or a gradient-clipping threshold (prints \tau)
@@ -907,12 +908,13 @@ macros,symbol,interpretation
 \mutinfo,\mutinfo,mutual information symbol I (blackboard bold)
 \mutinfoatf,\mutinfoatf{a}{b}{c},"mutual information of two random variables under the conditional distribution given one value z of a third, I_z(X; Y)"
 \mutinfof,\mutinfof{a}{b},"mutual information of two random variables, I(X; Y)"
-\mX,\mX,predictor matrix X (bold): the matrix of covariate values; the design matrix built from a feature map is \mdesign
-\mx,\mx,design matrix x lowercase (bold)
+\mX \Rmat,\mX,"predictor matrix X (bold): the matrix of covariate values; the design matrix built from a feature map is \mdesign; or a generic random matrix in probability expressions, as in the matrix normal distribution (prints bold X)"
+\mx \rmat,\mx,design matrix x lowercase (bold); or a generic value of a random matrix in probability expressions (prints bold x)
 \NA \naa,\NA,"not-available / missing-value placeholder (text ""NA""); or Nelson-Aalen estimator label (""NA"" subscript)"
 \Nat \bbN,\Nat,"natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints; or blackboard bold N (natural numbers); whether it holds 0 varies by source, so prefer \nonnegints or \posints"
 \NB \NegBin,\NB,Negative Binomial distribution label; or Negative Binomial label (long form)
 \Ncexp,\Ncexp,negative control exposure (prints E)
+\ncols \coorddim \inputdim \ninputvars,\ncols,"the number p of columns of a generic matrix, such as a random matrix; or dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p); or number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
 \Ncout,\Ncout,negative control outcome (prints N)
 \ndist,\ndist{a},Normal distribution expression N(·)
 \negclass,\negclass,negative class or negative test result in binary classification (prints a minus sign)
@@ -928,7 +930,7 @@ macros,symbol,interpretation
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
-\nobs \treesize,\nobs,sample size n: the number of observations or training examples; or size of a tree: the number of its vertices (prints n)
+\nobs \nrows \treesize,\nobs,"sample size n: the number of observations or training examples; or the number n of rows of a generic matrix, such as a random matrix; or size of a tree: the number of its vertices (prints n)"
 \noisepred,\noisepred,a diffusion model's noise-prediction network (prints \noise_{\vth})
 \noisepredf,\noisepredf{a}{b},"the noise-prediction network applied to a noisy point and a step (prints \noise_{\vth}(·, ·))"
 \nonnegints,\nonnegints,"nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})"
@@ -1092,6 +1094,7 @@ macros,symbol,interpretation
 \RMSEf,\RMSEf{a},root mean squared error RMSE(·) applied to argument (alias for \RMSE)
 \RMSEt,\RMSEt,root mean squared error operator RMSE
 \ror,\ror,odds ratio ϙ_ω (ratio symbol with odds subscript)
+\rowcov,\rowcov,"the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U)"
 \RR,\RR,risk ratio label RR
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
