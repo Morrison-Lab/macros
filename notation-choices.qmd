@@ -13,6 +13,20 @@ This page records why the lab's notes write certain symbols the way they do.
 Each entry states our convention, the reasons for it, and the other conventions you will encounter in other sources.
 Notes sites can link to an entry here instead of keeping their own copy.
 
+## Composed and consistent symbols {#sec-compose-symbols}
+
+Our convention is to build a symbol for a new quantity from the symbols of the quantities it is made of,
+and to give each symbol one meaning across the notes (Ezra, 2026-12-19: "as a general rule, shouldn't symbols be compositional and consistent?").
+
+-   A composed symbol tells the reader what the quantity is.
+    The total loss is the sum of the losses, so it is $\totloss$, the sum symbol $\sumsym$ of [the sum entry](#sec-sum-of-elements) with the loss $\loss$ as its subscript, not a new letter.
+-   A composed macro is written in terms of the macros it is made of, as `\totloss` is `\sumof{\loss}`, so a change to one letter reaches every symbol built from it.
+-   A letter that already names one quantity is not reused for an unrelated one that can appear beside it.
+    Where an overlap is accepted, the entry for the symbol says why the two never meet.
+
+Many textbooks pick a fresh letter for each quantity, such as $C$ or $J$ for a cost and $E$ for an error function.
+Those letters are short, but a reader has to learn each one separately, and the same letter often means different things in different chapters.
+
 ## The vector mark {#sec-vector-mark}
 
 Our convention is a tilde under the letter, as in $\vx$.
@@ -1712,9 +1726,10 @@ The training symbols below name a role, so the macro names the role and the lett
     Lecture exercises that write a plain $J$ for the cost use `\objfn`, so there is one macro for one concept.
 -   The total loss, the sum of the losses over a data set, is $\totloss$, from `\totloss`, and `\totlossf{\vcoef}` prints $\totlossf{\vcoef}$.
     It is $n$ times the empirical risk $\emprisk$, which averages the same losses, so the two have the same minimizers.
-    We use $C$ because the lds notes already wrote $C(\vcoef)$ for the total log loss of logistic regression, which is the total loss under the log loss.
-    Other texts write the total as $\RSS$ under squared error, or call it a cost $J$ or an error function $E$.
-    The cluster assignment $\clusterassign$ also prints $C$, but it does not appear in an expression with a total loss, so we accept the overlap.
+    The symbol is composed, as [the composition entry](#sec-compose-symbols) asks: `\totloss` is `\sumof{\loss}`, the sum symbol $\sumsym$ of [the sum entry](#sec-sum-of-elements) with the loss $\loss$ as its subscript.
+    It reads as "the sum of the losses", and it follows either letter if that letter changes.
+    Other texts write the total as $\RSS$ under squared error, call it a cost $C$ or $J$, or call it an error function $E$.
+    We rejected a bare $C$, which earlier lds pages used for the total log loss: it is built from no other symbol, and the cluster assignment $\clusterassign$ already prints it (Ezra, 2026-12-19).
 
 Some existing macros already cover other symbols that lecture exercises write as a bare letter.
 

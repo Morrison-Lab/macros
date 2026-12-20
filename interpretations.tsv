@@ -927,8 +927,8 @@ name	interpretation
 \epopriskf	estimated population risk function R̂(·) (via \est)
 \emprisk	empirical risk R̂ (alias for \epoprisk)
 \empriskf	empirical risk function R̂(·) (alias for \epopriskf)
-\totloss	total loss, the sum of the losses over a data set (prints C)
-\totlossf	total loss applied to its arguments, C(·)
+\totloss	total loss, the sum of the losses over a data set (prints \sumof{\loss}, s_L)
+\totlossf	total loss applied to its arguments, s_L(·)
 \eodds	estimated odds ω̂
 \eATT	estimated average treatment effect on the treated ATT̂ (via \Est)
 \eATTf	estimated average treatment effect on the treated function ATT̂(·) (via \Est)
