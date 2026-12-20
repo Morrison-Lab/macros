@@ -1318,6 +1318,9 @@ We write $\gpfn \dist \gpdist{\gpmean}{\gpcov}$, from `\gpdist`.
 At inputs $x_1, \dots, x_n$, the mean function's values form the vector $\vgpmean$, from `\vgpmean`,
 and the covariance function's values form the matrix $\gpcovmat$, from `\gpcovmat`.
 The covariances of a new input $x$ with the training inputs form the vector $\vgpcovtrainf{x}$, from `\vgpcovtrainf`.
+Given the observed outcomes, the function's value at $x$ has posterior mean $\gppostmeanf{x}$ and posterior variance $\gppostvarf{x}$, from `\gppostmeanf` and `\gppostvarf`.
+The posterior mean is a kernel expansion $\sumin \reprcoef_i \gpcovf{x}{x_i}$ with coefficient vector $\vreprcoef$, from `\vreprcoef`,
+and the marginal likelihood of outcomes $\vy$ given inputs $X$ prints $\marglikf{\vy}{X}$, from `\marglikf`.
 
 Rasmussen and Williams write $m$ for the mean function, $k$ for the covariance function and $K$ for its matrix [@rasmussen2006gp, Section 2.2].
 We keep their $k$ and $\matr{K}$, but print the mean function as $\gpmean$:

@@ -1,7 +1,7 @@
 macros,symbol,interpretation
 \',\',transpose superscript ⊤
 \1,\1{a},indicator function 1_{·} (upright subscript style)
-\a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
+\a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \reprcoef \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or one coefficient of a kernel expansion over the training inputs, as in kernel ridge regression (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
 \abs,\abs{a},absolute value |·|
 \aCov,\aCov{a},asymptotic covariance aCov(·)
 \actfn,\actfn,activation function of a neural network unit (prints \varphi)
@@ -630,6 +630,10 @@ macros,symbol,interpretation
 \gpfnof,\gpfnof{a},value of the random function of a Gaussian process at the input with the index given as the argument (prints \gpfn with the argument as subscript)
 \gpmean,\gpmean,mean function of a Gaussian process (prints \meanfnof{\gpfn})
 \gpmeanf,\gpmeanf{a},mean function of a Gaussian process applied to its argument (prints \gpmean\paren{#1})
+\gppostmean,\gppostmean,posterior mean function of a Gaussian process given the observed outcomes (prints \mean with subscript *)
+\gppostmeanf,\gppostmeanf{a},posterior mean of a Gaussian process at the input given as the argument (prints \gppostmean\paren{#1})
+\gppostvar,\gppostvar,posterior variance function of a Gaussian process given the observed outcomes (prints v with subscript *)
+\gppostvarf,\gppostvarf{a},posterior variance of a Gaussian process at the input given as the argument (prints \gppostvar\paren{#1})
 \grad,\grad,gradient operator ∇
 \gradf,\gradf{a},"gradient of a function, ∇f"
 \gradwrt,\gradwrt{a}{b},"gradient with respect to a variable, ∇_θ f"
@@ -890,6 +894,7 @@ macros,symbol,interpretation
 \maelr,\maelr{a},mean absolute error function MAE(·)
 \magenta,\magenta{a},typeset argument in magenta
 \mapmat,\mapmat,"the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints \matr{A})"
+\marglikf,\marglikf{a}{b},marginal likelihood of the outcomes in the first argument given the inputs in the second (prints \marglik\paren{#1 \given #2})
 \mat \matr,\mat{a},matrix notation (bold style)
 \mathbbm,\mathbbm{a},"double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)"
 \mathscr,\mathscr{a},script font operator (fallback to \mathcal)
@@ -925,7 +930,7 @@ macros,symbol,interpretation
 \Nat \bbN,\Nat,"natural numbers set ℕ (blackboard-bold); whether it holds 0 varies by source, so prefer \nonnegints or \posints; or blackboard bold N (natural numbers); whether it holds 0 varies by source, so prefer \nonnegints or \posints"
 \NB \NegBin,\NB,Negative Binomial distribution label; or Negative Binomial label (long form)
 \Ncexp,\Ncexp,negative control exposure (prints E)
-\ncols \coorddim \inputdim \ninputvars,\ncols,"the number p of columns of a generic matrix, such as a random matrix; or dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p); or number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
+\ncols \marglik \coorddim \inputdim \ninputvars,\ncols,"the number p of columns of a generic matrix, such as a random matrix; or marginal likelihood: the density of the observed outcomes with the model's random function integrated out (prints p); or dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p); or number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
 \Ncout,\Ncout,negative control outcome (prints N)
 \ndist,\ndist{a},Normal distribution expression N(·)
 \negclass,\negclass,negative class or negative test result in binary classification (prints a minus sign)
@@ -1345,6 +1350,7 @@ macros,symbol,interpretation
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
 \vq \attnquery,\vq,"vector q, such as a second probability distribution (q̰); or an attention query vector (prints \vecf{q})"
 \vr,\vr,vector r (r̰)
+\vreprcoef,\vreprcoef,vector of the coefficients of a kernel expansion over the training inputs (prints \vecf{\reprcoef})
 \vresetgate,\vresetgate,reset gate vector of a gated recurrent unit (prints \vecf{r})
 \vresid,\vresid,"vector of residuals, observed minus predicted outcomes (the negative of the prediction errors \prederr) (prints ε̰̂)"
 \vs,\vs,vector of standard deviations (prints \vecf{\s})
