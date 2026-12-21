@@ -990,7 +990,7 @@ macros,symbol,interpretation
 \outevent,\outevent{a},indicator that the outcome event has happened by the interval given as the argument (prints D_{#1})
 \outeventunder,\outeventunder{a}{b},indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})
 \outputgate,\outputgate,value of one coordinate of the output gate of a long short-term memory layer (prints o)
-\Outspace,\Outspace,"set of possible outcomes (prints a script Y, not the calligraphic Y of \predfam)"
+\Outspace,\Outspace,"set of possible outcomes (prints a Fraktur Y, not the calligraphic Y of \predfam)"
 \Outvar,\Outvar,"outcome variable, random variable (prints Y)"
 \outvar \vcoord,\outvar,"outcome variable, observed value (prints y); or the vertical (second) coordinate of a point of the plane (prints y)"
 \outvari,\outvari,outcome value of the i-th observation (prints \outvar_{\iobs}); \outvari^2 prints its square
@@ -1047,7 +1047,7 @@ macros,symbol,interpretation
 \predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
 \predfnf,\predfnf{a},prediction function applied to the argument
-\Predspace,\Predspace,"set of possible predictions, through \est (prints a hat over a script Y)"
+\Predspace,\Predspace,"set of possible predictions, through \est (prints a hat over a Fraktur Y)"
 \predvalf,\predvalf{a},"prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints \fitted\paren{x}, the fitted prediction function applied to x; unlike \predval, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the training-set fit)"
 \predvari,\predvari,predictor value of the i-th observation (prints \predvar_{\iobs}); \predvari^2 prints its square
 \preimage,\preimage{a}{b},"preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))"
