@@ -2114,6 +2114,15 @@ Where a new object is a special case of an existing one, its macro builds on tha
     We did not mark the dual with a tilde, which the notes use for a projected input, or a star, which marks an optimum.
     @hastie2009esl [Section 12.2.1] write the dual as $L_D$, beside the primal $L_P$,
     and Boyd and Vandenberghe's *Convex Optimization* write the Lagrange dual function as $g$.
+-   The Lagrangian of a constrained minimization problem is $\lagr$, from `\lagr`,
+    and `\lagrf{\vx, \vlagmult}` prints $\lagrf{\vx, \vlagmult}$.
+    It keeps the $L$ that most optimization texts use, such as @boyd2004convex [Section 5.1.1],
+    and its own macro separates it from the loss function `\loss`, which prints the same letter.
+    @hastie2009esl [Section 12.2.1] write $L_P$ for it, to pair it with the dual $L_D$.
+-   The decision variable of a one-variable optimization problem, the number chosen to minimize or maximize the objective, is $\decvar$, from `\decvar`.
+    It prints $x$, as calculus and optimization texts do,
+    and its own macro separates it from an observed predictor value, `\predvar`, which prints the same letter.
+    In a problem over several variables, the vector $\vx$ denotes the decision variables instead.
 -   A linear projection map, which takes an input $\vx$ to its lower-dimensional projection, is $\projmap$, from `\projmap`,
     and `\projmapf{\vx}` prints $\projmapf{\vx}$.
     It prints an upright capital P, so it differs from the italic $P$ of the population distribution `\popdist` and the distribution model `\distmem`,

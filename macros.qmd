@@ -1489,6 +1489,9 @@
 \def\dualvar{\alpha}
 \def\lagmult{\lambda}
 \def\vlagmult{\vecf{\lambda}}
+\def\lagr{L}
+\providecommand{\lagrf}[1]{{\lagr\paren{#1}}}
+\def\decvar{x}
 \def\siglevel{\alpha}
 \def\thresh{\theta}
 \def\param{\theta}
