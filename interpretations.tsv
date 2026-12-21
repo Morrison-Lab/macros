@@ -496,6 +496,8 @@ name	interpretation
 \vOutvar	random vector of outcomes (prints Y̰)
 \eoutvar	predicted outcome, through \est (prints ŷ)
 \veoutvar	vector of predicted outcomes (prints a tilde under ŷ)
+\Outspace	set of possible outcomes (prints a Fraktur Y, not the calligraphic Y of \predfam)
+\Predspace	set of possible predictions, through \est (prints a hat over a Fraktur Y)
 \predvar	predictor variable, observed value (prints x)
 \Predvar	predictor variable, random variable (prints X)
 \vpredvar	vector of one observation's predictor values (prints x̰)

@@ -1881,6 +1881,34 @@ A power after the macro stacks over the subscript, so `\predvari^2` prints $\pre
 
 ISL writes the same quantities as $x_i$ and $y_i$, and the observed data as $\{(x_1, y_1), \ldots, (x_n, y_n)\}$ [@james2021islr, Chapter 1, "Notation and Simple Matrix Algebra", p. 11].
 
+## The set of outcomes and the set of predictions {#sec-outcome-prediction-sets}
+
+A loss function takes a pair of an observed outcome and a prediction,
+so a definition has to say which sets they come from.
+We denote the set of possible outcomes by $\Outspace$,
+from the macro `\Outspace`, a Fraktur Y.
+We denote the set of possible predictions by $\Predspace$,
+from `\Predspace`, the same set with the estimate mark `\est` over it.
+The two sets differ in general.
+A classifier that predicts a probability has outcomes in $\{0, 1\}$
+and predictions in $[0, 1]$.
+A pair of an outcome and its prediction is $(\outvar, \eoutvar)$,
+with $\outvar \in \Outspace$ and $\eoutvar \in \Predspace$.
+
+The letter is a Fraktur Y
+because the calligraphic Y is taken by the prediction function family `\predfam`.
+A script Y was tried first and dropped:
+`\mathscr` falls back to `\mathcal` in the PDF,
+so it printed the same glyph as `\predfam` there.
+Fraktur capitals name a set here,
+so $\Outspace$ is never a value or a random variable.
+
+Other sources use other glyphs for the same sets.
+Many texts write the outcome set as $\mathcal{Y}$,
+which is why a page that uses `\predfam` must not also use that glyph for outcomes.
+Decision theory writes the loss as $L(\theta, a)$ with an action $a$ in an action set $\mathcal{A}$,
+and our $\Predspace$ plays the role of the action set when the action is a prediction.
+
 ## Exponential families {#sec-exponential-family-notation}
 
 We write the density of a one-parameter exponential family in its natural form, $\basemeasuref{x} \expf{\natparam \statf{x} - \logpartitionf{\natparam}}$.
