@@ -1351,7 +1351,9 @@ The macro names the role, so it serves a learned encoding as well as the sinusoi
 
 ## Attention scores and the parts of a transformer block {#sec-transformer-symbols}
 
-The score of query $i$ against key $j$, before the softmax turns the scores into [attention weights](#sec-attention-qkv-symbols), is denoted $\attnscore_{ij}$, from `\attnscore`.
+The score of query $i$ against key $j$,
+before the softmax turns the scores into [attention weights](#sec-attention-qkv-symbols),
+is denoted $\attnscore_{ij}$, from `\attnscore`.
 The functions a transformer block is built from print as upright names:
 
 - $\attentionf{\matr{Q}, \matr{K}, \matr{V}}$ for scaled dot-product attention, from `\attention` and `\attentionf`;
@@ -1360,14 +1362,16 @@ The functions a transformer block is built from print as upright names:
 - $\layernormf{\vx}$ for layer normalization, from `\layernorm` and `\layernormf`;
 - $\ffnf{\vx}$ for the position-wise feedforward network, from `\ffn` and `\ffnf`.
 
-They are upright because a named function is upright (ISO 80000-2),
+They are upright
+because a named function is upright (ISO 80000-2),
 and the names are those of the paper that introduced the transformer [@vaswani2017attention, Sections 3.1 to 3.3].
 PyTorch uses the same names in `nn.LayerNorm` and `nn.MultiheadAttention`.
 The macros name the role rather than the letters,
 so a page's source can tell an attention score $\attnscore_{ij}$ from any other $s$.
 
-Additive attention calls the score an energy and writes it $e_{ij}$ [@bahdanau2015neural, Section 3.1].
-Other texts abbreviate layer normalization to $\mathrm{LN}$, and call the feedforward network an $\mathrm{MLP}$.
+Additive attention calls the score an energy and denotes it $e_{ij}$ [@bahdanau2015neural, Section 3.1].
+Other texts abbreviate layer normalization to $\mathrm{LN}$,
+and call the feedforward network an $\mathrm{MLP}$.
 We keep the longer names, which read without a gloss.
 
 ## The networks and value of a GAN {#sec-gan-symbols}
