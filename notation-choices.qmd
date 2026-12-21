@@ -1349,6 +1349,28 @@ Entry $j$ of the vector is $\posencf{p}_j$.
 Other sources write $\vecf{p}_p$, $\vecf{e}_p$ or $\vecf{P}_p$, or fold the encoding into a learned embedding of positions.
 The macro names the role, so it serves a learned encoding as well as the sinusoidal one.
 
+## Attention scores and the parts of a transformer block {#sec-transformer-symbols}
+
+The score of query $i$ against key $j$,
+before the softmax turns the scores into [attention weights](#sec-attention-qkv-symbols),
+is denoted $\attnscore_{ij}$, from `\attnscore`.
+The functions a transformer block is built from print as upright names:
+
+- $\attentionf{\matr{Q}, \matr{K}, \matr{V}}$ for scaled dot-product attention, from `\attention` and `\attentionf`;
+- $\attnhead_i$ for head $i$ of multi-head attention, from `\attnhead`;
+- $\multiheadf{\mX}$ for multi-head attention, from `\multihead` and `\multiheadf`;
+- $\layernormf{\vx}$ for layer normalization, from `\layernorm` and `\layernormf`;
+- $\ffnf{\vx}$ for the position-wise feedforward network, from `\ffn` and `\ffnf`.
+
+They are upright
+because a named function is upright (ISO 80000-2),
+and the names are those of the paper that introduced the transformer [@vaswani2017attention, Sections 3.1 to 3.3].
+PyTorch's classes for two of them are `nn.LayerNorm` and `nn.MultiheadAttention`.
+The macros name the role rather than the letters,
+so a page's source can tell an attention score $\attnscore_{ij}$ from any other $s$.
+
+Additive attention calls the score an energy and denotes it $e_{ij}$ [@bahdanau2015neural, Section 3.1].
+
 ## The networks and value of a GAN {#sec-gan-symbols}
 
 A generative adversarial network trains two networks against each other.
