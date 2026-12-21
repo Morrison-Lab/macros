@@ -1788,6 +1788,26 @@
 \def\fitmodel{\est{\model}}
 \providecommand{\meanfnof}[1]{\mean_{#1}}
 \providecommand{\meanfnoff}[2]{{\meanfnof{#1}\paren{#2}}}
+\def\gpfn{f}
+\providecommand{\gpfnf}[1]{{\gpfn\paren{#1}}}
+\providecommand{\gpfnof}[1]{\gpfn_{#1}}
+\def\gpmean{\meanfnof{\gpfn}}
+\providecommand{\gpmeanf}[1]{{\gpmean\paren{#1}}}
+\def\vgpmean{{\vecf{\mean}_{\gpfn}}}
+\def\gpcov{k}
+\providecommand{\gpcovf}[2]{{\gpcov\paren{#1, #2}}}
+\def\gpcovmat{\matr{K}}
+\def\vgpcovtrain{{\vecf{\gpcov}_{*}}}
+\providecommand{\vgpcovtrainf}[1]{{\vgpcovtrain\paren{#1}}}
+\providecommand{\gpdist}[2]{{\operatorname{GP}\paren{#1, #2}}}
+\def\gppostmean{\mean_{*}}
+\providecommand{\gppostmeanf}[1]{{\gppostmean\paren{#1}}}
+\def\gppostvar{v_{*}}
+\providecommand{\gppostvarf}[1]{{\gppostvar\paren{#1}}}
+\def\reprcoef{\alpha}
+\def\vreprcoef{\vecf{\reprcoef}}
+\def\marglik{p}
+\providecommand{\marglikf}[2]{{\marglik\paren{#1 \given #2}}}
 \def\predval{\eoutvar}
 \def\vpredval{\veoutvar}
 \providecommand{\classdens}[1]{\pdf_{#1}}
