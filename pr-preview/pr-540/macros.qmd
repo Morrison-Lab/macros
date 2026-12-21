@@ -602,7 +602,7 @@
 \def\vOutvar{\vecf{\Outvar}}
 \def\eoutvar{\est{\outvar}}
 \def\veoutvar{\vecf{\eoutvar}}
-\def\Outspace{\mathscr{Y}}
+\def\Outspace{\mathfrak{Y}}
 \def\Predspace{\est{\Outspace}}
 \def\predvar{x}
 \def\Predvar{X}
@@ -1491,6 +1491,9 @@
 \def\dualvar{\alpha}
 \def\lagmult{\lambda}
 \def\vlagmult{\vecf{\lambda}}
+\def\lagr{L}
+\providecommand{\lagrf}[1]{{\lagr\paren{#1}}}
+\def\decvar{x}
 \def\siglevel{\alpha}
 \def\thresh{\theta}
 \def\param{\theta}
@@ -1849,3 +1852,14 @@
 \def\horizfilter{{K_{\mathrm{horiz}}}}
 \def\genfn{g}
 \providecommand{\genfnf}[1]{{\genfn\paren{#1}}}
+\def\optfn{f}
+\providecommand{\optfnf}[1]{{\optfn\paren{#1}}}
+\def\vbasept{\vecf{z}}
+\def\vdisp{\vecf{h}}
+\providecommand{\vdispentry}[1]{{h_{#1}}}
+\providecommand{\vxentry}[1]{{x_{#1}}}
+\def\lineparam{t}
+\def\linerestr{g}
+\def\coordidx{i}
+\def\coordidxalt{j}
+\providecommand{\hessmatf}[2]{{\matr{H}_{#1}\paren{#2}}}
