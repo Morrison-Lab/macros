@@ -1884,11 +1884,13 @@ ISL writes the same quantities as $x_i$ and $y_i$, and the observed data as $\{(
 ## The set of outcomes and the set of predictions {#sec-outcome-prediction-sets}
 
 A loss function takes a pair of an observed outcome and a prediction, so a definition has to say which sets they come from.
-We write the set of possible outcomes as $\Outspace$, from the macro `\Outspace`, a calligraphic Y,
+We write the set of possible outcomes as $\Outspace$, from the macro `\Outspace`, a script Y,
 and the set of possible predictions as $\Predspace$, from `\Predspace`, the same set with the estimate mark `\est` over it.
 The two sets are different in general:
 a classifier that predicts a probability has outcomes in $\{0, 1\}$ and predictions in $[0, 1]$.
-The calligraphic letter follows the lab's rule that a calligraphic letter names a set, so $\Outspace$ is never a value or a random variable.
+The letter is a script Y because the calligraphic Y is taken by the prediction function family `\predfam`,
+and `\scrA` is the precedent for a script letter.
+A script or calligraphic capital names a set, so $\Outspace$ is never a value or a random variable.
 A pair of an outcome and its prediction is written $(\outvar, \eoutvar)$, with $\outvar \in \Outspace$ and $\eoutvar \in \Predspace$.
 
 ## Exponential families {#sec-exponential-family-notation}
