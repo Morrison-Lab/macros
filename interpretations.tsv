@@ -1661,6 +1661,8 @@ name	interpretation
 \kolmf	Kolmogorov complexity of a string, K(x)
 \ckolmf	conditional Kolmogorov complexity of a string given an input, K(x | n)
 \strlen	length of a string (number of symbols), |p|
+\len	length function of a list (number of elements), prints len in upright type
+\lenf	length of a list applied to its argument, prints \len\paren{x}
 \fitproc	fitting procedure: a rule that turns data and a covariate value into a prediction, g
 \fitprocf	fitting procedure applied to its argument, g(·); write \fitprocf{D} for the model g(D) fitted to the data set D, and \fitprocf{D}\paren{x} for its prediction at x
 \fitmodf	fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D

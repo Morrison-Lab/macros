@@ -866,6 +866,8 @@ macros,symbol,interpretation
 \layernorm,\layernorm,layer normalization symbol (prints LayerNorm)
 \layernormf,\layernormf{a},layer normalization applied to its input (prints LayerNorm(·))
 \lds,\lds,lower ellipsis (…)
+\len,\len,"length function of a list (number of elements), prints len in upright type"
+\lenf,\lenf{a},"length of a list applied to its argument, prints \len\paren{x}"
 \lev \leverage,\lev{a},"leverage h_i of observation i (diagonal of the hat matrix); or leverage of the observation given as the argument, h with the observation as subscript"
 \levelsetof,\levelsetof{a}{b},"level set of the function given as the second argument at the value given as the first, the preimage of that single value (prints f^{-1}({c}))"
 \lightgray,\lightgray{a},typeset argument in light gray
