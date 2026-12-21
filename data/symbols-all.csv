@@ -1043,9 +1043,10 @@ macros,symbol,interpretation
 \prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}"
 \prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
 \prederrif,\prederrif{a}{b},"prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol \errsym with the index as its subscript, followed by the predictor in parentheses)"
-\predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
+\predfam \Outspace,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn); or set of possible outcomes (prints a calligraphic Y)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
 \predfnf,\predfnf{a},prediction function applied to the argument
+\Predspace,\Predspace,"set of possible predictions, through \est (prints a hat over a calligraphic Y)"
 \predvalf,\predvalf{a},"prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints \fitted\paren{x}, the fitted prediction function applied to x; unlike \predval, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the training-set fit)"
 \predvari,\predvari,predictor value of the i-th observation (prints \predvar_{\iobs}); \predvari^2 prints its square
 \preimage,\preimage{a}{b},"preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))"
