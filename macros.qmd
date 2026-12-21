@@ -399,6 +399,15 @@
 \providecommand{\softmaxf}[1]{{\softmax\paren{#1}}}
 \def\posenc{\operatorname{PE}}
 \providecommand{\posencf}[1]{{\posenc\paren{#1}}}
+\def\attention{\operatorname{Attention}}
+\providecommand{\attentionf}[1]{{\attention\paren{#1}}}
+\def\attnhead{\operatorname{head}}
+\def\multihead{\operatorname{MultiHead}}
+\providecommand{\multiheadf}[1]{{\multihead\paren{#1}}}
+\def\layernorm{\operatorname{LayerNorm}}
+\providecommand{\layernormf}[1]{{\layernorm\paren{#1}}}
+\def\ffn{\operatorname{FFN}}
+\providecommand{\ffnf}[1]{{\ffn\paren{#1}}}
 \def\disc{{D}}
 \providecommand{\discf}[1]{{\disc\paren{#1}}}
 \def\optdisc{\disc^{*}}
@@ -1537,6 +1546,7 @@
 \def\attnquery{\vecf{q}}
 \def\attnkey{\vecf{k}}
 \def\attnvalue{\vecf{v}}
+\def\attnscore{s}
 \def\degmat{\Delta}
 \def\penaltygrid{\Lambda}
 \def\prevalence{\pi}
