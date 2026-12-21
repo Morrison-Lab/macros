@@ -735,6 +735,7 @@ window.Quarto = {
   <li><a href="#sec-gate-symbols" id="toc-sec-gate-symbols" class="nav-link" data-scroll-target="#sec-gate-symbols">Gates of a recurrent layer</a></li>
   <li><a href="#sec-gp-symbols" id="toc-sec-gp-symbols" class="nav-link" data-scroll-target="#sec-gp-symbols">A Gaussian process, its mean function and its kernel</a></li>
   <li><a href="#sec-posenc-symbol" id="toc-sec-posenc-symbol" class="nav-link" data-scroll-target="#sec-posenc-symbol">The positional encoding</a></li>
+  <li><a href="#sec-transformer-symbols" id="toc-sec-transformer-symbols" class="nav-link" data-scroll-target="#sec-transformer-symbols">Attention scores and the parts of a transformer block</a></li>
   <li><a href="#sec-gan-symbols" id="toc-sec-gan-symbols" class="nav-link" data-scroll-target="#sec-gan-symbols">The networks and value of a GAN</a></li>
   <li><a href="#sec-scalar-latent" id="toc-sec-scalar-latent" class="nav-link" data-scroll-target="#sec-scalar-latent">A scalar latent variable</a></li>
   <li><a href="#sec-diffusion-symbols" id="toc-sec-diffusion-symbols" class="nav-link" data-scroll-target="#sec-diffusion-symbols">The symbols of a diffusion model</a></li>
@@ -1252,6 +1253,19 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="sec-posenc-symbol">The positional encoding</h2>
 <p>A positional encoding maps a token’s position <span class="math inline">\(p\)</span> in a sequence to a vector of the model’s width, which a Transformer adds to the token’s embedding. Our convention is to print it as <span class="math inline">\(\posencf{p}\)</span>, with <code>\posenc</code> for the bare name and <code>\posencf</code> for the name applied to a position, following the “PE” of the paper that introduced the sinusoidal encoding. Entry <span class="math inline">\(j\)</span> of the vector is <span class="math inline">\(\posencf{p}_j\)</span>.</p>
 <p>Other sources write <span class="math inline">\(\vecf{p}_p\)</span>, <span class="math inline">\(\vecf{e}_p\)</span> or <span class="math inline">\(\vecf{P}_p\)</span>, or fold the encoding into a learned embedding of positions. The macro names the role, so it serves a learned encoding as well as the sinusoidal one.</p>
+</section>
+<section id="sec-transformer-symbols" class="level2">
+<h2 class="anchored" data-anchor-id="sec-transformer-symbols">Attention scores and the parts of a transformer block</h2>
+<p>The score of query <span class="math inline">\(i\)</span> against key <span class="math inline">\(j\)</span>, before the softmax turns the scores into <a href="#sec-attention-qkv-symbols">attention weights</a>, is denoted <span class="math inline">\(\attnscore_{ij}\)</span>, from <code>\attnscore</code>. The functions a transformer block is built from print as upright names:</p>
+<ul>
+<li><span class="math inline">\(\attentionf{\matr{Q}, \matr{K}, \matr{V}}\)</span> for scaled dot-product attention, from <code>\attention</code> and <code>\attentionf</code>;</li>
+<li><span class="math inline">\(\attnhead_i\)</span> for head <span class="math inline">\(i\)</span> of multi-head attention, from <code>\attnhead</code>;</li>
+<li><span class="math inline">\(\multiheadf{\mX}\)</span> for multi-head attention, from <code>\multihead</code> and <code>\multiheadf</code>;</li>
+<li><span class="math inline">\(\layernormf{\vx}\)</span> for layer normalization, from <code>\layernorm</code> and <code>\layernormf</code>;</li>
+<li><span class="math inline">\(\ffnf{\vx}\)</span> for the position-wise feedforward network, from <code>\ffn</code> and <code>\ffnf</code>.</li>
+</ul>
+<p>They are upright because a named function is upright (ISO 80000-2), and the names are those of the paper that introduced the transformer <span class="citation" data-cites="vaswani2017attention">(<a href="#ref-vaswani2017attention" role="doc-biblioref">Vaswani et al. 2017, sec. 3.1</a> to 3.3)</span>. PyTorch’s classes for two of them are <code>nn.LayerNorm</code> and <code>nn.MultiheadAttention</code>. The macros name the role rather than the letters, so a page’s source can tell an attention score <span class="math inline">\(\attnscore_{ij}\)</span> from any other <span class="math inline">\(s\)</span>.</p>
+<p>Additive attention calls the score an energy and denotes it <span class="math inline">\(e_{ij}\)</span> <span class="citation" data-cites="bahdanau2015neural">(<a href="#ref-bahdanau2015neural" role="doc-biblioref">Bahdanau et al. 2015, sec. 3.1</a>)</span>.</p>
 </section>
 <section id="sec-gan-symbols" class="level2">
 <h2 class="anchored" data-anchor-id="sec-gan-symbols">The networks and value of a GAN</h2>
