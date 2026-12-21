@@ -2125,6 +2125,21 @@ Where a new object is a special case of an existing one, its macro builds on tha
 -   The horizontal edge filter of a convolutional layer is $\horizfilter$, from `\horizfilter`.
 -   A generic function in a calculus or algebra example, which is not a model, is $\genfn$, from `\genfn`, and `\genfnf{x}` prints $\genfnf{x}$.
     Calculus texts write $f$, which the notes keep for densities.
+-   The function an optimization problem minimizes, in an optimality condition, a Taylor expansion or an optimization algorithm, is $\optfn$, from `\optfn`, and `\optfnf{\vx}` prints $\optfnf{\vx}$.
+    It prints $f$, as optimization texts such as Nocedal and Wright's *Numerical Optimization* and Boyd and Vandenberghe's *Convex Optimization* write it.
+    A page about optimization rarely also writes a density, so the clash with the density $f$ is rare;
+    `\objfn` is the different objective of a fitting procedure, minimized over a model family.
+-   In a Taylor expansion or a derivative evaluated at a point,
+    the point is $\vbasept$, from `\vbasept`, and a displacement from it is $\vdisp$, from `\vdisp`, with entries `\vdispentry{j}`, $\vdispentry{j}$.
+    The line through $\vbasept$ in the direction $\vdisp$ is $\vbasept + \lineparam \vdisp$, with parameter $\lineparam$ from `\lineparam`,
+    and the restriction of a function to that line, as a function of $\lineparam$, is $\linerestr$, from `\linerestr`.
+-   Entry $\coordidx$ of the argument $\vx$ of a function of several variables is `\vxentry{\coordidx}`, $\vxentry{\coordidx}$,
+    where $\coordidx$ and $\coordidxalt$, from `\coordidx` and `\coordidxalt`, index coordinates, as in a second partial derivative.
+    They differ from the observation index $\iobs$ of `\iobs`, which counts rows of data rather than coordinates of a vector.
+-   The Hessian matrix of a function $\optfn$ at a point $\vecf{y}$ is `\hessmatf{\optfn}{\vecf{y}}`, $\hessmatf{\optfn}{\vecf{y}}$, a bold $H$ with the function as subscript.
+    `\hess` is the different Hessian of a log-likelihood.
+-   A derivative evaluated at a point is written with an evaluation bar, `\evalAt{\deriv{\vx} \optfnf{\vx}}{\vx = \vbasept}`, which prints $\evalAt{\deriv{\vx} \optfnf{\vx}}{\vx = \vbasept}$.
+    Writing $\deriv{\vx} \optfnf{\vbasept}$ for it would read literally as the derivative of the constant $\optfnf{\vbasept}$, which is zero.
 
 The four zero-argument symbols that end in a subscript, `\penllik`, `\dualobj`, `\hidwt` and `\horizfilter`, brace their bodies,
 so a further subscript, such as a time index $\hidwt_t$, does not raise a double-subscript error.
