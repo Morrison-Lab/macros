@@ -1306,6 +1306,40 @@ The macros name the role rather than the letter,
 so a page's source can tell the forget gate $\vforgetgate_t$ from a density or a model,
 which the notes once also wrote with $f$ ([lds#4168](https://github.com/Morrison-Lab/lds/issues/4168)).
 
+## A Gaussian process, its mean function and its kernel {#sec-gp-symbols}
+
+A Gaussian process is a random function $\gpfn$, from `\gpfn`, with value $\gpfnf{x}$ at an input $x$, from `\gpfnf`.
+Its mean function prints $\gpmean$, from `\gpmean`,
+the same $\mean$ with the function as subscript that `\meanfnof` gives the mean function of a distribution model,
+so $\gpmeanf{x} = \E{\gpfnf{x}}$.
+Its covariance function, or kernel, prints $\gpcov$, from `\gpcov`,
+and $\gpcovf{x}{z}$ from `\gpcovf`.
+The statement that $\gpfn$ is a Gaussian process with mean function $\gpmean$ and covariance function $\gpcov$ is denoted $\gpfn \dist \gpdist{\gpmean}{\gpcov}$, from `\gpdist`.
+
+At inputs $x_1, \dots, x_n$, the mean function's values form the vector $\vgpmean$, from `\vgpmean`,
+and the covariance function's values form the matrix $\gpcovmat$, from `\gpcovmat`.
+The covariances of a new input $x$ with the training inputs form the vector $\vgpcovtrainf{x}$, from `\vgpcovtrainf`.
+
+Given the observed outcomes,
+the function's value at $x$ has a posterior mean, denoted $\gppostmeanf{x}$ from `\gppostmeanf`,
+and a posterior variance, denoted $\gppostvarf{x}$ from `\gppostvarf`.
+The posterior mean is a sum over the training inputs, $\sumin \reprcoef_i \gpcovf{x}{x_i}$,
+where $\reprcoef_i$, from `\reprcoef`, is the coefficient of the $i$th input,
+and the coefficients form the vector $\vreprcoef$, from `\vreprcoef`.
+
+The marginal likelihood is the density of the outcome vector $\vy$ given the matrix $X$ of inputs,
+with the process integrated out.
+It is denoted $\marglikf{\vy}{X}$, from `\marglikf`.
+
+Rasmussen and Williams write $m$ for the mean function, $k$ for the covariance function and $K$ for its matrix [@rasmussen2006gp, Section 2.2].
+We keep their $k$ and $\matr{K}$,
+but print the mean function as $\gpmean$:
+$m$ is the lab's letter for a prediction model ([One prediction model](#sec-one-prediction-model)),
+and a mean is $\mean$ everywhere else in the notes
+(Ezra, 2026-12-20, on [lds#4168](https://github.com/Morrison-Lab/lds/issues/4168)).
+The macros name the role rather than the letter,
+so a page's source can tell a Gaussian process's $\gpfn$ from a density or a model.
+
 ## The positional encoding {#sec-posenc-symbol}
 
 A positional encoding maps a token's position $p$ in a sequence to a vector of the model's width, which a Transformer adds to the token's embedding.
