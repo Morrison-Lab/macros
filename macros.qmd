@@ -602,6 +602,8 @@
 \def\vOutvar{\vecf{\Outvar}}
 \def\eoutvar{\est{\outvar}}
 \def\veoutvar{\vecf{\eoutvar}}
+\def\Outspace{\mathfrak{Y}}
+\def\Predspace{\est{\Outspace}}
 \def\predvar{x}
 \def\Predvar{X}
 \def\vpredvar{\vecf{\predvar}}
