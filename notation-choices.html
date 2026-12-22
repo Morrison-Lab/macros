@@ -710,6 +710,7 @@ window.Quarto = {
   <li><a href="#sec-slash-partial-derivative" id="toc-sec-slash-partial-derivative" class="nav-link" data-scroll-target="#sec-slash-partial-derivative">A partial derivative written with a slash</a></li>
   <li><a href="#sec-estimand-estimator-symbols" id="toc-sec-estimand-estimator-symbols" class="nav-link" data-scroll-target="#sec-estimand-estimator-symbols">Symbols for estimands and estimators</a></li>
   <li><a href="#sec-bias-variance-symbols" id="toc-sec-bias-variance-symbols" class="nav-link" data-scroll-target="#sec-bias-variance-symbols">Short symbols for the pieces of the bias-variance decomposition</a></li>
+  <li><a href="#sec-minimax-risk-notation" id="toc-sec-minimax-risk-notation" class="nav-link" data-scroll-target="#sec-minimax-risk-notation">The worst-case error and the minimax risk</a></li>
   <li><a href="#sec-average-fit" id="toc-sec-average-fit" class="nav-link" data-scroll-target="#sec-average-fit">The average fit</a></li>
   <li><a href="#sec-single-variance-symbol" id="toc-sec-single-variance-symbol" class="nav-link" data-scroll-target="#sec-single-variance-symbol">One symbol for a variance</a></li>
   <li><a href="#sec-concentration-matrix" id="toc-sec-concentration-matrix" class="nav-link" data-scroll-target="#sec-concentration-matrix">The concentration matrix</a></li>
@@ -1025,6 +1026,17 @@ window.Quarto = {
 <li>They may use a lower-case Latin letter for each piece. We avoid this because neural network texts already write <span class="math inline">\(b\)</span> for a unit’s intercept term, as in <a href="#sec-ml-statistics-names">the names entry</a>, and the macro <code>\vv</code> prints the vector <span class="math inline">\(\vv\)</span>.</li>
 </ul>
 <p>Check which form a source uses before comparing its decomposition with ours.</p>
+</section>
+<section id="sec-minimax-risk-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-minimax-risk-notation">The worst-case error and the minimax risk</h2>
+<p>An estimator’s mean squared error depends on the value of the parameter, so we denote that value by a subscript: <span class="math inline">\(\MSEat{\param}{\eparam}\)</span>, from <code>\MSEat</code>. The subscript has the same role in an expectation <span class="math inline">\(\Expfc{\param}{X}\)</span>, from <code>\Expfc</code>. The worst-case mean squared error <span class="math inline">\(\maxMSE{\eparam}\)</span>, from <code>\maxMSE</code>, is the supremum of <span class="math inline">\(\MSEat{\param}{\eparam}\)</span> over the parameter space, so its subscript names that operation.</p>
+<p>The minimax risk <span class="math inline">\(\minimaxriskf{n}{\Paramspace}\)</span>, from <code>\minimaxriskf</code>, is the smallest worst-case mean squared error that an estimator from <span class="math inline">\(n\)</span> observations can have. We build it from the symbol <span class="math inline">\(\poprisk\)</span> for a risk, and the star marks the best attainable value, as in the best prediction function <span class="math inline">\(\bestpredfn\)</span>. The mean squared error is the risk of an estimator under squared-error loss.</p>
+<p>Other sources use other letters:</p>
+<ul>
+<li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information">(<a href="#ref-duchi2026information" role="doc-biblioref">Duchi 2026, sec. 9.1</a>)</span> denotes the minimax risk by <span class="math inline">\(\mathfrak{M}_n\)</span>, followed by the set of parameters and the loss in parentheses.</li>
+<li>Some sources give it no symbol, and write out the infimum and the supremum each time.</li>
+</ul>
+<p>The minimax risk is a smallest largest <em>error</em>. A source that uses a loss other than the squared error has a different minimax risk, so check the loss before comparing two of them.</p>
 </section>
 <section id="sec-average-fit" class="level2">
 <h2 class="anchored" data-anchor-id="sec-average-fit">The average fit</h2>
