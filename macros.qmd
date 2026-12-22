@@ -229,6 +229,9 @@
 \providecommand{\cmeanf}[1]{\truemeansubf{\Outvar \given \Predvar}{#1}}
 \def\dataset{\mathcal{D}}
 \def\trainset{\mathcal{T}}
+\def\augset{\mathcal{G}}
+\def\augfn{g}
+\providecommand{\augfnf}[1]{{\augfn\paren{#1}}}
 \def\valset{\mathcal{V}}
 \def\testset{\mathcal{D}_{\text{test}}}
 \def\Dataset{\mathsf{D}}
@@ -1303,7 +1306,8 @@
 \def\edifflogodds{\Est{\difflogodds}}
 \def\ecdf{\mathop{\est{\cdf}}\nolimits}
 \providecommand{\ecdff}[1]{{\ecdf\paren{#1}}}
-\def\eclassprior{\est{\pi}}
+\def\classprior{\pi}
+\def\eclassprior{\est{\classprior}}
 \def\eprob{\est{\prob}}
 \def\eprobs{\eprob}
 \providecommand{\eprobf}[1]{{\eprob\paren{#1}}}
@@ -1572,6 +1576,8 @@
 \def\resp{\gamma}
 \def\shrinkage{\nu}
 \def\singval{\sigma}
+\def\PVE{\operatorname{PVE}}
+\def\CPVE{\operatorname{CPVE}}
 \def\svfrac{\nu}
 \def\truthind{\delta}
 \providecommand{\truthindf}[1]{{\truthind\paren{#1}}}
@@ -1596,6 +1602,8 @@
 \def\hprecision{\hat{\conc}}
 \def\eprecision{\est{\precision}}
 \def\mahal{\Delta}
+\providecommand{\mahalf}[1]{{\mahal\paren{#1}}}
+\providecommand{\mahalsqf}[1]{{{\mahalf{#1}}^{2}}}
 \def\mahaldist{\delta}
 \def\rvrate{\Lambda}
 \def\overdisp{\rho}

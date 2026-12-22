@@ -26,6 +26,8 @@ macros,symbol,interpretation
 \attnhead,\attnhead,"one head of multi-head attention, indexed by a subscript (prints head)"
 \attnkey,\attnkey,an attention key vector (prints \vecf{k})
 \aug,\aug{a},mark for the augmented version of the argument (extended with additional entries)
+\augfnf,\augfnf{a},copy of the input x transformed by one data augmentation function (prints \augfn\paren{x})
+\augset,\augset,set of the functions that data augmentation applies to each input (prints calligraphic G)
 \aVar,\aVar{a},asymptotic variance aVar(·)
 \avgcrossent,\avgcrossent,"average cross-entropy per example, the sum over the N examples divided by N (prints \smean{\crossentropy})"
 \avgcrossentbase,\avgcrossentbase{a},"average cross-entropy per example with the base of the logarithm as the argument (prints \avgcrossent with that subscript, as in \avgcrossentbase{b})"
@@ -252,6 +254,7 @@ macros,symbol,interpretation
 \Covt,\Covt,covariance operator symbol Cov
 \covvalhist,\covvalhist{a},a covariate-history value through time k (prints \bar{l}_k)
 \cprob,\cprob{a},"complementary probability, the probability 1 - p of the complement (prints p^{\mathsf{c}})"
+\CPVE,\CPVE,cumulative proportion of variance explained; write \CPVE_M for the first M principal components together (prints CPVE in upright type)
 \cR \Range \range \riskset,\cR,range / codomain symbol ℛ; or risk set symbol ℛ (survival analysis)
 \crossentropyf,\crossentropyf{a}{b},"cross-entropy of the second distribution relative to the first, H(p, q)"
 \cshazf,\cshazf{a},cause-specific hazard of the outcome event in the interval given as the argument (prints \h(#1))
@@ -385,7 +388,7 @@ macros,symbol,interpretation
 \eBiast,\eBiast,estimated bias operator (composable \Est form)
 \ecdf,\ecdf,estimated cumulative distribution function F̂
 \ecdff,\ecdff{a},estimated cumulative distribution function F̂(·) applied to argument
-\eclassprior,\eclassprior,estimated class prior π̂ (prints \est{\pi}); write \eclassprior_k for the prior of class k
+\eclassprior,\eclassprior,estimated class prior π̂ (prints \est{\classprior}); write \eclassprior_k for the prior of class k
 \ecoef,\ecoef{a},estimated regression coefficient for covariate (β̂_x)
 \eCor,\eCor{a},estimated correlation function Ĉor(·)
 \eCorf,\eCorf{a},estimated correlation function (alias)
@@ -898,7 +901,7 @@ macros,symbol,interpretation
 \linefn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
 \lingrad,\lingrad,"linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})"
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
-\link \sfac \genfn \fitproc \linerestr,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g; or the restriction of a function of several variables to a line, as a function of the line parameter \lineparam (prints g)"
+\link \sfac \augfn \genfn \fitproc \linerestr,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or one of the functions that data augmentation applies to each input, a member of \augset (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g; or the restriction of a function of several variables to a line, as a function of the line parameter \lineparam (prints g)"
 \linkf,\linkf{a},link function applied to argument (prints g(·))
 \littleo,\littleo{a},"little-o asymptotic negligibility applied to its argument (prints o(g), italic)"
 \llexpmean,\llexpmean,log-likelihood expression for exponential mean model
@@ -922,6 +925,8 @@ macros,symbol,interpretation
 \M \Mu \gM \impset \nmodels,\M,"a set written by an implicit description, when it is compared with another description (prints M); or number M of models (classifiers) in a model family"
 \maelr,\maelr{a},mean absolute error function MAE(·)
 \magenta,\magenta{a},typeset argument in magenta
+\mahalf,\mahalf{a},Mahalanobis distance of the point x from the center (prints \mahal\paren{x})
+\mahalsqf,\mahalsqf{a},"squared Mahalanobis distance of the point x from the center, as in the exponent of a multivariate Gaussian density (prints \mahalf{x} squared)"
 \marglikf,\marglikf{a}{b},marginal likelihood of the outcomes in the first argument given the inputs in the second (prints \marglik\paren{#1 \given #2})
 \masspt \cellval \classrule,\masspt,"the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a classification rule, which maps features to a class (prints c)"
 \mat \matr,\mat{a},matrix notation (bold style)
@@ -1088,7 +1093,7 @@ macros,symbol,interpretation
 \preimage,\preimage{a}{b},"preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))"
 \preorder,\preorder,"preorder traversal function of a binary tree, prints preorder in upright type"
 \preorderf,\preorderf{a},"preorder traversal of the binary tree T: the list of its labels with the root first, then the left subtree, then the right subtree, prints \preorder\paren{T}"
-\prev \prob \risk \probs \circconst \prevalence \stationary,\prev,"prevalence symbol π (used as the subscript for \prevratio); or probability symbol π; or risk symbol π (used as the subscript for \riskratio); or the circle constant, the ratio of a circle's circumference to its diameter (prints \pi); or the prevalence of the positive class (prints \pi); or the stationary distribution of a Markov chain (prints \pi)"
+\prev \prob \risk \probs \circconst \classprior \prevalence \stationary,\prev,"prevalence symbol π (used as the subscript for \prevratio); or probability symbol π; or risk symbol π (used as the subscript for \riskratio); or the circle constant, the ratio of a circle's circumference to its diameter (prints \pi); or class prior: the probability that an observation belongs to a class before we see its predictors; write \classprior_k for class k (prints \pi); or the prevalence of the positive class (prints \pi); or the stationary distribution of a Markov chain (prints \pi)"
 \prevfactorf,\prevfactorf{a},prevalence factor function θ_π(·)
 \prevratiof,\prevratiof{a},prevalence ratio function ϙ_π(·)
 \Prf,\Prf{a},Pr(·) probability expression
@@ -1107,6 +1112,7 @@ macros,symbol,interpretation
 \Prunder,\Prunder{a}{b},"probability of an event when the distribution is indexed by the first argument, such as a parameter or a distribution, \Prunder{\theta}{A} (prints Pr_θ(A))"
 \pt,\pt{a},parenthesized transpose (x)′
 \purple,\purple{a},typeset argument in purple
+\PVE,\PVE,proportion of variance explained; write \PVE_m for principal component m (prints PVE in upright type)
 \py,\py{a},potential outcome Y_a (shorthand for \potout)
 \Q \quantile,\Q,quantile function symbol Q
 \Qf,\Qf{a},quantile function Q(·) applied to argument
