@@ -1733,6 +1733,10 @@
 \providecommand{\strlen}[1]{{\abs{#1}}}
 \def\strdup{\operatorname{dup}}
 \providecommand{\strdupf}[1]{{\strdup\paren{#1}}}
+\def\strflip{\operatorname{flip}}
+\providecommand{\strflipf}[1]{{\strflip\paren{#1}}}
+\def\strpad{\operatorname{pad}}
+\providecommand{\strpadf}[1]{{\strpad\paren{#1}}}
 \def\len{\operatorname{len}}
 \providecommand{\lenf}[1]{{\len\paren{#1}}}
 \def\cons{\operatorname{cons}}

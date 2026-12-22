@@ -445,6 +445,13 @@ in [the exercise on writing a string twice](https://morrison-lab.github.io/dsc/c
 Other sources write the same string as $s^2$ or $ss$;
 we name the function so that a statement about it, such as $\strlen{\strdupf{s}} = 2 \strlen{s}$, applies one named function to another, as the list macros do.
 
+The same notes name two more functions on binary strings in their examples of bijections and of composition.
+We denote the string $s$ with every 0 changed to 1 and every 1 changed to 0 by `\strflipf{s}`, which prints $\strflipf{s}$,
+and the string $s$ followed by a 0 by `\strpadf{s}`, which prints $\strpadf{s}$.
+The bare names `\strflip` and `\strpad` print $\strflip$ and $\strpad$, so a composition such as $\strflip \circ \strpad$ needs no argument.
+Other sources write the flipped string as $\bar{s}$ or $s'$, the bitwise complement;
+we use a name for the same reason as for $\strdup$, so that the notes can compose these functions and compare $\strflip \circ \strpad$ with $\strpad \circ \strflip$.
+
 ## Building and joining lists {#sec-list-operations-notation}
 
 We denote the list whose first element is $x$ and whose rest is the list $L$ by $\consf{x}{L}$.
