@@ -416,10 +416,12 @@ The probability mass function in the sum is `\pf{x}`, which prints $\pf{x}$ in b
 
 ## The length of a list {#sec-list-length-notation}
 
-Our convention is to write the length of a list $x$, its number of elements, as `\lenf{x}`, which prints $\lenf{x}$, with the bare name `\len` printing $\len$.
-The name matches the length function of Python, [`len`](https://docs.python.org/3/library/functions.html#len), and the notes that define the length of a list recursively write it this way.
+We denote the length of a list $x$, its number of elements, by `\lenf{x}`, which prints $\lenf{x}$, with the bare name `\len` printing $\len$.
+The name matches the length function of Python, [`len`](https://docs.python.org/3/library/functions.html#len).
+The CSCI 201 notes use this name in [the recursive definition of the length of a list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list-length)
+and in [the length of a tree traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html).
 Racket names the same function [`length`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._length%29%29).
-The length of a string is written with bars instead, `\strlen{x}` printing $\strlen{x}$.
+We denote the length of a string with bars instead, `\strlen{x}` printing $\strlen{x}$.
 The two macros keep the list function and the string length apart.
 
 ## Names for the same object in machine learning and statistics {#sec-ml-statistics-names}
