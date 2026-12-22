@@ -386,6 +386,21 @@ Other sources write $\delta(P, Q)$ [@wikipedia_total_variation].
 The total variation distance here is the largest difference $\abs{P(A) - Q(A)}$ over events $A$, which equals $\tfrac{1}{2} \sum_k \abs{p_k - q_k}$ [@wikipedia_total_variation].
 Some sources define the total variation distance as the sum $\sum_k \abs{p_k - q_k}$, which is twice ours, so check the scaling before comparing a formula with ours.
 
+We denote by $\hyptestf{x}$ a test that decides which of two distributions produced an outcome $x$, from `\hyptest` and `\hyptestf`,
+and it is $0$ for the first distribution and $1$ for the second.
+Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 2.3.1] uses the same capital letter,
+but numbers the two distributions $1$ and $2$.
+We use $0$ and $1$ to match the null hypothesis $H_0$ and the alternative hypothesis $H_1$.
+The lowercase $\interest$ is a parameter of interest, so we do not use it for a test.
+The total error of a test, $\hyptesterrf{p}{q}{\hyptest}$, is the probability of a wrong answer when $p$ is true plus the probability of a wrong answer when $q$ is true, from `\hyptesterrf`.
+It is a sum and not an average, so it can be as large as $2$.
+Duchi has no symbol for this sum.
+Its two terms are the type I and type II error rates that other sources write $\alpha$ and $\beta$.
+It has no bar, unlike the test error $\testerr$, which is an average loss on a test set.
+We denote by $\iidpmf{p}{n}$ the joint probability mass function of $n$ independent observations from $p$, from `\iidpmf`,
+so that $\iidpmf{p}{n}$ is not read as the number $p$ raised to the power $n$.
+Duchi denotes the same distribution by $P^n$.
+
 The [cross-entropy](https://morrison-lab.github.io/pds/expectation.html#def-cross-entropy) of $q$ relative to $p$ is written $\crossentropyf{p}{q}$, again with $p$ first, and it uses the same letter as the entropy because $\crossentropyf{p}{p}$ is the entropy.
 It is not symmetric either, so check the order of the arguments in a source before comparing a formula with ours.
 

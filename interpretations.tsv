@@ -1651,6 +1651,11 @@ name	interpretation
 \jsdivf	Jensen–Shannon divergence of two distributions, D_JS(p ‖ q)
 \tvdist	total variation distance symbol d_TV
 \tvdistf	total variation distance between two distributions, d_TV(p, q)
+\hyptest	test between two distributions: the function that maps each outcome to 0 (the first distribution) or 1 (the second) (prints \Psi)
+\hyptestf	test between two distributions, applied to an outcome (prints \Psi(x))
+\hyptesterr	total error of a test between two distributions, as a function of the test (prints err with both distributions as its subscript)
+\hyptesterrf	total error of a test between the first two arguments: the probability of a wrong answer under the first distribution plus the probability of a wrong answer under the second (prints err_{p, q}(\Psi))
+\iidpmf	joint probability mass function of n independent observations from one distribution, with the distribution and n as its arguments (prints p^{\otimes n})
 \mutinfo	mutual information symbol I (blackboard bold)
 \mutinfof	mutual information of two random variables, I(X; Y)
 \cmutinfof	mutual information of two random variables given a third, I(X; Y | Z)

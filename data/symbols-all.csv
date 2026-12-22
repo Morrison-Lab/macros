@@ -814,10 +814,15 @@ macros,symbol,interpretation
 \hvb \hvcoef \vhcoef,\hvb,"estimated beta vector (β̂-vector); deprecated, use \evb"
 \hvparam,\hvparam,"an estimated parameter vector (prints \hat{\vec{\theta}}); deprecated, use \evparam"
 \hy \yh,\hy,"fitted / predicted value ŷ; deprecated, use \ey"
+\hyptest,\hyptest,test between two distributions: the function that maps each outcome to 0 (the first distribution) or 1 (the second) (prints \Psi)
+\hyptesterr,\hyptesterr{a}{b},"total error of a test between two distributions, as a function of the test (prints err with both distributions as its subscript)"
+\hyptesterrf,\hyptesterrf{a}{b}{c},"total error of a test between the first two arguments: the probability of a wrong answer under the first distribution plus the probability of a wrong answer under the second (prints err_{p, q}(\Psi))"
+\hyptestf,\hyptestf{a},"test between two distributions, applied to an outcome (prints \Psi(x))"
 \icand \model,\icand,"a candidate model, the model of a candidate fitting procedure (prints \model, the M-script, so a search over candidates names its candidates as models rather than by an index letter); or model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
 \idmat,\idmat,identity matrix 𝕀
 \ifold \tidxalt \coordidxalt,\ifold,"index of a cross-validation fold, j; or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j); or a second coordinate index, beside \coordidx, as in a second partial derivative (prints j)"
 \iid,\iid,i.i.d. label
+\iidpmf,\iidpmf{a}{b},"joint probability mass function of n independent observations from one distribution, with the distribution and n as its arguments (prints p^{\otimes n})"
 \imgwidth,\imgwidth,"width of an image or feature map, in pixels"
 \inas,\inas,convergence almost surely arrow
 \incidence,\incidence,incidence rate (average hazard)
