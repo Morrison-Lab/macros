@@ -1,2 +1,31 @@
 % Load before macros.qmd in a PDF: \devval, \errsym and the distribution functions (\p, \f, \h, \surprisal) need the double-struck lowercase letters from bbm.
 \usepackage{bbm}
+% Two LaTeX packages redefine names from macros.qmd after it is read:
+% hyperref, which loads later, takes back seven text accents and letters,
+% and unicode-math, which loads earlier but sets its symbols when the document starts, takes back four math symbols.
+% Save the definitions from macros.qmd before that, and put them back once the document starts.
+% The seven keep their text meaning outside math, so accented names still print.
+\makeatletter
+\newcommand{\labmacros@textnames}{H,b,k,l,ss,th,v}
+\newcommand{\labmacros@mathnames}{Mu,eqdef,gg,vec}
+\newcommand{\labmacros@copy}[2]{\expandafter\let\csname #1\expandafter\endcsname\csname #2\endcsname}
+\newcommand{\labmacros@savelist}[1]{%
+  \@for\labmacros@name:=#1\do{\labmacros@copy{labmacros@math@\labmacros@name}{\labmacros@name}}}
+\newcommand{\labmacros@save}{%
+  \labmacros@savelist{\labmacros@textnames}%
+  \labmacros@savelist{\labmacros@mathnames}%
+  \global\let\labmacros@save\relax}
+\newcommand{\labmacros@bymode}[1]{%
+  \labmacros@copy{labmacros@text@#1}{#1}%
+  \expandafter\def\csname #1\expandafter\endcsname\expandafter{%
+    \expandafter\labmacros@choose
+    \csname labmacros@math@#1\expandafter\endcsname
+    \csname labmacros@text@#1\endcsname}}
+\newcommand*{\labmacros@choose}[2]{\ifmmode\expandafter\@firstoftwo\else\expandafter\@secondoftwo\fi{#1}{#2}}
+\newcommand{\labmacros@restore}{%
+  \@for\labmacros@name:=\labmacros@textnames\do{\expandafter\labmacros@bymode\expandafter{\labmacros@name}}%
+  \@for\labmacros@name:=\labmacros@mathnames\do{\labmacros@copy{\labmacros@name}{labmacros@math@\labmacros@name}}}
+\@ifpackageloaded{hyperref}{}{\AddToHook{package/hyperref/before}{\labmacros@save}}
+\AddToHook{begindocument/before}{\labmacros@save}
+\AddToHook{begindocument/end}{\labmacros@restore}
+\makeatother

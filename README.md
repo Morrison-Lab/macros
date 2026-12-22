@@ -69,7 +69,7 @@ format:
       - macros/macros-header.html   # MathJax macro config script
   pdf:
     include-in-header:
-      - macros/macros-pdf-header.tex  # loads bbm, for the lowercase blackboard bold d, p, f, h and s
+      - macros/macros-pdf-header.tex  # loads bbm, and keeps other packages from redefining macros
       - macros/macros.qmd           # raw LaTeX goes into preamble
 ---
 ```
@@ -92,7 +92,13 @@ format:
 
 > **Why two files?** `macros.qmd` remains the single source of macro definitions. For PDF, it is inserted verbatim into the LaTeX preamble. For HTML/RevealJS, `macros-header.html` is just a loader that reads `macros.qmd` and registers those same macros with MathJax.
 >
-> **Note on `\v` in PDF via `include-in-header`:** In LaTeX/PDF output, LaTeX's font-encoding initialization restores its built-in text caron/háček accent `\v` at `\begin{document}`, overriding the preamble's `\renewcommand{\v}[1]{\vecf{#1}}`. For vector notation in PDF documents using `include-in-header`, use `\vec{...}` or `\vecf{...}` (which work across all formats and engines). If your document requires the `\v` shorthand specifically, add `\AtBeginDocument{\renewcommand{\v}[1]{\vecf{#1}}}` to your LaTeX preamble. Documents using the `{{< include >}}` shortcode recipe are unaffected because pandoc's macro expansion pass expands `\v` into its `\vecf` definition during markdown processing before LaTeX compiles.
+> **Note on names that LaTeX packages take back:** Quarto loads hyperref after your header files, and unicode-math sets its symbols when the document starts, although Quarto loads it earlier.
+> hyperref redefines seven of the names in `macros.qmd` (`\H`, `\b`, `\k`, `\l`, `\ss`, `\th` and `\v`), because each is also a text accent or letter,
+> and unicode-math redefines four more (`\Mu`, `\eqdef`, `\gg` and `\vec`).
+> `macros-pdf-header.tex` puts all eleven back when the document starts, so list it before `macros.qmd`.
+> Without it, `$\b_s$` stops pdflatex, and prints only the subscript in lualatex.
+> Outside math, the first seven keep their text meaning, so names such as Erdős and Łukasz still print.
+> Documents that use the `{{< include >}}` shortcode are unaffected, because Pandoc expands the macros before LaTeX runs.
 >
 > **Note on `\exp`:** `macros.qmd` redefines the built-in `\exp` to take one argument and wrap it in curly braces, so `\exp{x}` prints exp{x}. A bare `\exp` followed by a delimiter therefore breaks: `\exp(x)` renders as exp{(}x), and `\exp\left( ... \right)` fails the LaTeX compile with `Missing delimiter (. inserted)`. Never write a bare `\exp` (see [macros#107](https://github.com/Morrison-Lab/macros/issues/107)). Write `\expf{...}` for the braced form, or `\expt` followed by your own delimiters, such as `\expt\left( ... \right)` or `\expt(x)`, for parentheses. `\dexpf{...}` is the derivative.
 

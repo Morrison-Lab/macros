@@ -7,7 +7,10 @@
 2. Brace guard: a \\providecommand, \\renewcommand, \\newcommand or \\def
    whose body ends in, or has a script after, a delimiter group must be
    wrapped in one brace pair.
-3. PDF render: render _tests/*.qmd to PDF through the include-in-header path
+3. Override guard: packages that redefine names after macros.qmd (hyperref,
+   unicode-math) redefine some of its names, and macros-pdf-header.tex must
+   put each one back (#484).
+4. PDF render: render _tests/*.qmd to PDF through the include-in-header path
    and the include-shortcode path, fail on any LaTeX error, and check that
    macros whose meaning differs by path print what they should.
 
@@ -23,6 +26,7 @@ import tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PROVIDE = re.compile(r"^\\providecommand\*?\{\\([A-Za-z]+)\}", re.M)
+DEFINED = re.compile(r"^\\(?:(?:provide|renew|new)command\*?\{|def)\\([A-Za-z]+)", re.M)
 
 # (test document, strings its extracted text must contain)
 EXPECTED = {
@@ -87,6 +91,8 @@ EXPECTED = {
     # The same for the 19 named colors (\red, \blue and the rest): each must
     # rise and keep its width, and the page counts the ones that do.
     "named-colors": ["NAMEDRISES19", "NAMEDSAMEWIDTH19", "CTRLSTUCK"],
+    # The eleven names that other packages redefine print what macros.qmd says.
+    "header-overrides": ["HEADERNAMES11", "\u0151\u0142\u00df\u00fe\u011b", "CTRLDIFFWIDTH"],
     # Compiles with bbm loaded: the distribution-function macros print lowercase
     # blackboard letters through \mathbbm. A LaTeX error fails the render.
     "kl-surprisal-check": ["KLSURPRISALOK"],
@@ -400,6 +406,66 @@ def brace_guard():
     return guard_self_test() and not bad
 
 
+def overridden_names(header, engine):
+    """Names whose macros.qmd definition differs once the document starts."""
+    macros = (ROOT / "macros.qmd").read_text()
+    names = sorted(set(DEFINED.findall(macros)))
+    copies = [
+        r"\expandafter\let\csname before@%s\expandafter\endcsname\csname %s\endcsname" % (n, n)
+        for n in names
+    ]
+    compares = [
+        r"\expandafter\ifx\csname before@%s\expandafter\endcsname\csname %s\endcsname"
+        r"\else\typeout{OVERRIDDEN %s}\fi" % (n, n, n)
+        for n in names
+    ]
+    unicode_math = r"\usepackage{unicode-math}" if engine == "lualatex" else r"\usepackage[T1]{fontenc}"
+    lines = [
+        r"\documentclass{article}",
+        r"\usepackage{xcolor,amsmath,amssymb}",
+        unicode_math,
+        header,
+        macros,
+        *copies,
+        r"\usepackage{hyperref}",
+        r"\begin{document}",
+        *compares,
+        "x",
+        r"\end{document}",
+    ]
+    with tempfile.TemporaryDirectory() as tmp:
+        (pathlib.Path(tmp) / "names.tex").write_text("\n".join(lines))
+        res = subprocess.run(
+            [engine, "-interaction=nonstopmode", "names.tex"],
+            cwd=tmp, capture_output=True, text=True, errors="replace",
+        )
+    if res.returncode != 0 or "Transcript written" not in res.stdout:
+        print(res.stdout[-2000:])
+        raise RuntimeError(f"{engine} did not compile the name-override document")
+    return set(re.findall(r"^OVERRIDDEN (\w+)", res.stdout, re.M))
+
+
+def override_guard():
+    """macros-pdf-header.tex must restore every name that hyperref or unicode-math redefines."""
+    header = (ROOT / "macros-pdf-header.tex").read_text()
+    split = re.search(r"\\labmacros@textnames\}\{([\w,]+)\}", header).group(1)
+    by_mode = set(split.split(","))
+    ok = True
+    for engine in ("pdflatex", "lualatex"):
+        control = overridden_names(r"\usepackage{bbm}", engine)
+        if not by_mode <= control:
+            print(f"override guard: FAIL, the {engine} control without the header saw only {sorted(control)}")
+            ok = False
+        # These seven change on purpose: they keep their text meaning outside math.
+        # _tests/header-overrides.qmd checks what they print.
+        left = overridden_names(header, engine) - by_mode
+        for name in sorted(left):
+            print(f"override guard: FAIL, {engine} replaces \\{name} after macros.qmd; add it to macros-pdf-header.tex")
+        ok = ok and not left
+        print(f"override guard: {engine} replaces {len(control)} names without the header, {len(left)} unrestored with it")
+    return ok
+
+
 def render_checks():
     ok = True
     env = os.environ.copy()
@@ -452,5 +518,6 @@ def render_checks():
 if __name__ == "__main__":
     good = static_guard()
     good = brace_guard() and good
+    good = override_guard() and good
     good = render_checks() and good
     sys.exit(0 if good else 1)
