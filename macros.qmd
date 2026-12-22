@@ -998,6 +998,11 @@
 \def\MSEt{\operatorname{MSE}}
 \providecommand{\MSE}[1]{{\MSEt\paren{#1}}}
 \def\MSEf{\MSE}
+\providecommand{\MSEat}[2]{{\MSEt_{#1}\paren{#2}}}
+\def\maxMSEt{{\MSEt_{\sup}}}
+\providecommand{\maxMSE}[1]{{\maxMSEt\paren{#1}}}
+\providecommand{\minimaxrisk}[1]{{\poprisk^{*}_{#1}}}
+\providecommand{\minimaxriskf}[2]{{\minimaxrisk{#1}\paren{#2}}}
 \def\RMSEt{\operatorname{RMSE}}
 \providecommand{\RMSE}[1]{{\RMSEt\paren{#1}}}
 \def\RMSEf{\RMSE}
