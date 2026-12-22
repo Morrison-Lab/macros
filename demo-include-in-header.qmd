@@ -143,7 +143,7 @@ cat(':::\n::::\n')
 
 ## Color macros
 
-`macros.qmd` defines a one-argument macro for each of the 19 [LaTeX base colors](https://en.wikibooks.org/wiki/LaTeX/Colors#Predefined_colors) (`\red`, `\blue`, `\green`, `\orange`, …), using the `\color` switch form (`{\color{red}{#1}}`), which is supported by MathJax (HTML/RevealJS) and lualatex (PDF):
+`macros.qmd` defines a one-argument macro for each of the 19 [LaTeX base colors](https://en.wikibooks.org/wiki/LaTeX/Colors#Predefined_colors) (`\red`, `\blue`, `\green`, `\orange`, …), using the `\color` switch form (`{{\color{red}{#1}}}`), which is supported by MathJax (HTML/RevealJS) and lualatex (PDF):
 
 | Description | Code | Output |
 |---|---|---|

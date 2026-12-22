@@ -84,6 +84,9 @@ EXPECTED = {
     # An exponent after a recurring-term color rises over a tall argument,
     # and the color does not change the width; a singly braced body is the control.
     "term-colors": ["TERMAEXPRISES", "TERMBSUBPRINTED", "TERMCSAMEWIDTH", "CTRLSTUCK"],
+    # The same for the 19 named colors (\red, \blue and the rest): each must
+    # rise and keep its width, and the page counts the ones that do.
+    "named-colors": ["NAMEDRISES19", "NAMEDSAMEWIDTH19", "CTRLSTUCK"],
     # Compiles with bbm loaded: the distribution-function macros print lowercase
     # blackboard letters through \mathbbm. A LaTeX error fails the render.
     "kl-surprisal-check": ["KLSURPRISALOK"],
