@@ -1713,6 +1713,8 @@ name	interpretation
 \termfn	term of a linear-in-terms model, a function of the covariate value, t with the index given as the argument as a subscript
 \polydeg	degree of a polynomial model, d
 \subsetsize	number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)
+\featset	set of the indices of the features (input variables) that a subset model uses, a subset of {1, ..., \ninputvars} (prints calligraphic S)
+\bestfeatset	set of feature indices that best subset selection keeps for the given size: \bestfeatset{\subsetsize} is the \featset of that size whose model has the smallest residual sum of squares (prints \featset_{\subsetsize})
 \objfn	objective function that a fitting procedure minimizes over a model family (prints \mathcal{J})
 \objfnf	value of the objective function at a candidate model, the argument (prints \objfn applied to the argument)
 \optalg	optimization algorithm that searches a model family for a minimizer of the objective function (prints \mathcal{A})

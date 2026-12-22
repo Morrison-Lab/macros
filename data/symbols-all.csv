@@ -50,6 +50,7 @@ macros,symbol,interpretation
 \bbZ,\bbZ,blackboard bold Z (integers)
 \Ber,\Ber,Bernoulli distribution label
 \Bernoulli,\Bernoulli,Bernoulli distribution label (long form)
+\bestfeatset,\bestfeatset{a},set of feature indices that best subset selection keeps for the given size: \bestfeatset{\subsetsize} is the \featset of that size whose model has the smallest residual sum of squares (prints \featset_{\subsetsize})
 \bestmod,\bestmod,best-in-family model h*: the member of the model family closest to the target function
 \bestmodf,\bestmodf{a},"best-in-family model applied to its argument, h*(·)"
 \bestpredfn,\bestpredfn,"best prediction function m*: the prediction function that minimizes the risk under the loss in use (the conditional mean of the outcome given the inputs under squared-error loss, the Bayes classifier under 0-1 loss)"
@@ -585,6 +586,7 @@ macros,symbol,interpretation
 \fakerealprob,\fakerealprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
 \fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor θ_Λ (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
 \featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function); or generic divergence symbol D"
+\featset,\featset,"set of the indices of the features (input variables) that a subset model uses, a subset of {1, ..., \ninputvars} (prints calligraphic S)"
 \ff,\ff{a},generic factor function (shorthand for \factorf)
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
 \ffn,\ffn,position-wise feedforward network of a transformer block (prints FFN)

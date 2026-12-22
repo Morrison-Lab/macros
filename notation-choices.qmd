@@ -1876,6 +1876,20 @@ The degree of a polynomial model, $\polydeg$, also prints $d$.
 We expect the two counts not to appear in the same expression,
 so we accept the overlap.
 
+We denote the set of the indices of the input variables that a subset model uses by $\featset$, from `\featset`,
+so $\featset \subseteq \set{1, \dots, \ninputvars}$ and $\subsetsize = \card{\featset}$.
+We denote the set that best subset selection keeps for size $\subsetsize$ by $\bestfeatset{\subsetsize}$, from `\bestfeatset{\subsetsize}`.
+We chose $\featset$ for "subset",
+and a set of indices rather than of variables
+so that a sum over the chosen variables reads $\sum_{j \in \featset}$.
+The macro is a set of features, not a model:
+ISL names the best model of each size instead, as $\model_0, \dots, \model_p$ [@james2021islr, Section 6.1.1, Algorithm 6.1].
+ESL writes $\mathcal{A}_k$ for the set of variables in the model at step $k$ of least angle regression [@hastie2009esl, Section 3.4.4, Equation 3.55, p. 74],
+and $\mathcal{B}$ for the set of variables with nonzero coefficients in a lasso solution [@hastie2009esl, Section 3.4.4, Equation 3.58, p. 76].
+It calls both the *active set*.
+We avoid $\mathcal{A}$
+because it is the optimization algorithm $\optalg$.
+
 The number of outcome variables in multivariate regression, the length of the response vector, is $\noutvars$, from `\noutvars`.
 We use $q$ to pair it with $\ninputvars$, and avoid $C$ and $K$ because those letters count classes and covariate patterns.
 
