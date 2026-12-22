@@ -445,6 +445,14 @@ in [the exercise on writing a string twice](https://morrison-lab.github.io/dsc/c
 Other sources write the same string as $s^2$ or $ss$;
 we name the function so that a statement about it, such as $\strlen{\strdupf{s}} = 2 \strlen{s}$, applies one named function to another, as the list macros do.
 
+We denote the binary string $s$ with every 0 changed to 1 and every 1 changed to 0 by `\strflipf{s}`, which prints $\strflipf{s}$, with the bare name `\strflip` printing $\strflip$.
+We denote the string $s$ followed by a 0 by `\strpadf{s}`, which prints $\strpadf{s}$, with the bare name `\strpad` printing $\strpad$.
+The CSCI 201 notes use $\strflip$ as a bijective function that is its own inverse,
+in [the example of bijective functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-bijective-or-not),
+and compose it with $\strpad$ in [the example on the order of a composition](https://morrison-lab.github.io/dsc/chapters/inverse-functions.html#exm-function-composition).
+Other sources write the flipped string as $\bar{s}$, the bitwise complement, and the padded string as $s0$;
+we name both functions so that a composition such as $\strflip \circ \strpad$ names each function it composes.
+
 ## Building and joining lists {#sec-list-operations-notation}
 
 We denote the list whose first element is $x$ and whose rest is the list $L$ by $\consf{x}{L}$.

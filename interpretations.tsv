@@ -1710,6 +1710,10 @@ name	interpretation
 \strlen	length of a string (number of symbols), |p|
 \strdup	function that writes a string twice, prints dup in upright type
 \strdupf	the string s written twice, s followed by s, prints \strdup\paren{s}
+\strflip	function that changes every 0 of a binary string to 1 and every 1 to 0, prints flip in upright type
+\strflipf	the binary string s with every 0 changed to 1 and every 1 to 0, prints \strflip\paren{s}
+\strpad	function that puts a 0 at the end of a binary string, prints pad in upright type
+\strpadf	the binary string s followed by 0, prints \strpad\paren{s}
 \len	length function of a list (number of elements), prints len in upright type
 \lenf	length of a list applied to its argument, prints \len\paren{x}
 \cons	function that builds a list from its first element and the list of the rest, prints cons in upright type
