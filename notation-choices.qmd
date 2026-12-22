@@ -2409,6 +2409,12 @@ Where a new object is a special case of an existing one, its macro builds on tha
     It prints $f$, although the notes keep $f$ for densities,
     because an optimization page rarely also has a density in it.
     It differs from `\objfn`, the objective of a fitting procedure, which is minimized over a model family.
+-   The matrix of a quadratic function that an optimization problem minimizes is denoted by $\quadmat$, from `\quadmat`,
+    and the vector of its linear part by $\vconst$, from `\vconst`,
+    as in $\optfnf{\vx} = \tfrac{1}{2}\,\qform{\quadmat}{\vx} - \dprod{\vconst}{\vx}$.
+    Boyd and Vandenberghe ([*Convex Optimization*](https://web.stanford.edu/~boyd/cvxbook/), 2004) denote it by $P$,
+    but the notes use that letter for a probability.
+    It prints the letter $S$ because the matrix is symmetric.
 -   In a Taylor expansion or a derivative evaluated at a point,
     the point is denoted by $\vbasept$, from `\vbasept`.
     A displacement from it is denoted by $\vdisp$, from `\vdisp`,

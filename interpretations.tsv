@@ -1935,6 +1935,7 @@ name	interpretation
 \svdright	the right orthogonal matrix of a singular value decomposition; its columns are the right singular vectors (prints bold V)
 \optfn	the function an optimization problem minimizes or maximizes, a real-valued function of a vector, in an optimality condition, a Taylor expansion or an optimization algorithm (prints f)
 \optfnf	the function an optimization problem minimizes, applied to its argument (prints \optfn\paren{#1})
+\quadmat	the symmetric matrix of a quadratic function that an optimization problem minimizes, whose value at \vx is \tfrac{1}{2}\qform{\quadmat}{\vx} - \dprod{\vconst}{\vx} (prints bold S)
 \vbasept	the point at which a Taylor expansion is taken or a derivative is evaluated (prints \vecf{z})
 \vdisp	a displacement from the base point \vbasept, as in \vbasept + \vdisp (prints \vecf{h})
 \vdispentry	entry #1 of the displacement \vdisp (prints h_{#1})

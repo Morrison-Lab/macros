@@ -1938,6 +1938,7 @@
 \def\svdright{\matr{V}}
 \def\optfn{f}
 \providecommand{\optfnf}[1]{{\optfn\paren{#1}}}
+\def\quadmat{\matr{S}}
 \def\vbasept{\vecf{z}}
 \def\vdisp{\vecf{h}}
 \providecommand{\vdispentry}[1]{{h_{#1}}}
