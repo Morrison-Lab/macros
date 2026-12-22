@@ -764,7 +764,7 @@ name	interpretation
 \survff	survival factor function (shorthand for \survfactorf)
 \hprob	estimated probability π̂; deprecated, use \eprob
 \hprobs	estimated probability symbol π̂ (alias for \hprob); deprecated, use \eprobs
-\hPr	estimated probability with brackets Pr̂[·]; deprecated, use \ePr
+\hPr	estimated probability (prints the hat of \Pr, with the argument in parentheses); deprecated, use \ePr
 \hrisk	estimated risk π̂ (alias for \hprob); deprecated, use \erisk
 \hprev	estimated prevalence π̂ (alias for \hprob); deprecated, use \eprev
 \hpoprisk	estimated population risk R̂ (hat-wrapped \poprisk); the empirical risk; deprecated, use \epoprisk
@@ -933,7 +933,7 @@ name	interpretation
 \eprobf	probability prediction function: the estimated probability π̂ applied to the input given as the argument (prints \eprob\paren{x})
 \decfn	score, or decision, function symbol η̂, whose sign or threshold gives the predicted label; for logistic regression it is the estimated log-odds (prints \est{\logodds})
 \decfnf	score, or decision, function applied to the input given as the argument (prints \decfn\paren{x})
-\ePr	estimated probability with brackets Pr̂[·] (via \Est)
+\ePr	estimated probability (prints \Est of \Pr, with the argument in parentheses)
 \erisk	estimated risk π̂ (alias for \eprob)
 \eprev	estimated prevalence π̂ (alias for \eprob)
 \epoprisk	estimated population risk R̂ (via \est); the empirical risk
