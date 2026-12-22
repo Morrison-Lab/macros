@@ -1472,6 +1472,12 @@
 \def\rvar{x}
 \def\Rvar{X}
 \def\rvset{A}
+\def\rvidx{i}
+\def\nrvars{n}
+\def\splitidx{m}
+\def\fnRvar{Y}
+\def\fnrvar{y}
+\def\tupset{C}
 \def\masspt{c}
 \def\Stdgauss{Z}
 \def\stdgauss{z}
@@ -1908,6 +1914,12 @@
 \providecommand{\genfnf}[1]{{\genfn\paren{#1}}}
 \def\imagunit{i}
 \def\cplxvar{z}
+\def\reterm{a}
+\def\imterm{b}
+\def\termidx{n}
+\def\sumidx{k}
+\def\sumidxalt{j}
+\def\sumlast{m}
 \def\polyroot{r}
 \providecommand{\polycoef}[1]{{a_{#1}}}
 \providecommand{\charpoly}[1]{{\chi_{#1}}}
