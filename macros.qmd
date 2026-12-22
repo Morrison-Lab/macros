@@ -1687,6 +1687,8 @@
 \providecommand{\kolmf}[1]{{\kolm\paren{#1}}}
 \providecommand{\ckolmf}[2]{{\kolm\paren{#1 \mid #2}}}
 \providecommand{\strlen}[1]{{\abs{#1}}}
+\def\len{\operatorname{len}}
+\providecommand{\lenf}[1]{{\len\paren{#1}}}
 \def\fitproc{g}
 \providecommand{\fitprocf}[1]{{\fitproc\paren{#1}}}
 \providecommand{\fitmodf}[1]{{\fitted_{#1}}}
