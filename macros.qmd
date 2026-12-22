@@ -1134,7 +1134,7 @@
 \def\bfzero{\boldsymbol{0}}
 \def\hprob{\hat{\prob}}
 \def\hprobs{\hprob}
-\providecommand{\hPr}[1]{{\mathop{\widehat{\Pr}}\nolimits\sb{#1}}}
+\providecommand{\hPr}[1]{{\mathop{\widehat{\Pr}}\nolimits\paren{#1}}}
 \def\hrisk{\hprob}
 \def\hprev{\hprob}
 \def\hpoprisk{\hat{\poprisk}}
@@ -1318,7 +1318,7 @@
 \providecommand{\eprobf}[1]{{\eprob\paren{#1}}}
 \def\decfn{\est{\logodds}}
 \providecommand{\decfnf}[1]{{\decfn\paren{#1}}}
-\providecommand{\ePr}[1]{{\mathop{\Est{\Pr}}\nolimits\sb{#1}}}
+\providecommand{\ePr}[1]{{\mathop{\Est{\Pr}}\nolimits\paren{#1}}}
 \def\erisk{\eprob}
 \def\eprev{\eprob}
 \def\epoprisk{\est{\poprisk}}
