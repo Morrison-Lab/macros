@@ -1,0 +1,47 @@
+---
+title: "Names that LaTeX packages redefine after macros.qmd"
+toc: true
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+# A heading with $\b_s$ and Łukasz Erdős
+
+hyperref and unicode-math load after `macros.qmd` and redefine eleven of its names.
+`macros-pdf-header.tex` puts the definitions back,
+so each name must print as wide as the expression it stands for.
+The page counts the names that do, and prints one line per name that does not.
+
+```{=latex}
+\newsavebox{\macrobox}\newsavebox{\wantbox}
+\newcounter{samewidth}
+\newcommand{\testname}[3]{%
+  \sbox{\macrobox}{$#2$}\sbox{\wantbox}{$#3$}%
+  \ifdim\wd\macrobox=\wd\wantbox \stepcounter{samewidth}\else \par OVERRIDDEN #1\fi}
+\testname{H}{\H}{\distop{H}}
+\testname{b}{x_\b^2}{x_{\beta}^2}
+\testname{k}{\k_s}{\kappa_s}
+\testname{l}{\l_s}{\lambda_s}
+\testname{ss}{\ss}{\sigma^2}
+\testname{th}{\th_s}{\theta_s}
+\testname{v}{\v{x}}{\vecf{x}}
+\testname{vec}{\vec{x}}{\vecf{x}}
+\testname{gg}{\gg}{\gamma}
+\testname{Mu}{\Mu}{M}
+\testname{eqdef}{a \eqdef b}{a \stackrel{\text{def}}{=} b}
+\par HEADERNAMES\arabic{samewidth}
+```
+
+Outside math, the accents and letters keep their text meaning:
+`\H{o}\l\ss\th\v{e}`{=latex}.
+
+The control is the text meaning of `\l` in place of $\lambda$.
+It must come out a different width, which shows that the width test can fail.
+
+```{=latex}
+\sbox{\macrobox}{\l}\sbox{\wantbox}{$\lambda$}
+\par\ifdim\wd\macrobox=\wd\wantbox CTRLSAMEWIDTH\else CTRLDIFFWIDTH\fi
+```
