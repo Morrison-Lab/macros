@@ -462,8 +462,8 @@ macros,symbol,interpretation
 \eMSE,\eMSE{a},estimated mean squared error applied to argument (composable \Est form)
 \eMSEf,\eMSEf{a},estimated mean squared error applied to argument (alias for \eMSE)
 \eMSEt,\eMSEt,estimated mean squared error operator (composable \Est form)
-\emu,\emu,estimated mean μ̂
-\emuf,\emuf{a},estimated mean function μ̂(·)
+\emu,\emu,"estimated mean μ̂, named for the letter; deprecated, use \emean"
+\emuf,\emuf{a},"estimated mean function μ̂(·), named for the letter; deprecated, use \estmeanf"
 \entropyf,\entropyf{a},"Shannon entropy of a random variable, H(X)"
 \enuisance,\enuisance,an estimated nuisance parameter (forward-looking form) (prints \est{\nuisance})
 \eodds,\eodds,estimated odds ω̂
@@ -551,7 +551,7 @@ macros,symbol,interpretation
 \Est,\Est{a},estimated / wide-hat version of argument (for multi-character targets)
 \est,\est{a},estimated / hat version of argument
 \esterr,\esterr{a}{b},"estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}"
-\estmeanf,\estmeanf{a},"estimate of the mean function value at the covariate value given as the argument (prints \emuf{x}, the estimated mean function applied to x; the value that the fitted model's prediction \predvalf{x} estimates, here named by its role as an estimator of \truemeanf{x} rather than as a prediction)"
+\estmeanf,\estmeanf{a},"estimate of the mean function value at the covariate value given as the argument (prints \emean\paren{x}, the estimated mean function applied to x; the value that the fitted model's prediction \predvalf{x} estimates, here named by its role as an estimator of \truemeanf{x} rather than as a prediction)"
 \esttmp,\esttmp{a},alternative estimate notation (·̂*)
 \esttmpl,\esttmpl,alternative estimate of lambda
 \eSurv \esurv,\eSurv,estimated survival function
@@ -749,8 +749,8 @@ macros,symbol,interpretation
 \hMSE,\hMSE{a},"estimated mean squared error applied to argument (legacy \hat form); deprecated, use \eMSE"
 \hMSEf,\hMSEf{a},"estimated mean squared error applied to argument (alias for \hMSE); deprecated, use \eMSEf"
 \hMSEt,\hMSEt,"estimated mean squared error operator MSÊ (legacy \hat form); deprecated, use \eMSEt"
-\hmu \hmean,\hmu,"estimated mean μ̂; deprecated, use \emu; or an estimated mean (prints \hat{\mu}); deprecated, use \emean"
-\hmuf,\hmuf{a},"estimated mean function μ̂(·); deprecated, use \emuf"
+\hmu \hmean,\hmu,"estimated mean μ̂; deprecated, use \emean; or an estimated mean (prints \hat{\mu}); deprecated, use \emean"
+\hmuf,\hmuf{a},"estimated mean function μ̂(·); deprecated, use \estmeanf"
 \hnuisance,\hnuisance,"an estimated nuisance parameter (prints \hat{\lambda}); deprecated, use \enuisance"
 \hodds,\hodds,"estimated odds ω̂; deprecated, use \eodds"
 \hoddsfactorf,\hoddsfactorf{a},"estimated odds factor function θ̂_ω(·); deprecated, use \eoddsfactorf"
@@ -1013,7 +1013,7 @@ macros,symbol,interpretation
 \oinfm,\oinfm,observed information matrix symbol
 \olive,\olive{a},typeset argument in olive
 \om \nnwt \odds \outcome,\om,Greek letter omega (ω); or a weight of a neural network: the number multiplying one input of a unit (prints \omega); or odds symbol ω; or an outcome (sample point) (prints \omega)
-\omu,\omu{a},observed outcome mean μ(a) (shorthand for \obsmean)
+\omu,\omu{a},"observed outcome mean μ(a) (shorthand for \obsmean); deprecated, use \obsmean"
 \opi,\opi{a},observed outcome probability π(a) (shorthand for \obsprob)
 \oprod,\oprod{a}{b},outer product x y′
 \optalg,\optalg,optimization algorithm that searches a model family for a minimizer of the objective function (prints \mathcal{A})
@@ -1058,7 +1058,7 @@ macros,symbol,interpretation
 \pMSE,\pMSE{a},population mean squared error pMSE(·) applied to argument
 \pMSEf,\pMSEf{a},population mean squared error pMSE(·) applied to argument (alias for \pMSE)
 \pMSEt,\pMSEt,population mean squared error operator pMSE
-\pmu,\pmu{a},potential outcome mean μ_a (shorthand for \potmean)
+\pmu,\pmu{a},"potential outcome mean μ_a (shorthand for \potmean); deprecated, use \potmean"
 \Pois,\Pois,Poisson distribution label
 \Poisson,\Poisson,Poisson distribution label (long form)
 \polycoef,\polycoef{a},coefficient of the power #1 in a polynomial (prints a with subscript #1)
