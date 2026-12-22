@@ -2527,6 +2527,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">angle brackets ⟨·⟩ sized to their contents</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\app\)</span></td>
+<td style="text-align: left;"><code>\app</code></td>
+<td style="text-align: left;">append function of two lists, prints app in upright type</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\appf{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\appf</code></td>
+<td style="text-align: left;">append of the lists L and M: the elements of L followed by the elements of M, prints <code>\app\paren{L, M}</code></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\arcoef\)</span></td>
 <td style="text-align: left;"><code>\arcoef \corpar \convrate \overdisp</code></td>
 <td style="text-align: left;">autoregressive coefficient ρ; or a correlation parameter (prints <code>\rho</code>); or the per-step contraction factor of gradient descent (prints <code>\rho</code>); or the negative binomial overdispersion parameter (prints <code>\rho</code>)</td>
@@ -3590,6 +3600,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\condVar{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\condVar</code></td>
 <td style="text-align: left;">conditional variance Var(A &amp;#124; B), <code>\condVar{A}{B}</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\cons\)</span></td>
+<td style="text-align: left;"><code>\cons</code></td>
+<td style="text-align: left;">function that builds a list from its first element and the list of the rest, prints cons in upright type</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\consf{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\consf</code></td>
+<td style="text-align: left;">list whose first element is x and whose rest is the list L, prints <code>\cons\paren{x, L}</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Cor{a}\)</span></td>
@@ -6647,6 +6667,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">independence symbol (legacy Unicode)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\inorder\)</span></td>
+<td style="text-align: left;"><code>\inorder</code></td>
+<td style="text-align: left;">inorder traversal function of a binary tree, prints inorder in upright type</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\inorderf{a}\)</span></td>
+<td style="text-align: left;"><code>\inorderf</code></td>
+<td style="text-align: left;">inorder traversal of the binary tree T: the list of its labels with the left subtree first, then the root, then the right subtree, prints <code>\inorder\paren{T}</code></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\inprob\)</span></td>
 <td style="text-align: left;"><code>\inprob</code></td>
 <td style="text-align: left;">convergence in probability arrow</td>
@@ -7747,6 +7777,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">positive integers {1, 2, 3, …} (prints <code>\bbZ_{&gt; 0}</code>)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\postorder\)</span></td>
+<td style="text-align: left;"><code>\postorder</code></td>
+<td style="text-align: left;">postorder traversal function of a binary tree, prints postorder in upright type</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\postorderf{a}\)</span></td>
+<td style="text-align: left;"><code>\postorderf</code></td>
+<td style="text-align: left;">postorder traversal of the binary tree T: the list of its labels with the left subtree first, then the right subtree, then the root, prints <code>\postorder\paren{T}</code></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\potmean{a}\)</span></td>
 <td style="text-align: left;"><code>\potmean \meanfnof</code></td>
 <td style="text-align: left;">potential outcome mean μ_a (e.g.&nbsp;E[Y_a]); or mean function of the distribution model given as the argument, <code>\mean</code> with the model below: the mean-function component of a distribution model (for the true distribution <code>\popdist</code> it is the same function as <code>\targetfn</code>, though it prints mu with the distribution as the subscript)</td>
@@ -7840,6 +7880,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\preimage{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\preimage</code></td>
 <td style="text-align: left;">preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\preorder\)</span></td>
+<td style="text-align: left;"><code>\preorder</code></td>
+<td style="text-align: left;">preorder traversal function of a binary tree, prints preorder in upright type</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\preorderf{a}\)</span></td>
+<td style="text-align: left;"><code>\preorderf</code></td>
+<td style="text-align: left;">preorder traversal of the binary tree T: the list of its labels with the root first, then the left subtree, then the right subtree, prints <code>\preorder\paren{T}</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prev\)</span></td>
@@ -8447,6 +8497,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">sine function applied to its argument, sin(·)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\singletree\)</span></td>
+<td style="text-align: left;"><code>\singletree</code></td>
+<td style="text-align: left;">function that builds the binary tree with one vertex from that vertex’s label, prints single in upright type</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\singletreef{a}\)</span></td>
+<td style="text-align: left;"><code>\singletreef</code></td>
+<td style="text-align: left;">binary tree whose only vertex is its root, labeled x, prints <code>\singletree\paren{x}</code></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\siprod{a}\)</span></td>
 <td style="text-align: left;"><code>\siprod</code></td>
 <td style="text-align: left;">self inner product ⟨x, x⟩</td>
@@ -8455,6 +8515,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\sipw\)</span></td>
 <td style="text-align: left;"><code>\sipw</code></td>
 <td style="text-align: left;">a stabilized inverse probability weight: the marginal probability of the observed exposure times <code>\ipw</code> (prints <code>\tilde{\ipw}</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\size\)</span></td>
+<td style="text-align: left;"><code>\size</code></td>
+<td style="text-align: left;">size function of a binary tree (number of vertices), for several trees or a recursive definition; <code>\treesize</code> is the number of vertices of one tree in context (prints size in upright type)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\sizef{a}\)</span></td>
+<td style="text-align: left;"><code>\sizef</code></td>
+<td style="text-align: left;">size of the binary tree T: the number of its vertices, prints <code>\size\paren{T}</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\slack\)</span></td>
@@ -8940,6 +9010,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\treeheightf{a}\)</span></td>
 <td style="text-align: left;"><code>\treeheightf</code></td>
 <td style="text-align: left;">height of the rooted tree T: h(T) (prints <code>\treeheight\paren{T}</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\treenode\)</span></td>
+<td style="text-align: left;"><code>\treenode</code></td>
+<td style="text-align: left;">function that builds a binary tree from the label of its root and its left and right subtrees, prints node in upright type</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\treenodef{a}{b}{c}\)</span></td>
+<td style="text-align: left;"><code>\treenodef</code></td>
+<td style="text-align: left;">binary tree whose root has the label x, with left subtree L and right subtree R, prints <code>\treenode\paren{x, L, R}</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\trf{a}\)</span></td>
