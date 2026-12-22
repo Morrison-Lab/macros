@@ -2383,6 +2383,14 @@ Where a new object is a special case of an existing one, its macro builds on tha
     Both print the bold capitals that linear algebra texts use.
     An eigenvector for the eigenvalue $\eigval$ is $\eigvec$, from `\eigvec`.
     Other sources use $x$, $u$ or $q$ for an eigenvector.
+-   The orthogonal matrix of eigenvectors in the spectral theorem is $\eigvecmat$, from `\eigvecmat`,
+    so that $\genmat = \eigvecmat\Eigvals\tp{\eigvecmat}$.
+    Some texts call it $P$, $U$, or $V$.
+    The notes keep $\svdleft$ and $\svdright$ for the singular value decomposition.
+-   The singular value decomposition of $\genmat$ is $\svdleft\svdmid\tp{\svdright}$, from `\svdleft`, `\svdmid`, and `\svdright`.
+    The matrix $\svdmid$ holds the singular values.
+    Many texts call it $\Sigma$,
+    but the notes use that letter for a covariance matrix.
 -   The characteristic polynomial of a square matrix $\genmat$ is $\charpoly{\genmat}$, from `\charpoly{\genmat}`,
     and `\charpolyf{\genmat}{\cplxvar}` prints $\charpolyf{\genmat}{\cplxvar}$.
     Many linear algebra texts write $p_{\genmat}$ for it,

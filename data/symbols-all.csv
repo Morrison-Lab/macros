@@ -211,7 +211,7 @@ macros,symbol,interpretation
 \codeparams,\codeparams{a}{b}{c}{d},"parameters of a linear code: block length, message length, minimum distance, alphabet size, [n, k, d]_q"
 \Coef,\Coef{a},uppercase regression coefficient for covariate (B_x)
 \coef,\coef{a},regression coefficient for covariate (β_x)
-\colcov,\colcov,"the column covariance matrix of a matrix normal distribution, which describes how the columns covary (prints bold V)"
+\colcov \svdright,\colcov,"the column covariance matrix of a matrix normal distribution, which describes how the columns covary (prints bold V); or the right orthogonal matrix of a singular value decomposition; its columns are the right singular vectors (prints bold V)"
 \coll \scrC \collection,\coll,collection of sets symbol 𝒞; or script C symbol 𝒞
 \colorterma,\colorterma{a},"first color for a recurring term in a long expression (prints the argument in vermillion, RGB 213,94,0)"
 \colortermb,\colortermb{a},"second color for a recurring term in a long expression (prints the argument in blue, RGB 31,130,192)"
@@ -302,7 +302,7 @@ macros,symbol,interpretation
 \derivff,\derivff{a}{b},partial derivative ∂f/∂x (reversed argument order)
 \derivfnd,\derivfnd{a}{b},"alias for \derivf (numerator first, denominator second)"
 \derivfslash,\derivfslash{a}{b},partial derivative ∂f/∂x written with a slash (prints \partial f / \partial x)
-\design \dirmat \mdesign,\design,a direction matrix: its columns are linearly independent direction vectors that span a hyperplane or affine subspace's directions (prints \matr{D}); or a design matrix built from a feature map (prints bold D); the matrix form of \vdesign
+\design \dirmat \svdmid \mdesign,\design,a direction matrix: its columns are linearly independent direction vectors that span a hyperplane or affine subspace's directions (prints \matr{D}); or the matrix of a singular value decomposition that holds the singular values \singval on its diagonal (prints bold D); or a design matrix built from a feature map (prints bold D); the matrix form of \vdesign
 \detf,\detf{a},"determinant of its argument, det(·)"
 \deviance,\deviance,"deviance of a fitted model: twice the gap between the saturated model's log-likelihood and its own (prints the upright name dev, because an abbreviation is a name)"
 \deviationf,\deviationf{a}{b},"deviation of the first argument from the reference value in the second, 𝔻_r(z)"
@@ -443,6 +443,7 @@ macros,symbol,interpretation
 \eigvalmaxf,\eigvalmaxf{a},the largest eigenvalue of a given matrix (prints \eigvalmax followed by its argument in parentheses)
 \eigvalmin,\eigvalmin,the smallest eigenvalue of a matrix (prints \eigval_{\min})
 \eigvalminf,\eigvalminf{a},the smallest eigenvalue of a given matrix (prints \eigvalmin followed by its argument in parentheses)
+\eigvecmat,\eigvecmat,"an orthogonal matrix whose columns are eigenvectors, as in the spectral theorem (prints bold Q)"
 \EInf \FInf \einf \einfm,\EInf,expected (Fisher) information symbol ℐ; or expected information matrix symbol
 \einff,\einff{a},expected information function ℐ(·)
 \eintcoef,\eintcoef,estimated regression intercept (β̂_0)
@@ -1163,7 +1164,7 @@ macros,symbol,interpretation
 \RMSEt,\RMSEt,root mean squared error operator RMSE
 \ror,\ror,odds ratio ϙ_ω (ratio symbol with odds subscript)
 \rotmat,\rotmat,a rotation matrix (prints bold R)
-\rowcov,\rowcov,"the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U)"
+\rowcov \svdleft,\rowcov,"the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U); or the left orthogonal matrix of a singular value decomposition; its columns are the left singular vectors (prints bold U)"
 \RR,\RR,risk ratio label RR
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
