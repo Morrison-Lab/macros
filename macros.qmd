@@ -1450,8 +1450,14 @@
 \def\irrerr{\resvar}
 \def\rvar{x}
 \def\Rvar{X}
+\def\rvset{A}
+\def\masspt{c}
 \def\Stdgauss{Z}
+\def\stdgauss{z}
 \def\Chisqvar{V}
+\def\chisqvar{v}
+\def\intvar{u}
+\def\diffl{d}
 \def\Rmat{\matr{X}}
 \def\rmat{\matr{x}}
 \def\meanmat{\matr{M}}
