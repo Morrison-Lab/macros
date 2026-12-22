@@ -625,6 +625,30 @@ Some sources write the same pieces in other ways:
 
 Check which form a source uses before comparing its decomposition with ours.
 
+## The worst-case error and the minimax risk {#sec-minimax-risk-notation}
+
+An estimator's mean squared error depends on the value of the parameter,
+so we denote that value by a subscript: $\MSEat{\param}{\eparam}$, from `\MSEat`.
+The subscript has the same role in an expectation $\Expfc{\param}{X}$, from `\Expfc`.
+The worst-case mean squared error $\maxMSE{\eparam}$, from `\maxMSE`, is the supremum of $\MSEat{\param}{\eparam}$ over the parameter space,
+so its subscript names that operation.
+
+The minimax risk $\minimaxriskf{n}{\Paramspace}$, from `\minimaxriskf`, is the smallest worst-case mean squared error that an estimator from $n$ observations can have.
+We build it from the symbol $\poprisk$ for a risk,
+and the star marks the best attainable value, as in the best prediction function $\bestpredfn$.
+The mean squared error is the risk of an estimator under squared-error loss.
+
+Other sources use other letters:
+
+- Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 9.1] denotes the minimax risk by $\mathfrak{M}_n$,
+  followed by the set of parameters and the loss in parentheses.
+- Some sources give it no symbol,
+  and write out the infimum and the supremum each time.
+
+The minimax risk is a smallest largest *error*.
+A source that uses a loss other than the squared error has a different minimax risk,
+so check the loss before comparing two of them.
+
 ## The average fit {#sec-average-fit}
 
 The average fit at $\predvar$ is the population mean over training sets of the prediction $\predvalf{\predvar}$, the expectation $\Epredvalf{\predvar}$.

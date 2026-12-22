@@ -1146,6 +1146,11 @@ name	interpretation
 \MSEt	mean squared error operator MSE
 \MSE	mean squared error MSE(·) applied to argument
 \MSEf	mean squared error MSE(·) applied to argument (alias for \MSE)
+\MSEat	mean squared error of an estimator at one value of the parameter: the first argument is the parameter value, printed as the subscript, and the second is the estimator (prints MSE_\param(\eparam))
+\maxMSEt	worst-case mean squared error operator (prints MSE with the subscript sup)
+\maxMSE	worst-case mean squared error of an estimator: the supremum of its mean squared error over the parameter space (prints \maxMSEt\paren{·})
+\minimaxrisk	minimax risk symbol for a number of observations, given as the argument (prints \poprisk^{*}_{n})
+\minimaxriskf	minimax risk: the smallest worst-case mean squared error, over all estimators, for the number of observations in the first argument and the parameter space in the second (prints R^{*}_{n}(\Paramspace))
 \RMSEt	root mean squared error operator RMSE
 \RMSE	root mean squared error RMSE(·) applied to argument
 \RMSEf	root mean squared error RMSE(·) applied to argument (alias for \RMSE)

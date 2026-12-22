@@ -21,3 +21,9 @@ Test between two distributions: $\hyptestf{x}$, $\hyptestf{\frac{a}{b}}^2$, $\hy
 Total error of a test: $\hyptesterrf{p}{q}{\hyptest}$, $\hyptesterrf{\iidpmf{p}{n}}{\iidpmf{q}{n}}{\frac{a}{b}}^2$, $\hyptesterr{p}{q}$.
 
 Joint mass function of independent observations: $\iidpmf{p}{n}$, $\kldivf{\iidpmf{p}{n}}{\iidpmf{q}{n}}^2$.
+
+Mean squared error at a parameter value: $\MSEat{\param}{\eparam}$, $\MSEat{\vparam}{\frac{a}{b}}^2$.
+
+Worst-case mean squared error: $\maxMSE{\eparam}$, $\maxMSE{\frac{a}{b}}^2$, $\maxMSEt$.
+
+Minimax risk: $\minimaxriskf{n}{\Paramspace}$, $\minimaxriskf{n}{\frac{a}{b}}^2$, $\minimaxrisk{n}$.
