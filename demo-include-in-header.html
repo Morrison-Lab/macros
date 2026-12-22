@@ -861,7 +861,7 @@ window.Quarto = {
 </section>
 <section id="color-macros" class="level2">
 <h2 class="anchored" data-anchor-id="color-macros">Color macros</h2>
-<p><code>macros.qmd</code> defines a one-argument macro for each of the 19 <a href="https://en.wikibooks.org/wiki/LaTeX/Colors#Predefined_colors">LaTeX base colors</a> (<code>\red</code>, <code>\blue</code>, <code>\green</code>, <code>\orange</code>, …), using the <code>\color</code> switch form (<code>{\color{red}{#1}}</code>), which is supported by MathJax (HTML/RevealJS) and lualatex (PDF):</p>
+<p><code>macros.qmd</code> defines a one-argument macro for each of the 19 <a href="https://en.wikibooks.org/wiki/LaTeX/Colors#Predefined_colors">LaTeX base colors</a> (<code>\red</code>, <code>\blue</code>, <code>\green</code>, <code>\orange</code>, …), using the <code>\color</code> switch form (<code>{{\color{red}{#1}}}</code>), which is supported by MathJax (HTML/RevealJS) and lualatex (PDF):</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -879,32 +879,32 @@ window.Quarto = {
 <tr class="odd">
 <td>Red</td>
 <td><code>\red{x}</code></td>
-<td><span class="math inline">\({\color{red}{x}}\)</span></td>
+<td><span class="math inline">\({{\color{red}{x}}}\)</span></td>
 </tr>
 <tr class="even">
 <td>Blue</td>
 <td><code>\blue{y}</code></td>
-<td><span class="math inline">\({\color{blue}{y}}\)</span></td>
+<td><span class="math inline">\({{\color{blue}{y}}}\)</span></td>
 </tr>
 <tr class="odd">
 <td>Green</td>
 <td><code>\green{z}</code></td>
-<td><span class="math inline">\({\color{green}{z}}\)</span></td>
+<td><span class="math inline">\({{\color{green}{z}}}\)</span></td>
 </tr>
 <tr class="even">
 <td>Orange</td>
 <td><code>\orange{\mu}</code></td>
-<td><span class="math inline">\({\color{orange}{\mu}}\)</span></td>
+<td><span class="math inline">\({{\color{orange}{\mu}}}\)</span></td>
 </tr>
 <tr class="odd">
 <td>Combined</td>
 <td><code>\red{x} + \blue{y} = \green{z}</code></td>
-<td><span class="math inline">\({\color{red}{x}} + {\color{blue}{y}} = {\color{green}{z}}\)</span></td>
+<td><span class="math inline">\({{\color{red}{x}}} + {{\color{blue}{y}}} = {{\color{green}{z}}}\)</span></td>
 </tr>
 <tr class="even">
 <td>Nested macros</td>
 <td><code>X_i \sim_{\red{\ind}} \blue{\Normal}(\orange{\mu_i}, \green{\ss})</code></td>
-<td><span class="math inline">\(X_i \sim_{{\color{red}{\perp\!\!\!\perp}}} {\color{blue}{\operatorname{N}}}({\color{orange}{\mu_i}}, {\color{green}{\sigma^2}})\)</span></td>
+<td><span class="math inline">\(X_i \sim_{{{\color{red}{\perp\!\!\!\perp}}}} {{\color{blue}{\operatorname{N}}}}({{\color{orange}{\mu_i}}}, {{\color{green}{\sigma^2}}})\)</span></td>
 </tr>
 </tbody>
 </table>
