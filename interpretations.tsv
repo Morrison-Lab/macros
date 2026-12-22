@@ -1444,6 +1444,8 @@ name	interpretation
 \hregcoef	an estimated unsubscripted regression coefficient (prints \hat{\beta}); deprecated, use \eregcoef
 \eregcoef	an estimated unsubscripted regression coefficient (forward-looking form) (prints \est{\regcoef})
 \armijo	the Armijo sufficient-decrease constant of a backtracking line search (prints c_1)
+\shrinkfac	the factor in (0, 1) by which a backtracking line search multiplies the step length after each rejected step (prints \beta)
+\fnscale	a positive number that multiplies a function, as in scaling a cost function (prints c)
 \schedfrac	the fraction of a learning-rate schedule that has elapsed (prints \zeta)
 \schedlen	the number of updates a learning-rate schedule runs over (prints \tau)
 \decay	a multiplicative learning-rate decay factor (prints \gamma)

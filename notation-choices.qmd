@@ -1945,6 +1945,22 @@ The training symbols below name a role, so the macro names the role and the lett
     The step itself is `\stepvec`, which prints $\stepvec$ for a vector, or `\step`, which prints $\step$ for a scalar increment.
     The learning rate $\learnrate$ is the fixed constant that gradient descent often uses as its step length.
     The number of events $\nevents$ also prints $s$, but a step length and a count of events do not appear in the same expression, so we accept the overlap.
+-   A backtracking line search multiplies the step length by $\shrinkfac$, from `\shrinkfac`, after each step length that it rejects.
+    We use $\beta$,
+    as in @boyd2004convex [Algorithm 9.2].
+    A regression coefficient $\regcoef$ prints the same letter,
+    so where the coefficients of a model are being fitted,
+    say which one the letter means.
+    The Armijo condition decides whether a step length is accepted.
+    Its constant is $\armijo$, from `\armijo`.
+    Boyd and Vandenberghe denote it by $\alpha$.
+-   A positive number that multiplies a function, as in the scaled cost $\fnscale \objfn$, is $\fnscale$, from `\fnscale`.
+    We use $c$ for "constant".
+    The Armijo constant $\armijo$ has a subscript,
+    which tells the two apart.
+    A point mass at $\masspt$ prints the same letter,
+    but it does not appear in an expression with a scaled function,
+    so we accept the overlap.
 -   The point that an iterative algorithm has reached after $\iter$ steps is its iterate, written `\iterpoint{\vx}{\iter}`, which prints $\iterpoint{\vx}{\iter}$.
     The starting point is `\iterpoint{\vx}{0}`, which prints $\iterpoint{\vx}{0}$, and a step length that changes from step to step is `\iterpoint{\steplen}{\iter}`, which prints $\iterpoint{\steplen}{\iter}$.
     The parentheses distinguish the step index from a power, as in $x^2$.
