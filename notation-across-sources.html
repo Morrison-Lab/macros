@@ -4774,12 +4774,12 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\emu\)</span></td>
 <td style="text-align: left;"><code>\emu</code></td>
-<td style="text-align: left;">estimated mean μ̂</td>
+<td style="text-align: left;">estimated mean μ̂, named for the letter; deprecated, use <code>\emean</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\emuf{a}\)</span></td>
 <td style="text-align: left;"><code>\emuf</code></td>
-<td style="text-align: left;">estimated mean function μ̂(·)</td>
+<td style="text-align: left;">estimated mean function μ̂(·), named for the letter; deprecated, use <code>\estmeanf</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\entropyf{a}\)</span></td>
@@ -5219,7 +5219,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\estmeanf{a}\)</span></td>
 <td style="text-align: left;"><code>\estmeanf</code></td>
-<td style="text-align: left;">estimate of the mean function value at the covariate value given as the argument (prints <code>\emuf{x}</code>, the estimated mean function applied to x; the value that the fitted model’s prediction <code>\predvalf{x}</code> estimates, here named by its role as an estimator of <code>\truemeanf{x}</code> rather than as a prediction)</td>
+<td style="text-align: left;">estimate of the mean function value at the covariate value given as the argument (prints <code>\emean\paren{x}</code>, the estimated mean function applied to x; the value that the fitted model’s prediction <code>\predvalf{x}</code> estimates, here named by its role as an estimator of <code>\truemeanf{x}</code> rather than as a prediction)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\esttmp{a}\)</span></td>
@@ -6209,12 +6209,12 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\hmu\)</span></td>
 <td style="text-align: left;"><code>\hmu \hmean</code></td>
-<td style="text-align: left;">estimated mean μ̂; deprecated, use <code>\emu</code>; or an estimated mean (prints <code>\hat{\mu}</code>); deprecated, use <code>\emean</code></td>
+<td style="text-align: left;">estimated mean μ̂; deprecated, use <code>\emean</code>; or an estimated mean (prints <code>\hat{\mu}</code>); deprecated, use <code>\emean</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\hmuf{a}\)</span></td>
 <td style="text-align: left;"><code>\hmuf</code></td>
-<td style="text-align: left;">estimated mean function μ̂(·); deprecated, use <code>\emuf</code></td>
+<td style="text-align: left;">estimated mean function μ̂(·); deprecated, use <code>\estmeanf</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\hnuisance\)</span></td>
@@ -7529,7 +7529,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\omu{a}\)</span></td>
 <td style="text-align: left;"><code>\omu</code></td>
-<td style="text-align: left;">observed outcome mean μ(a) (shorthand for <code>\obsmean</code>)</td>
+<td style="text-align: left;">observed outcome mean μ(a) (shorthand for <code>\obsmean</code>); deprecated, use <code>\obsmean</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\opi{a}\)</span></td>
@@ -7754,7 +7754,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pmu{a}\)</span></td>
 <td style="text-align: left;"><code>\pmu</code></td>
-<td style="text-align: left;">potential outcome mean μ_a (shorthand for <code>\potmean</code>)</td>
+<td style="text-align: left;">potential outcome mean μ_a (shorthand for <code>\potmean</code>); deprecated, use <code>\potmean</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Pois\)</span></td>
