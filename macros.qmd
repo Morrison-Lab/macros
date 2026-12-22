@@ -1677,6 +1677,11 @@
 \providecommand{\jsdivf}[2]{{\jsdiv\paren{#1 \,\Vert\, #2}}}
 \def\tvdist{{d_{\mathrm{TV}}}}
 \providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
+\def\hyptest{\Psi}
+\providecommand{\hyptestf}[1]{{\hyptest\paren{#1}}}
+\providecommand{\hyptesterr}[2]{{\operatorname{err}_{#1, #2}}}
+\providecommand{\hyptesterrf}[3]{{\hyptesterr{#1}{#2}\paren{#3}}}
+\providecommand{\iidpmf}[2]{{#1^{\otimes #2}}}
 \def\mutinfo{\distop{I}}
 \providecommand{\mutinfof}[2]{{\mutinfo\paren{#1 ; #2}}}
 \providecommand{\cmutinfof}[3]{{\mutinfo\paren{#1 ; #2 \mid #3}}}
