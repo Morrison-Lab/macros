@@ -1413,7 +1413,7 @@ name	interpretation
 \vlagmult	a vector of Lagrange multipliers (prints \vecf{\lambda})
 \lagr	the Lagrangian of a constrained minimization problem: the objective plus each Lagrange multiplier times its constraint (prints L)
 \lagrf	the Lagrangian applied to its arguments, the decision variables and the Lagrange multipliers (prints \lagr\paren{#1})
-\decvar	the decision variable of a one-variable optimization problem: the quantity chosen to minimize or maximize the objective (prints x)
+\decvar	the decision variable of an optimization problem: the quantity chosen to minimize or maximize the objective; with a coordinate index as its subscript, one entry of the vector of decision variables (prints x)
 \siglevel	the significance level of a test (prints \alpha)
 \thresh	a classification threshold (prints \theta)
 \param	a generic parameter (prints \theta)
@@ -1806,6 +1806,7 @@ name	interpretation
 \truenulls	index set I_0 of the true null hypotheses
 \preimage	preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))
 \levelsetof	level set of the function given as the second argument at the value given as the first, the preimage of that single value (prints f^{-1}({c}))
+\levelval	value of a function at which a level set is taken, as in \levelsetof{\levelval}{\optfn} (prints c)
 \predfn	symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m)
 \epredfn	estimated prediction function, such as one fitted from training data; replaces the deprecated \hf
 \predfnf	prediction function applied to the argument

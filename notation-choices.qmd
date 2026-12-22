@@ -2109,6 +2109,7 @@ When $a(y) = y$, their $b(\theta)$ is the natural parameter, $c(\theta)$ is minu
 
 A level set of a function $f$ at a value $c$ is the preimage of the single value $c$, so we write it as a preimage.
 The macro `\preimage{f}{S}` prints $\preimage{f}{S}$, the set of inputs whose values are in $S$, and `\levelsetof{c}{f}` prints $\levelsetof{c}{f}$.
+The value has its own macro, `\levelval`, which prints $\levelval$ and separates it from other quantities written with that letter.
 
 We chose this form for two reasons.
 
@@ -2350,7 +2351,8 @@ Where a new object is a special case of an existing one, its macro builds on tha
 -   The decision variable of a one-variable optimization problem, the number chosen to minimize or maximize the objective, is $\decvar$, from `\decvar`.
     It prints $x$, as calculus and optimization texts do,
     and its own macro separates it from an observed predictor value, `\predvar`, which prints the same letter.
-    In a problem over several variables, the vector $\vx$ denotes the decision variables instead.
+    In a problem over several variables, the vector $\vx$ denotes the decision variables instead,
+    and `\decvar_{\coordidx}` prints $\decvar_{\coordidx}$, one entry of it.
 -   A linear projection map, which takes an input $\vx$ to its lower-dimensional projection, is $\projmap$, from `\projmap`,
     and `\projmapf{\vx}` prints $\projmapf{\vx}$.
     It prints an upright capital P, so it differs from the italic $P$ of the population distribution `\popdist` and the distribution model `\distmem`,
