@@ -1946,11 +1946,13 @@ The training symbols below name a role, so the macro names the role and the lett
     The learning rate $\learnrate$ is the fixed constant that gradient descent often uses as its step length.
     The number of events $\nevents$ also prints $s$, but a step length and a count of events do not appear in the same expression, so we accept the overlap.
 -   A backtracking line search multiplies the step length by $\shrinkfac$, from `\shrinkfac`, after each step length that it rejects.
-    We use $\beta$ because @boyd2004convex [Algorithm 9.2] does.
+    We use $\beta$,
+    as in @boyd2004convex [Algorithm 9.2].
     A regression coefficient $\regcoef$ prints the same letter,
     so where the coefficients of a model are being fitted,
     say which one the letter means.
-    The constant in the Armijo condition, which decides whether a step length is accepted, is $\armijo$, from `\armijo`.
+    The Armijo condition decides whether a step length is accepted.
+    Its constant is $\armijo$, from `\armijo`.
     Boyd and Vandenberghe denote it by $\alpha$.
 -   A positive number that multiplies a function, as in the scaled cost $\fnscale \objfn$, is $\fnscale$, from `\fnscale`.
     We use $c$ for "constant".
