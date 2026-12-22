@@ -317,6 +317,7 @@ macros,symbol,interpretation
 \dicdevf,\dicdevf{a},"Bayesian deviance at a parameter value, dev_DIC(·) (prints \dicdev followed by its argument in parentheses)"
 \dif,\dif{a}{b},"total derivative fraction dF/dt (numerator first, denominator second)"
 \diffeta,\diffeta,difference in eta Δη (alias for \difflogodds)
+\diffl \polydeg \subsetsize,\diffl,"the differential that names the variable of integration, written before that variable, as in \diffl\rvar (prints d); or degree of a polynomial model, d; or number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)"
 \diffloghaz,\diffloghaz,difference in log-hazard Δη
 \difflogodds,\difflogodds,difference in log-odds Δη
 \diffvpredvar,\diffvpredvar,"change in the predictor vector, the difference of two predictor vectors (prints Δx̰)"
@@ -1045,7 +1046,6 @@ macros,symbol,interpretation
 \pmu,\pmu{a},potential outcome mean μ_a (shorthand for \potmean)
 \Pois,\Pois,Poisson distribution label
 \Poisson,\Poisson,Poisson distribution label (long form)
-\polydeg \subsetsize,\polydeg,"degree of a polynomial model, d; or number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)"
 \popdevf,\popdevf{a},"deviation of the argument from its population mean (prints \popdev with the argument in parentheses, the way \Var takes its argument)"
 \poprisk,\poprisk,population (true) risk symbol R: the expected loss of a model
 \popriskf,\popriskf{a},"population risk of a model, R(·)"

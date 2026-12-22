@@ -1344,6 +1344,7 @@ name	interpretation
 \Chisqvar	a random variable with a chi-square distribution, as in the t and F constructions (prints V)
 \chisqvar	a value of a random variable with a chi-square distribution (prints v)
 \intvar	the variable of integration after a substitution in an integral, with no meaning outside the integral (prints u)
+\diffl	the differential that names the variable of integration, written before that variable, as in \diffl\rvar (prints d)
 \Rmat	a generic random matrix in probability expressions, as in the matrix normal distribution (prints bold X)
 \rmat	a generic value of a random matrix in probability expressions (prints bold x)
 \meanmat	the mean matrix of a matrix normal distribution: the expected value of the random matrix (prints bold M)

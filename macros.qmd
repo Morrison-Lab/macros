@@ -1457,6 +1457,7 @@
 \def\Chisqvar{V}
 \def\chisqvar{v}
 \def\intvar{u}
+\def\diffl{d}
 \def\Rmat{\matr{X}}
 \def\rmat{\matr{x}}
 \def\meanmat{\matr{M}}
