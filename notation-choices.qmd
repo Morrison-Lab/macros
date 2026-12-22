@@ -2352,6 +2352,14 @@ Where a new object is a special case of an existing one, its macro builds on tha
     and several roots are numbered with subscripts, as in $\polyroot_1$.
     Other sources call a root a zero,
     and write $\alpha$, $\lambda$ or $z_1$ for it.
+-   In a [sequence](https://morrison-lab.github.io/mcs/functions.html#def-sequence) of complex numbers, the real part of a term is $\reterm_{\termidx}$.
+    Its imaginary part is $\imterm_{\termidx}$.
+    They are written with `\reterm`, `\imterm`, and `\termidx`, so that $\cplxvar_{\termidx} = \reterm_{\termidx} + \imterm_{\termidx}\,\imagunit$.
+    Most analysis texts write $a_n + b_n i$ or $x_n + i y_n$.
+-   The index of a term of a series is $\sumidx$, from `\sumidx`.
+    When the terms are split, as into even and odd terms, the new index is $\sumidxalt$, from `\sumidxalt`,
+    and its last value is $\sumlast$, from `\sumlast`.
+    The index of an observation is $\iobs$ of `\iobs` instead.
 -   A generic matrix in a linear algebra result or example is $\genmat$, from `\genmat`.
     It stands for any matrix,
     not for data or a model.
@@ -2434,6 +2442,15 @@ which prints the same letter.
 The location of a point mass is $\masspt$, from `\masspt`.
 Other sources write $a$, $x$ or $x_0$ for the location,
 and $\delta_x$ for the distribution itself.
+
+Several random variables together are $\Rvar_1, \ldots, \Rvar_{\nrvars}$, with the index $\rvidx$, from `\nrvars` and `\rvidx`.
+These print the letters of the sample size $\nobs$ and the observation index $\iobs$,
+but these variables need not be observations of one quantity.
+When they are split into two groups, the first group ends at $\Rvar_{\splitidx}$, from `\splitidx`.
+A random variable computed from others is $\fnRvar$ and its value is $\fnrvar$, from `\fnRvar` and `\fnrvar`:
+$\fnRvar = \genfnf{\Rvar_1, \ldots, \Rvar_{\splitidx}}$.
+Two of them are $\fnRvar_1$ and $\fnRvar_2$, where probability texts often write $Y$ and $Z$, or $U$ and $V$.
+A set of tuples of values, such as the values of the first group that give $\fnRvar = \fnrvar$, is $\tupset$, from `\tupset`.
 
 The circle constant is $\circconst$, from `\circconst`,
 so the formula for the t density writes $\sqrt{\df \circconst}$ with a macro, as formulas write Euler's number $\euler$ with `\euler`.

@@ -203,7 +203,6 @@ macros,symbol,interpretation
 \classNP,\classNP,complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
 \classP \projmap,\classP,"complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright); or linear projection map, which takes an input vector to its lower-dimensional projection (prints an upright capital P)"
 \classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
-\clusterassign,\clusterassign,"cluster-assignment function (the encoder) of a clustering method such as k-means, C"
 \clusterassignf,\clusterassignf{a},"cluster assigned to the argument, C applied to it"
 \cmean,\cmean,"conditional population mean function of the outcome given the predictor, the subscripted \truemean with the subscript \Outvar \given \Predvar and no argument"
 \cmeanf,\cmeanf{a},"conditional population mean of the outcome given the predictor at x, \cmeanf{x}; the same as \truemeansubf{\Outvar \given \Predvar}{x} and \condE{\Outvar}{\Predvar = x}"
@@ -605,6 +604,7 @@ macros,symbol,interpretation
 \fittedwo,\fittedwo{a}{b},"fitted value at input x from a fit leaving out fold j, ŷ^(-j)(x); \fittedwo{j}{x}"
 \floor,\floor{a},floor function ⌊·⌋
 \FNR,\FNR,"false negative rate of a binary classifier (prints FNR, upright)"
+\fnrvar \outvar \vcoord,\fnrvar,"a value of the random variable \fnRvar (prints y); or outcome variable, observed value (prints y); or the vertical (second) coordinate of a point of the plane (prints y)"
 \fodds \oddsfactor,\fodds,odds factor θ_ω (factor symbol with odds subscript; odds for a covariate pattern vs. baseline)
 \foddsf \oddsff,\foddsf{a},odds factor function (alias for \oddsfactorf)
 \fold,\fold{a},cross-validation fold F_j (set of held-out observation indices)
@@ -833,10 +833,11 @@ macros,symbol,interpretation
 \hyptestf,\hyptestf{a},"test between two distributions, applied to an outcome (prints \Psi(x))"
 \icand \model,\icand,"a candidate model, the model of a candidate fitting procedure (prints \model, the M-script, so a search over candidates names its candidates as models rather than by an index letter); or model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
 \idmat,\idmat,identity matrix 𝕀
-\ifold \tidxalt \coordidxalt,\ifold,"index of a cross-validation fold, j; or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j); or a second coordinate index, beside \coordidx, as in a second partial derivative (prints j)"
+\ifold \tidxalt \sumidxalt \coordidxalt,\ifold,"index of a cross-validation fold, j; or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j); or a second index of a term of a sum or series, beside \sumidx, as when a sum is split into even and odd terms (prints j); or a second coordinate index, beside \coordidx, as in a second partial derivative (prints j)"
 \iid,\iid,i.i.d. label
 \iidpmf,\iidpmf{a}{b},"joint probability mass function of n independent observations from one distribution, with the distribution and n as its arguments (prints p^{\otimes n})"
 \imgwidth,\imgwidth,"width of an image or feature map, in pixels"
+\imterm,\imterm,"imaginary part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints b)"
 \inas,\inas,convergence almost surely arrow
 \incidence,\incidence,incidence rate (average hazard)
 \ind \indpt,\ind,statistical independence symbol (⊥⊥)
@@ -862,7 +863,7 @@ macros,symbol,interpretation
 \invodds,\invodds,inverse odds (alternative notation)
 \invoddsf,\invoddsf{a},inverse odds function (alias)
 \invsb,\invsb{a},inverse with square brackets [·]^{−1}
-\iobs \coordidx \imagunit \inputgate,\iobs,"index of an observation, i; or index of a coordinate (an entry) of a vector in \reals^{\coorddim} (prints i); or the imaginary unit, the number whose square is -1 (prints i); or value of one coordinate of the input gate of a long short-term memory layer (prints i)"
+\iobs \rvidx \coordidx \imagunit \inputgate,\iobs,"index of an observation, i; or index of a random variable in a list of random variables, as in \Rvar_{\rvidx} (prints i); or index of a coordinate (an entry) of a vector in \reals^{\coorddim} (prints i); or the imaginary unit, the number whose square is -1 (prints i); or value of one coordinate of the input gate of a long short-term memory layer (prints i)"
 \iprod,\iprod{a}{b},"inner product ⟨x, y⟩"
 \iprodf,\iprodf{a}{b},inner product (alias for \iprod)
 \ipw,\ipw,an inverse probability weight: one over the probability of the observed exposure given the covariates (prints W)
@@ -983,11 +984,11 @@ macros,symbol,interpretation
 \nfnof,\nfnof{a},"number of false negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfn with the class as a parenthesized superscript)"
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
 \nfpof,\nfpof{a},"number of false positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfp with the class as a parenthesized superscript)"
-\nheld \nreps \modmem \predfn \horizon,\nheld,"number of observations in a held-out set (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model)"
+\nheld \nreps \modmem \predfn \horizon \sumlast \splitidx,\nheld,"number of observations in a held-out set (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or last value of the index \sumidxalt in a finite sum (prints m); or index of the last random variable in the first group, when a list of random variables is split into two groups (prints m)"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
-\nobs \nrows \treesize,\nobs,"sample size n: the number of observations or training examples; or the number n of rows of a generic matrix, such as a random matrix; or size of a tree: the number of its vertices (prints n)"
+\nobs \nrows \nrvars \termidx \treesize,\nobs,"sample size n: the number of observations or training examples; or the number n of rows of a generic matrix, such as a random matrix; or number of random variables in a list, as in \Rvar_1, ..., \Rvar_{\nrvars} (prints n); or index of a term of a sequence, as in the limit of the sequence as the index grows (prints n); or size of a tree: the number of its vertices (prints n)"
 \noisepred,\noisepred,a diffusion model's noise-prediction network (prints \noise_{\vth})
 \noisepredf,\noisepredf{a}{b},"the noise-prediction network applied to a noisy point and a step (prints \noise_{\vth}(·, ·))"
 \nonnegints,\nonnegints,"nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})"
@@ -1033,8 +1034,7 @@ macros,symbol,interpretation
 \outeventunder,\outeventunder{a}{b},indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})
 \outputgate,\outputgate,value of one coordinate of the output gate of a long short-term memory layer (prints o)
 \Outspace,\Outspace,"set of possible outcomes (prints a Fraktur Y, not the calligraphic Y of \predfam)"
-\Outvar,\Outvar,"outcome variable, random variable (prints Y)"
-\outvar \vcoord,\outvar,"outcome variable, observed value (prints y); or the vertical (second) coordinate of a point of the plane (prints y)"
+\Outvar \fnRvar,\Outvar,"outcome variable, random variable (prints Y); or a random variable computed as a function of other random variables (prints Y)"
 \outvari,\outvari,outcome value of the i-th observation (prints \outvar_{\iobs}); \outvari^2 prints its square
 \P \mass \pmass,\P,probability operator ℙ (blackboard bold)
 \p \pr \dens \pdens,\p,probability density/mass function symbol p
@@ -1149,6 +1149,7 @@ macros,symbol,interpretation
 \Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
+\reterm \trtvar \groupvar,\reterm,"real part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints a); or treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \rfac \hidval \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
@@ -1308,7 +1309,7 @@ macros,symbol,interpretation
 \Th \Param \Paramspace \unitthresh,\Th,uppercase Theta (Θ); or a parameter as a random variable (prints \Theta); or a parameter space (prints \Theta); or a neuron's firing threshold (prints \Theta)
 \thmADistMLE,\thmADistMLE,asymptotic normal distribution of the MLE
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
-\tidx \gpcov \nfolds \classlabel,\tidx,"index of an interval of discrete time, such as a month of follow-up (prints k); or covariance function (kernel) of a Gaussian process (prints k); or number of cross-validation folds, k; or a class label: one of the values the outcome can take in a classification problem (prints k)"
+\tidx \gpcov \nfolds \sumidx \classlabel,\tidx,"index of an interval of discrete time, such as a month of follow-up (prints k); or covariance function (kernel) of a Gaussian process (prints k); or number of cross-validation folds, k; or index of a term of a sum or series that is not over observations (prints k); or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
 \tol \iter \setparam \lineparam,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or a parameter of a generative description (prints t); or the scalar parameter along a line through a point, as in \vbasept + \lineparam \vdisp (prints t)"
 \totloss,\totloss,"total loss, the sum of the losses over a data set (prints \sumof{\loss}, s_L)"
@@ -1328,13 +1329,13 @@ macros,symbol,interpretation
 \trf,\trf{a},matrix trace applied to argument
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)
-\trtvar \groupvar,\trtvar,"treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \truemeanf,\truemeanf{a},"true mean function applied to its argument, \mu(·); replaces the deprecated \truemeanfnf"
 \truemeanfnf,\truemeanfnf{a},"true mean function applied to its argument, \mu(·); deprecated, use \truemeanf"
 \truemeansubf,\truemeansubf{a}{b},"true mean function with the subscript given as the first argument, applied to the second argument; with the subscript \Outvar \given \Predvar it is the conditional population mean \condE{\Outvar}{\Predvar = x}"
 \truenulls,\truenulls,index set I_0 of the true null hypotheses
 \truthindf,\truthindf{a},"prints \truthind\paren{...}, the truth indicator of its condition"
 \TSS,\TSS,"total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean"
+\tupset \clusterassign,\tupset,"a set of tuples of values of several random variables (prints C); or cluster-assignment function (the encoder) of a clustering method such as k-means, C"
 \tvdist,\tvdist,total variation distance symbol d_TV
 \tvdistf,\tvdistf{a}{b},"total variation distance between two distributions, d_TV(p, q)"
 \ub,\ub{a},underbrace shorthand (alias for \underbrace)
