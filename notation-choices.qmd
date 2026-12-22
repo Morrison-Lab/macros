@@ -1205,13 +1205,19 @@ This tells a reader which fact each step of a derivation uses.
 Some sources put the reason in words after the line, or leave it out.
 Equal by definition, $\eqdef$, is the special case where the reason is the definition.
 
-## The estimated class prior {#sec-estimated-class-prior}
+## The class prior and its estimate {#sec-estimated-class-prior}
 
 The class prior of class $k$ is the probability that an observation belongs to class $k$, before we see its predictors.
+We denote it by $\classprior_k$, from `\classprior_k`.
 A generative classifier, such as linear discriminant analysis, estimates it by the proportion of training observations in class $k$.
 Our convention is to write the estimate as `\eclassprior_k`, which prints $\eclassprior_k$, so that the hat over $\pi$ has the same source form as our other estimates (see [the estimator symbols](#sec-estimand-estimator-symbols)).
 We name the macro for its role, as an estimated class prior, and not for the letter $\hat\pi$.
 The macro `\eprob` prints the same symbol, but it names an estimated success probability, so we do not use it for a class prior.
+For the same reason, `\classprior` is a macro of its own,
+and not another use of `\prob`, a success probability.
+
+ISL and ESL write the class prior as $\pi_k$ too [@james2021islr, Section 4.4, p. 142; @hastie2009esl, Section 18.2, p. 652].
+The two factors of a generative classifier's score for class $k$ are then $\classprior_k$ and the class density $\classdensf{k}{\vx}$, from `\classdensf{k}{\vx}`.
 
 Hastie, Tibshirani and Friedman write the same estimate as $\hat\pi_k = N_k / N$, with $N_k$ the number of class-$k$ observations [@hastie2009esl, Section 4.3, p. 109].
 
@@ -1876,6 +1882,20 @@ The degree of a polynomial model, $\polydeg$, also prints $d$.
 We expect the two counts not to appear in the same expression,
 so we accept the overlap.
 
+We denote the set of the indices of the input variables that a subset model uses by $\featset$, from `\featset`,
+so $\featset \subseteq \set{1, \dots, \ninputvars}$ and $\subsetsize = \card{\featset}$.
+We denote the set that best subset selection keeps for size $\subsetsize$ by $\bestfeatset{\subsetsize}$, from `\bestfeatset{\subsetsize}`.
+We chose $\featset$ for "subset",
+and a set of indices rather than of variables
+so that a sum over the chosen variables reads $\sum_{j \in \featset}$.
+The macro is a set of features, not a model:
+ISL names the best model of each size instead, as $\model_0, \dots, \model_p$ [@james2021islr, Section 6.1.1, Algorithm 6.1].
+ESL writes $\mathcal{A}_k$ for the set of variables in the model at step $k$ of least angle regression [@hastie2009esl, Section 3.4.4, Equation 3.55, p. 74],
+and $\mathcal{B}$ for the set of variables with nonzero coefficients in a lasso solution [@hastie2009esl, Section 3.4.4, Equation 3.58, p. 76].
+It calls both the *active set*.
+We avoid $\mathcal{A}$
+because it is the optimization algorithm $\optalg$.
+
 The number of outcome variables in multivariate regression, the length of the response vector, is $\noutvars$, from `\noutvars`.
 We use $q$ to pair it with $\ninputvars$, and avoid $C$ and $K$ because those letters count classes and covariate patterns.
 
@@ -1964,6 +1984,14 @@ Other sources write $\mathcal{D}$, $\mathcal{D}_{\text{train}}$, or $\mathbf{X}$
 [the notation table](notation-across-sources.qmd) lists them.
 Some texts also write a set of data transformations as $\mathcal{T}$,
 so a page that uses `\trainset` needs another letter for such a set.
+We denote the set of functions that data augmentation applies to the inputs by $\augset$, from `\augset`,
+one of those functions by $\augfn$, from `\augfn`,
+and the copy it makes of the input $\vx$ by $\augfnf{\vx}$, from `\augfnf{\vx}`.
+We chose the letters as a pair:
+a small letter for one member and the calligraphic capital for the set.
+A set of candidate prediction functions, `\candfnset`, also prints a calligraphic G, always with a subscript.
+We expect the two not to appear in the same expression,
+so we accept the overlap.
 
 A data set is a random variable before it is drawn and a fixed collection once it is observed,
 and the two get different symbols, as the predictor does ($\Predvar$ random, $\predvar$ observed).
@@ -2112,6 +2140,30 @@ as the Wikipedia article ["Scatter matrix"](https://en.wikipedia.org/wiki/Scatte
 (checked 2026-11-19: it writes each term of the scatter matrix as $\paren{\vx_j - \smean{\vx}} \otimes \paren{\vx_j - \smean{\vx}}$).
 We reserve $\otimes$ for the Kronecker product,
 where $\vu \otimes \tp{\vv} = \oprod{\vu}{\vv}$ is a result rather than a second notation for the outer product.
+
+## The Mahalanobis distance and its square {#sec-mahalanobis-notation}
+
+We denote the Mahalanobis distance of a point $\vx$ from the center of a distribution by $\mahalf{\vx}$, from `\mahalf{\vx}`,
+and its square by $\mahalsqf{\vx}$, from `\mahalsqf{\vx}`.
+The bare function is $\mahal$, from `\mahal`.
+The square has a macro of its own
+because it is a quantity the notes name:
+it is the quadratic form in the exponent of the multivariate Gaussian density.
+We place the exponent after the closing parenthesis,
+as in $\mahalsqf{\vx}$, rather than on the function symbol,
+because $\mahal^2(\vx)$ can be read as the function applied twice.
+
+Bishop writes the distance as $\Delta$ and the quadratic form as $\Delta^2$, with no argument [@bishop2006prml, Section 2.3, Equation 2.44, p. 80].
+
+## The proportion of variance explained {#sec-variance-explained-notation}
+
+We denote the proportion of variance explained by principal component $m$ by $\PVE_m$, from `\PVE_m`,
+and the cumulative proportion for the first $M$ components by $\CPVE_M$, from `\CPVE_M`.
+Both names are abbreviations of several letters,
+so they are upright, like $\RSS$.
+ISL uses the abbreviation PVE in its prose
+and says "cumulative PVE" for the sum,
+in words rather than with subscripts [@james2021islr, Section 12.2.3, Equation 12.10, p. 504].
 
 ## Bilinear and quadratic forms {#sec-bilinear-quadratic-forms}
 

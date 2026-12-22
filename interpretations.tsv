@@ -926,7 +926,8 @@ name	interpretation
 \edifflogodds	estimated difference in log-odds ΔΗ̂
 \ecdf	estimated cumulative distribution function F̂
 \ecdff	estimated cumulative distribution function F̂(·) applied to argument
-\eclassprior	estimated class prior π̂ (prints \est{\pi}); write \eclassprior_k for the prior of class k
+\classprior	class prior: the probability that an observation belongs to a class before we see its predictors; write \classprior_k for class k (prints \pi)
+\eclassprior	estimated class prior π̂ (prints \est{\classprior}); write \eclassprior_k for the prior of class k
 \eprob	estimated probability π̂
 \eprobs	estimated probability symbol π̂ (alias for \eprob)
 \eprobf	probability prediction function: the estimated probability π̂ applied to the input given as the argument (prints \eprob\paren{x})
@@ -1453,6 +1454,8 @@ name	interpretation
 \resp	a mixture component's responsibility for a point (prints \gamma)
 \shrinkage	the gradient-boosting shrinkage factor (prints \nu)
 \singval	a singular value (prints \sigma)
+\PVE	proportion of variance explained; write \PVE_m for principal component m (prints PVE in upright type)
+\CPVE	cumulative proportion of variance explained; write \CPVE_M for the first M principal components together (prints CPVE in upright type)
 \svfrac	the nu-SVM bound on the fraction of margin errors (prints \nu)
 \truthind	a 0/1 truth indicator written delta(condition) (prints \delta)
 \truthindf	prints \truthind\paren{...}, the truth indicator of its condition
@@ -1477,6 +1480,8 @@ name	interpretation
 \hprecision	an estimated precision (prints \hat{\conc}); deprecated, use \eprecision
 \eprecision	an estimated precision (forward-looking form) (prints \est{\precision})
 \mahal	the Mahalanobis distance function (prints \Delta)
+\mahalf	Mahalanobis distance of the point x from the center (prints \mahal\paren{x})
+\mahalsqf	squared Mahalanobis distance of the point x from the center, as in the exponent of a multivariate Gaussian density (prints \mahalf{x} squared)
 \mahaldist	a Mahalanobis distance value (prints \delta)
 \rvrate	a random event rate (prints \Lambda)
 \overdisp	the negative binomial overdispersion parameter (prints \rho)
@@ -1595,6 +1600,9 @@ name	interpretation
 \truemean	true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn
 \dataset	data set: the whole collection of labelled observations that the training, validation and test sets are subsets of (prints a calligraphic D)
 \trainset	training set: the labelled data a model is fitted to (prints a calligraphic T)
+\augset	set of the functions that data augmentation applies to each input (prints calligraphic G)
+\augfn	one of the functions that data augmentation applies to each input, a member of \augset (prints g)
+\augfnf	copy of the input x transformed by one data augmentation function (prints \augfn\paren{x})
 \valset	validation set: the held-out observations used to choose among fitted models (prints a calligraphic V)
 \testset	test set: the held-out observations used once, to estimate the risk of the chosen model (prints a calligraphic D with a test subscript)
 \Dataset	data set as a random variable: the collection of observations before it is drawn (prints a sans-serif D); \dataset is one observed data set
@@ -1713,6 +1721,8 @@ name	interpretation
 \termfn	term of a linear-in-terms model, a function of the covariate value, t with the index given as the argument as a subscript
 \polydeg	degree of a polynomial model, d
 \subsetsize	number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)
+\featset	set of the indices of the features (input variables) that a subset model uses, a subset of {1, ..., \ninputvars} (prints calligraphic S)
+\bestfeatset	set of feature indices that best subset selection keeps for the given size: \bestfeatset{\subsetsize} is the \featset of that size whose model has the smallest residual sum of squares (prints \featset_{\subsetsize})
 \objfn	objective function that a fitting procedure minimizes over a model family (prints \mathcal{J})
 \objfnf	value of the objective function at a candidate model, the argument (prints \objfn applied to the argument)
 \optalg	optimization algorithm that searches a model family for a minimizer of the objective function (prints \mathcal{A})
