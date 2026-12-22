@@ -2445,8 +2445,8 @@ Table&nbsp;10: Every symbol that a macro prints
 <table class="caption-top table">
 <colgroup>
 <col style="width: 2%">
-<col style="width: 10%">
-<col style="width: 87%">
+<col style="width: 9%">
+<col style="width: 88%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -4903,8 +4903,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\eps\)</span></td>
-<td style="text-align: left;"><code>\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \smallconst</code></td>
-<td style="text-align: left;">the letter ε (prints <code>\varepsilon</code>), named for the letter, not a concept; deprecated, use <code>\noise</code> for the noise, <code>\erf</code> or <code>\esterr</code> for an error (which prints <code>\errsym</code>), or <code>\smallconst</code> for a small constant; or the noise: a latent random variable, the deviation <code>\devof{\Outvar}{\truemeanf{\predvar}}</code> of an outcome from its mean given the input (prints ε, following ISL and ESL; <code>\noise</code> prints the same symbol for a realized value); or a realized value of the noise (prints ε, the same symbol as <code>\Noise</code>, following ISL and ESL); or an AdaBoost weighted training error (prints <code>\varepsilon</code>); or an output tolerance (the epsilon of an epsilon-delta statement) (prints <code>\varepsilon</code>); or a residual written as epsilon (prints <code>\varepsilon</code>); or a random-walk proposal increment (prints <code>\varepsilon</code>); or machine epsilon (prints <code>\varepsilon</code>); or a small positive constant (a small step, cutoff or half-width) (prints <code>\varepsilon</code>)</td>
+<td style="text-align: left;"><code>\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \privparam \smallconst</code></td>
+<td style="text-align: left;">the letter ε (prints <code>\varepsilon</code>), named for the letter, not a concept; deprecated, use <code>\noise</code> for the noise, <code>\erf</code> or <code>\esterr</code> for an error (which prints <code>\errsym</code>), or <code>\smallconst</code> for a small constant; or the noise: a latent random variable, the deviation <code>\devof{\Outvar}{\truemeanf{\predvar}}</code> of an outcome from its mean given the input (prints ε, following ISL and ESL; <code>\noise</code> prints the same symbol for a realized value); or a realized value of the noise (prints ε, the same symbol as <code>\Noise</code>, following ISL and ESL); or an AdaBoost weighted training error (prints <code>\varepsilon</code>); or an output tolerance (the epsilon of an epsilon-delta statement) (prints <code>\varepsilon</code>); or a residual written as epsilon (prints <code>\varepsilon</code>); or a random-walk proposal increment (prints <code>\varepsilon</code>); or machine epsilon (prints <code>\varepsilon</code>); or privacy parameter of a differentially private mechanism: the natural logarithm of the largest allowed ratio of two output probabilities (prints <code>\varepsilon</code>); or a small positive constant (a small step, cutoff or half-width) (prints <code>\varepsilon</code>)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\epsf{a}\)</span></td>
@@ -5670,6 +5670,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\given\)</span></td>
 <td style="text-align: left;"><code>\given \divides</code></td>
 <td style="text-align: left;">the conditioning bar “given” (prints &amp;#124;), for conditional expressions such as E[Y &amp;#124; X]; or divisibility relation: a <code>\divides</code> b means the integer a divides the integer b (prints <code>\mid</code>, the same bar as <code>\given</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\globsens\)</span></td>
+<td style="text-align: left;"><code>\globsens</code></td>
+<td style="text-align: left;">global sensitivity symbol, without its argument (prints GS, upright)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\globsensf{a}\)</span></td>
+<td style="text-align: left;"><code>\globsensf</code></td>
+<td style="text-align: left;">global sensitivity of a function of a sample: the largest change in its value when one observation changes (prints GS(f))</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\gpcovf{a}{b}\)</span></td>
