@@ -27,3 +27,5 @@ Mean squared error at a parameter value: $\MSEat{\param}{\eparam}$, $\MSEat{\vpa
 Worst-case mean squared error: $\maxMSE{\eparam}$, $\maxMSE{\frac{a}{b}}^2$, $\maxMSEt$.
 
 Minimax risk: $\minimaxriskf{n}{\Paramspace}$, $\minimaxriskf{n}{\frac{a}{b}}^2$, $\minimaxrisk{n}$.
+
+Differential privacy: $e^{\privparam}$, $\globsensf{f}$, $\globsensf{\frac{a}{b}}^2$, $\globsens_{\param_0}$.

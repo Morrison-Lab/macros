@@ -655,6 +655,30 @@ The minimax risk is a smallest largest *error*.
 A source that uses a loss other than the squared error has a different minimax risk,
 so check the loss before comparing two of them.
 
+## Privacy {#sec-privacy-notation}
+
+We denote the privacy parameter of a differentially private mechanism by $\privparam$, from `\privparam`.
+The name "$\varepsilon$-differential privacy" contains this letter,
+and the paper that introduced the idea uses it too,
+under the name "$\varepsilon$-indistinguishability" [@dwork2006calibrating].
+The noise $\noise$ prints the same letter,
+so a page on privacy that also has a noise variable must say which one it means.
+
+We denote the global sensitivity of a function $f$ of a sample by $\globsensf{f}$, from `\globsensf`.
+It is the largest change in $f$ when one observation changes.
+The upright letters abbreviate the name,
+as in $\MSE{\eparam}$.
+
+Other sources use other symbols:
+
+- Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 8.1.1] denotes the sensitivity by $\globsens_p(f)$,
+  where the subscript names the norm that measures the change.
+  Our symbol has no subscript,
+  because we use it for functions whose values are single numbers.
+- @dwork2006calibrating denote it by $S(f)$.
+- Wikipedia's article on differential privacy denotes it by $\Delta f$ [@wikipedia_differential_privacy],
+  which looks like a change in $f$ instead of the largest change.
+
 ## The average fit {#sec-average-fit}
 
 The average fit at $\predvar$ is the population mean over training sets of the prediction $\predvalf{\predvar}$, the expectation $\Epredvalf{\predvar}$.
