@@ -1,0 +1,50 @@
+---
+title: "Exponent after a named color"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after each of the 19 named-color macros must rise over a tall argument,
+and the color must not change the term's width.
+The page prints one line per macro that fails and the number of macros that pass.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}\newsavebox{\plainterm}
+\newcounter{namedrises}\newcounter{namedwidths}
+\sbox{\plainterm}{$\frac{a}{b}$}
+\newcommand{\testnamedcolor}[1]{%
+  \sbox{\withexp}{$\csname #1\endcsname{\frac{a}{b}}^2$}%
+  \sbox{\withoutexp}{$\csname #1\endcsname{\frac{a}{b}}$}%
+  \ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt
+    \stepcounter{namedrises}%
+  \else
+    \par NAMEDSTUCK #1%
+  \fi
+  \ifdim\wd\withoutexp=\wd\plainterm
+    \stepcounter{namedwidths}%
+  \else
+    \par NAMEDWIDTHCHANGED #1%
+  \fi
+}
+\makeatletter
+\@for\namedcolor:=red,green,blue,cyan,magenta,yellow,black,gray,white,darkgray,lightgray,brown,lime,olive,orange,pink,purple,teal,violet\do{%
+  \expandafter\testnamedcolor\expandafter{\namedcolor}}
+\makeatother
+\par NAMEDRISES\arabic{namedrises}
+\par NAMEDSAMEWIDTH\arabic{namedwidths}
+```
+
+The control is a singly braced body, the form these macros had before.
+xcolor's `\color` resets the color with `\aftergroup`,
+so the reset lands after that one group, and a following exponent attaches to the reset instead of the term.
+The control must come out stuck, which shows that the height test can fail.
+
+```{=latex}
+\newcommand{\singlebracecontrol}[1]{{\color{red}{#1}}}
+\sbox{\withexp}{$\singlebracecontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\singlebracecontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```

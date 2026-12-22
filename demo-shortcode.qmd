@@ -43,7 +43,7 @@ The table below uses macros defined with `\def` in `macros.qmd`. These macros wo
 
 ## Color macros
 
-`macros.qmd` defines a one-argument macro for each of the 19 [LaTeX base colors](https://en.wikibooks.org/wiki/LaTeX/Colors#Predefined_colors) (`\red`, `\blue`, `\green`, `\orange`, …), using the `\color` switch form (`{\color{red}{#1}}`), which is supported by MathJax (HTML/RevealJS), lualatex (PDF), and pandoc's texmath parser (docx):
+`macros.qmd` defines a one-argument macro for each of the 19 [LaTeX base colors](https://en.wikibooks.org/wiki/LaTeX/Colors#Predefined_colors) (`\red`, `\blue`, `\green`, `\orange`, …), using the `\color` switch form (`{{\color{red}{#1}}}`), which is supported by MathJax (HTML/RevealJS), lualatex (PDF), and pandoc's texmath parser (docx):
 
 | Description | Code | Output |
 |---|---|---|

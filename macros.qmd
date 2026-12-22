@@ -358,25 +358,25 @@
 \providecommand{\gradf}[1]{\grad #1}
 \providecommand{\gradwrt}[2]{\grad_{#1} #2}
 \providecommand{\dif}[2]{\frac{d #1}{d #2}}
-\providecommand{\red}[1]{{\color{red}{#1}}}
-\providecommand{\green}[1]{{\color{green}{#1}}}
-\providecommand{\blue}[1]{{\color{blue}{#1}}}
-\providecommand{\cyan}[1]{{\color{cyan}{#1}}}
-\providecommand{\magenta}[1]{{\color{magenta}{#1}}}
-\providecommand{\yellow}[1]{{\color{yellow}{#1}}}
-\providecommand{\black}[1]{{\color{black}{#1}}}
-\providecommand{\gray}[1]{{\color{gray}{#1}}}
-\providecommand{\white}[1]{{\color{white}{#1}}}
-\providecommand{\darkgray}[1]{{\color{darkgray}{#1}}}
-\providecommand{\lightgray}[1]{{\color{lightgray}{#1}}}
-\providecommand{\brown}[1]{{\color{brown}{#1}}}
-\providecommand{\lime}[1]{{\color{lime}{#1}}}
-\providecommand{\olive}[1]{{\color{olive}{#1}}}
-\providecommand{\orange}[1]{{\color{orange}{#1}}}
-\providecommand{\pink}[1]{{\color{pink}{#1}}}
-\providecommand{\purple}[1]{{\color{purple}{#1}}}
-\providecommand{\teal}[1]{{\color{teal}{#1}}}
-\providecommand{\violet}[1]{{\color{violet}{#1}}}
+\providecommand{\red}[1]{{{\color{red}{#1}}}}
+\providecommand{\green}[1]{{{\color{green}{#1}}}}
+\providecommand{\blue}[1]{{{\color{blue}{#1}}}}
+\providecommand{\cyan}[1]{{{\color{cyan}{#1}}}}
+\providecommand{\magenta}[1]{{{\color{magenta}{#1}}}}
+\providecommand{\yellow}[1]{{{\color{yellow}{#1}}}}
+\providecommand{\black}[1]{{{\color{black}{#1}}}}
+\providecommand{\gray}[1]{{{\color{gray}{#1}}}}
+\providecommand{\white}[1]{{{\color{white}{#1}}}}
+\providecommand{\darkgray}[1]{{{\color{darkgray}{#1}}}}
+\providecommand{\lightgray}[1]{{{\color{lightgray}{#1}}}}
+\providecommand{\brown}[1]{{{\color{brown}{#1}}}}
+\providecommand{\lime}[1]{{{\color{lime}{#1}}}}
+\providecommand{\olive}[1]{{{\color{olive}{#1}}}}
+\providecommand{\orange}[1]{{{\color{orange}{#1}}}}
+\providecommand{\pink}[1]{{{\color{pink}{#1}}}}
+\providecommand{\purple}[1]{{{\color{purple}{#1}}}}
+\providecommand{\teal}[1]{{{\color{teal}{#1}}}}
+\providecommand{\violet}[1]{{{\color{violet}{#1}}}}
 \providecommand{\colorterma}[1]{{{\color[RGB]{213,94,0}{#1}}}}
 \providecommand{\colortermb}[1]{{{\color[RGB]{31,130,192}{#1}}}}
 \providecommand{\colortermc}[1]{{{\color[RGB]{176,64,248}{#1}}}}

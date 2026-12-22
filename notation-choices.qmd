@@ -2106,6 +2106,7 @@ The colors are given in the `RGB` model because MathJax and LaTeX's `xcolor` bot
 while MathJax rejects the `HTML` hex model.
 Each body is braced twice, so that in a PDF an exponent or subscript after the macro attaches to the colored term
 (`_tests/term-colors.qmd` checks it).
+The named-color macros below are braced the same way (`_tests/named-colors.qmd` checks all 19).
 Word output drops the color and prints the term in the text color.
 
 The named-color macros `\red`, `\blue` and the rest print fixed named colors,
