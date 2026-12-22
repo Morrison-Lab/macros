@@ -1,7 +1,8 @@
 % Load before macros.qmd in a PDF: \devval, \errsym and the distribution functions (\p, \f, \h, \surprisal) need the double-struck lowercase letters from bbm.
 \usepackage{bbm}
-% LaTeX packages that load after macros.qmd redefine some of its names:
-% hyperref takes back seven text accents and letters, and unicode-math takes back four math symbols.
+% Two LaTeX packages redefine names from macros.qmd after it is read:
+% hyperref, which loads later, takes back seven text accents and letters,
+% and unicode-math, which loads earlier but sets its symbols when the document starts, takes back four math symbols.
 % Save the definitions from macros.qmd before that, and put them back once the document starts.
 % The seven keep their text meaning outside math, so accented names still print.
 \makeatletter

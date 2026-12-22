@@ -69,7 +69,7 @@ format:
       - macros/macros-header.html   # MathJax macro config script
   pdf:
     include-in-header:
-      - macros/macros-pdf-header.tex  # loads bbm, and keeps later packages from redefining macros
+      - macros/macros-pdf-header.tex  # loads bbm, and keeps other packages from redefining macros
       - macros/macros.qmd           # raw LaTeX goes into preamble
 ---
 ```
@@ -92,7 +92,7 @@ format:
 
 > **Why two files?** `macros.qmd` remains the single source of macro definitions. For PDF, it is inserted verbatim into the LaTeX preamble. For HTML/RevealJS, `macros-header.html` is just a loader that reads `macros.qmd` and registers those same macros with MathJax.
 >
-> **Note on names that LaTeX packages take back:** Quarto loads hyperref and unicode-math after your header files.
+> **Note on names that LaTeX packages take back:** Quarto loads hyperref after your header files, and unicode-math sets its symbols when the document starts, although Quarto loads it earlier.
 > hyperref redefines seven of the names in `macros.qmd` (`\H`, `\b`, `\k`, `\l`, `\ss`, `\th` and `\v`), because each is also a text accent or letter,
 > and unicode-math redefines four more (`\Mu`, `\eqdef`, `\gg` and `\vec`).
 > `macros-pdf-header.tex` puts all eleven back when the document starts, so list it before `macros.qmd`.

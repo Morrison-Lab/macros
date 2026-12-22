@@ -7,7 +7,7 @@
 2. Brace guard: a \\providecommand, \\renewcommand, \\newcommand or \\def
    whose body ends in, or has a script after, a delimiter group must be
    wrapped in one brace pair.
-3. Override guard: packages that load after macros.qmd (hyperref,
+3. Override guard: packages that redefine names after macros.qmd (hyperref,
    unicode-math) redefine some of its names, and macros-pdf-header.tex must
    put each one back (#484).
 4. PDF render: render _tests/*.qmd to PDF through the include-in-header path
@@ -91,7 +91,7 @@ EXPECTED = {
     # The same for the 19 named colors (\red, \blue and the rest): each must
     # rise and keep its width, and the page counts the ones that do.
     "named-colors": ["NAMEDRISES19", "NAMEDSAMEWIDTH19", "CTRLSTUCK"],
-    # The eleven names that later packages redefine print what macros.qmd says.
+    # The eleven names that other packages redefine print what macros.qmd says.
     "header-overrides": ["HEADERNAMES11", "\u0151\u0142\u00df\u00fe\u011b", "CTRLDIFFWIDTH"],
     # Compiles with bbm loaded: the distribution-function macros print lowercase
     # blackboard letters through \mathbbm. A LaTeX error fails the render.
@@ -446,7 +446,7 @@ def overridden_names(header, engine):
 
 
 def override_guard():
-    """macros-pdf-header.tex must restore every name a later package redefines."""
+    """macros-pdf-header.tex must restore every name that hyperref or unicode-math redefines."""
     header = (ROOT / "macros-pdf-header.tex").read_text()
     split = re.search(r"\\labmacros@textnames\}\{([\w,]+)\}", header).group(1)
     by_mode = set(split.split(","))

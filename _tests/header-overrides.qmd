@@ -10,7 +10,7 @@ format:
 
 # A heading with $\b_s$ and Łukasz Erdős
 
-hyperref and unicode-math load after `macros.qmd` and redefine eleven of its names.
+hyperref and unicode-math redefine eleven names after `macros.qmd` is read.
 `macros-pdf-header.tex` puts the definitions back,
 so each name must print as wide as the expression it stands for.
 The page counts the names that do, and prints one line per name that does not.
