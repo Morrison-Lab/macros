@@ -1742,7 +1742,8 @@ and differ in when they list the root:
 - `\inorderf{T}` prints $\inorderf{T}$: the left subtree, then the root, then the right subtree;
 - `\postorderf{T}` prints $\postorderf{T}$: the left subtree, then the right subtree, then the root.
 
-We denote the number of vertices of $T$ by $\sizef{T}$ when a passage applies the function to several trees
+We denote the number of vertices of $T$ by $\sizef{T}$
+when a passage applies the function to several trees
 or defines it by recursion.
 The macro `\sizef{T}` prints it.
 When a passage has only one tree,
