@@ -1566,6 +1566,8 @@
 \def\hregcoef{\hat{\beta}}
 \def\eregcoef{\est{\regcoef}}
 \def\armijo{c_1}
+\def\shrinkfac{\beta}
+\def\fnscale{c}
 \def\schedfrac{\zeta}
 \def\schedlen{\tau}
 \def\decay{\gamma}
