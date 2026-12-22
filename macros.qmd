@@ -896,6 +896,18 @@
 \def\treeheight{h}
 \providecommand{\treeheightf}[1]{{\treeheight\paren{#1}}}
 \def\treesize{n}
+\def\size{\operatorname{size}}
+\providecommand{\sizef}[1]{{\size\paren{#1}}}
+\def\treenode{\operatorname{node}}
+\providecommand{\treenodef}[3]{{\treenode\paren{#1, #2, #3}}}
+\def\singletree{\operatorname{single}}
+\providecommand{\singletreef}[1]{{\singletree\paren{#1}}}
+\def\preorder{\operatorname{preorder}}
+\providecommand{\preorderf}[1]{{\preorder\paren{#1}}}
+\def\inorder{\operatorname{inorder}}
+\providecommand{\inorderf}[1]{{\inorder\paren{#1}}}
+\def\postorder{\operatorname{postorder}}
+\providecommand{\postorderf}[1]{{\postorder\paren{#1}}}
 \def\bbQ{\mathbb{Q}}
 \def\bbR{\mathbb{R}}
 \def\bbC{\mathbb{C}}
@@ -1700,6 +1712,10 @@
 \providecommand{\strlen}[1]{{\abs{#1}}}
 \def\len{\operatorname{len}}
 \providecommand{\lenf}[1]{{\len\paren{#1}}}
+\def\cons{\operatorname{cons}}
+\providecommand{\consf}[2]{{\cons\paren{#1, #2}}}
+\def\app{\operatorname{app}}
+\providecommand{\appf}[2]{{\app\paren{#1, #2}}}
 \def\fitproc{g}
 \providecommand{\fitprocf}[1]{{\fitproc\paren{#1}}}
 \providecommand{\fitmodf}[1]{{\fitted_{#1}}}

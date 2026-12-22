@@ -1045,6 +1045,18 @@ name	interpretation
 \treeheight	height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)
 \treeheightf	height of the rooted tree T: h(T) (prints \treeheight\paren{T})
 \treesize	size of a tree: the number of its vertices (prints n)
+\size	size function of a binary tree (number of vertices), prints size in upright type
+\sizef	size of the binary tree T: the number of its vertices, prints \size\paren{T}
+\treenode	function that builds a binary tree from the label of its root and its left and right subtrees, prints node in upright type
+\treenodef	binary tree whose root has the label x, with left subtree L and right subtree R, prints \treenode\paren{x, L, R}
+\singletree	function that builds the binary tree with one vertex from that vertex's label, prints single in upright type
+\singletreef	binary tree whose only vertex is its root, labeled x, prints \singletree\paren{x}
+\preorder	preorder traversal function of a binary tree, prints preorder in upright type
+\preorderf	preorder traversal of the binary tree T: the list of its labels with the root first, then the left subtree, then the right subtree, prints \preorder\paren{T}
+\inorder	inorder traversal function of a binary tree, prints inorder in upright type
+\inorderf	inorder traversal of the binary tree T: the list of its labels with the left subtree first, then the root, then the right subtree, prints \inorder\paren{T}
+\postorder	postorder traversal function of a binary tree, prints postorder in upright type
+\postorderf	postorder traversal of the binary tree T: the list of its labels with the left subtree first, then the right subtree, then the root, prints \postorder\paren{T}
 \bbQ	blackboard bold Q (rational numbers)
 \bbR	blackboard bold R (real numbers)
 \bbC	blackboard bold C (complex numbers)
@@ -1674,6 +1686,10 @@ name	interpretation
 \strlen	length of a string (number of symbols), |p|
 \len	length function of a list (number of elements), prints len in upright type
 \lenf	length of a list applied to its argument, prints \len\paren{x}
+\cons	function that builds a list from its first element and the list of the rest, prints cons in upright type
+\consf	list whose first element is x and whose rest is the list L, prints \cons\paren{x, L}
+\app	append function of two lists, prints app in upright type
+\appf	append of the lists L and M: the elements of L followed by the elements of M, prints \app\paren{L, M}
 \fitproc	fitting procedure: a rule that turns data and a covariate value into a prediction, g
 \fitprocf	fitting procedure applied to its argument, g(·); write \fitprocf{D} for the model g(D) fitted to the data set D, and \fitprocf{D}\paren{x} for its prediction at x
 \fitmodf	fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D
