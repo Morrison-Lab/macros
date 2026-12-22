@@ -1123,6 +1123,7 @@ macros,symbol,interpretation
 \Q \quantile,\Q,quantile function symbol Q
 \Qf,\Qf{a},quantile function Q(·) applied to argument
 \qform,\qform{a}{b},"quadratic form of a matrix M in a vector x: x′Mx, written \qform{M}{x}"
+\quadmat,\quadmat,"the symmetric matrix of a quadratic function that an optimization problem minimizes, whose value at \vx is \tfrac{1}{2}\qform{\quadmat}{\vx} - \dprod{\vconst}{\vx} (prints bold S)"
 \quadmodelf,\quadmodelf{a},quadratic model evaluated at a step; takes the step (prints \quadmodel\paren{#1})
 \quantilef,\quantilef{a},quantile function applied to argument (alias for \Qf)
 \rangef,\rangef{a},range of a function ℛ(·)
