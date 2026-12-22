@@ -441,18 +441,26 @@ The two macros keep the list function and the string length apart.
 
 ## Building and joining lists {#sec-list-operations-notation}
 
-We write the list whose first element is $x$ and whose rest is the list $L$ as `\consf{x}{L}`, which prints $\consf{x}{L}$.
-We write the append of two lists, the elements of $L$ followed by the elements of $M$, as `\appf{L}{M}`, which prints $\appf{L}{M}$.
+We denote the list whose first element is $x$ and whose rest is the list $L$ by $\consf{x}{L}$.
+The macro `\consf{x}{L}` prints it.
+We denote the append of two lists, the elements of $L$ followed by the elements of $M$, by $\appf{L}{M}$.
+The macro `\appf{L}{M}` prints it.
 The bare names `\cons` and `\app` print $\cons$ and $\app$.
 
-We chose upright names rather than symbols because the CSCI 201 notes define both functions by recursion, next to $\lenf{L}$,
-and prove statements that apply one to another, such as $\lenf{\appf{L}{M}} = \lenf{L} + \lenf{M}$.
-The names follow [Racket](https://docs.racket-lang.org/reference/pairs.html), the language those notes use, which writes the two lists as `(cons x L)` and `(append L M)`.
-We shorten `append` to three letters so that an equation with several of them fits on a line.
+We chose upright names rather than symbols
+because the CSCI 201 notes define both functions by recursion.
+Those notes also prove statements that apply one such function to another,
+such as $\lenf{\appf{L}{M}} = \lenf{L} + \lenf{M}$,
+where $\len$ is [the length of a list](#sec-list-length-notation).
+The names follow [Racket](https://docs.racket-lang.org/reference/pairs.html), the language of those notes.
+Racket writes the two lists as `(cons x L)` and `(append L M)`.
+We shorten `append` to three letters
+so that an equation with several of them fits on a line.
 The definitions are in the CSCI 201 notes, under [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and [append](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-append).
 
 Python writes the append of two lists as `L + M`.
-Python's method `L.append(x)` is a different operation: it adds the one element `x` at the end of `L`.
+Python's method `L.append(x)` is a different operation.
+It adds the one element `x` at the end of `L`.
 
 ## Names for the same object in machine learning and statistics {#sec-ml-statistics-names}
 
@@ -1720,23 +1728,33 @@ When you read a bound from another source, check how it counts levels before you
 
 ## Building and traversing a binary tree {#sec-binary-tree-operations-notation}
 
-We write the binary tree whose root has the label $x$, with left subtree $L$ and right subtree $R$, as `\treenodef{x}{L}{R}`, which prints $\treenodef{x}{L}{R}$.
-The tree with one vertex, labeled $x$, is `\singletreef{x}`, which prints $\singletreef{x}$.
-Its macro is not called `\node`, because the TikZ package for LaTeX already uses that name to draw a node of a picture.
+We denote the binary tree whose root has the label $x$, with left subtree $L$ and right subtree $R$, by $\treenodef{x}{L}{R}$.
+The macro `\treenodef{x}{L}{R}` prints it.
+We avoid the shorter macro name `\node`,
+because the TikZ package for LaTeX already uses that name to draw a node of a picture.
+We denote the tree with one vertex, labeled $x$, by $\singletreef{x}$.
+The macro `\singletreef{x}` prints it.
 
-The three traversals of a binary tree $T$ each list its labels, and differ in when they list the root:
+The three traversals of a binary tree $T$ each list its labels,
+and differ in when they list the root:
 
 - `\preorderf{T}` prints $\preorderf{T}$: the root, then the left subtree, then the right subtree;
 - `\inorderf{T}` prints $\inorderf{T}$: the left subtree, then the root, then the right subtree;
 - `\postorderf{T}` prints $\postorderf{T}$: the left subtree, then the right subtree, then the root.
 
-We write the number of vertices of $T$ as `\sizef{T}`, which prints $\sizef{T}$, where a passage applies it to several trees or defines it by recursion.
-Where a passage has one tree, we write $\treesize$, as in [the height and size entry](#sec-tree-height-size).
+We denote the number of vertices of $T$ by $\sizef{T}$ when a passage applies the function to several trees
+or defines it by recursion.
+The macro `\sizef{T}` prints it.
+When a passage has only one tree,
+we denote its number of vertices by $\treesize$, as in [the height and size entry](#sec-tree-height-size).
 
-Each function also has a bare name, such as `\preorder` printing $\preorder$, for a sentence about the function itself.
-We chose upright names because the CSCI 201 notes define these functions by recursion on the tree, as a program would,
-under [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) and [preorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-preorder).
-Some sources describe a traversal as a procedure that visits the vertices in order, rather than as a function whose value is a list.
+Each function also has a bare name for a sentence about the function itself.
+For example, `\preorder` prints $\preorder$.
+We chose upright names
+because the CSCI 201 notes define these functions by recursion on the tree, as a program would.
+The definitions are under [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) and [preorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-preorder).
+Some sources describe a traversal as a procedure that visits the vertices in order,
+rather than as a function whose value is a list.
 
 ## Relation statements {#sec-relates}
 

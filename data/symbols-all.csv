@@ -1211,7 +1211,7 @@ macros,symbol,interpretation
 \singletreef,\singletreef{a},"binary tree whose only vertex is its root, labeled x, prints \singletree\paren{x}"
 \siprod,\siprod{a},"self inner product ⟨x, x⟩"
 \sipw,\sipw,a stabilized inverse probability weight: the marginal probability of the observed exposure times \ipw (prints \tilde{\ipw})
-\size,\size,"size function of a binary tree (number of vertices), prints size in upright type"
+\size,\size,"size function of a binary tree (number of vertices), for several trees or a recursive definition; \treesize is the number of vertices of one tree in context (prints size in upright type)"
 \sizef,\sizef{a},"size of the binary tree T: the number of its vertices, prints \size\paren{T}"
 \slack \ciradsym,\slack,an SVM slack variable (prints \xi); or confidence interval radius symbol (ξ)
 \sMAE,\sMAE{a},sample mean absolute error sMAE(·) applied to argument

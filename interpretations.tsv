@@ -1045,7 +1045,7 @@ name	interpretation
 \treeheight	height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)
 \treeheightf	height of the rooted tree T: h(T) (prints \treeheight\paren{T})
 \treesize	size of a tree: the number of its vertices (prints n)
-\size	size function of a binary tree (number of vertices), prints size in upright type
+\size	size function of a binary tree (number of vertices), for several trees or a recursive definition; \treesize is the number of vertices of one tree in context (prints size in upright type)
 \sizef	size of the binary tree T: the number of its vertices, prints \size\paren{T}
 \treenode	function that builds a binary tree from the label of its root and its left and right subtrees, prints node in upright type
 \treenodef	binary tree whose root has the label x, with left subtree L and right subtree R, prints \treenode\paren{x, L, R}
