@@ -1263,6 +1263,8 @@ macros,symbol,interpretation
 \Stdgauss,\Stdgauss,"a random variable with the standard Gaussian distribution N(0, 1) (prints Z)"
 \StdResid \stdresid \StdResidual \stdresidual,\StdResid,standardized residual ε̂′
 \stprod,\stprod{a},Gram matrix X′X: the column-column product of X with itself (prints \ccprod{X}{X})
+\strdup,\strdup,"function that writes a string twice, prints dup in upright type"
+\strdupf,\strdupf{a},"the string s written twice, s followed by s, prints \strdup\paren{s}"
 \successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
 \successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
 \sumiN,\sumiN,sum over i from 1 to N

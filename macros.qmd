@@ -1731,6 +1731,8 @@
 \providecommand{\kolmf}[1]{{\kolm\paren{#1}}}
 \providecommand{\ckolmf}[2]{{\kolm\paren{#1 \mid #2}}}
 \providecommand{\strlen}[1]{{\abs{#1}}}
+\def\strdup{\operatorname{dup}}
+\providecommand{\strdupf}[1]{{\strdup\paren{#1}}}
 \def\len{\operatorname{len}}
 \providecommand{\lenf}[1]{{\len\paren{#1}}}
 \def\cons{\operatorname{cons}}
