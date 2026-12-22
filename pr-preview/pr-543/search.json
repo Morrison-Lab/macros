@@ -319,7 +319,7 @@
     "href": "notation-choices.html#sec-list-length-notation",
     "title": "Notation Choices",
     "section": "The length of a list",
-    "text": "The length of a list\nOur convention is to write the length of a list \\(x\\), its number of elements, as \\lenf{x}, which prints \\(\\lenf{x}\\), with the bare name \\len printing \\(\\len\\). The name matches the length function of Python, len, and the notes that define the length of a list recursively write it this way. Racket names the same function length. The length of a string is written with bars instead, \\strlen{x} printing \\(\\strlen{x}\\). The two macros keep the list function and the string length apart."
+    "text": "The length of a list\nWe denote the length of a list \\(x\\), its number of elements, by \\lenf{x}, which prints \\(\\lenf{x}\\), with the bare name \\len printing \\(\\len\\). The name matches the length function of Python, len. The CSCI 201 notes use this name in the recursive definition of the length of a list and in the length of a tree traversal. Racket names the same function length. We denote the length of a string with bars instead, \\strlen{x} printing \\(\\strlen{x}\\). The two macros keep the list function and the string length apart."
   },
   {
     "objectID": "notation-choices.html#sec-ml-statistics-names",
