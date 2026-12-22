@@ -439,6 +439,12 @@ Racket names the same function [`length`](https://docs.racket-lang.org/reference
 We denote the length of a string with bars instead, `\strlen{x}` printing $\strlen{x}$.
 The two macros keep the list function and the string length apart.
 
+We denote the string $s$ written twice, $s$ followed by $s$, by `\strdupf{s}`, which prints $\strdupf{s}$, with the bare name `\strdup` printing $\strdup$.
+The CSCI 201 notes use it as an example of a function on strings that is injective but not onto,
+in [the exercise on writing a string twice](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exr-dup-odd).
+Other sources write the same string as $s^2$ or $ss$;
+we name the function so that a statement about it, such as $\strlen{\strdupf{s}} = 2 \strlen{s}$, applies one named function to another, as the list macros do.
+
 ## Building and joining lists {#sec-list-operations-notation}
 
 We denote the list whose first element is $x$ and whose rest is the list $L$ by $\consf{x}{L}$.
