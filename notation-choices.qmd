@@ -2262,17 +2262,20 @@ A standard Gaussian random variable is $\Stdgauss$, from `\Stdgauss`,
 and a random variable with a chi-square distribution is $\Chisqvar$, from `\Chisqvar`,
 so the t construction reads $\Stdgauss / \sqrt{\Chisqvar / \df}$,
 and the F construction takes two independent ones, $\Chisqvar_1$ and $\Chisqvar_2$.
-Their values are the matching lowercase letters, $\stdgauss$ from `\stdgauss` and $\chisqvar$ from `\chisqvar`.
+Most texts write $Z$ for the first, as we do, and $U$, $V$ or $W$ for the second.
+Their values are the matching lowercase letters,
+$\stdgauss$ from `\stdgauss` and $\chisqvar$ from `\chisqvar`.
 A variable of integration that a substitution introduces is $\intvar$, from `\intvar`,
 the letter calculus texts use for a substitution.
 
 A set of values that a random variable may fall in is $\rvset$, from `\rvset`,
 so the event reads $\Rvar \in \rvset$.
 It prints the $A$ that probability texts use,
-and its own macro separates it from the treatment variable `\Trtvar`, which prints the same letter.
+and its own macro separates it from the treatment variable `\Trtvar`,
+which prints the same letter.
 The location of a point mass is $\masspt$, from `\masspt`.
-Other sources write $a$, $x$ or $x_0$ for the location, and $\delta_x$ for the distribution itself.
-Most texts write $Z$ for the first, as we do, and $U$, $V$ or $W$ for the second.
+Other sources write $a$, $x$ or $x_0$ for the location,
+and $\delta_x$ for the distribution itself.
 
 The circle constant is $\circconst$, from `\circconst`,
 so the formula for the t density writes $\sqrt{\df \circconst}$ with a macro, as formulas write Euler's number $\euler$ with `\euler`.
