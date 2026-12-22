@@ -1881,6 +1881,9 @@
 \providecommand{\polycoef}[1]{{a_{#1}}}
 \providecommand{\charpoly}[1]{{\chi_{#1}}}
 \providecommand{\charpolyf}[2]{{\charpoly{#1}\paren{#2}}}
+\def\genmat{\matr{A}}
+\def\rotmat{\matr{R}}
+\def\eigvec{\vecf{v}}
 \def\optfn{f}
 \providecommand{\optfnf}[1]{{\optfn\paren{#1}}}
 \def\vbasept{\vecf{z}}
