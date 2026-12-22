@@ -1837,6 +1837,7 @@
 \def\truenulls{\mathcal{I}_0}
 \providecommand{\preimage}[2]{{{#1}^{-1}\paren{#2}}}
 \providecommand{\levelsetof}[2]{{\preimage{#2}{\cb{#1}}}}
+\def\levelval{c}
 \def\predfn{\modmem}
 \def\epredfn{\est{\predfn}}
 \providecommand{\predfnf}[1]{{\predfn\paren{#1}}}

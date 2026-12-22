@@ -930,7 +930,7 @@ macros,symbol,interpretation
 \mahalf,\mahalf{a},Mahalanobis distance of the point x from the center (prints \mahal\paren{x})
 \mahalsqf,\mahalsqf{a},"squared Mahalanobis distance of the point x from the center, as in the exponent of a multivariate Gaussian density (prints \mahalf{x} squared)"
 \marglikf,\marglikf{a}{b},marginal likelihood of the outcomes in the first argument given the inputs in the second (prints \marglik\paren{#1 \given #2})
-\masspt \cellval \fnscale \classrule,\masspt,"the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a positive number that multiplies a function, as in scaling a cost function (prints c); or a classification rule, which maps features to a class (prints c)"
+\masspt \cellval \fnscale \levelval \classrule,\masspt,"the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a positive number that multiplies a function, as in scaling a cost function (prints c); or value of a function at which a level set is taken, as in \levelsetof{\levelval}{\optfn} (prints c); or a classification rule, which maps features to a class (prints c)"
 \mat \matr,\mat{a},matrix notation (bold style)
 \mathbbm,\mathbbm{a},"double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)"
 \mathscr,\mathscr{a},script font operator (fallback to \mathcal)
@@ -1169,7 +1169,7 @@ macros,symbol,interpretation
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
 \rsurvf \survrf,\rsurvf{a},survival ratio function (alias for \survratiof)
-\rvar \decvar \hcoord \predvar \setelem,\rvar,"a generic value of a random variable in probability expressions (prints x); or the decision variable of a one-variable optimization problem: the quantity chosen to minimize or maximize the objective (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic element of a set (prints x)"
+\rvar \decvar \hcoord \predvar \setelem,\rvar,"a generic value of a random variable in probability expressions (prints x); or the decision variable of an optimization problem: the quantity chosen to minimize or maximize the objective; with a coordinate index as its subscript, one entry of the vector of decision variables (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic element of a set (prints x)"
 \Rvar \Predvar,\Rvar,"a generic random variable in probability expressions (prints X); or predictor variable, random variable (prints X)"
 \rvarbar,\rvarbar,sample mean of a generic variable (prints \bar{\rvar})
 \s \gs \sdpar \singval \bandwidth,\s,Greek letter sigma (σ); or a standard-deviation parameter (prints \sigma); or a singular value (prints \sigma); or a kernel bandwidth (prints \sigma)
