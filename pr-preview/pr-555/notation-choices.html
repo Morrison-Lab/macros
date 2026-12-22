@@ -1029,12 +1029,12 @@ window.Quarto = {
 </section>
 <section id="sec-minimax-risk-notation" class="level2">
 <h2 class="anchored" data-anchor-id="sec-minimax-risk-notation">The worst-case error and the minimax risk</h2>
-<p>An estimator’s mean squared error depends on the value of the parameter, so we write that value as a subscript: <span class="math inline">\(\MSEat{\param}{\eparam}\)</span>, from <code>\MSEat</code>. The subscript has the same role in an expectation <span class="math inline">\(\Expfc{\param}{X}\)</span>, from <code>\Expfc</code>. The worst-case mean squared error <span class="math inline">\(\maxMSE{\eparam}\)</span>, from <code>\maxMSE</code>, is the supremum of <span class="math inline">\(\MSEat{\param}{\eparam}\)</span> over the parameter space, so its subscript names that operation.</p>
+<p>An estimator’s mean squared error depends on the value of the parameter, so we denote that value by a subscript: <span class="math inline">\(\MSEat{\param}{\eparam}\)</span>, from <code>\MSEat</code>. The subscript has the same role in an expectation <span class="math inline">\(\Expfc{\param}{X}\)</span>, from <code>\Expfc</code>. The worst-case mean squared error <span class="math inline">\(\maxMSE{\eparam}\)</span>, from <code>\maxMSE</code>, is the supremum of <span class="math inline">\(\MSEat{\param}{\eparam}\)</span> over the parameter space, so its subscript names that operation.</p>
 <p>The minimax risk <span class="math inline">\(\minimaxriskf{n}{\Paramspace}\)</span>, from <code>\minimaxriskf</code>, is the smallest worst-case mean squared error that an estimator from <span class="math inline">\(n\)</span> observations can have. We build it from the symbol <span class="math inline">\(\poprisk\)</span> for a risk, and the star marks the best attainable value, as in the best prediction function <span class="math inline">\(\bestpredfn\)</span>. The mean squared error is the risk of an estimator under squared-error loss.</p>
 <p>Other sources use other letters:</p>
 <ul>
-<li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information">(<a href="#ref-duchi2026information" role="doc-biblioref">Duchi 2026, sec. 9.1</a>)</span> writes <span class="math inline">\(\mathfrak{M}_n\)</span>, followed by the set of parameters and the loss in parentheses.</li>
-<li>Some sources write out the infimum and the supremum each time.</li>
+<li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information">(<a href="#ref-duchi2026information" role="doc-biblioref">Duchi 2026, sec. 9.1</a>)</span> denotes the minimax risk by <span class="math inline">\(\mathfrak{M}_n\)</span>, followed by the set of parameters and the loss in parentheses.</li>
+<li>Some sources give it no symbol, and write out the infimum and the supremum each time.</li>
 </ul>
 <p>The minimax risk is a smallest largest <em>error</em>. A source that uses a loss other than the squared error has a different minimax risk, so check the loss before comparing two of them.</p>
 </section>
