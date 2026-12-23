@@ -1961,6 +1961,23 @@
 \def\rotmat{\matr{R}}
 \def\eigvec{\vecf{v}}
 \def\eigvecmat{\matr{Q}}
+\def\genmatb{\matr{B}}
+\def\genmatc{\matr{C}}
+\def\genmatd{\matr{D}}
+\def\matorder{n}
+\def\matorderb{p}
+\providecommand{\genent}[2]{{a_{#1 #2}}}
+\providecommand{\genentb}[2]{{b_{#1 #2}}}
+\providecommand{\genentc}[2]{{c_{#1 #2}}}
+\providecommand{\genentd}[2]{{d_{#1 #2}}}
+\def\rowidx{i}
+\def\colidx{j}
+\def\rowidxalt{r}
+\def\colidxalt{s}
+\def\sumidxinner{l}
+\def\eigvalb{\mu}
+\def\Eigvalsb{\matr{M}}
+\def\eigvecmatb{\matr{R}}
 \def\svdleft{\matr{U}}
 \def\svdmid{\matr{D}}
 \def\svdright{\matr{V}}
