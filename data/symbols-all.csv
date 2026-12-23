@@ -333,6 +333,7 @@ macros,symbol,interpretation
 \diffl \polydeg \subsetsize,\diffl,"the differential that names the variable of integration, written before that variable, as in \diffl\rvar (prints d); or degree of a polynomial model, d; or number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)"
 \diffloghaz,\diffloghaz,difference in log-hazard Δη
 \difflogodds,\difflogodds,difference in log-odds Δη
+\diffquot,\diffquot{a}{b}{c},difference quotient of the function #1 at the input #2 with step #3 (prints \frac{#1\paren{#2 + #3} - #1\paren{#2}}{#3})
 \diffvpredvar,\diffvpredvar,"change in the predictor vector, the difference of two predictor vectors (prints Δx̰)"
 \diffvx,\diffvx,difference in x-vector Δx̰
 \dInvGam,\dInvGam,Inverse-Gamma distribution operator
@@ -630,6 +631,8 @@ macros,symbol,interpretation
 \friskf \riskff,\friskf{a},risk factor function (alias for \riskfactorf)
 \fsurv \survfactor,\fsurv,survival factor θ_S (factor symbol with survival subscript; survival for a covariate pattern vs. baseline)
 \fsurvf \survff,\fsurvf{a},survival factor function (alias for \survfactorf)
+\fwddiff,\fwddiff{a}{b}{c},forward difference of the function #1 at the input #2 with step #3 (prints \fwddiffop{#3} #1\paren{#2})
+\fwddiffop,\fwddiffop{a},forward-difference operator with step #1 (prints \change_{#1})
 \g \gg \resp \decay,\g,Greek letter gamma (γ); or a mixture component's responsibility for a point (prints \gamma); or a multiplicative learning-rate decay factor (prints \gamma)
 \gammafn,\gammafn,the gamma function (prints \Gamma)
 \ganval \Chisqvar,\ganval,"a GAN's value function, which the discriminator maximizes and the generator minimizes (prints V); or a random variable with a chi-square distribution, as in the t and F constructions (prints V)"
@@ -1170,7 +1173,7 @@ macros,symbol,interpretation
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
 \reterm \trtvar \groupvar,\reterm,"real part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints a); or treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
-\rfac \hidval \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
+\rfac \hidval \fwdstep \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
 \riskr \rrisk \riskratio,\riskr,risk ratio ϙ_π (ratio symbol with risk subscript)

@@ -1943,6 +1943,10 @@
 \def\antideriv{G}
 \providecommand{\antiderivf}[1]{{\antideriv\paren{#1}}}
 \def\realvar{x}
+\def\fwdstep{h}
+\providecommand{\fwddiffop}[1]{{\change_{#1}}}
+\providecommand{\fwddiff}[3]{{\fwddiffop{#3} #1\paren{#2}}}
+\providecommand{\diffquot}[3]{{\frac{#1\paren{#2 + #3} - #1\paren{#2}}{#3}}}
 \def\imagunit{i}
 \def\cplxvar{z}
 \def\reterm{a}
