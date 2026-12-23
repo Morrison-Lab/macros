@@ -13,6 +13,7 @@ macros,symbol,interpretation
 \amin \argmin,\amin,arg min operator
 \and,\and,set intersection (∩)
 \angb,\angb{a},angle brackets ⟨·⟩ sized to their contents
+\antiderivf,\antiderivf{a},an antiderivative applied to its argument (prints \antideriv\paren{#1})
 \app,\app,"append function of two lists, prints app in upright type"
 \appf,\appf{a}{b},"append of the lists L and M: the elements of L followed by the elements of M, prints \app\paren{L, M}"
 \arcoef \corpar \convrate \overdisp,\arcoef,autoregressive coefficient ρ; or a correlation parameter (prints \rho); or the per-step contraction factor of gradient descent (prints \rho); or the negative binomial overdispersion parameter (prints \rho)
@@ -638,7 +639,7 @@ macros,symbol,interpretation
 \gateinwt,\gateinwt{a},input-to-gate weight matrix of the gate given as the argument (prints bold W with the argument as subscript)
 \Gaus,\Gaus,Gaussian distribution label
 \gd \kron \step \event \tolin \backerr \errfrac \keepind \failprob \truthind \mahaldist,\gd,"Greek letter delta (δ); or Kronecker delta; write \kron_{ij} (prints \delta); or an optimization step (scalar) (prints \delta); or an event indicator (1 = event, 0 = censored) (prints \delta); or an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta); or a backpropagation error signal (prints \delta); or fraction of a received word's positions that are corrupted, delta; or dropout keep indicator: 1 if dropout keeps a unit and 0 if it drops it (prints \delta); or failure probability delta of a probabilistic bound (one minus the confidence level); or a 0/1 truth indicator written delta(condition) (prints \delta); or a Mahalanobis distance value (prints \delta)"
-\gen \ngroups,\gen,"a GAN's generator, the network that maps noise to a made-up point (prints G); or number of groups that a sample is divided into (prints G)"
+\gen \ngroups \antideriv,\gen,"a GAN's generator, the network that maps noise to a made-up point (prints G); or number of groups that a sample is divided into (prints G); or an antiderivative of the generic function \genfn: a function whose derivative is \genfn (prints G)"
 \gendens,\gendens,density of a GAN generator's made-up points (prints \p_g)
 \gendensf,\gendensf{a},density of a GAN generator's made-up points at a point (prints \p_g(·))
 \generr,\generr,generalization error operator Err (expected loss of a prediction rule on new data)
@@ -1179,7 +1180,7 @@ macros,symbol,interpretation
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
 \rsurvf \survrf,\rsurvf{a},survival ratio function (alias for \survratiof)
-\rvar \decvar \hcoord \predvar \setelem,\rvar,"a generic value of a random variable in probability expressions (prints x); or the decision variable of an optimization problem: the quantity chosen to minimize or maximize the objective; with a coordinate index as its subscript, one entry of the vector of decision variables (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic element of a set (prints x)"
+\rvar \decvar \hcoord \predvar \realvar \setelem,\rvar,"a generic value of a random variable in probability expressions (prints x); or the decision variable of an optimization problem: the quantity chosen to minimize or maximize the objective; with a coordinate index as its subscript, one entry of the vector of decision variables (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic real number that a function in a calculus or algebra example takes as input (prints x); or a generic element of a set (prints x)"
 \Rvar \Predvar,\Rvar,"a generic random variable in probability expressions (prints X); or predictor variable, random variable (prints X)"
 \rvarbar,\rvarbar,sample mean of a generic variable (prints \bar{\rvar})
 \s \gs \sdpar \singval \bandwidth,\s,Greek letter sigma (σ); or a standard-deviation parameter (prints \sigma); or a singular value (prints \sigma); or a kernel bandwidth (prints \sigma)

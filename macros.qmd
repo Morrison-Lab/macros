@@ -1940,6 +1940,9 @@
 \def\horizfilter{{K_{\mathrm{horiz}}}}
 \def\genfn{g}
 \providecommand{\genfnf}[1]{{\genfn\paren{#1}}}
+\def\antideriv{G}
+\providecommand{\antiderivf}[1]{{\antideriv\paren{#1}}}
+\def\realvar{x}
 \def\imagunit{i}
 \def\cplxvar{z}
 \def\reterm{a}

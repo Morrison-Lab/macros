@@ -2438,6 +2438,11 @@ Where a new object is a special case of an existing one, its macro builds on tha
 -   The horizontal edge filter of a convolutional layer is $\horizfilter$, from `\horizfilter`.
 -   A generic function in a calculus or algebra example, which is not a model, is $\genfn$, from `\genfn`, and `\genfnf{x}` prints $\genfnf{x}$.
     Calculus texts write $f$, which the notes keep for densities.
+    Its input, a real number, is $\realvar$, from `\realvar`.
+-   An antiderivative of $\genfn$ is $\antideriv$, from `\antideriv`, and `\antiderivf{\realvar}` prints $\antiderivf{\realvar}$.
+    It prints the capital of the letter of $\genfn$, as calculus texts pair $F$ with $f$;
+    the notes keep $F$ for cumulative distribution functions.
+    Other sources write $\int f(x)\,dx$ for the family of all antiderivatives.
 -   The imaginary unit, the number whose square is $-1$, is $\imagunit$, from `\imagunit`.
     It prints an italic $i$, as most mathematics texts do,
     and its own macro separates it from an index, which often prints the same letter.

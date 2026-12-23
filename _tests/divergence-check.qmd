@@ -37,3 +37,5 @@ Recalibrated forecasts: $\calforecast{\forecast}$, $\calforecastf{\Forecast}{\cl
 Brier score: $\brierscoref{\forecast}{\outvar}$, $\brierscoref{\forecast}{\frac{a}{b}}^2$, $\brierscore_{\param_0}$.
 
 Classes and groups: $\nclasses$, $\ngroups$, $\groupsize{\groupidx}$, $\groupsize{\groupidx}^2$.
+
+Antiderivatives: $\antideriv^2$, $\antiderivf{\realvar}^2$, $\antiderivf{\frac{a}{b}}^2$, $\antideriv_{\param_0}$, $\condE{\realvar}{\antiderivf{\realvar}}^2$.
