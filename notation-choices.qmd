@@ -1,6 +1,9 @@
 ---
 title: "Notation Choices"
 bibliography: references.bib
+csl: citations/numeric-author.csl
+filters:
+  - citations/numeric-citations.lua
 format:
   html:
     include-in-header:
@@ -2578,3 +2581,8 @@ These are the letters, and the order, of the
 which writes $\mathcal{MN}_{n,p}(\mathbf{M}, \mathbf{U}, \mathbf{V})$.
 We print the operator upright, as $\dMN$, like our other distribution operators,
 and keep $\covmat$ for a covariance matrix with no row or column role.
+
+## References {#references .unnumbered}
+
+::: {#refs}
+:::
