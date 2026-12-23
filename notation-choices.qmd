@@ -679,6 +679,39 @@ Other sources use other symbols:
 - Wikipedia's article on differential privacy denotes it by $\Delta f$ [@wikipedia_differential_privacy],
   which looks like a change in $f$ instead of the largest change.
 
+## Probability forecasts {#sec-forecast-notation}
+
+A probability forecast is a mass function that is chosen before the outcome is observed.
+We compare it with the true mass function of the outcome,
+so each of the two has its own macro:
+
+-   The true mass function is $\truepmf$, from `\truepmf`, and `\truepmff{\classlabel}` prints $\truepmff{\classlabel}$.
+-   The forecast is $\forecast$, from `\forecast`, and `\forecastf{\classlabel}` prints $\forecastf{\classlabel}$.
+-   A forecast that depends on a random variable is itself random.
+    It is $\Forecast$, from `\Forecast`, with the form $\Forecastf{\classlabel}$.
+-   The recalibrated forecast $\calforecast{\forecast}$, from `\calforecast`, is the conditional mass function of the outcome given that the forecast is $\forecast$.
+    Its value at $\classlabel$ is $\calforecastf{\forecast}{\classlabel}$, from `\calforecastf`.
+-   The Brier score of $\forecast$ for the outcome $\outvar$ is $\brierscoref{\forecast}{\outvar}$, from `\brierscoref`.
+
+The letters $p$ and $q$ are the ones we use for the two distributions in the divergence $\kldivf{p}{q}$ (see [Surprisal and the Kullback--Leibler divergence](#sec-surprisal-kl-notation)),
+because the excess logarithmic score of a forecast is $\kldivf{\truepmf}{\forecast}$.
+The subscript in $\calforecast{\forecast}$ tells it apart from the classification rule $\classrule$.
+
+The outcome takes $\nclasses$ values, from `\nclasses`, and $\classlabel$ is one of them.
+A sample may be divided into $\ngroups$ groups, from `\ngroups`.
+Group $\groupidx$, from `\groupidx`, has $\groupsize{\groupidx}$ observations, from `\groupsize`,
+which is the sample size $\nobs$ with the group as its subscript.
+A group in a fairness definition is $\groupvar$ instead (see [Groups in fairness definitions](#sec-fairness-groups)).
+
+Other sources use other symbols:
+
+- Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 14.1] denotes the number of values of the outcome by $k$.
+  It denotes the Brier score by $\ell_{\mathrm{sq}}(p, y)$, with the forecast $p$ as the first argument.
+  In its proof that the score is proper, the true mass function is $p$ and another forecast is $q$, as here.
+- Lai, Gross and Shen [@lai2011evaluating] denote the true probability of an event by $p$ and its forecast by $\hat{p}$.
+  We reserve a hat for an estimate or a prediction from a fitted model,
+  and a forecast need not come from one.
+
 ## The average fit {#sec-average-fit}
 
 The average fit at $\predvar$ is the population mean over training sets of the prediction $\predvalf{\predvar}$, the expectation $\Epredvalf{\predvar}$.
