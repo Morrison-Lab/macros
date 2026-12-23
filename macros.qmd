@@ -1718,6 +1718,8 @@
 \providecommand{\jsdivf}[2]{{\jsdiv\paren{#1 \,\Vert\, #2}}}
 \def\renyidiv{D}
 \providecommand{\renyidivf}[3]{{\renyidiv_{#1}\paren{#2 \,\Vert\, #3}}}
+\def\bregdiv{D}
+\providecommand{\bregdivf}[3]{{\bregdiv_{#1}\paren{#2, #3}}}
 \def\tvdist{{d_{\mathrm{TV}}}}
 \providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
 \def\hyptest{\Psi}
