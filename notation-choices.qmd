@@ -383,6 +383,12 @@ It prints the same calligraphic letter as the distribution model family $\distfa
 A divergence in general, of which the Kullback--Leibler divergence is one, is written $\divergencef{p}{q}$, with the same double bar and the same order as $\kldivf{p}{q}$.
 The double bar marks an argument order that can matter, as it does for the Kullback--Leibler divergence.
 The Jensen--Shannon divergence is written $\jsdivf{p}{q}$ in the same form, although it is symmetric, so that it reads as a member of the same family.
+The Rényi divergence of order $\alpha$ is written $\renyidivf{\alpha}{p}{q}$, from `\renyidivf{\alpha}{p}{q}`:
+the same form again, with the order as a subscript in place of the label $\mathrm{KL}$.
+Van Erven and Harremoës write it the same way ([*Rényi divergence and Kullback--Leibler divergence*](https://arxiv.org/abs/1206.2459), 2014).
+The Bregman divergence that a convex function $\genfn$ generates is written $\bregdivf{\genfn}{\vx}{\vy}$, from `\bregdivf{\genfn}{\vx}{\vy}`.
+It has a comma in place of the double bar, because it compares two points rather than two distributions.
+Other sources write $B_{\genfn}$ or $d_{\genfn}$ for it.
 Other sources write $\mathrm{JSD}(P \,\Vert\, Q)$ [@wikipedia_jensen_shannon].
 The total variation distance is a metric, so it is written $\tvdistf{p}{q}$ with a comma, as a distance $d(x, y)$ is, and a lowercase $d$.
 Other sources write $\delta(P, Q)$ [@wikipedia_total_variation].
@@ -2443,6 +2449,14 @@ Where a new object is a special case of an existing one, its macro builds on tha
     It prints the capital of the letter of $\genfn$, as calculus texts pair $F$ with $f$;
     the notes keep $F$ for cumulative distribution functions.
     Other sources write $\int f(x)\,dx$ for the family of all antiderivatives.
+-   The step of a forward difference or a difference quotient is $\fwdstep$, from `\fwdstep`, as in most calculus texts.
+    The forward difference of $\genfn$ at $\realvar$ is $\fwddiff{\genfn}{\realvar}{\fwdstep}$, from `\fwddiff{\genfn}{\realvar}{\fwdstep}`,
+    and its operator alone is $\fwddiffop{\fwdstep}$, from `\fwddiffop{\fwdstep}`.
+    It prints the $\change$ of `\change`, because it is a change in the value of the function,
+    with the step as a subscript, because the change depends on it.
+    Texts on finite differences often fix the step at $1$ and write $\change$ with no subscript.
+    The difference quotient is $\diffquot{\genfn}{\realvar}{\fwdstep}$, from `\diffquot{\genfn}{\realvar}{\fwdstep}`.
+    It has no symbol of its own, since texts write it out.
 -   The imaginary unit, the number whose square is $-1$, is $\imagunit$, from `\imagunit`.
     It prints an italic $i$, as most mathematics texts do,
     and its own macro separates it from an index, which often prints the same letter.
@@ -2472,8 +2486,37 @@ Where a new object is a special case of an existing one, its macro builds on tha
     with the right-hand side $\linrhs$ from `\linrhs`,
     and its least squares solution is $\lssol$, from `\lssol`.
     Statistics texts write the same problem as $\Xmat\vbeta = \vy$ with solution $\hat{\vbeta}$.
+    `\lssol` puts the hat on $\vx$, the vector of unknowns of the system,
+    because the least squares solution stands to $\vx$ as $\hat{\vbeta}$ stands to $\vbeta$:
+    it is the value computed from the data of the problem, not the unknown itself.
     An eigenvector for the eigenvalue $\eigval$ is $\eigvec$, from `\eigvec`.
     Other sources use $x$, $u$ or $q$ for an eigenvector.
+-   When a result needs more generic matrices, they are $\genmatb$, $\genmatc$ and $\genmatd$, from `\genmatb`, `\genmatc` and `\genmatd`.
+    They print the letters that follow $\genmat$, as most linear algebra texts do.
+    `\genmatd` prints the same letter as $\svdmid$ of `\svdmid`, the matrix of singular values,
+    so a page that needs both uses a different generic matrix.
+    The entry of $\genmat$ in row $\rowidx$ and column $\colidx$ is $\genent{\rowidx}{\colidx}$, from `\genent{\rowidx}{\colidx}`,
+    and `\genentb`, `\genentc` and `\genentd` print the entries of the other three.
+    Other sources write $\genmat_{\rowidx\colidx}$, $(\genmat)_{\rowidx\colidx}$ or $[\genmat]_{\rowidx\colidx}$ for an entry.
+-   The indices of a row and of a column are $\rowidx$ and $\colidx$, from `\rowidx` and `\colidx`.
+    They print $i$ and $j$, as nearly every text does.
+    When a matrix is made of blocks, they count the blocks,
+    and $\rowidxalt$ and $\colidxalt$, from `\rowidxalt` and `\colidxalt`, count the rows and columns within one block.
+    The inner index of a double sum is $\sumidxinner$, from `\sumidxinner`, beside the outer index $\sumidx$ of `\sumidx`.
+    These differ from the observation index $\iobs$ of `\iobs`,
+    which counts rows of data.
+-   The order of a square matrix is $\matorder$, from `\matorder`,
+    and the order of a second one is $\matorderb$, from `\matorderb`.
+    They print $n$ and $p$, the letters the notes use for the numbers of rows and columns of a data matrix.
+    Other sources write $n$ and $m$ for the two orders.
+-   A result about the eigenvalues of two matrices writes the first eigendecomposition with $\eigval$, $\Eigvals$ and $\eigvecmat$,
+    and the second with $\eigvalb$, $\Eigvalsb$ and $\eigvecmatb$, from `\eigvalb`, `\Eigvalsb` and `\eigvecmatb`.
+    The letter $\eigvalb$ follows $\eigval$ in the Greek alphabet, $\Eigvalsb$ is its capital,
+    and $\eigvecmatb$ follows $\eigvecmat$ in the Latin one.
+    `\Eigvalsb` prints the same letter as the mean matrix $\meanmat$ of `\meanmat`,
+    `\eigvecmatb` the same as the rotation matrix $\rotmat$ of `\rotmat`,
+    and `\eigvalb` the same as a mean.
+    Their own macros keep the meanings apart, and a page that needs both meanings numbers the matrices instead.
 -   The orthogonal matrix of eigenvectors in the spectral theorem is $\eigvecmat$, from `\eigvecmat`,
     so that $\genmat = \eigvecmat\Eigvals\tp{\eigvecmat}$.
     Some texts call it $P$, $U$, or $V$.
