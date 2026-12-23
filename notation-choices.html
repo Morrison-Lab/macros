@@ -712,6 +712,7 @@ window.Quarto = {
   <li><a href="#sec-bias-variance-symbols" id="toc-sec-bias-variance-symbols" class="nav-link" data-scroll-target="#sec-bias-variance-symbols">Short symbols for the pieces of the bias-variance decomposition</a></li>
   <li><a href="#sec-minimax-risk-notation" id="toc-sec-minimax-risk-notation" class="nav-link" data-scroll-target="#sec-minimax-risk-notation">The worst-case error and the minimax risk</a></li>
   <li><a href="#sec-privacy-notation" id="toc-sec-privacy-notation" class="nav-link" data-scroll-target="#sec-privacy-notation">Privacy</a></li>
+  <li><a href="#sec-forecast-notation" id="toc-sec-forecast-notation" class="nav-link" data-scroll-target="#sec-forecast-notation">Probability forecasts</a></li>
   <li><a href="#sec-average-fit" id="toc-sec-average-fit" class="nav-link" data-scroll-target="#sec-average-fit">The average fit</a></li>
   <li><a href="#sec-single-variance-symbol" id="toc-sec-single-variance-symbol" class="nav-link" data-scroll-target="#sec-single-variance-symbol">One symbol for a variance</a></li>
   <li><a href="#sec-concentration-matrix" id="toc-sec-concentration-matrix" class="nav-link" data-scroll-target="#sec-concentration-matrix">The concentration matrix</a></li>
@@ -1049,6 +1050,24 @@ window.Quarto = {
 <li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information">(<a href="#ref-duchi2026information" role="doc-biblioref">Duchi 2026, sec. 8.1.1</a>)</span> denotes the sensitivity by <span class="math inline">\(\globsens_p(f)\)</span>, where the subscript names the norm that measures the change. Our symbol has no subscript, because we use it for functions whose values are single numbers.</li>
 <li><span class="citation" data-cites="dwork2006calibrating">Dwork et al. (<a href="#ref-dwork2006calibrating" role="doc-biblioref">2006</a>)</span> denote it by <span class="math inline">\(S(f)\)</span>.</li>
 <li>Wikipedia’s article on differential privacy denotes it by <span class="math inline">\(\Delta f\)</span> <span class="citation" data-cites="wikipedia_differential_privacy">(<a href="#ref-wikipedia_differential_privacy" role="doc-biblioref">Wikipedia contributors 2026a</a>)</span>, which looks like a change in <span class="math inline">\(f\)</span> instead of the largest change.</li>
+</ul>
+</section>
+<section id="sec-forecast-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-forecast-notation">Probability forecasts</h2>
+<p>A probability forecast is a mass function that is chosen before the outcome is observed. We compare it with the true mass function of the outcome, so each of the two has its own macro:</p>
+<ul>
+<li>The true mass function is <span class="math inline">\(\truepmf\)</span>, from <code>\truepmf</code>, and <code>\truepmff{\classlabel}</code> prints <span class="math inline">\(\truepmff{\classlabel}\)</span>.</li>
+<li>The forecast is <span class="math inline">\(\forecast\)</span>, from <code>\forecast</code>, and <code>\forecastf{\classlabel}</code> prints <span class="math inline">\(\forecastf{\classlabel}\)</span>.</li>
+<li>A forecast that depends on a random variable is itself random. It is <span class="math inline">\(\Forecast\)</span>, from <code>\Forecast</code>, with the form <span class="math inline">\(\Forecastf{\classlabel}\)</span>.</li>
+<li>The recalibrated forecast <span class="math inline">\(\calforecast{\forecast}\)</span>, from <code>\calforecast</code>, is the conditional mass function of the outcome given that the forecast is <span class="math inline">\(\forecast\)</span>. Its value at <span class="math inline">\(\classlabel\)</span> is <span class="math inline">\(\calforecastf{\forecast}{\classlabel}\)</span>, from <code>\calforecastf</code>.</li>
+<li>The Brier score of <span class="math inline">\(\forecast\)</span> for the outcome <span class="math inline">\(\outvar\)</span> is <span class="math inline">\(\brierscoref{\forecast}{\outvar}\)</span>, from <code>\brierscoref</code>.</li>
+</ul>
+<p>The letters <span class="math inline">\(p\)</span> and <span class="math inline">\(q\)</span> are the ones we use for the two distributions in the divergence <span class="math inline">\(\kldivf{p}{q}\)</span> (see <a href="#sec-surprisal-kl-notation">Surprisal and the Kullback–Leibler divergence</a>), because the excess logarithmic score of a forecast is <span class="math inline">\(\kldivf{\truepmf}{\forecast}\)</span>. The subscript in <span class="math inline">\(\calforecast{\forecast}\)</span> tells it apart from the classification rule <span class="math inline">\(\classrule\)</span>.</p>
+<p>The outcome takes <span class="math inline">\(\nclasses\)</span> values, from <code>\nclasses</code>, and <span class="math inline">\(\classlabel\)</span> is one of them. A sample may be divided into <span class="math inline">\(\ngroups\)</span> groups, from <code>\ngroups</code>. Group <span class="math inline">\(\groupidx\)</span>, from <code>\groupidx</code>, has <span class="math inline">\(\groupsize{\groupidx}\)</span> observations, from <code>\groupsize</code>, which is the sample size <span class="math inline">\(\nobs\)</span> with the group as its subscript. A group in a fairness definition is <span class="math inline">\(\groupvar\)</span> instead (see <a href="#sec-fairness-groups">Groups in fairness definitions</a>).</p>
+<p>Other sources use other symbols:</p>
+<ul>
+<li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information">(<a href="#ref-duchi2026information" role="doc-biblioref">Duchi 2026, sec. 14.1</a>)</span> denotes the number of values of the outcome by <span class="math inline">\(k\)</span>. It denotes the Brier score by <span class="math inline">\(\ell_{\mathrm{sq}}(p, y)\)</span>, with the forecast <span class="math inline">\(p\)</span> as the first argument. In its proof that the score is proper, the true mass function is <span class="math inline">\(p\)</span> and another forecast is <span class="math inline">\(q\)</span>, as here.</li>
+<li>Lai, Gross and Shen <span class="citation" data-cites="lai2011evaluating">(<a href="#ref-lai2011evaluating" role="doc-biblioref">Lai et al. 2011</a>)</span> denote the true probability of an event by <span class="math inline">\(p\)</span> and its forecast by <span class="math inline">\(\hat{p}\)</span>. We reserve a hat for an estimate or a prediction from a fitted model, and a forecast need not come from one.</li>
 </ul>
 </section>
 <section id="sec-average-fit" class="level2">
@@ -1734,6 +1753,9 @@ James, Gareth, Daniela Witten, Trevor Hastie, Robert Tibshirani, and Jonathan Ta
 </div>
 <div id="ref-kriesel" class="csl-entry" role="listitem">
 Kriesel, David. n.d. <em>A Brief Introduction to Neural Networks</em>. <a href="http://www.dkriesel.com/en/science/neural_networks">http://www.dkriesel.com/en/science/neural_networks</a>.
+</div>
+<div id="ref-lai2011evaluating" class="csl-entry" role="listitem">
+Lai, Tze Leung, Shulamith T. Gross, and David Bo Shen. 2011. <span>“Evaluating Probability Forecasts.”</span> <em>The Annals of Statistics</em> 39 (5): 2356–82. <a href="https://doi.org/10.1214/11-AOS902">https://doi.org/10.1214/11-AOS902</a>.
 </div>
 <div id="ref-lipsitch2010negative" class="csl-entry" role="listitem">
 Lipsitch, Marc, Eric Tchetgen Tchetgen, and Ted Cohen. 2010. <span>“Negative Controls: A Tool for Detecting Confounding and Bias in Observational Studies.”</span> <em>Epidemiology</em> 21 (3): 383–88. <a href="https://doi.org/10.1097/EDE.0b013e3181d61eeb">https://doi.org/10.1097/EDE.0b013e3181d61eeb</a>.
