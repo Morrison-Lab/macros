@@ -1956,6 +1956,8 @@
 \providecommand{\charpoly}[1]{{\chi_{#1}}}
 \providecommand{\charpolyf}[2]{{\charpoly{#1}\paren{#2}}}
 \def\genmat{\matr{A}}
+\def\linrhs{\vecf{b}}
+\def\lssol{\hat{\vx}}
 \def\rotmat{\matr{R}}
 \def\eigvec{\vecf{v}}
 \def\eigvecmat{\matr{Q}}

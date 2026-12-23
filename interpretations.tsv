@@ -1953,6 +1953,8 @@ name	interpretation
 \charpoly	characteristic polynomial of the matrix given as the argument (prints \chi with the matrix as subscript)
 \charpolyf	characteristic polynomial of the matrix #1 at the number #2 (prints \charpoly{#1}\paren{#2})
 \genmat	a generic matrix in a linear algebra result or example, not data or a model (prints bold A)
+\linrhs	right-hand side vector of a system of linear equations \genmat\vx = \linrhs (prints \vecf{b})
+\lssol	least squares solution of a system of linear equations: the vector \vx that brings \genmat\vx closest to \linrhs (prints \hat{\vx})
 \rotmat	a rotation matrix (prints bold R)
 \eigvec	an eigenvector of a matrix, for the eigenvalue \eigval (prints \vecf{v})
 \eigvecmat	an orthogonal matrix whose columns are eigenvectors, as in the spectral theorem (prints bold Q)

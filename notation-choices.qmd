@@ -2468,6 +2468,10 @@ Where a new object is a special case of an existing one, its macro builds on tha
     not for data or a model.
     A rotation matrix is $\rotmat$, from `\rotmat`.
     Both print the bold capitals that linear algebra texts use.
+    A system of linear equations is $\genmat\vx = \linrhs$,
+    with the right-hand side $\linrhs$ from `\linrhs`,
+    and its least squares solution is $\lssol$, from `\lssol`.
+    Statistics texts write the same problem as $\Xmat\vbeta = \vy$ with solution $\hat{\vbeta}$.
     An eigenvector for the eigenvalue $\eigval$ is $\eigvec$, from `\eigvec`.
     Other sources use $x$, $u$ or $q$ for an eigenvector.
 -   The orthogonal matrix of eigenvectors in the spectral theorem is $\eigvecmat$, from `\eigvecmat`,

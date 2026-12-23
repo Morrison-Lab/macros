@@ -915,6 +915,7 @@ macros,symbol,interpretation
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
 \link \sfac \augfn \genfn \fitproc \groupidx \linerestr,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or one of the functions that data augmentation applies to each input, a member of \augset (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g; or index of one of the groups that a sample is divided into (prints g); or the restriction of a function of several variables to a line, as a function of the line parameter \lineparam (prints g)"
 \linkf,\linkf{a},link function applied to argument (prints g(·))
+\linrhs,\linrhs,right-hand side vector of a system of linear equations \genmat\vx = \linrhs (prints \vecf{b})
 \littleo,\littleo{a},"little-o asymptotic negligibility applied to its argument (prints o(g), italic)"
 \llexpmean,\llexpmean,log-likelihood expression for exponential mean model
 \llgaus,\llgaus,Gaussian log-likelihood expression
@@ -933,6 +934,7 @@ macros,symbol,interpretation
 \lpdp,\lpdp,linear predictor at x (dot product x⃗·β⃗)
 \lpnorm \obsloss,\lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p); or loss on one observation, ℓ_i (argument: the observation index)"
 \lrstat \rvrate \Eigvals \penaltygrid,\lrstat,a likelihood-ratio test statistic (prints \Lambda); or a random event rate (prints \Lambda); or a diagonal matrix of eigenvalues (prints \Lambda); or a grid of candidate penalty values (prints \Lambda)
+\lssol,\lssol,least squares solution of a system of linear equations: the vector \vx that brings \genmat\vx closest to \linrhs (prints \hat{\vx})
 \m \gm \mean \pmean \measure \popmean \targetfn \truemean \strongconv \truemeanfn \coordfactor,\m,Greek letter mu / population mean (μ); or population mean symbol μ; or a measure (prints \mu); or target function \mu: the true relationship between inputs and outcomes; or true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn; or a strong-convexity constant (prints \mu); or the per-coordinate contraction factor of gradient descent (prints \mu)
 \M \Mu \gM \impset \nmodels,\M,"a set written by an implicit description, when it is compared with another description (prints M); or number M of models (classifiers) in a model family"
 \maelr,\maelr{a},mean absolute error function MAE(·)
