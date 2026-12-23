@@ -1340,6 +1340,8 @@ macros,symbol,interpretation
 \trainidx,\trainidx,index set of the training set (prints I with a train subscript)
 \Trainset,\Trainset,"training set as a random variable, such as the set an average fit is taken over (prints a sans-serif T); \trainset is one observed training set"
 \trainset,\trainset,training set: the labelled data a model is fitted to (prints a calligraphic T)
+\transformerblock,\transformerblock,transformer block symbol (prints Block)
+\transformerblockf,\transformerblockf{a},transformer block applied to its input (prints Block(·))
 \treeheightf,\treeheightf{a},height of the rooted tree T: h(T) (prints \treeheight\paren{T})
 \treenode,\treenode,"function that builds a binary tree from the label of its root and its left and right subtrees, prints node in upright type"
 \treenodef,\treenodef{a}{b}{c},"binary tree whose root has the label x, with left subtree L and right subtree R, prints \treenode\paren{x, L, R}"

@@ -411,6 +411,8 @@
 \providecommand{\layernormf}[1]{{\layernorm\paren{#1}}}
 \def\ffn{\operatorname{FFN}}
 \providecommand{\ffnf}[1]{{\ffn\paren{#1}}}
+\def\transformerblock{\operatorname{Block}}
+\providecommand{\transformerblockf}[1]{{\transformerblock\paren{#1}}}
 \def\disc{{D}}
 \providecommand{\discf}[1]{{\disc\paren{#1}}}
 \def\optdisc{\disc^{*}}

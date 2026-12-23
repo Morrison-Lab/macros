@@ -315,6 +315,8 @@ name	interpretation
 \layernormf	layer normalization applied to its input (prints LayerNorm(·))
 \ffn	position-wise feedforward network of a transformer block (prints FFN)
 \ffnf	position-wise feedforward network applied to its input (prints FFN(·))
+\transformerblock	transformer block symbol (prints Block)
+\transformerblockf	transformer block applied to its input (prints Block(·))
 \disc	a GAN's discriminator, the network that gives the probability that a point is real (prints D)
 \discf	a GAN's discriminator applied to a point (prints D(·))
 \optdisc	the discriminator that maximizes a GAN's value for a fixed generator (prints \disc^*)

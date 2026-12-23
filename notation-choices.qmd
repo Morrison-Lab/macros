@@ -1514,6 +1514,13 @@ They are upright
 because a named function is upright (ISO 80000-2),
 and the names are those of the paper that introduced the transformer [@vaswani2017attention, Sections 3.1 to 3.3].
 PyTorch's classes for two of them are `nn.LayerNorm` and `nn.MultiheadAttention`.
+
+The whole block, as a function of its input, is $\transformerblockf{\mX}$, from `\transformerblock` and `\transformerblockf`.
+The transformer paper calls the block a layer and gives it no symbol [@vaswani2017attention, Section 3.1],
+and PyTorch's class for it is `nn.TransformerEncoderLayer`.
+We print Block,
+because the word layer already names each layer of a feedforward network.
+
 The macros name the role rather than the letters,
 so a page's source can tell an attention score $\attnscore_{ij}$ from any other $s$.
 
