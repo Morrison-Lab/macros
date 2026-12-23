@@ -29,3 +29,11 @@ Worst-case mean squared error: $\maxMSE{\eparam}$, $\maxMSE{\frac{a}{b}}^2$, $\m
 Minimax risk: $\minimaxriskf{n}{\Paramspace}$, $\minimaxriskf{n}{\frac{a}{b}}^2$, $\minimaxrisk{n}$.
 
 Differential privacy: $e^{\privparam}$, $\globsensf{f}$, $\globsensf{\frac{a}{b}}^2$, $\globsens_{\param_0}$.
+
+Probability forecasts: $\truepmff{\classlabel}$, $\truepmff{\frac{a}{b}}^2$, $\truepmf_{\predvar}$, $\forecastf{\classlabel}$, $\forecastf{\frac{a}{b}}^2$, $\forecast_{\groupidx}$, $\Forecastf{\classlabel}$, $\Forecastf{\frac{a}{b}}^2$.
+
+Recalibrated forecasts: $\calforecast{\forecast}$, $\calforecastf{\Forecast}{\classlabel}$, $\calforecastf{\forecast}{\frac{a}{b}}^2$.
+
+Brier score: $\brierscoref{\forecast}{\outvar}$, $\brierscoref{\forecast}{\frac{a}{b}}^2$, $\brierscore_{\param_0}$.
+
+Classes and groups: $\nclasses$, $\ngroups$, $\groupsize{\groupidx}$, $\groupsize{\groupidx}^2$.

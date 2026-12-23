@@ -1723,6 +1723,20 @@
 \def\privparam{\varepsilon}
 \def\globsens{\operatorname{GS}}
 \providecommand{\globsensf}[1]{{\globsens\paren{#1}}}
+\def\truepmf{p}
+\providecommand{\truepmff}[1]{{\truepmf\paren{#1}}}
+\def\forecast{q}
+\providecommand{\forecastf}[1]{{\forecast\paren{#1}}}
+\def\Forecast{Q}
+\providecommand{\Forecastf}[1]{{\Forecast\paren{#1}}}
+\providecommand{\calforecast}[1]{{c_{#1}}}
+\providecommand{\calforecastf}[2]{{\calforecast{#1}\paren{#2}}}
+\def\brierscore{B}
+\providecommand{\brierscoref}[2]{{\brierscore\paren{#1, #2}}}
+\def\nclasses{K}
+\def\ngroups{G}
+\def\groupidx{g}
+\providecommand{\groupsize}[1]{{\nobs_{#1}}}
 \providecommand{\iidpmf}[2]{{#1^{\otimes #2}}}
 \def\mutinfo{\distop{I}}
 \providecommand{\mutinfof}[2]{{\mutinfo\paren{#1 ; #2}}}
