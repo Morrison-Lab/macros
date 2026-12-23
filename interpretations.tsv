@@ -1690,6 +1690,8 @@ name	interpretation
 \divergencef	divergence of the second distribution from the first, D(p ‖ q)
 \jsdiv	Jensen–Shannon divergence symbol D_JS
 \jsdivf	Jensen–Shannon divergence of two distributions, D_JS(p ‖ q)
+\renyidiv	Rényi divergence symbol (prints D; give it the order as a subscript)
+\renyidivf	Rényi divergence of the given order of the third argument from the second, D_α(p ‖ q)
 \tvdist	total variation distance symbol d_TV
 \tvdistf	total variation distance between two distributions, d_TV(p, q)
 \hyptest	test between two distributions: the function that maps each outcome to 0 (the first distribution) or 1 (the second) (prints \Psi)

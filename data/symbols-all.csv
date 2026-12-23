@@ -593,7 +593,7 @@ macros,symbol,interpretation
 \factorial,\factorial{a},factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
 \fakerealprob,\fakerealprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
 \fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor θ_Λ (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
-\featmap \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function); or generic divergence symbol D"
+\featmap \renyidiv \divergence,\featmap,"a feature map (basis expansion) (prints D, not bold, since a feature map is a function); or Rényi divergence symbol (prints D; give it the order as a subscript); or generic divergence symbol D"
 \featset,\featset,"set of the indices of the features (input variables) that a subset model uses, a subset of {1, ..., \ninputvars} (prints calligraphic S)"
 \ff,\ff{a},generic factor function (shorthand for \factorf)
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
@@ -1168,6 +1168,7 @@ macros,symbol,interpretation
 \relu,\relu,rectified linear unit function symbol (prints ReLU)
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
 \remainderf,\remainderf{a}{b},remainder of the first argument on division by the second: \remainderf{a}{n} is a mod n (prints a \bmod n)
+\renyidivf,\renyidivf{a}{b}{c},"Rényi divergence of the given order of the third argument from the second, D_α(p ‖ q)"
 \renyientropyf,\renyientropyf{a}{b},"Rényi entropy of the given order of a random variable, H_α(X)"
 \Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
