@@ -1917,6 +1917,8 @@
 \providecommand{\classdensf}[2]{{\classdens{#1}\paren{#2}}}
 \providecommand{\classfeatdens}[2]{\pdf_{#1 #2}}
 \providecommand{\classfeatdensf}[3]{{\classfeatdens{#1}{#2}\paren{#3}}}
+\providecommand{\discrim}[1]{\delta_{#1}}
+\providecommand{\discrimf}[2]{{\discrim{#1}\paren{#2}}}
 \def\actfn{\varphi}
 \providecommand{\actfnf}[1]{{\actfn\paren{#1}}}
 \providecommand{\addcomp}[1]{\modmem_{#1}}
