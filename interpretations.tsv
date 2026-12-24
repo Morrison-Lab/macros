@@ -1809,6 +1809,11 @@ name	interpretation
 \condpmf	conditional probability mass function (prints \pmf of A given B), \condpmf{A}{B}
 \condpdf	conditional probability density function f(A | B), \condpdf{A}{B}
 \condcdf	conditional cumulative distribution function F(A | B), \condcdf{A}{B}
+\condp	conditional probability mass function or density p(A | B), \condp{A}{B} (prints \p of A given B; for the probability of an event use \condPr)
+\condhaz	conditional hazard function: the hazard at the time in the first argument given the covariates in the second, \condhaz{t}{\vx} (prints \haz of A given B)
+\condcuhaz	conditional cumulative hazard function: the cumulative hazard at the time in the first argument given the covariates in the second, \condcuhaz{t}{\vx} (prints \cuhaz of A given B)
+\condloghaz	conditional log-hazard function: the log-hazard at the time in the first argument given the covariates in the second, \condloghaz{t}{\vx} (prints \loghaz of A given B)
+\conddiffloghaz	conditional difference in log-hazard from the baseline log-hazard, at the time in the first argument given the covariates in the second, \conddiffloghaz{t}{\vx} (prints \diffloghaz of A given B)
 \generr	generalization error operator Err (expected loss of a prediction rule on new data)
 \expgenerr	expected generalization error of fitting procedure g trained on n observations, averaged over training sets, Err^g(n); \expgenerr{g}{n}
 \cvest	cross-validation estimate of generalization error, Êrr_CV(k)

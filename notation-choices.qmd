@@ -402,6 +402,14 @@ Use `\rate` for the parameter and `\haz` for the function.
 The old notation showed that equality by using $\lambda$ for both.
 Now a page has to state the equality.
 
+The hazard at time $t$ for a person with covariates $\vx$ is $\condhaz{t}{\vx}$, with `\condhaz{t}{\vx}`.
+The cumulative hazard is $\condcuhaz{t}{\vx}$, with `\condcuhaz`,
+the log-hazard is $\condloghaz{t}{\vx}$, with `\condloghaz`,
+and its difference from the baseline log-hazard is $\conddiffloghaz{t}{\vx}$, with `\conddiffloghaz`.
+We use these macros instead of typing the bar,
+as we do for a [conditional probability](#sec-probability-notation).
+Some sources separate the covariates with a semicolon or a comma instead of a bar.
+
 Sources use both pairs of letters.
 Wikipedia's article on [survival analysis](https://en.wikipedia.org/wiki/Survival_analysis) introduces the hazard function as $h$,
 writes $\lambda(t)$ in later formulas,
@@ -1330,6 +1338,12 @@ Here $\p$ is a function name, not the number of inputs.
 Some sources write $P()$ for all of these.
 Murphy writes lower-case $p()$ for the probability of an event and for a probability mass function [@murphy2012mlapp, Section 2.2.1, p. 28].
 Casella and Berger keep $f_X$ for the mass function and the density, and use $P$ only for the probability of an event [@casella2002statistical, Section 1.6, Definitions 1.6.1 and 1.6.3, pp. 34-35].
+
+We write the probability of $A$ given $B$ as $\condPr{A}{B}$, from `\condPr{A}{B}`,
+and a conditional mass function or density as $\condp{y}{x}$, from `\condp{y}{x}`.
+These macros take the two sides of the bar as arguments,
+so a source does not need to type `\given` or `\mid` by hand (Ezra, 2026-12-24).
+Some sources type the bar directly, and it prints the same.
 
 When the distribution depends on a parameter, we write the parameter as a subscript, $\Prunder{\theta}{A}$, read "the probability of $A$ when the parameter is $\theta$".
 The macro `\Prunder` takes the subscript first and the event second, so a source does not need to put a subscript between `\Pr` and its parentheses by hand.
