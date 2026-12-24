@@ -1826,6 +1826,10 @@
 \def\FNR{\mathrm{FNR}}
 \def\PPV{\mathrm{PPV}}
 \providecommand{\PPVf}[1]{{\PPV\paren{#1}}}
+\def\NPV{\mathrm{NPV}}
+\def\NNE{\mathrm{NNE}}
+\def\sens{\mathrm{sens}}
+\def\spec{\mathrm{spec}}
 \def\TPR{\mathrm{TPR}}
 \def\TNR{\mathrm{TNR}}
 \def\classrule{c}

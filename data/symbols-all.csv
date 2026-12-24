@@ -1008,6 +1008,7 @@ macros,symbol,interpretation
 \nfp,\nfp,number of false positives in a confusion matrix (prints n_{F\posclass})
 \nfpof,\nfpof{a},"number of false positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfp with the class as a parenthesized superscript)"
 \nheld \nreps \modmem \predfn \horizon \sumlast \splitidx,\nheld,"number of observations in a held-out set (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or last value of the index \sumidxalt in a finite sum (prints m); or index of the last random variable in the first group, when a list of random variables is split into two groups (prints m)"
+\NNE,\NNE,"number needed to evaluate, the reciprocal of the positive predictive value (prints NNE, upright)"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
@@ -1021,6 +1022,7 @@ macros,symbol,interpretation
 \normFsq,\normFsq{a},squared Frobenius norm ‖·‖_F²
 \normsq,\normsq{a},squared norm ‖·‖²
 \nparams,\nparams,number p* of parameters: the columns of the design matrix after any feature map
+\NPV,\NPV,"negative predictive value of a diagnostic test or binary classifier (prints NPV, upright)"
 \ntn,\ntn,number of true negatives in a confusion matrix (prints n_{T\negclass})
 \ntnof,\ntnof{a},"number of true negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \ntn with the class as a parenthesized superscript)"
 \ntp,\ntp,number of true positives in a confusion matrix (prints n_{T\posclass})
@@ -1226,6 +1228,7 @@ macros,symbol,interpretation
 \SEf,\SEf{a},standard error function (alias for \SE)
 \sef,\sef{a},standard error function (alias for \se)
 \selcand,\selcand,"candidate model that a model search selects (prints \hat{\icand}, the candidate model with a hat because the search estimates it from the data)"
+\sens,\sens,"sensitivity of a diagnostic test (prints sens, upright)"
 \seq,\seq{a}{b},"sequence (colon range) from first to second argument, e.g. 1:n"
 \set,\set{a},set notation {·}
 \setbuild,\setbuild{a}{b},"set-builder notation: the set of elements satisfying a condition, {condition : property}"
@@ -1265,6 +1268,7 @@ macros,symbol,interpretation
 \softmaxf,\softmaxf{a},softmax applied to a vector of scores (prints softmax(·))
 \soprod,\soprod{a},self outer product x x′
 \sparen,\sparen{a},fixed-size parentheses around argument
+\spec,\spec,"specificity of a diagnostic test (prints spec, upright)"
 \sq,\sq,square superscript ² (postfix)
 \sqf,\sqf{a},square of argument (·)²
 \sqprederr,\sqprederr,"squared prediction error, the square of \prederr (prints \sqf{\prederr})"
