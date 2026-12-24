@@ -870,7 +870,7 @@ The symbol then keeps the letter $A$ that the mds notes already use for this mat
 ## Noise, deviation and error {#sec-noise-deviation-error}
 
 The [noise](https://morrison-lab.github.io/lds/chapters/big-ideas.html#def-noise) is a [deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation).
-An [estimation error](https://morrison-lab.github.io/sds/estimation.html#def-estimation-error) and a [prediction error](https://morrison-lab.github.io/sds/prediction.html#def-prediction-error) are errors, which are deviations whose reference is an estimand.
+An [estimation error](https://morrison-lab.github.io/sds/estimation.html#def-estimation-error) and a [prediction error](https://morrison-lab.github.io/pds/loss-risk.html#def-prediction-error) are errors, which are deviations whose reference is an estimand.
 Each of the three has its own reference.
 
 Our convention is to write a deviation as $\devof{a}{b}$, the quantity $a$ minus the reference value $b$.
@@ -2498,7 +2498,7 @@ Where a new object is a special case of an existing one, its macro builds on tha
     and several roots are numbered with subscripts, as in $\polyroot_1$.
     Other sources call a root a zero,
     and write $\alpha$, $\lambda$ or $z_1$ for it.
--   In a [sequence](https://morrison-lab.github.io/mcs/functions.html#def-sequence) of complex numbers, the real part of a term is $\reterm_{\termidx}$.
+-   In a [sequence](https://morrison-lab.github.io/mcs/chapters/functions.html#def-sequence) of complex numbers, the real part of a term is $\reterm_{\termidx}$.
     Its imaginary part is $\imterm_{\termidx}$.
     They are written with `\reterm`, `\imterm`, and `\termidx`, so that $\cplxvar_{\termidx} = \reterm_{\termidx} + \imterm_{\termidx}\,\imagunit$.
     Most analysis texts write $a_n + b_n i$ or $x_n + i y_n$.
