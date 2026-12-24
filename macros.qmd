@@ -688,6 +688,8 @@
 \providecommand{\sumnf}[2]{{\sumn{#1} \paren{#2}}}
 \providecommand{\sumto}[2]{\sum_{#1=1}^{#2}}
 \providecommand{\sumtof}[3]{{\sumto{#1}{#2} \paren{#3}}}
+\providecommand{\sumover}[1]{\sum_{#1}}
+\providecommand{\sumoverf}[2]{{\sumover{#1} \paren{#2}}}
 \def\sumin{\sum_{i=1}^n}
 \providecommand{\suminf}[1]{{\sumin \paren{#1}}}
 \def\sumkK{\sum_{k=1}^{K}}
@@ -1777,8 +1779,8 @@
 \providecommand{\candfitted}[1]{{\fitted_{#1}}}
 \providecommand{\candpredvalf}[2]{{\candfitted{#1}\paren{#2}}}
 \providecommand{\fitmodvalf}[2]{{\fitmodf{#1}\paren{#2}}}
-\providecommand{\Epredvalf}[1]{{\Expfc{\trainset}{\predvalf{#1}}}}
-\def\Epredval{{\Expfc{\trainset}{\predval}}}
+\providecommand{\Epredvalf}[1]{{\Expfc{\Trainset}{\predvalf{#1}}}}
+\def\Epredval{{\Expfc{\Trainset}{\predval}}}
 \providecommand{\candfnset}[1]{\mathcal{G}_{#1}}
 \def\ncand{L}
 \def\icand{\model}

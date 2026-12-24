@@ -1968,6 +1968,24 @@ The subscript $n$ there is the number of terms, not the vector.
 Within these notes, $S$ with two subscripts, such as `\sspred`, is a centered sum of squares or cross-products, not a sum of elements.
 When you read a formula from another source, check whether the subscript of $S$ is a count or a vector before you compare it with ours.
 
+## A sum over the values of a variable {#sec-sum-over-values}
+
+Our convention is to write a sum over every value $l$ of a discrete variable $L$ as $\sumover{l}$, from `\sumover{l}`.
+The index is the lowercase of the variable's letter, and the sum names no set.
+The macro `\sumoverf{l}{g(l)}` adds the summand in parentheses: $\sumoverf{l}{g(l)}$.
+
+We leave the set out because the letter already says which variable the sum runs over,
+and a formula such as the standardized mean has two or three such sums on a line.
+When a sum covers only some of the values, put the set in the argument:
+`\sumover{l \in A}` prints $\sumover{l \in A}$.
+A sum over the integers from 1 to a last value is `\sumto`, which prints both ends.
+
+Other sources write the same sum in two other ways:
+
+- Wikipedia's article on [entropy](https://en.wikipedia.org/wiki/Entropy_(information_theory)) names the set, as in $\sum_{x \in \mathcal{X}} p(x) \log_b p(x)$, where $\mathcal{X}$ is the set of values of $X$.
+- Its article on the [marginal distribution](https://en.wikipedia.org/wiki/Marginal_distribution) numbers the values and sums over the number, as in $\sum_j p(x_i, y_j)$.
+  We avoid this form because the index $j$ then stands for a position in a list of values, not for a value.
+
 ## The number of inputs and the number of input variables {#sec-input-counts}
 
 An input is one observation's vector of values, so there are $\nobs$ inputs.
@@ -2123,7 +2141,7 @@ A data set is a random variable before it is drawn and a fixed collection once i
 and the two get different symbols, as the predictor does ($\Predvar$ random, $\predvar$ observed).
 The lowercase macros `\dataset`, `\trainset`, `\valset` and `\testset` print the calligraphic symbols for one observed set.
 The capital macros `\Dataset`, `\Trainset`, `\Valset` and `\Testset` print the sans-serif symbols $\Dataset$, $\Trainset$, $\Valset$ and $\Testset$ for the random set,
-so an average over training sets is taken over $\Trainset$,
+so an average over training sets is taken over $\Trainset$, as in $\Epredvalf{\predvar}$ from `\Epredvalf{\predvar}`,
 and a model fitted to one observed training set is `\fitmodf{\trainset}`.
 Sources usually use one symbol for both.
 
