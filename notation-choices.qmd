@@ -325,9 +325,9 @@ Backpropagation exercises name three more objects, each with a macro named for i
 
 The prediction itself needs no new macro: $\eoutvar$, from `\eoutvar`, already puts the estimate hat on $\outvar$.
 
-Other sources name these objects differently:
+Other sources name or write these objects as follows:
 
--   Bishop writes a unit's weighted sum of its inputs plus its bias as $a_j$ and calls it an activation, keeping $z_j$ for the unit's output after the activation function [@bishop2006prml, Section 5.1, p. 227, Equation 5.2].
+-   Bishop denotes a unit's weighted sum of its inputs plus its bias as $a_j$ and calls it an activation, keeping $z_j$ for the unit's output after the activation function [@bishop2006prml, Section 5.1, p. 227, Equation 5.2].
     So "activation" can mean a pre-activation in one source and the output of $\actfn$ in another.
 -   Bishop calls a one-hot target a 1-of-K coding scheme, with a $1$ in the entry of the observed class and $0$ elsewhere [@bishop2006prml, Chapter 4, p. 180].
 -   Bishop also puts the factor $\frac{1}{2}$ in front of the sum of squared errors [@bishop2006prml, Section 1.1, p. 5, Equation 1.2].
