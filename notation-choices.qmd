@@ -1337,7 +1337,7 @@ Hastie, Tibshirani and Friedman write the same estimate as $\hat\pi_k = N_k / N$
 ## The discriminant function of a class {#sec-discriminant-function}
 
 A discriminant function of class $k$ gives each input a score, and a classifier predicts the class whose score is largest.
-Our convention is to write it $\discrim{k}$, from `\discrim{k}`, and its value at an input $\vx$ as $\discrimf{k}{\vx}$, from `\discrimf{k}{\vx}`.
+We denote it by $\discrim{k}$, from `\discrim{k}`, and its value at an input $\vx$ by $\discrimf{k}{\vx}$, from `\discrimf{k}{\vx}`.
 Both macros take the class as their first argument, as `\classdens` and `\classdensf` do, so the two factors of a score and the score itself read alike.
 We name the macros for their role, and `\discrim` is not `\disc`, which names a GAN's discriminator.
 Before these macros, the discriminant analysis pages of the lds notes wrote $\delta_k(\vx)$ by hand ([macros#573](https://github.com/Morrison-Lab/macros/issues/573)), and the macros print the same symbol.
