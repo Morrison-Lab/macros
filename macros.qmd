@@ -1485,6 +1485,7 @@
 \def\masspt{c}
 \def\Stdgauss{Z}
 \def\stdgauss{z}
+\providecommand{\stdgaussquantile}[1]{{\stdgauss_{#1}}}
 \def\Chisqvar{V}
 \def\chisqvar{v}
 \def\intvar{u}

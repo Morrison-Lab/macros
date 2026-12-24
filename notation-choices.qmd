@@ -2681,6 +2681,13 @@ and the F construction takes two independent ones, $\Chisqvar_1$ and $\Chisqvar_
 Most texts write $Z$ for the first, as we do, and $U$, $V$ or $W$ for the second.
 Their values are the matching lowercase letters,
 $\stdgauss$ from `\stdgauss` and $\chisqvar$ from `\chisqvar`.
+The quantile of the standard Gaussian distribution at a level is $\stdgaussquantile{0.975}$, from `\stdgaussquantile{0.975}`,
+so a two-sided interval at significance level $\siglevel$ uses $\stdgaussquantile{1 - \siglevel / 2}$.
+It takes the level as its argument because the pages use many levels,
+where the older `\za` prints the one expression $\za$ and writes $\alpha$ by hand.
+Most texts write $z_{0.975}$ or $z_{1 - \alpha/2}$ for this quantile,
+and some index it by the upper-tail probability instead, writing $z_{\alpha/2}$ for the same number.
+The argument here is always the lower-tail probability, so $\normcdf\paren{\stdgaussquantile{0.975}} = 0.975$.
 A variable of integration that a substitution introduces is $\intvar$, from `\intvar`,
 the letter calculus texts use for a substitution.
 The differential that names the variable of integration is $\diffl$, from `\diffl`,

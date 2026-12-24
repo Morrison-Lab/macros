@@ -85,6 +85,9 @@ EXPECTED = {
     # An exponent after \ball rises over a tall argument, and the radius
     # subscript adds width; a body without the radius is the control.
     "ball-exponent": ["BALLEXPRISES", "BALLRADIUSPRINTED", "CTRLSTUCK", "RADIUSCTRLMISSING"],
+    # \stdgaussquantile prints z with the level as a subscript, and an exponent
+    # sits after the whole quantile; an unbraced body is the control.
+    "stdgaussquantile-exponent": ["SGQPRINTS", "SGQEXPAFTER", "CTRLEXPSTACKED"],
     # An exponent after a recurring-term color rises over a tall argument,
     # and the color does not change the width; a singly braced body is the control.
     "term-colors": ["TERMAEXPRISES", "TERMBSUBPRINTED", "TERMCSAMEWIDTH", "CTRLSTUCK"],
