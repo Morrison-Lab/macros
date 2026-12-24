@@ -12,3 +12,5 @@ Sequence: $\Xin$.
 Subscripted vector (a LaTeX error here fails the check): $\vxi^T$.
 
 Indexed and squared vectors: $\vecf{x}_i$, $\vecf{X}_{ij}$, $\vecf{y}_i^2$.
+
+Hats typed without braces (a LaTeX error here fails the check): $\hat\haz_i^2$, $\hat\cuhaz_0(t)$.

@@ -773,7 +773,7 @@
 \providecommand{\dinvoddsf}[1]{{{\invodds}'\cb{#1}}}
 \def\rate{{\lambda}}
 \def\lograte{\lincomp}
-\def\haz{{\lambda}}
+\def\haz{{\distop{h}}}
 \def\hazratio{\ratio_{\haz}}
 \def\hr{\hazratio}
 \def\rhaz{\hazratio}
@@ -799,7 +799,7 @@
 \def\prrf{\prevratiof}
 \def\loghaz{\lincomp}
 \def\diffloghaz{\diff \loghaz}
-\def\cuhaz{{\Lambda}}
+\def\cuhaz{{\distop{H}}}
 \def\cumhaz{\cuhaz}
 \def\cuhazratio{\ratio_{\cuhaz}}
 \def\rcuhaz{\cuhazratio}
@@ -1152,7 +1152,7 @@
 \def\hATT{\widehat{\ATT}}
 \providecommand{\hATTf}[1]{{\hATT\paren{#1}}}
 \def\hrate{\hat{\rate}}
-\def\hhaz{\hrate}
+\def\hhaz{\hat{\haz}}
 \def\hcuhaz{\hat{\cuhaz}}
 \def\hcumhaz{\hcuhaz}
 \def\hkoppa{\hat{\koppa}}
@@ -1344,7 +1344,7 @@
 \def\eATT{\Est{\ATT}}
 \providecommand{\eATTf}[1]{{\eATT\paren{#1}}}
 \def\erate{\est{\rate}}
-\def\ehaz{\erate}
+\def\ehaz{\est{\haz}}
 \def\ecuhaz{\est{\cuhaz}}
 \def\ecumhaz{\ecuhaz}
 \def\ekoppa{\est{\koppa}}
