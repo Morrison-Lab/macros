@@ -263,11 +263,11 @@ macros,symbol,interpretation
 \cR \Range \range \riskset,\cR,range / codomain symbol ℛ; or risk set symbol ℛ (survival analysis)
 \crossentropyf,\crossentropyf{a}{b},"cross-entropy of the second distribution relative to the first, H(p, q)"
 \cshazf,\cshazf{a},cause-specific hazard of the outcome event in the interval given as the argument (prints \h(#1))
-\cuhaz \cumhaz,\cuhaz,cumulative hazard symbol Λ
-\cuhazfactorf,\cuhazfactorf{a},cumulative hazard factor function θ_Λ(·)
+\cuhaz \cumhaz,\cuhaz,cumulative hazard symbol H
+\cuhazfactorf,\cuhazfactorf{a},cumulative hazard factor function θ_H(·)
 \cuhazff \fcuhazf,\cuhazff{a},cumulative hazard factor function (shorthand for \cuhazfactorf)
-\cuhazr \rcuhaz \cuhazratio,\cuhazr,cumulative hazard ratio ϙ_Λ (ratio symbol with cumulative-hazard subscript)
-\cuhazratiof,\cuhazratiof{a},cumulative hazard ratio function ϙ_Λ(·)
+\cuhazr \rcuhaz \cuhazratio,\cuhazr,cumulative hazard ratio ϙ_H (ratio symbol with cumulative-hazard subscript)
+\cuhazratiof,\cuhazratiof{a},cumulative hazard ratio function ϙ_H(·)
 \cuhazrf \rcuhazf,\cuhazrf{a},cumulative hazard ratio function (alias for \cuhazratiof)
 \cum,\cum{a},cumulative-exposure operator cum(·)
 \cumkeep,\cumkeep,"a diffusion model's cumulative signal factor, the product of one minus each noise level so far (prints alpha with a bar over it)"
@@ -409,11 +409,11 @@ macros,symbol,interpretation
 \ecovf,\ecovf{a},estimated covariance function (alias)
 \ecovmat,\ecovmat,an estimated covariance matrix (forward-looking form) (prints \est{\covmat})
 \eCovt \ecovt,\eCovt,estimated covariance operator
-\ecuhaz \ecumhaz,\ecuhaz,estimated cumulative hazard Λ̂
-\ecuhazfactorf,\ecuhazfactorf{a},estimated cumulative hazard factor function θ̂_Λ(·)
+\ecuhaz \ecumhaz,\ecuhaz,estimated cumulative hazard Ĥ
+\ecuhazfactorf,\ecuhazfactorf{a},estimated cumulative hazard factor function θ̂_H(·)
 \ecuhazff \efcuhazf,\ecuhazff{a},estimated cumulative hazard factor function (shorthand for \ecuhazfactorf)
-\ecuhazr \ercuhaz \ecuhazratio,\ecuhazr,"estimated cumulative hazard ratio ϙ̂_Λ (\eratio subscripted by \cuhaz, so the hat covers only the main symbol)"
-\ecuhazratiof,\ecuhazratiof{a},estimated cumulative hazard ratio function ϙ̂_Λ(·)
+\ecuhazr \ercuhaz \ecuhazratio,\ecuhazr,"estimated cumulative hazard ratio ϙ̂_H (\eratio subscripted by \cuhaz, so the hat covers only the main symbol)"
+\ecuhazratiof,\ecuhazratiof{a},estimated cumulative hazard ratio function ϙ̂_H(·)
 \ecuhazrf \ercuhazf,\ecuhazrf{a},estimated cumulative hazard ratio function (alias for \ecuhazratiof)
 \edf,\edf,estimated degrees of freedom (forward-looking form) (prints \est{\df})
 \edifflogodds,\edifflogodds,estimated difference in log-odds ΔΗ̂
@@ -427,9 +427,9 @@ macros,symbol,interpretation
 \Ef \Exp \Expf,\Ef{a},expected value (alias for \E)
 \efactor,\efactor,generic estimated factor θ̂ (hat-wrapped \factor)
 \efactorf,\efactorf{a},generic estimated factor function θ̂(·)
-\efcuhaz \ecuhazfactor,\efcuhaz,"estimated cumulative hazard factor θ̂_Λ (\efactor subscripted by \cuhaz, so the hat covers only the main symbol)"
+\efcuhaz \ecuhazfactor,\efcuhaz,"estimated cumulative hazard factor θ̂_H (\efactor subscripted by \cuhaz, so the hat covers only the main symbol)"
 \eff,\eff{a},generic estimated factor function (shorthand for \efactorf)
-\efhaz \ehazfactor,\efhaz,"estimated hazard factor θ̂_λ (\efactor subscripted by \haz, so the hat covers only the main symbol)"
+\efhaz \ehazfactor,\efhaz,"estimated hazard factor θ̂_h (\efactor subscripted by \haz, so the hat covers only the main symbol)"
 \efhazf \ehazff,\efhazf{a},estimated hazard factor function (alias for \ehazfactorf)
 \efodds \eoddsfactor,\efodds,"estimated odds factor θ̂_ω (\efactor subscripted by \odds, so the hat covers only the main symbol)"
 \efoddsf \eoddsff,\efoddsf{a},estimated odds factor function (alias for \eoddsfactorf)
@@ -443,11 +443,11 @@ macros,symbol,interpretation
 \efsurvf \esurvff,\efsurvf{a},estimated survival factor function (alias for \esurvfactorf)
 \Ehat,\Ehat,expectation operator with hat
 \Ehatf,\Ehatf{a},expectation with hat applied to subscript
-\ehaz \erate,\ehaz,estimated rate λ̂
-\ehazfactorf,\ehazfactorf{a},estimated hazard factor function θ̂_λ(·)
+\ehaz,\ehaz,estimated hazard ĥ
+\ehazfactorf,\ehazfactorf{a},estimated hazard factor function θ̂_h(·)
 \ehazrf \erhazf,\ehazrf{a},estimated hazard ratio function (alias for \ehrf)
-\ehr \ehazr \erhaz \ehazratio,\ehr,"estimated hazard ratio ϙ̂_λ (\eratio subscripted by \haz, so the hat covers only the main symbol)"
-\ehrf,\ehrf{a},estimated hazard ratio function ϙ̂_λ(·)
+\ehr \ehazr \erhaz \ehazratio,\ehr,"estimated hazard ratio ϙ̂_h (\eratio subscripted by \haz, so the hat covers only the main symbol)"
+\ehrf,\ehrf{a},estimated hazard ratio function ϙ̂_h(·)
 \eigvalmax,\eigvalmax,the largest eigenvalue of a matrix (prints \eigval_{\max})
 \eigvalmaxf,\eigvalmaxf{a},the largest eigenvalue of a given matrix (prints \eigvalmax followed by its argument in parentheses)
 \eigvalmin,\eigvalmin,the smallest eigenvalue of a matrix (prints \eigval_{\min})
@@ -507,6 +507,7 @@ macros,symbol,interpretation
 \equantile,\equantile,estimated quantile function (alias for \eQ)
 \equantilef,\equantilef{a},estimated quantile function applied to argument (alias for \eQf)
 \eR,\eR,"Gelman-Rubin convergence diagnostic (potential scale reduction factor, R-hat)"
+\erate,\erate,estimated rate λ̂
 \eratefactorf,\eratefactorf{a},estimated rate factor function θ̂_λ(·)
 \erater \errate \erateratio,\erater,"estimated rate ratio ϙ̂_λ (\eratio subscripted by \rate, so the hat covers only the main symbol)"
 \erateratiof,\erateratiof{a},estimated rate ratio function ϙ̂_λ(·)
@@ -596,13 +597,13 @@ macros,symbol,interpretation
 \factorf,\factorf{a},generic factor function θ(·)
 \factorial,\factorial{a},factorial of a non-negative integer n! (prints its argument followed by an exclamation mark)
 \fakerealprob,\fakerealprob,"the probability a GAN's discriminator gives that one made-up point is real, \discf{\genf{\vz}}, named as one variable (prints d)"
-\fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor θ_Λ (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
+\fcuhaz \cuhazfactor,\fcuhaz,cumulative hazard factor θ_H (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
 \featset,\featset,"set of the indices of the features (input variables) that a subset model uses, a subset of {1, ..., \ninputvars} (prints calligraphic S)"
 \ff,\ff{a},generic factor function (shorthand for \factorf)
 \ffield,\ffield{a},"finite field with the given number of elements, F_q"
 \ffn,\ffn,position-wise feedforward network of a transformer block (prints FFN)
 \ffnf,\ffnf{a},position-wise feedforward network applied to its input (prints FFN(·))
-\fhaz \hazfactor,\fhaz,hazard factor θ_λ (factor symbol with hazard subscript; hazard multiplier for a covariate pattern vs. baseline)
+\fhaz \hazfactor,\fhaz,hazard factor θ_h (factor symbol with hazard subscript; hazard multiplier for a covariate pattern vs. baseline)
 \fhazf \hazff,\fhazf{a},hazard factor function (alias for \hazfactorf)
 \fib,\fib,"Fibonacci sequence: \fibf{n} is its entry with index n, where each entry after the first two is the sum of the two before it (prints F)"
 \fibf,\fibf{a},entry of the Fibonacci sequence with the given index: \fibf{n} = \fibf{n-1} + \fibf{n-2} (prints F_n)
@@ -693,8 +694,8 @@ macros,symbol,interpretation
 \hatmatof,\hatmatof{a},hat matrix of the design matrix given as the argument (prints \hatmat with the design matrix as a subscript)
 \hATT,\hATT,"estimated average treatment effect on the treated ATT̂; deprecated, use \eATT"
 \hATTf,\hATTf{a},"estimated average treatment effect on the treated function ATT̂(·); deprecated, use \eATTf"
-\haz \rate,\haz,rate / hazard symbol λ
-\hazfactorf,\hazfactorf{a},hazard factor function θ_λ(·)
+\haz,\haz,hazard function symbol h
+\hazfactorf,\hazfactorf{a},hazard factor function θ_h(·)
 \hazrf \rhazf,\hazrf{a},hazard ratio function (alias for \hrf)
 \hb,\hb,"estimated beta coefficient β̂; deprecated, use \eb"
 \hBias,\hBias{a},"estimated bias applied to argument (legacy \hat form); deprecated, use \eBias"
@@ -713,11 +714,11 @@ macros,symbol,interpretation
 \hcort,\hcort,"estimated correlation operator; deprecated, use \ecort"
 \hcovmat,\hcovmat,"an estimated covariance matrix (prints \hat{\Sigma}); deprecated, use \ecovmat"
 \hCovt \hcovt,\hCovt,"estimated covariance operator; deprecated, use \ecovt"
-\hcuhaz \hcumhaz,\hcuhaz,"estimated cumulative hazard Λ̂; deprecated, use \ecuhaz"
-\hcuhazfactorf,\hcuhazfactorf{a},"estimated cumulative hazard factor function θ̂_Λ(·); deprecated, use \ecuhazfactorf"
+\hcuhaz \hcumhaz,\hcuhaz,"estimated cumulative hazard Ĥ; deprecated, use \ecuhaz"
+\hcuhazfactorf,\hcuhazfactorf{a},"estimated cumulative hazard factor function θ̂_H(·); deprecated, use \ecuhazfactorf"
 \hcuhazff \hfcuhazf,\hcuhazff{a},"estimated cumulative hazard factor function (shorthand for \hcuhazfactorf); deprecated, use \ecuhazff"
-\hcuhazr \hrcuhaz \hcuhazratio,\hcuhazr,"estimated cumulative hazard ratio ϙ̂_Λ (\hratio subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazratio"
-\hcuhazratiof,\hcuhazratiof{a},"estimated cumulative hazard ratio function ϙ̂_Λ(·); deprecated, use \ecuhazratiof"
+\hcuhazr \hrcuhaz \hcuhazratio,\hcuhazr,"estimated cumulative hazard ratio ϙ̂_H (\hratio subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazratio"
+\hcuhazratiof,\hcuhazratiof{a},"estimated cumulative hazard ratio function ϙ̂_H(·); deprecated, use \ecuhazratiof"
 \hcuhazrf \hrcuhazf,\hcuhazrf{a},"estimated cumulative hazard ratio function (alias for \hcuhazratiof); deprecated, use \ecuhazrf"
 \hdf,\hdf,"estimated degrees of freedom (prints the hat of the upright name df); deprecated, use \edf"
 \hdifflogodds,\hdifflogodds,"estimated difference in log-odds ΔΗ̂; deprecated, use \edifflogodds"
@@ -738,9 +739,9 @@ macros,symbol,interpretation
 \hf,\hf,"fitted prediction function (f̂); deprecated, use \epredfn"
 \hfactor,\hfactor,"generic estimated factor θ̂ (hat-wrapped \factor); deprecated, use \efactor"
 \hfactorf,\hfactorf{a},"generic estimated factor function θ̂(·); deprecated, use \efactorf"
-\hfcuhaz \hcuhazfactor,\hfcuhaz,"estimated cumulative hazard factor θ̂_Λ (\hfactor subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazfactor"
+\hfcuhaz \hcuhazfactor,\hfcuhaz,"estimated cumulative hazard factor θ̂_H (\hfactor subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazfactor"
 \hff,\hff{a},"generic estimated factor function (shorthand for \hfactorf); deprecated, use \eff"
-\hfhaz \hhazfactor,\hfhaz,"estimated hazard factor θ̂_λ (\hfactor subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazfactor"
+\hfhaz \hhazfactor,\hfhaz,"estimated hazard factor θ̂_h (\hfactor subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazfactor"
 \hfhazf \hhazff,\hfhazf{a},"estimated hazard factor function (alias for \hhazfactorf); deprecated, use \efhazf"
 \hfodds \hoddsfactor,\hfodds,"estimated odds factor θ̂_ω (\hfactor subscripted by \odds, so the hat covers only the main symbol); deprecated, use \eoddsfactor"
 \hfoddsf \hoddsff,\hfoddsf{a},"estimated odds factor function (alias for \hoddsfactorf); deprecated, use \efoddsf"
@@ -753,11 +754,11 @@ macros,symbol,interpretation
 \hfsurv \hsurvfactor,\hfsurv,"estimated survival factor θ̂_S (\hfactor subscripted by \surv, so the hat covers only the main symbol); deprecated, use \esurvfactor"
 \hfsurvf \hsurvff,\hfsurvf{a},"estimated survival factor function (alias for \hsurvfactorf); deprecated, use \efsurvf"
 \hfx,\hfx{a},"fitted prediction function applied to its argument, f̂(·); deprecated, use \epredfnf"
-\hhaz \hrate,\hhaz,"estimated rate λ̂; deprecated, use \erate"
-\hhazfactorf,\hhazfactorf{a},"estimated hazard factor function θ̂_λ(·); deprecated, use \ehazfactorf"
+\hhaz,\hhaz,"estimated hazard ĥ; deprecated, use \ehaz"
+\hhazfactorf,\hhazfactorf{a},"estimated hazard factor function θ̂_h(·); deprecated, use \ehazfactorf"
 \hhazrf \hrhazf,\hhazrf{a},"estimated hazard ratio function (alias for \hhrf); deprecated, use \ehazrf"
-\hhr \hhazr \hrhaz \hhazratio,\hhr,"estimated hazard ratio ϙ̂_λ (\hratio subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazratio"
-\hhrf,\hhrf{a},"estimated hazard ratio function ϙ̂_λ(·); deprecated, use \ehrf"
+\hhr \hhazr \hrhaz \hhazratio,\hhr,"estimated hazard ratio ϙ̂_h (\hratio subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazratio"
+\hhrf,\hhrf{a},"estimated hazard ratio function ϙ̂_h(·); deprecated, use \ehrf"
 \hidvalof,\hidvalof{a},"value of the hidden unit given as the argument, h with the unit as subscript"
 \hidwt,\hidwt,hidden-to-hidden weight matrix of a recurrent neural network (prints bold W with subscript \hidval\hidval)
 \hintcoef,\hintcoef,"estimated regression intercept (β̂_0); deprecated, use \eintcoef"
@@ -795,7 +796,8 @@ macros,symbol,interpretation
 \hquantile,\hquantile,"estimated quantile function (alias for \hQ); deprecated, use \equantile"
 \hquantilef,\hquantilef{a},"estimated quantile function applied to argument (alias for \hQf); deprecated, use \equantilef"
 \hR,\hR,"Gelman-Rubin convergence diagnostic (potential scale reduction factor, R-hat); deprecated, use \eR"
-\hr \hazr \rhaz \hazratio,\hr,hazard ratio ϙ_λ (ratio symbol with hazard subscript)
+\hr \hazr \rhaz \hazratio,\hr,hazard ratio ϙ_h (ratio symbol with hazard subscript)
+\hrate,\hrate,"estimated rate λ̂; deprecated, use \erate"
 \hratefactorf,\hratefactorf{a},"estimated rate factor function θ̂_λ(·); deprecated, use \eratefactorf"
 \hrater \hrrate \hrateratio,\hrater,"estimated rate ratio ϙ̂_λ (\hratio subscripted by \rate, so the hat covers only the main symbol); deprecated, use \erateratio"
 \hrateratiof,\hrateratiof{a},"estimated rate ratio function ϙ̂_λ(·); deprecated, use \erateratiof"
@@ -806,7 +808,7 @@ macros,symbol,interpretation
 \hratiof,\hratiof{a},"generic estimated ratio function ϙ̂(·); deprecated, use \eratiof"
 \hRD,\hRD,"estimated risk difference RD̂; deprecated, use \eRD"
 \hregcoef,\hregcoef,"an estimated unsubscripted regression coefficient (prints \hat{\beta}); deprecated, use \eregcoef"
-\hrf,\hrf{a},hazard ratio function ϙ_λ(·)
+\hrf,\hrf{a},hazard ratio function ϙ_h(·)
 \hriskfactorf,\hriskfactorf{a},"estimated risk factor function θ̂_π(·); deprecated, use \eriskfactorf"
 \hriskr \hrrisk \hriskratio,\hriskr,"estimated risk ratio ϙ̂_π (\hratio subscripted by \risk, so the hat covers only the main symbol); deprecated, use \eriskratio"
 \hriskratiof,\hriskratiof{a},"estimated risk ratio function ϙ̂_π(·); deprecated, use \eriskratiof"
@@ -1072,7 +1074,7 @@ macros,symbol,interpretation
 \perplexityf,\perplexityf{a},"perplexity of a random variable, PP(X) = b^{H_b(X)}, the geometric mean of the rarities"
 \Pf,\Pf{a},probability (prints \P with the argument in parentheses)
 \pf,\pf{a},probability density/mass p(·)
-\phaz,\phaz,expected hazard E[λ] (Poisson hazard)
+\phaz,\phaz,expected hazard E[h] (Poisson hazard)
 \piecepoly,\piecepoly{a},polynomial that a spline uses on the piece given as the argument (prints q with subscript #1)
 \piecepolyf,\piecepolyf{a}{b},polynomial on spline piece #1 at the value #2 (prints \piecepoly{#1}\paren{#2})
 \pink,\pink{a},typeset argument in pink
@@ -1158,6 +1160,7 @@ macros,symbol,interpretation
 \rarity,\rarity,rarity symbol r
 \rarityf,\rarityf{a},"rarity of an outcome, the reciprocal of its probability, r(x) = 1/P(X=x)"
 \rarityunderf,\rarityunderf{a}{b},"rarity of an outcome under a named distribution, r_q(x) = 1/q(x)"
+\rate,\rate,rate symbol λ
 \ratefactorf,\ratefactorf{a},rate factor function θ_λ(·)
 \rater \rrate \rateratio,\rater,rate ratio ϙ_λ (ratio symbol with rate subscript)
 \rateratiof,\rateratiof{a},rate ratio function ϙ_λ(·)

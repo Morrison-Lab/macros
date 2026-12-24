@@ -368,7 +368,7 @@ The blackboard letter marks a function of the distribution, as it marks the oper
 Sources differ on the type: Cover and Thomas write an italic $H$, and Wikipedia's article on [information content](https://en.wikipedia.org/wiki/Information_content) writes an upright $\mathrm{H}$ and $\operatorname{I}$.
 We chose blackboard bold so that one rule covers all of these functions.
 
-Four collisions are resolved by context:
+Five collisions are resolved by context:
 
 -   The quantile function $\Q$ prints the same letter as the rationals `\bbQ`, and it always takes an argument.
 -   The distribution function $\F$ prints the same letter as the finite field `\ffield{q}`, which always carries a subscript.
@@ -377,6 +377,34 @@ Four collisions are resolved by context:
 -   The surprisal $\Surprisal$ of a value of a discrete random variable prints the same letter as the survival function $\S$, so the surrounding text says which one a formula means.
 
 A PDF needs the `bbm` package for the lowercase letters, so list `macros-pdf-header.tex` before `macros.qmd` in `include-in-header`, as for `\devval`.
+
+## The hazard and the cumulative hazard {#sec-hazard-notation}
+
+Our convention is to write the hazard function as $\haz(t)$, with `\haz`,
+and the cumulative hazard function as $\cuhaz(t)$, with `\cuhaz` (Ezra, 2026-12-24).
+They print the same letters as `\h` and `\H`,
+and pages should use the names `\haz` and `\cuhaz`, which say what the letters mean.
+The estimates are $\ehaz(t)$, with `\ehaz`, and $\ecuhaz(t)$, with `\ecuhaz`.
+The macros that build on them follow the same letters,
+such as the hazard ratio $\hazratio$, the hazard factor $\hazfactor$ and the incidence rate $\incidence$.
+
+Until 2026-12-24 these macros printed $\lambda(t)$ and $\Lambda(t)$.
+We changed them for two reasons:
+
+-   $\lambda$ also prints an event rate (`\rate`), a penalty (`\regpar`) and an eigenvalue (`\eigval`),
+    and $\Lambda$ also prints the likelihood-ratio statistic (`\lrstat`) and a random rate (`\rvrate`).
+-   With $\haz(t)$ for the function,
+    $\rate$ is free to denote a parameter, such as the rate of an exponential distribution.
+
+An exponential distribution with rate $\rate$ has the constant hazard $\haz(t) = \rate$,
+so write the parameter with `\rate` and the function with `\haz`.
+With $\lambda$ for both, that fact was visible in the notation;
+now a page has to state it.
+
+Sources use both pairs of letters.
+Wikipedia's article on [survival analysis](https://en.wikipedia.org/wiki/Survival_analysis) introduces the hazard function as $h$,
+writes $\lambda(t)$ in later formulas,
+and says that the cumulative hazard function is "conventionally denoted" $\Lambda$ or $H$ (checked 2026-12-24).
 
 ## Surprisal and the Kullback--Leibler divergence {#sec-surprisal-kl-notation}
 
@@ -861,9 +889,8 @@ We did not use these pairs:
     and the multivariate Gaussian density writes both.
 -   $\lambda$ and $\Lambda$,
     because the macros already print $\lambda$ for an eigenvalue (`\eigval`), a penalty (`\regpar`), and a rate (`\rate`),
-    and print $\Lambda$ for five other objects:
+    and print $\Lambda$ for four other objects:
 
-    -   the cumulative hazard (`\cuhaz`),
     -   the diagonal matrix of eigenvalues (`\Eigvals`),
     -   a grid of penalty values (`\penaltygrid`),
     -   a random rate (`\rvrate`),
@@ -2235,7 +2262,7 @@ Each symbol is a macro that names a role, so the letter is our choice.
 -   The sufficient statistic is $\stat$, from the existing macro `\stat`, and `\statf{x}` prints $\statf{x}$.
 -   The base measure is $\basemeasure$, from `\basemeasure`, and `\basemeasuref{x}` prints $\basemeasuref{x}$.
     It is the same factor as the existing `\rfac` in the factorization theorem, so `\basemeasure` expands to `\rfac`, and the two always print alike.
-    The letter $h$ also names the hazard function `\h`; the argument tells them apart, since the hazard takes a time.
+    The letter $h$ also names the hazard function `\haz`; the argument tells them apart, since the hazard takes a time.
 -   The log-partition function is $\logpartition$, from `\logpartition`, and `\logpartitionf{\natparam}` prints $\logpartitionf{\natparam}$.
 
 The natural parameter prints the same $\eta$ as the linear predictor `\lincomp` of a generalized linear model, and the two are the same quantity only for the canonical link.

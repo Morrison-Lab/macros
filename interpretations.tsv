@@ -657,14 +657,14 @@ name	interpretation
 \invoddsf	inverse odds function (alias)
 \doddsinvf	derivative of inverse odds function
 \dinvoddsf	derivative of inverse odds (alias)
-\rate	rate / hazard symbol λ
+\rate	rate symbol λ
 \lograte	log-rate symbol η
-\haz	hazard function symbol λ (alias for \rate)
-\hazratio	hazard ratio ϙ_λ (ratio symbol with hazard subscript)
+\haz	hazard function symbol h
+\hazratio	hazard ratio ϙ_h (ratio symbol with hazard subscript)
 \hr	hazard ratio (alias for \hazratio)
 \rhaz	hazard ratio (alias for \hazratio)
 \hazr	hazard ratio (alias for \hazratio)
-\hrf	hazard ratio function ϙ_λ(·)
+\hrf	hazard ratio function ϙ_h(·)
 \rhazf	hazard ratio function (alias for \hrf)
 \hazrf	hazard ratio function (alias for \hrf)
 \rateratio	rate ratio ϙ_λ (ratio symbol with rate subscript)
@@ -685,17 +685,17 @@ name	interpretation
 \prrf	prevalence ratio function (alias for \prevratiof)
 \loghaz	log-hazard symbol η
 \diffloghaz	difference in log-hazard Δη
-\cuhaz	cumulative hazard symbol Λ
+\cuhaz	cumulative hazard symbol H
 \cumhaz	cumulative hazard (alias for \cuhaz)
-\cuhazratio	cumulative hazard ratio ϙ_Λ (ratio symbol with cumulative-hazard subscript)
+\cuhazratio	cumulative hazard ratio ϙ_H (ratio symbol with cumulative-hazard subscript)
 \rcuhaz	cumulative hazard ratio (alias for \cuhazratio)
 \cuhazr	cumulative hazard ratio (alias for \cuhazratio)
-\cuhazratiof	cumulative hazard ratio function ϙ_Λ(·)
+\cuhazratiof	cumulative hazard ratio function ϙ_H(·)
 \rcuhazf	cumulative hazard ratio function (alias for \cuhazratiof)
 \cuhazrf	cumulative hazard ratio function (alias for \cuhazratiof)
 \Surv	survival function (alias for \surv)
 \incidence	incidence rate (average hazard)
-\phaz	expected hazard E[λ] (Poisson hazard)
+\phaz	expected hazard E[h] (Poisson hazard)
 \idmat	identity matrix 𝕀
 \and	set intersection (∩)
 \reglincomb	regression linear combination x̰·β̰
@@ -734,8 +734,8 @@ name	interpretation
 \oddsfactorf	odds factor function θ_ω(·)
 \fodds	odds factor (alias for \oddsfactor)
 \foddsf	odds factor function (alias for \oddsfactorf)
-\hazfactor	hazard factor θ_λ (factor symbol with hazard subscript; hazard multiplier for a covariate pattern vs. baseline)
-\hazfactorf	hazard factor function θ_λ(·)
+\hazfactor	hazard factor θ_h (factor symbol with hazard subscript; hazard multiplier for a covariate pattern vs. baseline)
+\hazfactorf	hazard factor function θ_h(·)
 \fhaz	hazard factor (alias for \hazfactor)
 \fhazf	hazard factor function (alias for \hazfactorf)
 \ratefactor	rate factor θ_λ (factor symbol with rate subscript; rate for a covariate pattern vs. baseline)
@@ -750,8 +750,8 @@ name	interpretation
 \prevfactorf	prevalence factor function θ_π(·)
 \fprev	prevalence factor (alias for \prevfactor)
 \fprevf	prevalence factor function (alias for \prevfactorf)
-\cuhazfactor	cumulative hazard factor θ_Λ (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
-\cuhazfactorf	cumulative hazard factor function θ_Λ(·)
+\cuhazfactor	cumulative hazard factor θ_H (factor symbol with cumulative-hazard subscript; cumulative hazard for a covariate pattern vs. baseline)
+\cuhazfactorf	cumulative hazard factor function θ_H(·)
 \fcuhaz	cumulative hazard factor (alias for \cuhazfactor)
 \fcuhazf	cumulative hazard factor function (alias for \cuhazfactorf)
 \survfactor	survival factor θ_S (factor symbol with survival subscript; survival for a covariate pattern vs. baseline)
@@ -777,18 +777,18 @@ name	interpretation
 \hATT	estimated average treatment effect on the treated ATT̂; deprecated, use \eATT
 \hATTf	estimated average treatment effect on the treated function ATT̂(·); deprecated, use \eATTf
 \hrate	estimated rate λ̂; deprecated, use \erate
-\hhaz	estimated hazard λ̂ (alias for \hrate); deprecated, use \ehaz
-\hcuhaz	estimated cumulative hazard Λ̂; deprecated, use \ecuhaz
+\hhaz	estimated hazard ĥ; deprecated, use \ehaz
+\hcuhaz	estimated cumulative hazard Ĥ; deprecated, use \ecuhaz
 \hcumhaz	estimated cumulative hazard (alias for \hcuhaz); deprecated, use \ecumhaz
 \hratio	generic estimated ratio ϙ̂ (hat-wrapped \ratio); deprecated, use \eratio
 \hratiof	generic estimated ratio function ϙ̂(·); deprecated, use \eratiof
 \hror	estimated odds ratio ϙ̂_ω (\hratio subscripted by \odds, so the hat covers only the main symbol); deprecated, use \eror
 \horf	estimated odds ratio function ϙ̂_ω(·); deprecated, use \eorf
-\hhazratio	estimated hazard ratio ϙ̂_λ (\hratio subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazratio
+\hhazratio	estimated hazard ratio ϙ̂_h (\hratio subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazratio
 \hhr	estimated hazard ratio (alias for \hhazratio); deprecated, use \ehr
 \hrhaz	estimated hazard ratio (alias for \hhazratio); deprecated, use \erhaz
 \hhazr	estimated hazard ratio (alias for \hhazratio); deprecated, use \ehazr
-\hhrf	estimated hazard ratio function ϙ̂_λ(·); deprecated, use \ehrf
+\hhrf	estimated hazard ratio function ϙ̂_h(·); deprecated, use \ehrf
 \hrhazf	estimated hazard ratio function (alias for \hhrf); deprecated, use \erhazf
 \hhazrf	estimated hazard ratio function (alias for \hhrf); deprecated, use \ehazrf
 \hrateratio	estimated rate ratio ϙ̂_λ (\hratio subscripted by \rate, so the hat covers only the main symbol); deprecated, use \erateratio
@@ -815,10 +815,10 @@ name	interpretation
 \hsurvratiof	estimated survival ratio function ϙ̂_S(·); deprecated, use \esurvratiof
 \hrsurvf	estimated survival ratio function (alias for \hsurvratiof); deprecated, use \ersurvf
 \hsurvrf	estimated survival ratio function (alias for \hsurvratiof); deprecated, use \esurvrf
-\hcuhazratio	estimated cumulative hazard ratio ϙ̂_Λ (\hratio subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazratio
+\hcuhazratio	estimated cumulative hazard ratio ϙ̂_H (\hratio subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazratio
 \hrcuhaz	estimated cumulative hazard ratio (alias for \hcuhazratio); deprecated, use \ercuhaz
 \hcuhazr	estimated cumulative hazard ratio (alias for \hcuhazratio); deprecated, use \ecuhazr
-\hcuhazratiof	estimated cumulative hazard ratio function ϙ̂_Λ(·); deprecated, use \ecuhazratiof
+\hcuhazratiof	estimated cumulative hazard ratio function ϙ̂_H(·); deprecated, use \ecuhazratiof
 \hrcuhazf	estimated cumulative hazard ratio function (alias for \hcuhazratiof); deprecated, use \ercuhazf
 \hcuhazrf	estimated cumulative hazard ratio function (alias for \hcuhazratiof); deprecated, use \ecuhazrf
 \hfactor	generic estimated factor θ̂ (hat-wrapped \factor); deprecated, use \efactor
@@ -829,8 +829,8 @@ name	interpretation
 \hfodds	estimated odds factor (alias for \hoddsfactor); deprecated, use \efodds
 \hfoddsf	estimated odds factor function (alias for \hoddsfactorf); deprecated, use \efoddsf
 \hoddsff	estimated odds factor function (shorthand for \hoddsfactorf); deprecated, use \eoddsff
-\hhazfactor	estimated hazard factor θ̂_λ (\hfactor subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazfactor
-\hhazfactorf	estimated hazard factor function θ̂_λ(·); deprecated, use \ehazfactorf
+\hhazfactor	estimated hazard factor θ̂_h (\hfactor subscripted by \haz, so the hat covers only the main symbol); deprecated, use \ehazfactor
+\hhazfactorf	estimated hazard factor function θ̂_h(·); deprecated, use \ehazfactorf
 \hfhaz	estimated hazard factor (alias for \hhazfactor); deprecated, use \efhaz
 \hfhazf	estimated hazard factor function (alias for \hhazfactorf); deprecated, use \efhazf
 \hhazff	estimated hazard factor function (shorthand for \hhazfactorf); deprecated, use \ehazff
@@ -849,8 +849,8 @@ name	interpretation
 \hfprev	estimated prevalence factor (alias for \hprevfactor); deprecated, use \efprev
 \hfprevf	estimated prevalence factor function (alias for \hprevfactorf); deprecated, use \efprevf
 \hprevff	estimated prevalence factor function (shorthand for \hprevfactorf); deprecated, use \eprevff
-\hcuhazfactor	estimated cumulative hazard factor θ̂_Λ (\hfactor subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazfactor
-\hcuhazfactorf	estimated cumulative hazard factor function θ̂_Λ(·); deprecated, use \ecuhazfactorf
+\hcuhazfactor	estimated cumulative hazard factor θ̂_H (\hfactor subscripted by \cuhaz, so the hat covers only the main symbol); deprecated, use \ecuhazfactor
+\hcuhazfactorf	estimated cumulative hazard factor function θ̂_H(·); deprecated, use \ecuhazfactorf
 \hfcuhaz	estimated cumulative hazard factor (alias for \hcuhazfactor); deprecated, use \efcuhaz
 \hfcuhazf	estimated cumulative hazard factor function (alias for \hcuhazfactorf); deprecated, use \efcuhazf
 \hcuhazff	estimated cumulative hazard factor function (shorthand for \hcuhazfactorf); deprecated, use \ecuhazff
@@ -950,18 +950,18 @@ name	interpretation
 \eATT	estimated average treatment effect on the treated ATT̂ (via \Est)
 \eATTf	estimated average treatment effect on the treated function ATT̂(·) (via \Est)
 \erate	estimated rate λ̂
-\ehaz	estimated hazard λ̂ (alias for \erate)
-\ecuhaz	estimated cumulative hazard Λ̂
+\ehaz	estimated hazard ĥ
+\ecuhaz	estimated cumulative hazard Ĥ
 \ecumhaz	estimated cumulative hazard (alias for \ecuhaz)
 \eratio	generic estimated ratio ϙ̂ (hat-wrapped \ratio)
 \eratiof	generic estimated ratio function ϙ̂(·)
 \eror	estimated odds ratio ϙ̂_ω (\eratio subscripted by \odds, so the hat covers only the main symbol)
 \eorf	estimated odds ratio function ϙ̂_ω(·)
-\ehazratio	estimated hazard ratio ϙ̂_λ (\eratio subscripted by \haz, so the hat covers only the main symbol)
+\ehazratio	estimated hazard ratio ϙ̂_h (\eratio subscripted by \haz, so the hat covers only the main symbol)
 \ehr	estimated hazard ratio (alias for \ehazratio)
 \erhaz	estimated hazard ratio (alias for \ehazratio)
 \ehazr	estimated hazard ratio (alias for \ehazratio)
-\ehrf	estimated hazard ratio function ϙ̂_λ(·)
+\ehrf	estimated hazard ratio function ϙ̂_h(·)
 \erhazf	estimated hazard ratio function (alias for \ehrf)
 \ehazrf	estimated hazard ratio function (alias for \ehrf)
 \erateratio	estimated rate ratio ϙ̂_λ (\eratio subscripted by \rate, so the hat covers only the main symbol)
@@ -988,10 +988,10 @@ name	interpretation
 \esurvratiof	estimated survival ratio function ϙ̂_S(·)
 \ersurvf	estimated survival ratio function (alias for \esurvratiof)
 \esurvrf	estimated survival ratio function (alias for \esurvratiof)
-\ecuhazratio	estimated cumulative hazard ratio ϙ̂_Λ (\eratio subscripted by \cuhaz, so the hat covers only the main symbol)
+\ecuhazratio	estimated cumulative hazard ratio ϙ̂_H (\eratio subscripted by \cuhaz, so the hat covers only the main symbol)
 \ercuhaz	estimated cumulative hazard ratio (alias for \ecuhazratio)
 \ecuhazr	estimated cumulative hazard ratio (alias for \ecuhazratio)
-\ecuhazratiof	estimated cumulative hazard ratio function ϙ̂_Λ(·)
+\ecuhazratiof	estimated cumulative hazard ratio function ϙ̂_H(·)
 \ercuhazf	estimated cumulative hazard ratio function (alias for \ecuhazratiof)
 \ecuhazrf	estimated cumulative hazard ratio function (alias for \ecuhazratiof)
 \efactor	generic estimated factor θ̂ (hat-wrapped \factor)
@@ -1002,8 +1002,8 @@ name	interpretation
 \efodds	estimated odds factor (alias for \eoddsfactor)
 \efoddsf	estimated odds factor function (alias for \eoddsfactorf)
 \eoddsff	estimated odds factor function (shorthand for \eoddsfactorf)
-\ehazfactor	estimated hazard factor θ̂_λ (\efactor subscripted by \haz, so the hat covers only the main symbol)
-\ehazfactorf	estimated hazard factor function θ̂_λ(·)
+\ehazfactor	estimated hazard factor θ̂_h (\efactor subscripted by \haz, so the hat covers only the main symbol)
+\ehazfactorf	estimated hazard factor function θ̂_h(·)
 \efhaz	estimated hazard factor (alias for \ehazfactor)
 \efhazf	estimated hazard factor function (alias for \ehazfactorf)
 \ehazff	estimated hazard factor function (shorthand for \ehazfactorf)
@@ -1022,8 +1022,8 @@ name	interpretation
 \efprev	estimated prevalence factor (alias for \eprevfactor)
 \efprevf	estimated prevalence factor function (alias for \eprevfactorf)
 \eprevff	estimated prevalence factor function (shorthand for \eprevfactorf)
-\ecuhazfactor	estimated cumulative hazard factor θ̂_Λ (\efactor subscripted by \cuhaz, so the hat covers only the main symbol)
-\ecuhazfactorf	estimated cumulative hazard factor function θ̂_Λ(·)
+\ecuhazfactor	estimated cumulative hazard factor θ̂_H (\efactor subscripted by \cuhaz, so the hat covers only the main symbol)
+\ecuhazfactorf	estimated cumulative hazard factor function θ̂_H(·)
 \efcuhaz	estimated cumulative hazard factor (alias for \ecuhazfactor)
 \efcuhazf	estimated cumulative hazard factor function (alias for \ecuhazfactorf)
 \ecuhazff	estimated cumulative hazard factor function (shorthand for \ecuhazfactorf)
