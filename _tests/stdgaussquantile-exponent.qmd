@@ -1,0 +1,31 @@
+---
+title: "Exponent after a standard Gaussian quantile"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+The quantile must print the value letter with the level as its subscript,
+and an exponent must sit after the whole quantile, not stack over its subscript.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\stdgaussquantile{0.975}$}
+\sbox{\withoutexp}{$z_{0.975}$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax=0pt SGQPRINTS\else SGQDIFFERS\fi
+\sbox{\withexp}{$\stdgaussquantile{1 - \frac{\siglevel}{2}}^2$}
+\sbox{\withoutexp}{${z_{1 - \frac{\siglevel}{2}}}^2$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax=0pt SGQEXPAFTER\else SGQEXPSTACKED\fi
+```
+
+The rejected form is the control: an unbraced body stacks the exponent over the subscript,
+so it comes out narrower than the braced form, and the test can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{z_{#1}}
+\sbox{\withexp}{$\unbracedcontrol{1 - \frac{\siglevel}{2}}^2$}
+\sbox{\withoutexp}{${z_{1 - \frac{\siglevel}{2}}}^2$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax=0pt CTRLEXPAFTER\else CTRLEXPSTACKED\fi
+```

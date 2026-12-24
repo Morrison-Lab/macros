@@ -1369,6 +1369,7 @@ name	interpretation
 \masspt	the location of a point mass, the one value that has positive probability (prints c)
 \Stdgauss	a random variable with the standard Gaussian distribution N(0, 1) (prints Z)
 \stdgauss	a value of a standard Gaussian random variable (prints z)
+\stdgaussquantile	the quantile of the standard Gaussian distribution at the given level (prints \stdgauss with the level as a subscript)
 \Chisqvar	a random variable with a chi-square distribution, as in the t and F constructions (prints V)
 \chisqvar	a value of a random variable with a chi-square distribution (prints v)
 \intvar	the variable of integration after a substitution in an integral, with no meaning outside the integral (prints u)

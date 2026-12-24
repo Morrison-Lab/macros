@@ -1295,6 +1295,7 @@ macros,symbol,interpretation
 \stat \setparamset,\stat,"a statistic, a function of the sample (prints T); or the set a generative description's parameter ranges over (prints T)"
 \statf,\statf{a},"a statistic evaluated at a sample, \statf{\vx} (prints T(x))"
 \Stdgauss,\Stdgauss,"a random variable with the standard Gaussian distribution N(0, 1) (prints Z)"
+\stdgaussquantile,\stdgaussquantile{a},the quantile of the standard Gaussian distribution at the given level (prints \stdgauss with the level as a subscript)
 \StdResid \stdresid \StdResidual \stdresidual,\StdResid,standardized residual ε̂′
 \stprod,\stprod{a},Gram matrix X′X: the column-column product of X with itself (prints \ccprod{X}{X})
 \strdup,\strdup,"function that writes a string twice, prints dup in upright type"
