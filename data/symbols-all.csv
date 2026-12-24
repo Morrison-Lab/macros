@@ -345,6 +345,8 @@ macros,symbol,interpretation
 \dInvWf,\dInvWf{a},Inverse-Wishart distribution applied to parameters
 \disc,\disc,"a GAN's discriminator, the network that gives the probability that a point is real (prints D)"
 \discf,\discf{a},a GAN's discriminator applied to a point (prints D(·))
+\discrim,\discrim{a},"discriminant function of the class given as the argument, whose largest value over the classes picks the predicted class (prints \delta with the class as subscript)"
+\discrimf,\discrimf{a}{b},discriminant function of class #1 at the input #2 (prints \discrim{#1}\paren{#2})
 \dist,\dist,distributes as relation (∼)
 \distfam \powersetsym,\distfam,"probability distribution model family P-script: a set of probability distribution models, each a candidate for the distribution of the outcome given the covariate (distribution level); or power set symbol 𝒫"
 \distfamof,\distfamof{a},"distribution model family with its label as the subscript, P-script with the label below"
