@@ -699,6 +699,7 @@ window.Quarto = {
   <li><a href="#sec-counting-layers" id="toc-sec-counting-layers" class="nav-link" data-scroll-target="#sec-counting-layers">Counting the layers of a neural network</a></li>
   <li><a href="#sec-dropout-symbols" id="toc-sec-dropout-symbols" class="nav-link" data-scroll-target="#sec-dropout-symbols">Dropout’s rate and keep indicator</a></li>
   <li><a href="#sec-network-weights" id="toc-sec-network-weights" class="nav-link" data-scroll-target="#sec-network-weights">The weights and intercept terms of a neural network</a></li>
+  <li><a href="#sec-network-training-symbols" id="toc-sec-network-training-symbols" class="nav-link" data-scroll-target="#sec-network-training-symbols">Pre-activations, one-hot vectors and the squared-error loss</a></li>
   <li><a href="#sec-cross-entropy-conventions" id="toc-sec-cross-entropy-conventions" class="nav-link" data-scroll-target="#sec-cross-entropy-conventions">Conventions for cross-entropy</a></li>
   <li><a href="#sec-distribution-function-notation" id="toc-sec-distribution-function-notation" class="nav-link" data-scroll-target="#sec-distribution-function-notation">Functions of a population distribution</a></li>
   <li><a href="#sec-surprisal-kl-notation" id="toc-sec-surprisal-kl-notation" class="nav-link" data-scroll-target="#sec-surprisal-kl-notation">Surprisal and the Kullback–Leibler divergence</a></li>
@@ -923,6 +924,22 @@ window.Quarto = {
 <li>Many deep learning texts write a weight matrix <span class="math inline">\(W\)</span> and a bias vector <span class="math inline">\(b\)</span>.</li>
 </ul>
 <p>Check which letter a source uses for a weight and whether it folds the intercept term into the weights.</p>
+</section>
+<section id="sec-network-training-symbols" class="level2">
+<h2 class="anchored" data-anchor-id="sec-network-training-symbols">Pre-activations, one-hot vectors and the squared-error loss</h2>
+<p>Backpropagation exercises name three more objects, each with a macro named for its role (<a href="https://github.com/Morrison-Lab/macros/issues/421">macros#421</a>).</p>
+<ul>
+<li>A layer’s pre-activation vector is <span class="math inline">\(\vpreact\)</span>, from <code>\vpreact</code>: the layer’s weighted inputs plus its intercept terms, before the activation function <span class="math inline">\(\actfn\)</span> is applied. It prints the same symbol as <code>\vz</code>, but names the role, so a reader of the source sees what the vector is. The intercept vector <span class="math inline">\(\vnnint\)</span> keeps its own macro, so <code>\vb</code>, the coefficient vector, is not reused for it.</li>
+<li>The one-hot vector for class or position <span class="math inline">\(j\)</span> is <span class="math inline">\(\vonehot{j}\)</span>, from <code>\vonehot{j}</code>: it has a <span class="math inline">\(1\)</span> in entry <span class="math inline">\(j\)</span> and <span class="math inline">\(0\)</span> in every other entry. It prints the letter of <code>\ve</code> with a subscript, but it is a macro of its own, because <code>\ve</code> names the residual vector.</li>
+<li>The squared-error loss of a prediction <span class="math inline">\(\eoutvar\)</span> against an outcome <span class="math inline">\(\outvar\)</span> is <span class="math inline">\(\sqerrlossf{\eoutvar}{\outvar}\)</span>, from <code>\sqerrlossf{\eoutvar}{\outvar}</code>. The factor <span class="math inline">\(\frac{1}{2}\)</span> cancels the <span class="math inline">\(2\)</span> that differentiating the square brings down, so the derivative with respect to <span class="math inline">\(\eoutvar\)</span> is <span class="math inline">\(\eoutvar - \outvar\)</span>. A loss without that factor has a derivative twice as large and the same minimizer.</li>
+</ul>
+<p>The prediction itself needs no new macro: <span class="math inline">\(\eoutvar\)</span>, from <code>\eoutvar</code>, already puts the estimate hat on <span class="math inline">\(\outvar\)</span>.</p>
+<p>Other sources name or write these objects as follows:</p>
+<ul>
+<li>Bishop denotes a unit’s weighted sum of its inputs plus its bias as <span class="math inline">\(a_j\)</span> and calls it an activation, keeping <span class="math inline">\(z_j\)</span> for the unit’s output after the activation function <span class="citation" data-cites="bishop2006prml"><a href="#ref-bishop2006prml" role="doc-biblioref">[7, Sec. 5.1]</a>, p.&nbsp;227, Equation 5.2</span>. So “activation” can mean a pre-activation in one source and the output of <span class="math inline">\(\actfn\)</span> in another.</li>
+<li>Bishop calls a one-hot target a 1-of-K coding scheme, with a <span class="math inline">\(1\)</span> in the entry of the observed class and <span class="math inline">\(0\)</span> elsewhere <span class="citation" data-cites="bishop2006prml"><a href="#ref-bishop2006prml" role="doc-biblioref">[7, Ch. 4]</a>, p.&nbsp;180</span>.</li>
+<li>Bishop also puts the factor <span class="math inline">\(\frac{1}{2}\)</span> in front of the sum of squared errors <span class="citation" data-cites="bishop2006prml"><a href="#ref-bishop2006prml" role="doc-biblioref">[7, Sec. 1.1]</a>, p.&nbsp;5, Equation 1.2</span>.</li>
+</ul>
 </section>
 <section id="sec-cross-entropy-conventions" class="level2">
 <h2 class="anchored" data-anchor-id="sec-cross-entropy-conventions">Conventions for cross-entropy</h2>
