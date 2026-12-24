@@ -1272,7 +1272,7 @@ macros,symbol,interpretation
 \sparen,\sparen{a},fixed-size parentheses around argument
 \spec,\spec,"specificity of a diagnostic test, the same quantity as \TNR (prints spec, upright)"
 \sq,\sq,square superscript ² (postfix)
-\sqerrlossf,\sqerrlossf{a}{b},"squared-error loss of the prediction #1 against the outcome #2, with the factor one half (prints \frac{1}{2}\paren{#1 - #2}^{2})"
+\sqerrlossf,\sqerrlossf{a}{b},"squared-error loss of the prediction #1 against the outcome #2, with the factor one half (prints \frac{1}{2}\sqf{#1 - #2})"
 \sqf,\sqf{a},square of argument (·)²
 \sqprederr,\sqprederr,"squared prediction error, the square of \prederr (prints \sqf{\prederr})"
 \sqprederrf,\sqprederrf{a},squared prediction error of the predictor in the argument (prints \sqf{\prederrf{·}})

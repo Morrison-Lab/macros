@@ -1920,7 +1920,7 @@ name	interpretation
 \actfnf	activation function applied to its argument (prints \actfn\paren{#1})
 \vpreact	pre-activation vector of a neural network layer, the weighted inputs plus the bias before the activation function is applied (prints \vecf{z})
 \vonehot	one-hot vector for the class or position given as the argument: the standard basis vector with a 1 in that entry and 0 elsewhere (prints \vecf{e} with the argument as subscript)
-\sqerrlossf	squared-error loss of the prediction #1 against the outcome #2, with the factor one half (prints \frac{1}{2}\paren{#1 - #2}^{2})
+\sqerrlossf	squared-error loss of the prediction #1 against the outcome #2, with the factor one half (prints \frac{1}{2}\sqf{#1 - #2})
 \addcomp	component function of an additive model for the input variable given as the argument (prints \modmem with subscript #1)
 \addcompf	component function #1 of an additive model at the value #2 (prints \addcomp{#1}\paren{#2})
 \eaddcomp	fitted component function of an additive model for the input variable given as the argument (prints \emodmem with subscript #1)
