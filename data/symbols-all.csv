@@ -1228,7 +1228,7 @@ macros,symbol,interpretation
 \SEf,\SEf{a},standard error function (alias for \SE)
 \sef,\sef{a},standard error function (alias for \se)
 \selcand,\selcand,"candidate model that a model search selects (prints \hat{\icand}, the candidate model with a hat because the search estimates it from the data)"
-\sens,\sens,"sensitivity of a diagnostic test (prints sens, upright)"
+\sens,\sens,"sensitivity of a diagnostic test, the same quantity as \TPR (prints sens, upright)"
 \seq,\seq{a}{b},"sequence (colon range) from first to second argument, e.g. 1:n"
 \set,\set{a},set notation {·}
 \setbuild,\setbuild{a}{b},"set-builder notation: the set of elements satisfying a condition, {condition : property}"
@@ -1268,7 +1268,7 @@ macros,symbol,interpretation
 \softmaxf,\softmaxf{a},softmax applied to a vector of scores (prints softmax(·))
 \soprod,\soprod{a},self outer product x x′
 \sparen,\sparen{a},fixed-size parentheses around argument
-\spec,\spec,"specificity of a diagnostic test (prints spec, upright)"
+\spec,\spec,"specificity of a diagnostic test, the same quantity as \TNR (prints spec, upright)"
 \sq,\sq,square superscript ² (postfix)
 \sqf,\sqf{a},square of argument (·)²
 \sqprederr,\sqprederr,"squared prediction error, the square of \prederr (prints \sqf{\prederr})"
