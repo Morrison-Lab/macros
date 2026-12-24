@@ -361,7 +361,7 @@ The symbol is the entropy symbol of `\crossentropy` with a bar, not a plain ital
 ## Functions of a population distribution {#sec-distribution-function-notation}
 
 Every function that describes a population distribution is blackboard bold (Ezra, 2026-11-04).
-This covers the probability mass $\P$, the density $\p$ (and $\f$), the distribution function $\F$, the survival function $\S$, the hazard $\h$, the cumulative hazard $\H$, the quantile function $\Q$, the entropy $\entropy$, the mutual information $\mutinfo$ and the surprisal $\surprisal$.
+This covers the probability mass $\P$, the density $\p$ (and $\f$), the distribution function $\F$, the survival function $\S$, the hazard $\haz$ and the cumulative hazard $\cuhaz$ (see [their entry](#sec-hazard-notation)), the quantile function $\Q$, the entropy $\entropy$, the mutual information $\mutinfo$ and the surprisal $\surprisal$.
 All of them except $\P$ print through `\distop`, so a new function of a distribution uses `\distop{...}` too.
 The macros `\P` and `\pmf` print their blackboard letter directly.
 The blackboard letter marks a function of the distribution, as it marks the operators $\Expp$, $\biassym$ and $\varsym$ in [the bias and variance entry](#sec-bias-variance-symbols), and it cannot be mistaken for an italic variable.
@@ -372,7 +372,7 @@ Five collisions are resolved by context:
 
 -   The quantile function $\Q$ prints the same letter as the rationals `\bbQ`, and it always takes an argument.
 -   The distribution function $\F$ prints the same letter as the finite field `\ffield{q}`, which always carries a subscript.
--   The cumulative hazard $\H$ and the entropy $\entropy$ print the same letter, so the surrounding text says which one a formula means.
+-   The cumulative hazard $\cuhaz$ and the entropy $\entropy$ print the same letter, so the surrounding text says which one a formula means.
 -   The mutual information $\mutinfo$ prints the same letter as the identity matrix `\idmat`, and it always takes arguments.
 -   The surprisal $\Surprisal$ of a value of a discrete random variable prints the same letter as the survival function $\S$, so the surrounding text says which one a formula means.
 
