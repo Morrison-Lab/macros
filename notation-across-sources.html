@@ -4899,12 +4899,12 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Epredval\)</span></td>
 <td style="text-align: left;"><code>\Epredval</code></td>
-<td style="text-align: left;">expected predicted value when no covariate value is salient: the population expectation over training sets of <code>\predval</code></td>
+<td style="text-align: left;">expected predicted value when no covariate value is salient: the population expectation over training sets of <code>\predval</code> (prints the expectation over <code>\Trainset</code>, the random training set)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Epredvalf{a}\)</span></td>
 <td style="text-align: left;"><code>\Epredvalf</code></td>
-<td style="text-align: left;">expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model’s prediction at that value (prints the expectation over the training set of <code>\fitted\paren{x}</code>; the same quantity <code>\avgfitf</code> prints as the population mean with the prediction as subscript, written here as an expectation of a prediction; unlike <code>\Epredval</code>, it names the covariate value)</td>
+<td style="text-align: left;">expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model’s prediction at that value (prints the expectation over <code>\Trainset</code>, the random training set, of <code>\fitted\paren{x}</code>; the same quantity <code>\avgfitf</code> prints as the population mean with the prediction as subscript, written here as an expectation of a prediction; unlike <code>\Epredval</code>, it names the covariate value)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\eprev\)</span></td>
@@ -9020,6 +9020,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\sumof{a}\)</span></td>
 <td style="text-align: left;"><code>\sumof</code></td>
 <td style="text-align: left;">sum of the elements of a vector of values (prints s_{#1})</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\sumover{a}\)</span></td>
+<td style="text-align: left;"><code>\sumover</code></td>
+<td style="text-align: left;">sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints <code>\sum_{l}</code> for <code>\sumover{l}</code>, and <code>\sum_{l \in A}</code> for <code>\sumover{l \in A}</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\sumoverf{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\sumoverf</code></td>
+<td style="text-align: left;">sum over what the first argument names, as in <code>\sumover</code>, of the second argument (·)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Sumsym\)</span></td>
