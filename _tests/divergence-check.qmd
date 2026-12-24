@@ -37,3 +37,15 @@ Recalibrated forecasts: $\calforecast{\forecast}$, $\calforecastf{\Forecast}{\cl
 Brier score: $\brierscoref{\forecast}{\outvar}$, $\brierscoref{\forecast}{\frac{a}{b}}^2$, $\brierscore_{\param_0}$.
 
 Classes and groups: $\nclasses$, $\ngroups$, $\groupsize{\groupidx}$, $\groupsize{\groupidx}^2$.
+
+Antiderivatives: $\antideriv^2$, $\antiderivf{\realvar}^2$, $\antiderivf{\frac{a}{b}}^2$, $\antideriv_{\param_0}$, $\condE{\realvar}{\antiderivf{\realvar}}^2$.
+
+Least squares: $\normsq{\linrhs - \genmat\lssol}$, $\tp{\linrhs}\linrhs$, $\lssol_1$, $\linrhs^2$.
+
+Forward differences: $\fwddiffop{\fwdstep}^2$, $\fwddiff{\genfn}{\realvar}{\fwdstep}^2$, $\fwddiff{\genfn}{\frac{a}{b}}{\fwdstep}^2$, $\fwddiff{\genfn}{\frac{a}{b}}{\fwdstep}_{\param_0}$, $\diffquot{\genfn}{\realvar}{\fwdstep}^2$, $\diffquot{\genfn}{\frac{a}{b}}{\fwdstep}_{\param_0}$.
+
+More divergences: $\renyidiv_{\alpha}$, $\renyidivf{\alpha}{p}{q}^2$, $\renyidivf{\alpha}{\frac{a}{b}}{q}_{\param_0}$, $\bregdiv_{\genfn}$, $\bregdivf{\genfn}{\vx}{\vy}^2$, $\bregdivf{\genfn}{\frac{a}{b}}{\vy}_{\param_0}$.
+
+Generic matrices: $\genmatb^2$, $\genmatc_1$, $\genmatd^2_1$, $\genent{\rowidx}{\colidx}^2$, $\genentb{\rowidxalt}{\colidxalt}^2$, $\genentc{\rowidx}{\colidx}^2$, $\genentd{\rowidx}{\colidx}^2$, $\matorder^2$, $\matorderb_1$, $\sumidxinner^2$.
+
+Second eigendecomposition: $\eigvalb_{\rowidx}^2$, $\eigvecmatb\Eigvalsb^2\tp{\eigvecmatb}$, $\Eigvalsb_1$, $\eigvecmatb_1$.
