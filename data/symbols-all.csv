@@ -1312,8 +1312,8 @@ macros,symbol,interpretation
 \sumnf,\sumnf{a}{b},sum over the first argument from 1 to n of the second argument (·)
 \Sumof,\Sumof{a},sum of the elements of a vector of random variables (prints S_{#1})
 \sumof,\sumof{a},sum of the elements of a vector of values (prints s_{#1})
-\sumover,\sumover{a},"sum over every value of the variable that the argument stands for, with no set named (prints \sum_{l} for \sumover{l})"
-\sumoverf,\sumoverf{a}{b},"sum over every value of the variable that the first argument stands for, of the second argument (·)"
+\sumover,\sumover{a},"sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints \sum_{l} for \sumover{l}, and \sum_{l \in A} for \sumover{l \in A})"
+\sumoverf,\sumoverf{a}{b},"sum over what the first argument names, as in \sumover, of the second argument (·)"
 \Sumsym \descset,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)
 \sumsym \nevents \steplen \attnscore \colidxalt,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s)"
 \sumto,\sumto{a}{b},sum over the first argument from 1 to the second

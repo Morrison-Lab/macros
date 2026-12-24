@@ -580,8 +580,8 @@ name	interpretation
 \sumnf	sum over the first argument from 1 to n of the second argument (·)
 \sumto	sum over the first argument from 1 to the second
 \sumtof	sum over the first argument from 1 to the second of the third argument (·)
-\sumover	sum over every value of the variable that the argument stands for, with no set named (prints \sum_{l} for \sumover{l})
-\sumoverf	sum over every value of the variable that the first argument stands for, of the second argument (·)
+\sumover	sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints \sum_{l} for \sumover{l}, and \sum_{l \in A} for \sumover{l \in A})
+\sumoverf	sum over what the first argument names, as in \sumover, of the second argument (·)
 \sumin	sum over i from 1 to n
 \suminf	sum over i from 1 to n of the argument (·)
 \sumkK	sum over the K distinct covariate patterns, k from 1 to K

@@ -1975,7 +1975,8 @@ The index is the lowercase of the variable's letter, and the sum names no set.
 The macro `\sumoverf{l}{g(l)}` adds the summand in parentheses: $\sumoverf{l}{g(l)}$.
 
 We leave the set out because the letter already says which variable the sum runs over,
-and a formula such as the standardized mean has two or three such sums on a line.
+and a set under every sign would crowd a formula with several sums,
+such as the expectation of a function of two variables, $\sumover{x} \sumover{y} g(x, y)\, \p(x, y)$.
 When a sum covers only some of the values, put the set in the argument:
 `\sumover{l \in A}` prints $\sumover{l \in A}$.
 A sum over the integers from 1 to a last value is `\sumto`, which prints both ends.
