@@ -1914,6 +1914,8 @@ name	interpretation
 \classdensf	class-conditional density of class #1 at the input #2 (prints \classdens{#1}\paren{#2})
 \classfeatdens	naive Bayes density of one input variable within one class: class #1, input variable #2 (prints \pdf with subscript #1#2)
 \classfeatdensf	naive Bayes density of input variable #2 in class #1, at the value #3 (prints \classfeatdens{#1}{#2}\paren{#3})
+\discrim	discriminant function of the class given as the argument, whose largest value over the classes picks the predicted class (prints \delta with the class as subscript)
+\discrimf	discriminant function of class #1 at the input #2 (prints \discrim{#1}\paren{#2})
 \actfn	activation function of a neural network unit (prints \varphi)
 \actfnf	activation function applied to its argument (prints \actfn\paren{#1})
 \addcomp	component function of an additive model for the input variable given as the argument (prints \modmem with subscript #1)
