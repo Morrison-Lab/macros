@@ -773,7 +773,7 @@
 \providecommand{\dinvoddsf}[1]{{{\invodds}'\cb{#1}}}
 \def\rate{{\lambda}}
 \def\lograte{\lincomp}
-\def\haz{\distop{h}}
+\def\haz{{\distop{h}}}
 \def\hazratio{\ratio_{\haz}}
 \def\hr{\hazratio}
 \def\rhaz{\hazratio}
@@ -799,7 +799,7 @@
 \def\prrf{\prevratiof}
 \def\loghaz{\lincomp}
 \def\diffloghaz{\diff \loghaz}
-\def\cuhaz{\distop{H}}
+\def\cuhaz{{\distop{H}}}
 \def\cumhaz{\cuhaz}
 \def\cuhazratio{\ratio_{\cuhaz}}
 \def\rcuhaz{\cuhazratio}
