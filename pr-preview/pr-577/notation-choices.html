@@ -934,6 +934,12 @@ window.Quarto = {
 <li>The squared-error loss of a prediction <span class="math inline">\(\eoutvar\)</span> against an outcome <span class="math inline">\(\outvar\)</span> is <span class="math inline">\(\sqerrlossf{\eoutvar}{\outvar}\)</span>, from <code>\sqerrlossf{\eoutvar}{\outvar}</code>. The factor <span class="math inline">\(\frac{1}{2}\)</span> cancels the <span class="math inline">\(2\)</span> that differentiating the square brings down, so the derivative with respect to <span class="math inline">\(\eoutvar\)</span> is <span class="math inline">\(\eoutvar - \outvar\)</span>. A loss without that factor has a derivative twice as large and the same minimizer.</li>
 </ul>
 <p>The prediction itself needs no new macro: <span class="math inline">\(\eoutvar\)</span>, from <code>\eoutvar</code>, already puts the estimate hat on <span class="math inline">\(\outvar\)</span>.</p>
+<p>Other sources name or write these objects as follows:</p>
+<ul>
+<li>Bishop denotes a unit’s weighted sum of its inputs plus its bias as <span class="math inline">\(a_j\)</span> and calls it an activation, keeping <span class="math inline">\(z_j\)</span> for the unit’s output after the activation function <span class="citation" data-cites="bishop2006prml"><a href="#ref-bishop2006prml" role="doc-biblioref">[7, Sec. 5.1]</a>, p.&nbsp;227, Equation 5.2</span>. So “activation” can mean a pre-activation in one source and the output of <span class="math inline">\(\actfn\)</span> in another.</li>
+<li>Bishop calls a one-hot target a 1-of-K coding scheme, with a <span class="math inline">\(1\)</span> in the entry of the observed class and <span class="math inline">\(0\)</span> elsewhere <span class="citation" data-cites="bishop2006prml"><a href="#ref-bishop2006prml" role="doc-biblioref">[7, Ch. 4]</a>, p.&nbsp;180</span>.</li>
+<li>Bishop also puts the factor <span class="math inline">\(\frac{1}{2}\)</span> in front of the sum of squared errors <span class="citation" data-cites="bishop2006prml"><a href="#ref-bishop2006prml" role="doc-biblioref">[7, Sec. 1.1]</a>, p.&nbsp;5, Equation 1.2</span>.</li>
+</ul>
 </section>
 <section id="sec-cross-entropy-conventions" class="level2">
 <h2 class="anchored" data-anchor-id="sec-cross-entropy-conventions">Conventions for cross-entropy</h2>
