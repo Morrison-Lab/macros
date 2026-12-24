@@ -380,8 +380,8 @@ A PDF needs the `bbm` package for the lowercase letters, so list `macros-pdf-hea
 
 ## The hazard and the cumulative hazard {#sec-hazard-notation}
 
-Our convention is to write the hazard function as $\haz(t)$, with `\haz`,
-and the cumulative hazard function as $\cuhaz(t)$, with `\cuhaz` (Ezra, 2026-12-24).
+We denote the hazard function by $\haz(t)$, with `\haz`,
+and the cumulative hazard function by $\cuhaz(t)$, with `\cuhaz` (Ezra, 2026-12-24).
 They print the same letters as `\h` and `\H`,
 and pages should use the names `\haz` and `\cuhaz`, which say what the letters mean.
 The estimates are $\ehaz(t)$, with `\ehaz`, and $\ecuhaz(t)$, with `\ecuhaz`.
@@ -394,12 +394,13 @@ We changed them for two reasons:
 -   $\lambda$ also prints an event rate (`\rate`), a penalty (`\regpar`) and an eigenvalue (`\eigval`),
     and $\Lambda$ also prints the likelihood-ratio statistic (`\lrstat`) and a random rate (`\rvrate`).
 -   With $\haz(t)$ for the function,
-    $\rate$ is free to denote a parameter, such as the rate of an exponential distribution.
+    $\rate$ no longer has to denote the hazard function.
+    It can denote a parameter, such as the rate of an exponential distribution.
 
-An exponential distribution with rate $\rate$ has the constant hazard $\haz(t) = \rate$,
-so write the parameter with `\rate` and the function with `\haz`.
-With $\lambda$ for both, that fact was visible in the notation;
-now a page has to state it.
+An exponential distribution with rate $\rate$ has the constant hazard $\haz(t) = \rate$.
+Use `\rate` for the parameter and `\haz` for the function.
+The old notation showed that equality by using $\lambda$ for both.
+Now a page has to state the equality.
 
 Sources use both pairs of letters.
 Wikipedia's article on [survival analysis](https://en.wikipedia.org/wiki/Survival_analysis) introduces the hazard function as $h$,
