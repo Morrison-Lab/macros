@@ -1844,6 +1844,11 @@
 \providecommand{\condpmf}[2]{{\pmf{#1 \given #2}}}
 \providecommand{\condpdf}[2]{{\pdf\paren{#1 \given #2}}}
 \providecommand{\condcdf}[2]{{\cdff{#1 \given #2}}}
+\providecommand{\condp}[2]{{\pf{#1 \given #2}}}
+\providecommand{\condhaz}[2]{{\haz\paren{#1 \given #2}}}
+\providecommand{\condcuhaz}[2]{{\cuhaz\paren{#1 \given #2}}}
+\providecommand{\condloghaz}[2]{{\loghaz\paren{#1 \given #2}}}
+\providecommand{\conddiffloghaz}[2]{{\diffloghaz\paren{#1 \given #2}}}
 \def\generr{\operatorname{Err}}
 \providecommand{\expgenerr}[2]{{\generr^{#1}\paren{#2}}}
 \providecommand{\cvest}[1]{\Est{\generr}_{\text{CV}(#1)}}
