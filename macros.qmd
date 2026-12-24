@@ -1921,6 +1921,9 @@
 \providecommand{\discrimf}[2]{{\discrim{#1}\paren{#2}}}
 \def\actfn{\varphi}
 \providecommand{\actfnf}[1]{{\actfn\paren{#1}}}
+\def\vpreact{\vecf{z}}
+\providecommand{\vonehot}[1]{{\vecf{e}_{#1}}}
+\providecommand{\sqerrlossf}[2]{{\frac{1}{2}{\paren{#1 - #2}}^{2}}}
 \providecommand{\addcomp}[1]{\modmem_{#1}}
 \providecommand{\addcompf}[2]{{\addcomp{#1}\paren{#2}}}
 \providecommand{\eaddcomp}[1]{\emodmem_{#1}}

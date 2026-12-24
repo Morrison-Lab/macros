@@ -1272,6 +1272,7 @@ macros,symbol,interpretation
 \sparen,\sparen{a},fixed-size parentheses around argument
 \spec,\spec,"specificity of a diagnostic test, the same quantity as \TNR (prints spec, upright)"
 \sq,\sq,square superscript ² (postfix)
+\sqerrlossf,\sqerrlossf{a}{b},"squared-error loss of the prediction #1 against the outcome #2, with the factor one half (prints \frac{1}{2}\paren{#1 - #2}^{2})"
 \sqf,\sqf{a},square of argument (·)²
 \sqprederr,\sqprederr,"squared prediction error, the square of \prederr (prints \sqf{\prederr})"
 \sqprederrf,\sqprederrf{a},squared prediction error of the predictor in the argument (prints \sqf{\prederrf{·}})
@@ -1439,6 +1440,7 @@ macros,symbol,interpretation
 \vNoise,\vNoise,a vector of noise random variables (prints \vecf{\Noise})
 \vnoise,\vnoise,a vector of realized noise values (prints \vecf{\noise})
 \vone,\vone,vector of ones
+\vonehot,\vonehot{a},one-hot vector for the class or position given as the argument: the standard basis vector with a 1 in that entry and 0 elsewhere (prints \vecf{e} with the argument as subscript)
 \voutputgate,\voutputgate,output gate vector of a long short-term memory layer (prints \vecf{o})
 \vOutvar,\vOutvar,random vector of outcomes (prints Y̰)
 \voutvar,\voutvar,vector of observed outcomes (prints y̰)
@@ -1470,7 +1472,7 @@ macros,symbol,interpretation
 \vY,\vY,uppercase outcome vector Y (Y̰)
 \vy,\vy,outcome vector y (y̰)
 \vZ,\vZ,random vector Z (Z̰)
-\vz \vbasept,\vz,vector z (z̰); or the point at which a Taylor expansion is taken or a derivative is evaluated (prints \vecf{z})
+\vz \vbasept \vpreact,\vz,"vector z (z̰); or the point at which a Taylor expansion is taken or a derivative is evaluated (prints \vecf{z}); or pre-activation vector of a neural network layer, the weighted inputs plus the bias before the activation function is applied (prints \vecf{z})"
 \vzero,\vzero,zero vector
 \walkedge,\walkedge{a},"edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)"
 \walkvertex,\walkvertex{a},"vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)"
