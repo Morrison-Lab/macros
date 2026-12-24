@@ -142,10 +142,20 @@ and a group or class goes in a subscript, as in $\FPR_a$.
 Upright letters keep the abbreviation from reading as a product of three variables (see [Italic and upright](#sec-italic-upright)).
 Other sources call the true positive rate recall or sensitivity, written $R$,
 and the true negative rate specificity.
-We keep the abbreviation, because $R$ with a hat already names both the empirical risk $\emprisk$ and the Gelman-Rubin diagnostic $\eR$.
+Pages about diagnostic tests use those two names,
+so there we denote $\TPR$ by $\sens$ and $\TNR$ by $\spec$, from the macros `\sens` and `\spec`.
+Use one pair of names on a page, not both.
+Elsewhere we keep the abbreviation $\TPR$ rather than $R$,
+because $R$ with a hat already names both the empirical risk $\emprisk$ and the Gelman-Rubin diagnostic $\eR$.
 Other sources also write the false positive and false negative rates as $\alpha$ and $\beta$, the type I and type II error rates of a test,
 or as one minus the specificity and one minus the sensitivity,
 and call the positive predictive value precision.
+
+We denote the negative predictive value by $\NPV$ and the number needed to evaluate by $\NNE$,
+from the macros `\NPV` and `\NNE`.
+The number needed to evaluate is the reciprocal of $\PPV$.
+It gets its own symbol,
+because it answers a different question: how many patients with a positive result to evaluate for each one who has the condition.
 
 We write $\negclass$ rather than $\neg \posclass$ for the negative class or a negative test result because $\neg$ is the operator for the complement of an event or the negation of a statement,
 and $\posclass$ and $\negclass$ are paired sign symbols.
