@@ -1342,6 +1342,9 @@ Both macros take the class as their first argument, as `\classdens` and `\classd
 We name the macros for their role, and `\discrim` is not `\disc`, which names a GAN's discriminator.
 Before these macros, the discriminant analysis pages of the lds notes wrote $\delta_k(\vx)$ by hand ([macros#573](https://github.com/Morrison-Lab/macros/issues/573)), and the macros print the same symbol.
 
+ISL and ESL write the discriminant function as $\delta_k(x)$ too [@james2021islr, Section 4.4.1, p. 143, Equation 4.18; @hastie2009esl, Section 4.3, p. 109, Equation 4.10].
+ISL writes its estimate, with the class prior, the class means and the variance replaced by estimates, as $\hat\delta_k(x)$ [@james2021islr, Section 4.4.1, p. 144, Equation 4.22].
+
 ## The true mean function and its conditional form {#sec-true-mean-function}
 
 The true mean function gives the population mean of the outcome $\Outvar$ at each value $x$ of the predictor.
