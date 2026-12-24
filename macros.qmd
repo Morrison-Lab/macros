@@ -1716,6 +1716,10 @@
 \providecommand{\divergencef}[2]{{\divergence\paren{#1 \,\Vert\, #2}}}
 \def\jsdiv{{D_{\mathrm{JS}}}}
 \providecommand{\jsdivf}[2]{{\jsdiv\paren{#1 \,\Vert\, #2}}}
+\def\renyidiv{D}
+\providecommand{\renyidivf}[3]{{\renyidiv_{#1}\paren{#2 \,\Vert\, #3}}}
+\def\bregdiv{D}
+\providecommand{\bregdivf}[3]{{\bregdiv_{#1}\paren{#2, #3}}}
 \def\tvdist{{d_{\mathrm{TV}}}}
 \providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
 \def\hyptest{\Psi}
@@ -1940,6 +1944,13 @@
 \def\horizfilter{{K_{\mathrm{horiz}}}}
 \def\genfn{g}
 \providecommand{\genfnf}[1]{{\genfn\paren{#1}}}
+\def\antideriv{G}
+\providecommand{\antiderivf}[1]{{\antideriv\paren{#1}}}
+\def\realvar{x}
+\def\fwdstep{h}
+\providecommand{\fwddiffop}[1]{{\change_{#1}}}
+\providecommand{\fwddiff}[3]{{\fwddiffop{#3} #1\paren{#2}}}
+\providecommand{\diffquot}[3]{{\frac{#1\paren{#2 + #3} - #1\paren{#2}}{#3}}}
 \def\imagunit{i}
 \def\cplxvar{z}
 \def\reterm{a}
@@ -1953,9 +1964,28 @@
 \providecommand{\charpoly}[1]{{\chi_{#1}}}
 \providecommand{\charpolyf}[2]{{\charpoly{#1}\paren{#2}}}
 \def\genmat{\matr{A}}
+\def\linrhs{\vecf{b}}
+\def\lssol{\hat{\vx}}
 \def\rotmat{\matr{R}}
 \def\eigvec{\vecf{v}}
 \def\eigvecmat{\matr{Q}}
+\def\genmatb{\matr{B}}
+\def\genmatc{\matr{C}}
+\def\genmatd{\matr{D}}
+\def\matorder{n}
+\def\matorderb{p}
+\providecommand{\genent}[2]{{a_{#1 #2}}}
+\providecommand{\genentb}[2]{{b_{#1 #2}}}
+\providecommand{\genentc}[2]{{c_{#1 #2}}}
+\providecommand{\genentd}[2]{{d_{#1 #2}}}
+\def\rowidx{i}
+\def\colidx{j}
+\def\rowidxalt{r}
+\def\colidxalt{s}
+\def\sumidxinner{l}
+\def\eigvalb{\mu}
+\def\Eigvalsb{\matr{M}}
+\def\eigvecmatb{\matr{R}}
 \def\svdleft{\matr{U}}
 \def\svdmid{\matr{D}}
 \def\svdright{\matr{V}}
