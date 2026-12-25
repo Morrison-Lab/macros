@@ -7248,8 +7248,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\latent\)</span></td>
-<td style="text-align: left;"><code>\latent \cplxvar \stdgauss \updategate</code></td>
-<td style="text-align: left;">a scalar latent variable, such as one entry of a variational autoencoder’s code (prints z); or a generic complex number, as in the input of a complex polynomial (prints z); or a value of a standard Gaussian random variable (prints z); or value of one coordinate of the update gate of a gated recurrent unit (prints z)</td>
+<td style="text-align: left;"><code>\latent \preact \cplxvar \stdgauss \updategate</code></td>
+<td style="text-align: left;">a scalar latent variable, such as one entry of a variational autoencoder’s code (prints z); or pre-activation of one unit of a neural network: its weighted inputs plus its bias, before the activation function is applied (prints z); or a generic complex number, as in the input of a complex polynomial (prints z); or a value of a standard Gaussian random variable (prints z); or value of one coordinate of the update gate of a gated recurrent unit (prints z)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\layernorm\)</span></td>
@@ -8332,1754 +8332,1764 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">positive predictive value as a function of its argument, such as the prevalence (prints <code>\PPV\paren{#1}</code>)</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\preactof{a}\)</span></td>
+<td style="text-align: left;"><code>\preactof</code></td>
+<td style="text-align: left;">pre-activation of one unit for the example or unit given as the argument (prints <code>\preact</code> with the argument as subscript)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predbar\)</span></td>
 <td style="text-align: left;"><code>\predbar</code></td>
 <td style="text-align: left;">sample mean of the predictor values (prints <code>\bar{\predvar}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prederr\)</span></td>
 <td style="text-align: left;"><code>\prederr</code></td>
 <td style="text-align: left;">prediction error of the prediction <code>\eoutvar</code>, predicted minus observed outcome (prints <code>\prederrf{\eoutvar}</code>); same meaning as <code>\esterr{\predval}{\Outvar}</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prederri{a}\)</span></td>
 <td style="text-align: left;"><code>\prederri</code></td>
 <td style="text-align: left;">prediction error of observation i, its prediction minus its observed outcome (prints <code>\prederrif{i}{\eoutvar}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prederrif{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\prederrif</code></td>
 <td style="text-align: left;">prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol <code>\errsym</code> with the index as its subscript, followed by the predictor in parentheses)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predfam\)</span></td>
 <td style="text-align: left;"><code>\predfam</code></td>
 <td style="text-align: left;">prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is <code>\predfn</code>, a fitted member is <code>\epredfn</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\predfamof{a}\)</span></td>
 <td style="text-align: left;"><code>\predfamof</code></td>
 <td style="text-align: left;">prediction function family with its label as the subscript, Y-script with the label below</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predfnf{a}\)</span></td>
 <td style="text-align: left;"><code>\predfnf</code></td>
 <td style="text-align: left;">prediction function applied to the argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Predspace\)</span></td>
 <td style="text-align: left;"><code>\Predspace</code></td>
 <td style="text-align: left;">set of possible predictions, through <code>\est</code> (prints a hat over a Fraktur Y)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predvalf{a}\)</span></td>
 <td style="text-align: left;"><code>\predvalf</code></td>
 <td style="text-align: left;">prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints <code>\fitted\paren{x}</code>, the fitted prediction function applied to x; unlike <code>\predval</code>, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike <code>\epredfnf</code>, which applies any estimated prediction function, it is fixed to the training-set fit)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\predvari\)</span></td>
 <td style="text-align: left;"><code>\predvari</code></td>
 <td style="text-align: left;">predictor value of the i-th observation (prints <code>\predvar_{\iobs}</code>); <code>\predvari^2</code> prints its square</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\preimage{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\preimage</code></td>
 <td style="text-align: left;">preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\preorder\)</span></td>
 <td style="text-align: left;"><code>\preorder</code></td>
 <td style="text-align: left;">preorder traversal function of a binary tree, prints preorder in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\preorderf{a}\)</span></td>
 <td style="text-align: left;"><code>\preorderf</code></td>
 <td style="text-align: left;">preorder traversal of the binary tree T: the list of its labels with the root first, then the left subtree, then the right subtree, prints <code>\preorder\paren{T}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prev\)</span></td>
 <td style="text-align: left;"><code>\prev \prob \risk \probs \circconst \classprior \prevalence \stationary</code></td>
 <td style="text-align: left;">prevalence symbol π (used as the subscript for <code>\prevratio</code>); or probability symbol π; or risk symbol π (used as the subscript for <code>\riskratio</code>); or the circle constant, the ratio of a circle’s circumference to its diameter (prints <code>\pi</code>); or class prior: the probability that an observation belongs to a class before we see its predictors; write <code>\classprior_k</code> for class k (prints <code>\pi</code>); or the prevalence of the positive class (prints <code>\pi</code>); or the stationary distribution of a Markov chain (prints <code>\pi</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prevfactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\prevfactorf</code></td>
 <td style="text-align: left;">prevalence factor function θ_π(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prevratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\prevratiof</code></td>
 <td style="text-align: left;">prevalence ratio function ϙ_π(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Prf{a}\)</span></td>
 <td style="text-align: left;"><code>\Prf</code></td>
 <td style="text-align: left;">Pr(·) probability expression</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pRMSE{a}\)</span></td>
 <td style="text-align: left;"><code>\pRMSE</code></td>
 <td style="text-align: left;">population root mean squared error pRMSE(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pRMSEf{a}\)</span></td>
 <td style="text-align: left;"><code>\pRMSEf</code></td>
 <td style="text-align: left;">population root mean squared error pRMSE(·) applied to argument (alias for <code>\pRMSE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pRMSEt\)</span></td>
 <td style="text-align: left;"><code>\pRMSEt</code></td>
 <td style="text-align: left;">population root mean squared error operator pRMSE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\probit\)</span></td>
 <td style="text-align: left;"><code>\probit</code></td>
 <td style="text-align: left;">probit link function</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\probst\)</span></td>
 <td style="text-align: left;"><code>\probst</code></td>
 <td style="text-align: left;">probs operator label</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\probt\)</span></td>
 <td style="text-align: left;"><code>\probt</code></td>
 <td style="text-align: left;">prob operator label</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prodin\)</span></td>
 <td style="text-align: left;"><code>\prodin</code></td>
 <td style="text-align: left;">product over i from 1 to n</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prodinf{a}\)</span></td>
 <td style="text-align: left;"><code>\prodinf</code></td>
 <td style="text-align: left;">product over i from 1 to n of the argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prodto{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\prodto</code></td>
 <td style="text-align: left;">product over the first argument from 1 to the second (prints <code>\prod_{s=1}^{t}</code> for <code>\prodto{s}{t}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\projmapf{a}\)</span></td>
 <td style="text-align: left;"><code>\projmapf</code></td>
 <td style="text-align: left;">linear projection map applied to its argument (prints <code>\projmap\paren{#1}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prr\)</span></td>
 <td style="text-align: left;"><code>\prr \prevratio</code></td>
 <td style="text-align: left;">prevalence ratio ϙ_π (ratio symbol with prevalence subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prrf{a}\)</span></td>
 <td style="text-align: left;"><code>\prrf</code></td>
 <td style="text-align: left;">prevalence ratio function (alias for <code>\prevratiof</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Prunder{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\Prunder</code></td>
 <td style="text-align: left;">probability of an event when the distribution is indexed by the first argument, such as a parameter or a distribution, <code>\Prunder{\theta}{A}</code> (prints Pr_θ(A))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pt{a}\)</span></td>
 <td style="text-align: left;"><code>\pt</code></td>
 <td style="text-align: left;">parenthesized transpose (x)′</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\purple{a}\)</span></td>
 <td style="text-align: left;"><code>\purple</code></td>
 <td style="text-align: left;">typeset argument in purple</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\PVE\)</span></td>
 <td style="text-align: left;"><code>\PVE</code></td>
 <td style="text-align: left;">proportion of variance explained; write <code>\PVE_m</code> for principal component m (prints PVE in upright type)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\py{a}\)</span></td>
 <td style="text-align: left;"><code>\py</code></td>
 <td style="text-align: left;">potential outcome Y_a (shorthand for <code>\potout</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Q\)</span></td>
 <td style="text-align: left;"><code>\Q \quantile</code></td>
 <td style="text-align: left;">quantile function symbol Q</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Qf{a}\)</span></td>
 <td style="text-align: left;"><code>\Qf</code></td>
 <td style="text-align: left;">quantile function Q(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\qform{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\qform</code></td>
 <td style="text-align: left;">quadratic form of a matrix M in a vector x: x′Mx, written <code>\qform{M}{x}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\quadmat\)</span></td>
 <td style="text-align: left;"><code>\quadmat</code></td>
 <td style="text-align: left;">the symmetric matrix of a quadratic function that an optimization problem minimizes, whose value at <code>\vx</code> is <code>\tfrac{1}{2}\qform{\quadmat}{\vx}</code> - <code>\dprod{\vconst}{\vx}</code> (prints bold S)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\quadmodelf{a}\)</span></td>
 <td style="text-align: left;"><code>\quadmodelf</code></td>
 <td style="text-align: left;">quadratic model evaluated at a step; takes the step (prints <code>\quadmodel\paren{#1}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\quantilef{a}\)</span></td>
 <td style="text-align: left;"><code>\quantilef</code></td>
 <td style="text-align: left;">quantile function applied to argument (alias for <code>\Qf</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\radcomp{a}\)</span></td>
 <td style="text-align: left;"><code>\radcomp</code></td>
 <td style="text-align: left;">Rademacher complexity of a set of functions for #1 observations (prints Fraktur R with subscript #1)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\randsign{a}\)</span></td>
 <td style="text-align: left;"><code>\randsign</code></td>
 <td style="text-align: left;">random sign with index #1, equal to 1 or -1 with probability 1/2 each (prints <code>\varepsilon_{#1}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rangef{a}\)</span></td>
 <td style="text-align: left;"><code>\rangef</code></td>
 <td style="text-align: left;">range of a function ℛ(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rank\)</span></td>
 <td style="text-align: left;"><code>\rank</code></td>
 <td style="text-align: left;">matrix rank operator (rank)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rankf{a}\)</span></td>
 <td style="text-align: left;"><code>\rankf</code></td>
 <td style="text-align: left;">matrix rank applied to argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rarity\)</span></td>
 <td style="text-align: left;"><code>\rarity</code></td>
 <td style="text-align: left;">rarity symbol r</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rarityf{a}\)</span></td>
 <td style="text-align: left;"><code>\rarityf</code></td>
 <td style="text-align: left;">rarity of an outcome, the reciprocal of its probability, r(x) = 1/P(X=x)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rarityunderf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\rarityunderf</code></td>
 <td style="text-align: left;">rarity of an outcome under a named distribution, r_q(x) = 1/q(x)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rate\)</span></td>
 <td style="text-align: left;"><code>\rate</code></td>
 <td style="text-align: left;">rate symbol λ</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\ratefactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\ratefactorf</code></td>
 <td style="text-align: left;">rate factor function θ_λ(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rater\)</span></td>
 <td style="text-align: left;"><code>\rater \rrate \rateratio</code></td>
 <td style="text-align: left;">rate ratio ϙ_λ (ratio symbol with rate subscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rateratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\rateratiof</code></td>
 <td style="text-align: left;">rate ratio function ϙ_λ(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\raterf{a}\)</span></td>
 <td style="text-align: left;"><code>\raterf \rratef</code></td>
 <td style="text-align: left;">rate ratio function (alias for <code>\rateratiof</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Ratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\Ratiof</code></td>
 <td style="text-align: left;">capital ratio function Ϙ(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\ratiof</code></td>
 <td style="text-align: left;">generic ratio function ϙ(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\RD\)</span></td>
 <td style="text-align: left;"><code>\RD</code></td>
 <td style="text-align: left;">risk difference label RD</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\red{a}\)</span></td>
 <td style="text-align: left;"><code>\red</code></td>
 <td style="text-align: left;">typeset argument in red</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\regbetasum\)</span></td>
 <td style="text-align: left;"><code>\regbetasum</code></td>
 <td style="text-align: left;">expanded regression sum β₁x₁+⋯+βₚxₚ</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Regcoef\)</span></td>
 <td style="text-align: left;"><code>\Regcoef \ballsym \brierscore \infobudget</code></td>
 <td style="text-align: left;">uppercase regression coefficient symbol B (italic, because a coefficient is a variable); or open ball symbol B; or the Brier score, without its arguments (prints B); or upper bound on the information that one message has about its observation (prints B)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\reglincomb\)</span></td>
 <td style="text-align: left;"><code>\reglincomb</code></td>
 <td style="text-align: left;">regression linear combination x̰·β̰</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\regret\)</span></td>
 <td style="text-align: left;"><code>\regret</code></td>
 <td style="text-align: left;">regret operator: a total loss minus the least total loss of the experts (prints Reg, upright)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\regretf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\regretf</code></td>
 <td style="text-align: left;">regret of the forecaster in the first argument on the sequence in the second (prints Reg(q, y))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\relates{a}{b}{c}\)</span></td>
 <td style="text-align: left;"><code>\relates</code></td>
 <td style="text-align: left;">relation statement: <code>\relates{R}{a}{b}</code> means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\relu\)</span></td>
 <td style="text-align: left;"><code>\relu</code></td>
 <td style="text-align: left;">rectified linear unit function symbol (prints ReLU)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\reluf{a}\)</span></td>
 <td style="text-align: left;"><code>\reluf</code></td>
 <td style="text-align: left;">rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\remainderf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\remainderf</code></td>
 <td style="text-align: left;">remainder of the first argument on division by the second: <code>\remainderf{a}{n}</code> is a mod n (prints a <code>\bmod</code> n)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\renyidivf{a}{b}{c}\)</span></td>
 <td style="text-align: left;"><code>\renyidivf</code></td>
 <td style="text-align: left;">Rényi divergence of the given order of the third argument from the second, D_α(p ‖ q)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\renyientropyf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\renyientropyf</code></td>
 <td style="text-align: left;">Rényi entropy of the given order of a random variable, H_α(X)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Resid\)</span></td>
 <td style="text-align: left;"><code>\Resid \resid \Residual \residual</code></td>
 <td style="text-align: left;">residual symbol ε̂: the estimate of the noise <code>\Noise</code> (via <code>\est</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\residv\)</span></td>
 <td style="text-align: left;"><code>\residv</code></td>
 <td style="text-align: left;">residual vector ε̰̂</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\resvarf{a}\)</span></td>
 <td style="text-align: left;"><code>\resvarf</code></td>
 <td style="text-align: left;">residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints <code>\ssqf{x}</code>; the pointwise form of <code>\resvar</code>, for noise whose variance changes with the input)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\reterm\)</span></td>
 <td style="text-align: left;"><code>\reterm \trtvar \groupvar</code></td>
 <td style="text-align: left;">real part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints a); or treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event <code>\Groupvar</code> = <code>\groupvar</code> that an individual belongs to that group (prints a)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rfac\)</span></td>
 <td style="text-align: left;"><code>\rfac \hidval \fwdstep \cutheight \imgheight \treeheight \basemeasure</code></td>
 <td style="text-align: left;">the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rfacf{a}\)</span></td>
 <td style="text-align: left;"><code>\rfacf</code></td>
 <td style="text-align: left;">the parameter-free factor evaluated at a sample, <code>\rfacf{\vx}</code> (prints h(x))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\riskfactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\riskfactorf</code></td>
 <td style="text-align: left;">risk factor function θ_π(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\riskr\)</span></td>
 <td style="text-align: left;"><code>\riskr \rrisk \riskratio</code></td>
 <td style="text-align: left;">risk ratio ϙ_π (ratio symbol with risk subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\riskratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\riskratiof</code></td>
 <td style="text-align: left;">risk ratio function ϙ_π(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\riskrf{a}\)</span></td>
 <td style="text-align: left;"><code>\riskrf \rriskf</code></td>
 <td style="text-align: left;">risk ratio function (alias for <code>\riskratiof</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\risksetf{a}\)</span></td>
 <td style="text-align: left;"><code>\risksetf</code></td>
 <td style="text-align: left;">risk set at time t: ℛ(t)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\riskt\)</span></td>
 <td style="text-align: left;"><code>\riskt</code></td>
 <td style="text-align: left;">risk operator label</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\RMSE{a}\)</span></td>
 <td style="text-align: left;"><code>\RMSE \rmselr</code></td>
 <td style="text-align: left;">root mean squared error RMSE(·) applied to argument; or root mean squared error function RMSE(·), counterpart of <code>\mselr</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\RMSEf{a}\)</span></td>
 <td style="text-align: left;"><code>\RMSEf</code></td>
 <td style="text-align: left;">root mean squared error RMSE(·) applied to argument (alias for <code>\RMSE</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\RMSEt\)</span></td>
 <td style="text-align: left;"><code>\RMSEt</code></td>
 <td style="text-align: left;">root mean squared error operator RMSE</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\ror\)</span></td>
 <td style="text-align: left;"><code>\ror</code></td>
 <td style="text-align: left;">odds ratio ϙ_ω (ratio symbol with odds subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rotmat\)</span></td>
 <td style="text-align: left;"><code>\rotmat \eigvecmatb</code></td>
 <td style="text-align: left;">a rotation matrix (prints bold R); or an orthogonal matrix whose columns are eigenvectors of a second matrix, beside <code>\eigvecmat</code> for the first (prints bold R)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rowcov\)</span></td>
 <td style="text-align: left;"><code>\rowcov \svdleft</code></td>
 <td style="text-align: left;">the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U); or the left orthogonal matrix of a singular value decomposition; its columns are the left singular vectors (prints bold U)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\RR\)</span></td>
 <td style="text-align: left;"><code>\RR</code></td>
 <td style="text-align: left;">risk ratio label RR</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\RSS\)</span></td>
 <td style="text-align: left;"><code>\RSS</code></td>
 <td style="text-align: left;">residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rsurv\)</span></td>
 <td style="text-align: left;"><code>\rsurv \survr \survratio</code></td>
 <td style="text-align: left;">survival ratio ϙ_S (ratio symbol with survival subscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\rsurvf{a}\)</span></td>
 <td style="text-align: left;"><code>\rsurvf \survrf</code></td>
 <td style="text-align: left;">survival ratio function (alias for <code>\survratiof</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rvar\)</span></td>
 <td style="text-align: left;"><code>\rvar \decvar \hcoord \predvar \realvar \setelem</code></td>
 <td style="text-align: left;">a generic value of a random variable in probability expressions (prints x); or the decision variable of an optimization problem: the quantity chosen to minimize or maximize the objective; with a coordinate index as its subscript, one entry of the vector of decision variables (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic real number that a function in a calculus or algebra example takes as input (prints x); or a generic element of a set (prints x)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Rvar\)</span></td>
 <td style="text-align: left;"><code>\Rvar \Predvar</code></td>
 <td style="text-align: left;">a generic random variable in probability expressions (prints X); or predictor variable, random variable (prints X)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\rvarbar\)</span></td>
 <td style="text-align: left;"><code>\rvarbar</code></td>
 <td style="text-align: left;">sample mean of a generic variable (prints <code>\bar{\rvar}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\s\)</span></td>
 <td style="text-align: left;"><code>\s \gs \sdpar \singval \bandwidth</code></td>
 <td style="text-align: left;">Greek letter sigma (σ); or a standard-deviation parameter (prints <code>\sigma</code>); or a singular value (prints <code>\sigma</code>); or a kernel bandwidth (prints <code>\sigma</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\S\)</span></td>
 <td style="text-align: left;"><code>\S \Surv \surv \Surprisal</code></td>
 <td style="text-align: left;">survival function symbol S; or surprisal symbol S for a value of a discrete random variable (prints <code>\distop{S}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\salg\)</span></td>
 <td style="text-align: left;"><code>\salg \scrS \salgS \sigmaalg \sigmaalgebra</code></td>
 <td style="text-align: left;">sigma-algebra on S symbol 𝒮; or script S symbol 𝒮</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\samplemean{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\samplemean</code></td>
 <td style="text-align: left;">sample mean of n random variables, X̄_n (arguments: the variable and the sample size)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\satdeviance\)</span></td>
 <td style="text-align: left;"><code>\satdeviance</code></td>
 <td style="text-align: left;">deviance relative to the saturated model: twice the difference between the saturated model’s and the fitted model’s maximized log-likelihoods</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\satllik\)</span></td>
 <td style="text-align: left;"><code>\satllik</code></td>
 <td style="text-align: left;">maximized log-likelihood of the saturated model</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sb{a}\)</span></td>
 <td style="text-align: left;"><code>\sb</code></td>
 <td style="text-align: left;">auto-sized square brackets around argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sbmat{a}\)</span></td>
 <td style="text-align: left;"><code>\sbmat</code></td>
 <td style="text-align: left;">matrix formatted with square brackets (bmatrix)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\schedfrac\)</span></td>
 <td style="text-align: left;"><code>\schedfrac</code></td>
 <td style="text-align: left;">the fraction of a learning-rate schedule that has elapsed (prints <code>\zeta</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sciid\)</span></td>
 <td style="text-align: left;"><code>\sciid</code></td>
 <td style="text-align: left;">c.i.i.d. distributed relation</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\score\)</span></td>
 <td style="text-align: left;"><code>\score</code></td>
 <td style="text-align: left;">score function ℓ′</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\scoreexpf\)</span></td>
 <td style="text-align: left;"><code>\scoreexpf</code></td>
 <td style="text-align: left;">score function for exponential family</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\scoref{a}\)</span></td>
 <td style="text-align: left;"><code>\scoref</code></td>
 <td style="text-align: left;">score function ℓ′(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\scorei\)</span></td>
 <td style="text-align: left;"><code>\scorei \scorevi</code></td>
 <td style="text-align: left;">per-observation score vector ℓ′_i</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\scorev\)</span></td>
 <td style="text-align: left;"><code>\scorev</code></td>
 <td style="text-align: left;">score vector</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\scrA\)</span></td>
 <td style="text-align: left;"><code>\scrA</code></td>
 <td style="text-align: left;">script A symbol 𝒜</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\scrB\)</span></td>
 <td style="text-align: left;"><code>\scrB \Borel \borel \borelalg</code></td>
 <td style="text-align: left;">script B symbol ℬ; or Borel sigma-algebra symbol ℬ</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\scrF\)</span></td>
 <td style="text-align: left;"><code>\scrF \events \eventspace</code></td>
 <td style="text-align: left;">script F symbol ℱ; or event space / events sigma-algebra symbol ℱ</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\scrT\)</span></td>
 <td style="text-align: left;"><code>\scrT \salgT</code></td>
 <td style="text-align: left;">script T symbol 𝒯; or sigma-algebra on T symbol 𝒯</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\SD{a}\)</span></td>
 <td style="text-align: left;"><code>\SD</code></td>
 <td style="text-align: left;">standard deviation function SD(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sd{a}\)</span></td>
 <td style="text-align: left;"><code>\sd</code></td>
 <td style="text-align: left;">standard deviation function sd(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\SDf{a}\)</span></td>
 <td style="text-align: left;"><code>\SDf</code></td>
 <td style="text-align: left;">standard deviation function (alias for <code>\SD</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sdprod{a}\)</span></td>
 <td style="text-align: left;"><code>\sdprod</code></td>
 <td style="text-align: left;">self dot product x·x</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sdprodf{a}\)</span></td>
 <td style="text-align: left;"><code>\sdprodf</code></td>
 <td style="text-align: left;">self dot product (alias for <code>\sdprod</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\SE{a}\)</span></td>
 <td style="text-align: left;"><code>\SE</code></td>
 <td style="text-align: left;">standard error function SE(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\se{a}\)</span></td>
 <td style="text-align: left;"><code>\se</code></td>
 <td style="text-align: left;">standard error function se(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\seed\)</span></td>
 <td style="text-align: left;"><code>\seed</code></td>
 <td style="text-align: left;">random seed that starts a pseudorandom number generator (prints <code>\mathfrak{s}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\SEf{a}\)</span></td>
 <td style="text-align: left;"><code>\SEf</code></td>
 <td style="text-align: left;">standard error function (alias for <code>\SE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sef{a}\)</span></td>
 <td style="text-align: left;"><code>\sef</code></td>
 <td style="text-align: left;">standard error function (alias for <code>\se</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\selcand\)</span></td>
 <td style="text-align: left;"><code>\selcand</code></td>
 <td style="text-align: left;">candidate model that a model search selects (prints <code>\hat{\icand}</code>, the candidate model with a hat because the search estimates it from the data)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sens\)</span></td>
 <td style="text-align: left;"><code>\sens</code></td>
 <td style="text-align: left;">sensitivity of a diagnostic test, the same quantity as <code>\TPR</code> (prints sens, upright)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\seq{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\seq</code></td>
 <td style="text-align: left;">sequence (colon range) from first to second argument, e.g.&nbsp;1:n</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\set{a}\)</span></td>
 <td style="text-align: left;"><code>\set</code></td>
 <td style="text-align: left;">set notation {·}</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\setbuild{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\setbuild</code></td>
 <td style="text-align: left;">set-builder notation: the set of elements satisfying a condition, {condition : property}</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\setcomp{a}\)</span></td>
 <td style="text-align: left;"><code>\setcomp</code></td>
 <td style="text-align: left;">complement of a set in its universal set (prints A^{c})</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\setdiff{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\setdiff</code></td>
 <td style="text-align: left;">set difference A &nbsp;B: the elements of A that are not in B</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\setdiffop\)</span></td>
 <td style="text-align: left;"><code>\setdiffop</code></td>
 <td style="text-align: left;">set difference operator alone, for naming the operation (prints <code>\setminus</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\SEtilde{a}\)</span></td>
 <td style="text-align: left;"><code>\SEtilde</code></td>
 <td style="text-align: left;">standard error with tilde applied to argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\SEtildef{a}\)</span></td>
 <td style="text-align: left;"><code>\SEtildef</code></td>
 <td style="text-align: left;">standard error with tilde applied to argument (alias for <code>\SEtilde</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\SEtildet\)</span></td>
 <td style="text-align: left;"><code>\SEtildet</code></td>
 <td style="text-align: left;">standard error operator with tilde</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\setrulef{a}\)</span></td>
 <td style="text-align: left;"><code>\setrulef</code></td>
 <td style="text-align: left;">the element that the rule builds from a parameter value (prints <code>\setrule</code> followed by its argument in parentheses)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\settestf{a}\)</span></td>
 <td style="text-align: left;"><code>\settestf</code></td>
 <td style="text-align: left;">the test applied to an element, true or false (prints <code>\settest</code> followed by its argument in parentheses)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Sf{a}\)</span></td>
 <td style="text-align: left;"><code>\Sf</code></td>
 <td style="text-align: left;">survival function S(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sfacf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\sfacf</code></td>
 <td style="text-align: left;">the statistic factor evaluated at a statistic value and a parameter, <code>\sfacf{t}{\param}</code> (prints g(t ; <code>\theta</code>))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\shtarkov{a}\)</span></td>
 <td style="text-align: left;"><code>\shtarkov</code></td>
 <td style="text-align: left;">Shtarkov sum: the largest probabilities of the sequences of the length in the argument, added over the sequences (prints C_n)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sigmoidf{a}\)</span></td>
 <td style="text-align: left;"><code>\sigmoidf</code></td>
 <td style="text-align: left;">logistic (sigmoid) function applied to its argument, expit(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sign\)</span></td>
 <td style="text-align: left;"><code>\sign \signt</code></td>
 <td style="text-align: left;">sign operator symbol</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\signcost\)</span></td>
 <td style="text-align: left;"><code>\signcost</code></td>
 <td style="text-align: left;">cost of the wrong sign under a margin loss, without its argument (prints <code>\Delta_\varphi</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\signcostf{a}\)</span></td>
 <td style="text-align: left;"><code>\signcostf</code></td>
 <td style="text-align: left;">cost of the wrong sign: how much larger the least conditional risk gets when the prediction must have the wrong sign, for the difference in the argument between the two probabilities (prints <code>\Delta_\varphi</code>(<code>\delta</code>))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\signf{a}\)</span></td>
 <td style="text-align: left;"><code>\signf</code></td>
 <td style="text-align: left;">sign function sign{·}</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\signoutvar\)</span></td>
 <td style="text-align: left;"><code>\signoutvar</code></td>
 <td style="text-align: left;">binary outcome coded -1 or +1, 2y - 1 for a 0/1 outcome y (prints a tilde over y)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\siid\)</span></td>
 <td style="text-align: left;"><code>\siid \simiid \distiid</code></td>
 <td style="text-align: left;">i.i.d. distributed relation</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\simind\)</span></td>
 <td style="text-align: left;"><code>\simind</code></td>
 <td style="text-align: left;">independently distributed relation</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sinf{a}\)</span></td>
 <td style="text-align: left;"><code>\sinf</code></td>
 <td style="text-align: left;">sine function applied to its argument, sin(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\singletree\)</span></td>
 <td style="text-align: left;"><code>\singletree</code></td>
 <td style="text-align: left;">function that builds the binary tree with one vertex from that vertex’s label, prints single in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\singletreef{a}\)</span></td>
 <td style="text-align: left;"><code>\singletreef</code></td>
 <td style="text-align: left;">binary tree whose only vertex is its root, labeled x, prints <code>\singletree\paren{x}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\siprod{a}\)</span></td>
 <td style="text-align: left;"><code>\siprod</code></td>
 <td style="text-align: left;">self inner product ⟨x, x⟩</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sipw\)</span></td>
 <td style="text-align: left;"><code>\sipw</code></td>
 <td style="text-align: left;">a stabilized inverse probability weight: the marginal probability of the observed exposure times <code>\ipw</code> (prints <code>\tilde{\ipw}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\size\)</span></td>
 <td style="text-align: left;"><code>\size</code></td>
 <td style="text-align: left;">size function of a binary tree (number of vertices), for several trees or a recursive definition; <code>\treesize</code> is the number of vertices of one tree in context (prints size in upright type)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sizef{a}\)</span></td>
 <td style="text-align: left;"><code>\sizef</code></td>
 <td style="text-align: left;">size of the binary tree T: the number of its vertices, prints <code>\size\paren{T}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\slack\)</span></td>
 <td style="text-align: left;"><code>\slack \ciradsym</code></td>
 <td style="text-align: left;">an SVM slack variable (prints <code>\xi</code>); or confidence interval radius symbol (ξ)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sMAE{a}\)</span></td>
 <td style="text-align: left;"><code>\sMAE</code></td>
 <td style="text-align: left;">sample mean absolute error sMAE(·) applied to argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sMAEf{a}\)</span></td>
 <td style="text-align: left;"><code>\sMAEf</code></td>
 <td style="text-align: left;">sample mean absolute error sMAE(·) applied to argument (alias for <code>\sMAE</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sMAEt\)</span></td>
 <td style="text-align: left;"><code>\sMAEt</code></td>
 <td style="text-align: left;">sample mean absolute error operator sMAE, the estimator of pMAE (no hat form is needed)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\smean{a}\)</span></td>
 <td style="text-align: left;"><code>\smean</code></td>
 <td style="text-align: left;">sample mean of the quantity in the argument, a bar over it (prints a bar over its argument)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\smeandev\)</span></td>
 <td style="text-align: left;"><code>\smeandev</code></td>
 <td style="text-align: left;">deviation of the sample mean, the sample mean of the deviations (prints <code>\smean{\deviation}</code>, 𝕕 with a bar)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sMSE{a}\)</span></td>
 <td style="text-align: left;"><code>\sMSE</code></td>
 <td style="text-align: left;">sample mean squared error sMSE(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sMSEf{a}\)</span></td>
 <td style="text-align: left;"><code>\sMSEf</code></td>
 <td style="text-align: left;">sample mean squared error sMSE(·) applied to argument (alias for <code>\sMSE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sMSEt\)</span></td>
 <td style="text-align: left;"><code>\sMSEt</code></td>
 <td style="text-align: left;">sample mean squared error operator sMSE, the estimator of pMSE (no hat form is needed)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\softmax\)</span></td>
 <td style="text-align: left;"><code>\softmax</code></td>
 <td style="text-align: left;">softmax function symbol, exponentials normalized to sum to 1 (prints softmax)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\softmaxf{a}\)</span></td>
 <td style="text-align: left;"><code>\softmaxf</code></td>
 <td style="text-align: left;">softmax applied to a vector of scores (prints softmax(·))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\soprod{a}\)</span></td>
 <td style="text-align: left;"><code>\soprod</code></td>
 <td style="text-align: left;">self outer product x x′</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sparen{a}\)</span></td>
 <td style="text-align: left;"><code>\sparen</code></td>
 <td style="text-align: left;">fixed-size parentheses around argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\spec\)</span></td>
 <td style="text-align: left;"><code>\spec</code></td>
 <td style="text-align: left;">specificity of a diagnostic test, the same quantity as <code>\TNR</code> (prints spec, upright)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sq\)</span></td>
 <td style="text-align: left;"><code>\sq</code></td>
 <td style="text-align: left;">square superscript ² (postfix)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sqerrlossf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\sqerrlossf</code></td>
 <td style="text-align: left;">squared-error loss of the prediction #1 against the outcome #2, with the factor one half (prints <code>\frac{1}{2}\sqf{#1 - #2}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sqf{a}\)</span></td>
 <td style="text-align: left;"><code>\sqf</code></td>
 <td style="text-align: left;">square of argument (·)²</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sqprederr\)</span></td>
 <td style="text-align: left;"><code>\sqprederr</code></td>
 <td style="text-align: left;">squared prediction error, the square of <code>\prederr</code> (prints <code>\sqf{\prederr}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sqprederrf{a}\)</span></td>
 <td style="text-align: left;"><code>\sqprederrf</code></td>
 <td style="text-align: left;">squared prediction error of the predictor in the argument (prints <code>\sqf{\prederrf{·}}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\srcalph\)</span></td>
 <td style="text-align: left;"><code>\srcalph</code></td>
 <td style="text-align: left;">alphabet of a source: the finite set of values a random variable takes, calligraphic X</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sRMSE{a}\)</span></td>
 <td style="text-align: left;"><code>\sRMSE</code></td>
 <td style="text-align: left;">sample root mean squared error sRMSE(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sRMSEf{a}\)</span></td>
 <td style="text-align: left;"><code>\sRMSEf</code></td>
 <td style="text-align: left;">sample root mean squared error sRMSE(·) applied to argument (alias for <code>\sRMSE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sRMSEt\)</span></td>
 <td style="text-align: left;"><code>\sRMSEt</code></td>
 <td style="text-align: left;">sample root mean squared error operator sRMSE, the estimator of pRMSE (no hat form is needed)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ss\)</span></td>
 <td style="text-align: left;"><code>\ss \irrerr \resvar \varpar</code></td>
 <td style="text-align: left;">variance σ²; or a variance parameter (prints <code>\sigma^2</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sscp\)</span></td>
 <td style="text-align: left;"><code>\sscp \rvset \Trtvar \ambset \Groupvar \logpartition</code></td>
 <td style="text-align: left;">sum-of-squares-and-cross-products matrix of the term vectors, A; or a set of values that a random variable may fall in, as in the event that <code>\Rvar</code> is in <code>\rvset</code> (prints A); or treatment or exposure variable, random variable (prints A); or the known set whose elements an implicit description tests (prints A); or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ssdev{a}\)</span></td>
 <td style="text-align: left;"><code>\ssdev</code></td>
 <td style="text-align: left;">sum over i = 1, …, n of the squared deviation of the observation from the argument (·), via <code>\devsq</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\SSE\)</span></td>
 <td style="text-align: left;"><code>\SSE</code></td>
 <td style="text-align: left;">sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ssout\)</span></td>
 <td style="text-align: left;"><code>\ssout</code></td>
 <td style="text-align: left;">centered sum of squares of the outcome values (prints S_{<code>\outvar\outvar</code>})</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sspred\)</span></td>
 <td style="text-align: left;"><code>\sspred</code></td>
 <td style="text-align: left;">centered sum of squares of the predictor values (prints S_{<code>\predvar\predvar</code>})</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sspredout\)</span></td>
 <td style="text-align: left;"><code>\sspredout</code></td>
 <td style="text-align: left;">centered sum of cross-products of the predictor and outcome values (prints S_{<code>\predvar\outvar</code>})</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\ssqf{a}\)</span></td>
 <td style="text-align: left;"><code>\ssqf</code></td>
 <td style="text-align: left;">σ²(·) variance as a function</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\starf{a}\)</span></td>
 <td style="text-align: left;"><code>\starf</code></td>
 <td style="text-align: left;">starred / optimal version of argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\stat\)</span></td>
 <td style="text-align: left;"><code>\stat \setparamset</code></td>
 <td style="text-align: left;">a statistic, a function of the sample (prints T); or the set a generative description’s parameter ranges over (prints T)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\statf{a}\)</span></td>
 <td style="text-align: left;"><code>\statf</code></td>
 <td style="text-align: left;">a statistic evaluated at a sample, <code>\statf{\vx}</code> (prints T(x))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Stdgauss\)</span></td>
 <td style="text-align: left;"><code>\Stdgauss</code></td>
 <td style="text-align: left;">a random variable with the standard Gaussian distribution N(0, 1) (prints Z)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\stdgaussquantile{a}\)</span></td>
 <td style="text-align: left;"><code>\stdgaussquantile</code></td>
 <td style="text-align: left;">the quantile of the standard Gaussian distribution at the given level (prints <code>\stdgauss</code> with the level as a subscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\StdResid\)</span></td>
 <td style="text-align: left;"><code>\StdResid \stdresid \StdResidual \stdresidual</code></td>
 <td style="text-align: left;">standardized residual ε̂′</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\stprod{a}\)</span></td>
 <td style="text-align: left;"><code>\stprod</code></td>
 <td style="text-align: left;">Gram matrix X′X: the column-column product of X with itself (prints <code>\ccprod{X}{X}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\strdup\)</span></td>
 <td style="text-align: left;"><code>\strdup</code></td>
 <td style="text-align: left;">function that writes a string twice, prints dup in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\strdupf{a}\)</span></td>
 <td style="text-align: left;"><code>\strdupf</code></td>
 <td style="text-align: left;">the string s written twice, s followed by s, prints <code>\strdup\paren{s}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\strflip\)</span></td>
 <td style="text-align: left;"><code>\strflip</code></td>
 <td style="text-align: left;">function that changes every 0 of a binary string to 1 and every 1 to 0, prints flip in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\strflipf{a}\)</span></td>
 <td style="text-align: left;"><code>\strflipf</code></td>
 <td style="text-align: left;">the binary string s with every 0 changed to 1 and every 1 to 0, prints <code>\strflip\paren{s}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\strpad\)</span></td>
 <td style="text-align: left;"><code>\strpad</code></td>
 <td style="text-align: left;">function that puts a 0 at the end of a binary string, prints pad in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\strpadf{a}\)</span></td>
 <td style="text-align: left;"><code>\strpadf</code></td>
 <td style="text-align: left;">the binary string s followed by 0, prints <code>\strpad\paren{s}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\subgradatf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\subgradatf</code></td>
 <td style="text-align: left;">the entry, for the outcome in the second argument, of the subgradient at the mass function in the first (prints g_q(k))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\successor\)</span></td>
 <td style="text-align: left;"><code>\successor</code></td>
 <td style="text-align: left;">successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\successorf{a}\)</span></td>
 <td style="text-align: left;"><code>\successorf</code></td>
 <td style="text-align: left;">successor of the argument: <code>\successorf{n}</code> is n + 1 (prints <code>\successor\paren{n}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumidxinner\)</span></td>
 <td style="text-align: left;"><code>\sumidxinner</code></td>
 <td style="text-align: left;">index of the inner sum of a double sum whose outer index is <code>\sumidx</code> (prints l)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumiN\)</span></td>
 <td style="text-align: left;"><code>\sumiN</code></td>
 <td style="text-align: left;">sum over i from 1 to N</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumin\)</span></td>
 <td style="text-align: left;"><code>\sumin</code></td>
 <td style="text-align: left;">sum over i from 1 to n</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumiNf{a}\)</span></td>
 <td style="text-align: left;"><code>\sumiNf</code></td>
 <td style="text-align: left;">sum over i from 1 to N of the argument (·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\suminf{a}\)</span></td>
 <td style="text-align: left;"><code>\suminf</code></td>
 <td style="text-align: left;">sum over i from 1 to n of the argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumip\)</span></td>
 <td style="text-align: left;"><code>\sumip</code></td>
 <td style="text-align: left;">sum over i from 1 to p</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumipf{a}\)</span></td>
 <td style="text-align: left;"><code>\sumipf</code></td>
 <td style="text-align: left;">sum over i from 1 to p of the argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumjn\)</span></td>
 <td style="text-align: left;"><code>\sumjn</code></td>
 <td style="text-align: left;">sum over j from 1 to n</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumjnf{a}\)</span></td>
 <td style="text-align: left;"><code>\sumjnf</code></td>
 <td style="text-align: left;">sum over j from 1 to n of the argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumjp\)</span></td>
 <td style="text-align: left;"><code>\sumjp</code></td>
 <td style="text-align: left;">sum over j from 1 to p</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumjpf{a}\)</span></td>
 <td style="text-align: left;"><code>\sumjpf</code></td>
 <td style="text-align: left;">sum over j from 1 to p of the argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumkK\)</span></td>
 <td style="text-align: left;"><code>\sumkK</code></td>
 <td style="text-align: left;">sum over the K distinct covariate patterns, k from 1 to K</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumkKf{a}\)</span></td>
 <td style="text-align: left;"><code>\sumkKf</code></td>
 <td style="text-align: left;">sum over k from 1 to K of the argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumn{a}\)</span></td>
 <td style="text-align: left;"><code>\sumn</code></td>
 <td style="text-align: left;">sum over index from 1 to n</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumnf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\sumnf</code></td>
 <td style="text-align: left;">sum over the first argument from 1 to n of the second argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Sumof{a}\)</span></td>
 <td style="text-align: left;"><code>\Sumof</code></td>
 <td style="text-align: left;">sum of the elements of a vector of random variables (prints S_{#1})</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumof{a}\)</span></td>
 <td style="text-align: left;"><code>\sumof</code></td>
 <td style="text-align: left;">sum of the elements of a vector of values (prints s_{#1})</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumover{a}\)</span></td>
 <td style="text-align: left;"><code>\sumover</code></td>
 <td style="text-align: left;">sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints <code>\sum_{l}</code> for <code>\sumover{l}</code>, and <code>\sum_{l \in A}</code> for <code>\sumover{l \in A}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumoverf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\sumoverf</code></td>
 <td style="text-align: left;">sum over what the first argument names, as in <code>\sumover</code>, of the second argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Sumsym\)</span></td>
 <td style="text-align: left;"><code>\Sumsym \descset</code></td>
 <td style="text-align: left;">symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumsym\)</span></td>
 <td style="text-align: left;"><code>\sumsym \nevents \rawpred \steplen \attnscore \colidxalt \blocktarget</code></td>
 <td style="text-align: left;">symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as <code>\nevents_k</code>; or real-valued prediction of a binary outcome, before it is turned into a probability or a class (prints s); or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside <code>\colidx</code>, such as a column within a block (prints s); or block size that a calculation asks for, before it is rounded to an integer <code>\blocksize</code> (prints s)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\sumto{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\sumto</code></td>
 <td style="text-align: left;">sum over the first argument from 1 to the second</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\sumtof{a}{b}{c}\)</span></td>
 <td style="text-align: left;"><code>\sumtof</code></td>
 <td style="text-align: left;">sum over the first argument from 1 to the second of the third argument (·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\surprisal\)</span></td>
 <td style="text-align: left;"><code>\surprisal</code></td>
 <td style="text-align: left;">surprisal symbol s</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Surprisalf{a}\)</span></td>
 <td style="text-align: left;"><code>\Surprisalf</code></td>
 <td style="text-align: left;">surprisal of a value of a discrete random variable, S(x) = -log P(X = x)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\surprisalf{a}\)</span></td>
 <td style="text-align: left;"><code>\surprisalf</code></td>
 <td style="text-align: left;">surprisal of an outcome, s(x)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Surprisalunderf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\Surprisalunderf</code></td>
 <td style="text-align: left;">surprisal of a value measured by a named probability mass function, S_q(x) = -log q(x)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\surprisalunderf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\surprisalunderf</code></td>
 <td style="text-align: left;">surprisal of an outcome measured by a named distribution, s_q(x)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\survf{a}\)</span></td>
 <td style="text-align: left;"><code>\survf</code></td>
 <td style="text-align: left;">survival function applied to argument (alias for <code>\Sf</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\survfactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\survfactorf</code></td>
 <td style="text-align: left;">survival factor function θ_S(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\survratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\survratiof</code></td>
 <td style="text-align: left;">survival ratio function ϙ_S(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\svfrac\)</span></td>
 <td style="text-align: left;"><code>\svfrac \nullity \measureb \shrinkage</code></td>
 <td style="text-align: left;">the nu-SVM bound on the fraction of margin errors (prints <code>\nu</code>); or the nullity of a matrix (prints <code>\nu</code>); or a second measure (prints <code>\nu</code>); or the gradient-boosting shrinkage factor (prints <code>\nu</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\tanhf{a}\)</span></td>
 <td style="text-align: left;"><code>\tanhf</code></td>
 <td style="text-align: left;">hyperbolic tangent function applied to its argument, tanh(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\targeterr\)</span></td>
 <td style="text-align: left;"><code>\targeterr</code></td>
 <td style="text-align: left;">error of the fitted target function: target function minus its fitted counterpart (the deviation operator 𝔻 subscripted by the target function)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\targeterrf{a}\)</span></td>
 <td style="text-align: left;"><code>\targeterrf</code></td>
 <td style="text-align: left;">error of the fitted target function at a point (via <code>\targeterr</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\targetfnf{a}\)</span></td>
 <td style="text-align: left;"><code>\targetfnf</code></td>
 <td style="text-align: left;">target function applied to its argument, <code>\mu</code>(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\teal{a}\)</span></td>
 <td style="text-align: left;"><code>\teal</code></td>
 <td style="text-align: left;">typeset argument in teal</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\termfn{a}\)</span></td>
 <td style="text-align: left;"><code>\termfn</code></td>
 <td style="text-align: left;">term of a linear-in-terms model, a function of the covariate value, t with the index given as the argument as a subscript</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\termvec{a}\)</span></td>
 <td style="text-align: left;"><code>\termvec</code></td>
 <td style="text-align: left;">vector t_k of a model term evaluated at every observation</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\testerr\)</span></td>
 <td style="text-align: left;"><code>\testerr</code></td>
 <td style="text-align: left;">test error (average loss on the test set), over-barred err with subscript test</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\testidx\)</span></td>
 <td style="text-align: left;"><code>\testidx</code></td>
 <td style="text-align: left;">index set of the test set (prints I with a test subscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Testset\)</span></td>
 <td style="text-align: left;"><code>\Testset</code></td>
 <td style="text-align: left;">test set as a random variable (prints a sans-serif D with a test subscript); <code>\testset</code> is one observed test set</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\testset\)</span></td>
 <td style="text-align: left;"><code>\testset</code></td>
 <td style="text-align: left;">test set: the held-out observations used once, to estimate the risk of the chosen model (prints a calligraphic D with a test subscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\tf\)</span></td>
 <td style="text-align: left;"><code>\tf</code></td>
 <td style="text-align: left;">therefore symbol (∴)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\th\)</span></td>
 <td style="text-align: left;"><code>\th \param \angpar \factor \thresh</code></td>
 <td style="text-align: left;">Greek letter theta (θ); or a generic parameter (prints <code>\theta</code>); or an angle (prints <code>\theta</code>); or generic factor symbol θ (base for <code>\hazfactor</code>, <code>\riskfactor</code>, and similar factor macros; compares one covariate pattern to the baseline; subscript denotes the factor type); or a classification threshold (prints <code>\theta</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Th\)</span></td>
 <td style="text-align: left;"><code>\Th \Param \Paramspace \unitthresh</code></td>
 <td style="text-align: left;">uppercase Theta (Θ); or a parameter as a random variable (prints <code>\Theta</code>); or a parameter space (prints <code>\Theta</code>); or a neuron’s firing threshold (prints <code>\Theta</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\thmADistMLE\)</span></td>
 <td style="text-align: left;"><code>\thmADistMLE</code></td>
 <td style="text-align: left;">asymptotic normal distribution of the MLE</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\thmHessij\)</span></td>
 <td style="text-align: left;"><code>\thmHessij</code></td>
 <td style="text-align: left;">formula for (i,j) element of the Hessian</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\tidx\)</span></td>
 <td style="text-align: left;"><code>\tidx \gpcov \ncomp \nfolds \sumidx \classlabel</code></td>
 <td style="text-align: left;">index of an interval of discrete time, such as a month of follow-up (prints k); or covariance function (kernel) of a Gaussian process (prints k); or number of components, or of blocks of components, of a parameter vector (prints k); or number of cross-validation folds, k; or index of a term of a sum or series that is not over observations (prints k); or a class label: one of the values the outcome can take in a classification problem (prints k)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\TNR\)</span></td>
 <td style="text-align: left;"><code>\TNR</code></td>
 <td style="text-align: left;">true negative rate (specificity) of a binary classifier (prints TNR, upright)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\tol\)</span></td>
 <td style="text-align: left;"><code>\tol \iter \roundidx \setparam \lineparam \marginval</code></td>
 <td style="text-align: left;">the tolerance in a concentration bound such as Hoeffding’s inequality, the distance by which an average may miss its mean; used instead of <code>\tolout</code> where an estimation error <code>\erf</code> appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or index of a round of sequential prediction (prints t); or a parameter of a generative description (prints t); or the scalar parameter along a line through a point, as in <code>\vbasept</code> + <code>\lineparam</code> <code>\vdisp</code> (prints t); or margin: a real-valued prediction times the outcome 1 or -1 (prints t)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\totloss\)</span></td>
 <td style="text-align: left;"><code>\totloss</code></td>
 <td style="text-align: left;">total loss, the sum of the losses over a data set (prints <code>\sumof{\loss}</code>, s_L)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\totlossf{a}\)</span></td>
 <td style="text-align: left;"><code>\totlossf</code></td>
 <td style="text-align: left;">total loss applied to its arguments, s_L(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\tp{a}\)</span></td>
 <td style="text-align: left;"><code>\tp</code></td>
 <td style="text-align: left;">transpose of argument x′</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\TPR\)</span></td>
 <td style="text-align: left;"><code>\TPR</code></td>
 <td style="text-align: left;">true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\tprod{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\tprod \ccprod</code></td>
 <td style="text-align: left;">transpose-based product x′y; or column-column (cross-product) matrix product A′B: entry (i, j) is column i of A dotted with column j of B (prints <code>\tp{A}</code> B)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\tprodf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\tprodf</code></td>
 <td style="text-align: left;">transpose-based product (alias for <code>\tprod</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\tr\)</span></td>
 <td style="text-align: left;"><code>\tr</code></td>
 <td style="text-align: left;">matrix trace operator (tr)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\trainerr\)</span></td>
 <td style="text-align: left;"><code>\trainerr</code></td>
 <td style="text-align: left;">training error (average loss on the training set), over-barred err</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\trainidx\)</span></td>
 <td style="text-align: left;"><code>\trainidx</code></td>
 <td style="text-align: left;">index set of the training set (prints I with a train subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Trainset\)</span></td>
 <td style="text-align: left;"><code>\Trainset</code></td>
 <td style="text-align: left;">training set as a random variable, such as the set an average fit is taken over (prints a sans-serif T); <code>\trainset</code> is one observed training set</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\trainset\)</span></td>
 <td style="text-align: left;"><code>\trainset</code></td>
 <td style="text-align: left;">training set: the labelled data a model is fitted to (prints a calligraphic T)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\transformerblock\)</span></td>
 <td style="text-align: left;"><code>\transformerblock</code></td>
 <td style="text-align: left;">transformer block symbol (prints Block)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\transformerblockf{a}\)</span></td>
 <td style="text-align: left;"><code>\transformerblockf</code></td>
 <td style="text-align: left;">transformer block applied to its input (prints Block(·))</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\treeheightf{a}\)</span></td>
 <td style="text-align: left;"><code>\treeheightf</code></td>
 <td style="text-align: left;">height of the rooted tree T: h(T) (prints <code>\treeheight\paren{T}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\treenode\)</span></td>
 <td style="text-align: left;"><code>\treenode</code></td>
 <td style="text-align: left;">function that builds a binary tree from the label of its root and its left and right subtrees, prints node in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\treenodef{a}{b}{c}\)</span></td>
 <td style="text-align: left;"><code>\treenodef</code></td>
 <td style="text-align: left;">binary tree whose root has the label x, with left subtree L and right subtree R, prints <code>\treenode\paren{x, L, R}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\trf{a}\)</span></td>
 <td style="text-align: left;"><code>\trf</code></td>
 <td style="text-align: left;">matrix trace applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\trtfullhist\)</span></td>
 <td style="text-align: left;"><code>\trtfullhist</code></td>
 <td style="text-align: left;">treatment history through the end of follow-up (prints <code>\bar{A}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\trthist{a}\)</span></td>
 <td style="text-align: left;"><code>\trthist</code></td>
 <td style="text-align: left;">treatment history through time k (prints <code>\bar{A}_k</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\trtvalfullhist\)</span></td>
 <td style="text-align: left;"><code>\trtvalfullhist</code></td>
 <td style="text-align: left;">a treatment-history value through the end of follow-up (prints <code>\bar{a}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\trtvalhist{a}\)</span></td>
 <td style="text-align: left;"><code>\trtvalhist</code></td>
 <td style="text-align: left;">a treatment-history value through time k (prints <code>\bar{a}_k</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\truemeanf{a}\)</span></td>
 <td style="text-align: left;"><code>\truemeanf</code></td>
 <td style="text-align: left;">true mean function applied to its argument, <code>\mu</code>(·); replaces the deprecated <code>\truemeanfnf</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\truemeanfnf{a}\)</span></td>
 <td style="text-align: left;"><code>\truemeanfnf</code></td>
 <td style="text-align: left;">true mean function applied to its argument, <code>\mu</code>(·); deprecated, use <code>\truemeanf</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\truemeansubf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\truemeansubf</code></td>
 <td style="text-align: left;">true mean function with the subscript given as the first argument, applied to the second argument; with the subscript <code>\Outvar</code> <code>\given</code> <code>\Predvar</code> it is the conditional population mean <code>\condE{\Outvar}{\Predvar = x}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\truenulls\)</span></td>
 <td style="text-align: left;"><code>\truenulls</code></td>
 <td style="text-align: left;">index set I_0 of the true null hypotheses</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\truepmff{a}\)</span></td>
 <td style="text-align: left;"><code>\truepmff</code></td>
 <td style="text-align: left;">the true probability mass function of an outcome at one value (prints p(k))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\truthindf{a}\)</span></td>
 <td style="text-align: left;"><code>\truthindf</code></td>
 <td style="text-align: left;">prints <code>\truthind\paren{...}</code>, the truth indicator of its condition</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\TSS\)</span></td>
 <td style="text-align: left;"><code>\TSS</code></td>
 <td style="text-align: left;">total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\tupset\)</span></td>
 <td style="text-align: left;"><code>\tupset \clusterassign</code></td>
 <td style="text-align: left;">a set of tuples of values of several random variables (prints C); or cluster-assignment function (the encoder) of a clustering method such as k-means, C</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\tvdist\)</span></td>
 <td style="text-align: left;"><code>\tvdist</code></td>
 <td style="text-align: left;">total variation distance symbol d_TV</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\tvdistf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\tvdistf</code></td>
 <td style="text-align: left;">total variation distance between two distributions, d_TV(p, q)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ub{a}\)</span></td>
 <td style="text-align: left;"><code>\ub</code></td>
 <td style="text-align: left;">underbrace shorthand (alias for <code>\underbrace</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\ubf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\ubf \dims</code></td>
 <td style="text-align: left;">underbrace with subscript label <code>\underbrace{·}_{label}</code>; or underbrace annotation labeling an expression with its dimensions, e.g.&nbsp;<code>\dims{X}{n \times p}</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\unifdev{a}\)</span></td>
 <td style="text-align: left;"><code>\unifdev</code></td>
 <td style="text-align: left;">uniform deviation of a set of functions: the largest absolute difference between a sample mean and its expectation over the set, for #1 observations (prints <code>\Delta_{#1}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\union\)</span></td>
 <td style="text-align: left;"><code>\union</code></td>
 <td style="text-align: left;">set union (prints a cup, ∪)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\V\)</span></td>
 <td style="text-align: left;"><code>\V</code></td>
 <td style="text-align: left;">variance operator symbol Var</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\v{a}\)</span></td>
 <td style="text-align: left;"><code>\v \vec</code></td>
 <td style="text-align: left;">vector notation (undertilde style)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\va\)</span></td>
 <td style="text-align: left;"><code>\va</code></td>
 <td style="text-align: left;">vector a (a̰)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\valerr\)</span></td>
 <td style="text-align: left;"><code>\valerr</code></td>
 <td style="text-align: left;">validation error (average loss on the validation set), over-barred err with subscript val</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\validx\)</span></td>
 <td style="text-align: left;"><code>\validx</code></td>
 <td style="text-align: left;">index set of the validation set (prints I with a val subscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Valset\)</span></td>
 <td style="text-align: left;"><code>\Valset</code></td>
 <td style="text-align: left;">validation set as a random variable (prints a sans-serif V); <code>\valset</code> is one observed validation set</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\valset\)</span></td>
 <td style="text-align: left;"><code>\valset</code></td>
 <td style="text-align: left;">validation set: the held-out observations used to choose among fitted models (prints a calligraphic V)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\var{a}\)</span></td>
 <td style="text-align: left;"><code>\var</code></td>
 <td style="text-align: left;">variance function Var(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Var{a}\)</span></td>
 <td style="text-align: left;"><code>\Var \Varf \varf</code></td>
 <td style="text-align: left;">variance function (alias for <code>\var</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\varh{a}\)</span></td>
 <td style="text-align: left;"><code>\varh</code></td>
 <td style="text-align: left;">estimated variance function (alias)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\varhf{a}\)</span></td>
 <td style="text-align: left;"><code>\varhf</code></td>
 <td style="text-align: left;">estimated variance function (alias)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\varht\)</span></td>
 <td style="text-align: left;"><code>\varht</code></td>
 <td style="text-align: left;">estimated variance operator (hat, alias); deprecated, use <code>\evar</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\varproxy\)</span></td>
 <td style="text-align: left;"><code>\varproxy</code></td>
 <td style="text-align: left;">variance proxy of a sub-Gaussian or sub-exponential random variable: the number that takes the place of the variance in the bound on its moment generating function (prints <code>\nu^2</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\varproxyof{a}\)</span></td>
 <td style="text-align: left;"><code>\varproxyof</code></td>
 <td style="text-align: left;">variance proxy of the random variable with index #1 (prints <code>\nu_{#1}^2</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Varr\)</span></td>
 <td style="text-align: left;"><code>\Varr \Vart</code></td>
 <td style="text-align: left;">variance operator symbol Var</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\varsym\)</span></td>
 <td style="text-align: left;"><code>\varsym</code></td>
 <td style="text-align: left;">short variance operator 𝕍 for any random variable (no argument, blackboard bold like <code>\Expp</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\varsymf{a}\)</span></td>
 <td style="text-align: left;"><code>\varsymf</code></td>
 <td style="text-align: left;">short variance operator applied to a random variable, like <code>\E</code> (prints <code>\varsym</code> with its argument in square brackets)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vb\)</span></td>
 <td style="text-align: left;"><code>\vb \vbeta \vcoef</code></td>
 <td style="text-align: left;">beta coefficient vector</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vc{a}\)</span></td>
 <td style="text-align: left;"><code>\vc</code></td>
 <td style="text-align: left;">bold vector notation for argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vcandval\)</span></td>
 <td style="text-align: left;"><code>\vcandval</code></td>
 <td style="text-align: left;">candidate state vector of a gated recurrent layer (prints <code>\vecf{u}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vcdim\)</span></td>
 <td style="text-align: left;"><code>\vcdim</code></td>
 <td style="text-align: left;">Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vcdimf{a}\)</span></td>
 <td style="text-align: left;"><code>\vcdimf</code></td>
 <td style="text-align: left;">VC dimension of a model family, d_VC(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vcellval\)</span></td>
 <td style="text-align: left;"><code>\vcellval</code></td>
 <td style="text-align: left;">cell state vector of a long short-term memory layer (prints <code>\vecf{c}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vch\)</span></td>
 <td style="text-align: left;"><code>\vch</code></td>
 <td style="text-align: left;">matrix half-vectorization operator (vech)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vchf{a}\)</span></td>
 <td style="text-align: left;"><code>\vchf</code></td>
 <td style="text-align: left;">matrix half-vectorization applied to argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vconst\)</span></td>
 <td style="text-align: left;"><code>\vconst</code></td>
 <td style="text-align: left;">constant vector c (c̰)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vcs\)</span></td>
 <td style="text-align: left;"><code>\vcs</code></td>
 <td style="text-align: left;">matrix strict half-vectorization operator (vecs)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vcsf{a}\)</span></td>
 <td style="text-align: left;"><code>\vcsf</code></td>
 <td style="text-align: left;">matrix strict half-vectorization applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vct\)</span></td>
 <td style="text-align: left;"><code>\vct \matvec</code></td>
 <td style="text-align: left;">matrix vectorization operator (vec)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vctf{a}\)</span></td>
 <td style="text-align: left;"><code>\vctf</code></td>
 <td style="text-align: left;">matrix vectorization applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vd\)</span></td>
 <td style="text-align: left;"><code>\vd</code></td>
 <td style="text-align: left;">exposure vector d lowercase (d̰)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vD\)</span></td>
 <td style="text-align: left;"><code>\vD \vdesign \vfeatmap</code></td>
 <td style="text-align: left;">exposure/treatment vector D (D̰); or the design vector for one input: the feature-map outputs (prints <code>\vecf{D}</code>, with the vector mark and no bold)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vdelta\)</span></td>
 <td style="text-align: left;"><code>\vdelta \stepvec \vbackerr</code></td>
 <td style="text-align: left;">vector δ, such as backpropagated errors (δ̰); or an optimization step (vector) (prints <code>\vecf{\delta}</code>); or a vector of backpropagation error signals (prints <code>\vecf{\delta}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vdispentry{a}\)</span></td>
 <td style="text-align: left;"><code>\vdispentry</code></td>
 <td style="text-align: left;">entry #1 of the displacement <code>\vdisp</code> (prints h_{#1})</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ve\)</span></td>
 <td style="text-align: left;"><code>\ve</code></td>
 <td style="text-align: left;">residual vector e (ḛ)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vecf{a}\)</span></td>
 <td style="text-align: left;"><code>\vecf</code></td>
 <td style="text-align: left;">vector notation (alias for <code>\vec</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\veoutvar\)</span></td>
 <td style="text-align: left;"><code>\veoutvar \vpredval</code></td>
 <td style="text-align: left;">vector of predicted outcomes (prints a tilde under ŷ)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\veps\)</span></td>
 <td style="text-align: left;"><code>\veps \vlsresid</code></td>
 <td style="text-align: left;">the vector accent on ε (prints <code>\vecf{\varepsilon}</code>), named for the letter; deprecated, use <code>\vnoise</code> for a noise vector, or <code>\vprederr</code> for a vector of prediction errors; or a vector of residuals written as epsilon (prints <code>\vec{\varepsilon}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vepsilon\)</span></td>
 <td style="text-align: left;"><code>\vepsilon \vhidgrad</code></td>
 <td style="text-align: left;">vector ϵ (ϵ̰); see also <code>\veps</code> for an error vector; or the gradient of the loss with respect to a hidden layer’s output (prints <code>\vecf{\epsilon}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vforgetgate\)</span></td>
 <td style="text-align: left;"><code>\vforgetgate</code></td>
 <td style="text-align: left;">forget gate vector of a long short-term memory layer (prints <code>\vecf{f}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vg\)</span></td>
 <td style="text-align: left;"><code>\vg</code></td>
 <td style="text-align: left;">vector g, such as a gradient (g̰)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vgpcovtrain\)</span></td>
 <td style="text-align: left;"><code>\vgpcovtrain</code></td>
 <td style="text-align: left;">vector of the covariances of a new input with the training inputs of a Gaussian process (prints <code>\vecf{\gpcov}</code> with subscript *)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vgpcovtrainf{a}\)</span></td>
 <td style="text-align: left;"><code>\vgpcovtrainf</code></td>
 <td style="text-align: left;">vector of the covariances of the input given as the argument with the training inputs (prints <code>\vgpcovtrain\paren{#1}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vgpmean\)</span></td>
 <td style="text-align: left;"><code>\vgpmean</code></td>
 <td style="text-align: left;">vector of the mean function’s values at the inputs of a Gaussian process (prints <code>\vecf{\mean}</code> with subscript <code>\gpfn</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vh\)</span></td>
 <td style="text-align: left;"><code>\vh \vdisp</code></td>
 <td style="text-align: left;">vector h, such as hidden-unit values (h̰); or a displacement from the base point <code>\vbasept</code>, as in <code>\vbasept</code> + <code>\vdisp</code> (prints <code>\vecf{h}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vhidval\)</span></td>
 <td style="text-align: left;"><code>\vhidval</code></td>
 <td style="text-align: left;">vector of hidden-unit values (or a recurrent network’s hidden state), h̰</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vinputgate\)</span></td>
 <td style="text-align: left;"><code>\vinputgate</code></td>
 <td style="text-align: left;">input gate vector of a long short-term memory layer (prints <code>\vecf{i}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\violet{a}\)</span></td>
 <td style="text-align: left;"><code>\violet</code></td>
 <td style="text-align: left;">typeset argument in violet</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vlagmult\)</span></td>
 <td style="text-align: left;"><code>\vlagmult</code></td>
 <td style="text-align: left;">a vector of Lagrange multipliers (prints <code>\vecf{\lambda}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vm\)</span></td>
 <td style="text-align: left;"><code>\vm</code></td>
 <td style="text-align: left;">mean vector (μ-vector)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vnatparam\)</span></td>
 <td style="text-align: left;"><code>\vnatparam</code></td>
 <td style="text-align: left;">natural parameter vector of an exponential family (prints <code>\vecf{\eta}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vnnint\)</span></td>
 <td style="text-align: left;"><code>\vnnint</code></td>
 <td style="text-align: left;">the vector of a layer’s intercept terms in a neural network (prints <code>\vecf{\omega}_0</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vnnintof{a}\)</span></td>
 <td style="text-align: left;"><code>\vnnintof</code></td>
 <td style="text-align: left;">the vector of intercept terms of the layer given as the argument (prints <code>\vecf{\omega}_0</code> with the layer as a parenthesized superscript)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vnnwt\)</span></td>
 <td style="text-align: left;"><code>\vnnwt</code></td>
 <td style="text-align: left;">a unit’s weight vector in a neural network (prints <code>\vecf{\omega}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vNoise\)</span></td>
 <td style="text-align: left;"><code>\vNoise</code></td>
 <td style="text-align: left;">a vector of noise random variables (prints <code>\vecf{\Noise}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vnoise\)</span></td>
 <td style="text-align: left;"><code>\vnoise</code></td>
 <td style="text-align: left;">a vector of realized noise values (prints <code>\vecf{\noise}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vone\)</span></td>
 <td style="text-align: left;"><code>\vone</code></td>
 <td style="text-align: left;">vector of ones</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vonehot{a}\)</span></td>
 <td style="text-align: left;"><code>\vonehot</code></td>
 <td style="text-align: left;">one-hot vector for the class or position given as the argument: the standard basis vector with a 1 in that entry and 0 elsewhere (prints <code>\vecf{e}</code> with the argument as subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\voutputgate\)</span></td>
 <td style="text-align: left;"><code>\voutputgate</code></td>
 <td style="text-align: left;">output gate vector of a long short-term memory layer (prints <code>\vecf{o}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vOutvar\)</span></td>
 <td style="text-align: left;"><code>\vOutvar</code></td>
 <td style="text-align: left;">random vector of outcomes (prints Y̰)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\voutvar\)</span></td>
 <td style="text-align: left;"><code>\voutvar</code></td>
 <td style="text-align: left;">vector of observed outcomes (prints y̰)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vp\)</span></td>
 <td style="text-align: left;"><code>\vp</code></td>
 <td style="text-align: left;">vector p, such as a probability distribution (p̰)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vphi\)</span></td>
 <td style="text-align: left;"><code>\vphi</code></td>
 <td style="text-align: left;">vector φ, such as features (φ̰)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vpi\)</span></td>
 <td style="text-align: left;"><code>\vpi \vprob</code></td>
 <td style="text-align: left;">vector of probabilities π (π̰); or a vector of probabilities (prints <code>\vecf{\pi}</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\vpreact\)</span></td>
+<td style="text-align: left;"><code>\vpreact</code></td>
+<td style="text-align: left;">pre-activation vector of a neural network layer, the weighted inputs plus the bias before the activation function is applied (prints <code>\vecf{\preact}</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vprederr\)</span></td>
@@ -10208,8 +10218,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\vz\)</span></td>
-<td style="text-align: left;"><code>\vz \vbasept \vpreact</code></td>
-<td style="text-align: left;">vector z (z̰); or the point at which a Taylor expansion is taken or a derivative is evaluated (prints <code>\vecf{z}</code>); or pre-activation vector of a neural network layer, the weighted inputs plus the bias before the activation function is applied (prints <code>\vecf{z}</code>)</td>
+<td style="text-align: left;"><code>\vz \vbasept</code></td>
+<td style="text-align: left;">vector z (z̰); or the point at which a Taylor expansion is taken or a derivative is evaluated (prints <code>\vecf{z}</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\vzero\)</span></td>
