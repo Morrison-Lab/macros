@@ -814,13 +814,15 @@ A second mass function for the same outcomes is $\altpmf$, from `\altpmf`,
 and `\altpmff{\predvar}` prints $\altpmff{\predvar}$.
 It prints the same letter as the forecast $\forecast$,
 because both are the second argument of a divergence.
-The two macros differ in role: a forecast is chosen by a person,
+The two macros differ in role.
+A forecast is chosen by a person,
 and $\altpmf$ is another distribution that the data might have.
 
 A regression function with a bounded slope has the Lipschitz constant $\lipconst$, from `\lipconst`.
 A block has $\blocksize$ neighboring points, from `\blocksize`.
-The value before it is rounded to an integer is $\blocktarget$, from `\blocktarget`,
-and the function that is added on block $\compidx$ is $\bumpfn{\compidx}$, from `\bumpfn`.
+The number $\blocktarget$, from `\blocktarget`, is a real number,
+and $\blocksize$ is $\blocktarget$ rounded to an integer.
+The function on block $\compidx$ is $\bumpfn{\compidx}$, from `\bumpfn`.
 
 A channel is $\chankernel$, from `\chankernel`:
 
