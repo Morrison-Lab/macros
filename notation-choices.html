@@ -716,6 +716,8 @@ window.Quarto = {
   <li><a href="#sec-minimax-risk-notation" id="toc-sec-minimax-risk-notation" class="nav-link" data-scroll-target="#sec-minimax-risk-notation">The worst-case error and the minimax risk</a></li>
   <li><a href="#sec-privacy-notation" id="toc-sec-privacy-notation" class="nav-link" data-scroll-target="#sec-privacy-notation">Privacy</a></li>
   <li><a href="#sec-forecast-notation" id="toc-sec-forecast-notation" class="nav-link" data-scroll-target="#sec-forecast-notation">Probability forecasts</a></li>
+  <li><a href="#sec-loss-entropy-notation" id="toc-sec-loss-entropy-notation" class="nav-link" data-scroll-target="#sec-loss-entropy-notation">The entropy of a loss, and margin losses</a></li>
+  <li><a href="#sec-sequential-prediction-notation" id="toc-sec-sequential-prediction-notation" class="nav-link" data-scroll-target="#sec-sequential-prediction-notation">Sequential prediction</a></li>
   <li><a href="#sec-lower-bound-notation" id="toc-sec-lower-bound-notation" class="nav-link" data-scroll-target="#sec-lower-bound-notation">Lower bounds, channels and messages</a></li>
   <li><a href="#sec-average-fit" id="toc-sec-average-fit" class="nav-link" data-scroll-target="#sec-average-fit">The average fit</a></li>
   <li><a href="#sec-single-variance-symbol" id="toc-sec-single-variance-symbol" class="nav-link" data-scroll-target="#sec-single-variance-symbol">One symbol for a variance</a></li>
@@ -1112,6 +1114,39 @@ window.Quarto = {
 <li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information"><a href="#ref-duchi2026information" role="doc-biblioref">[11, Sec. 14.1]</a></span> denotes the number of values of the outcome by <span class="math inline">\(k\)</span>. It denotes the Brier score by <span class="math inline">\(\ell_{\mathrm{sq}}(p, y)\)</span>, with the forecast <span class="math inline">\(p\)</span> as the first argument. In its proof that the score is proper, the true mass function is <span class="math inline">\(p\)</span> and another forecast is <span class="math inline">\(q\)</span>, as here.</li>
 <li>Lai, Gross and Shen <span class="citation" data-cites="lai2011evaluating"><a href="#ref-lai2011evaluating" role="doc-biblioref">[16]</a></span> denote the true probability of an event by <span class="math inline">\(p\)</span> and its forecast by <span class="math inline">\(\hat{p}\)</span>. We reserve a hat for an estimate or a prediction from a fitted model, and a forecast need not come from one.</li>
 </ul>
+</section>
+<section id="sec-loss-entropy-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-loss-entropy-notation">The entropy of a loss, and margin losses</h2>
+<p>The entropy of a loss function is the least expected loss of a forecast. Its symbols are built from the ones for the loss <span class="math inline">\(\loss\)</span>, the entropy <span class="math inline">\(\entropy\)</span> and the mutual information <span class="math inline">\(\mutinfo\)</span>:</p>
+<ul>
+<li>The entropy of the loss is <span class="math inline">\(\lossentropyf{\truepmf}\)</span>, from <code>\lossentropyf</code>. For the logarithmic score it is the Shannon entropy <span class="math inline">\(\entropyf{\truepmf}\)</span>.</li>
+<li>The information that <span class="math inline">\(\Predvar\)</span> gives about <span class="math inline">\(\Outvar\)</span> is <span class="math inline">\(\lossinfof{\Predvar}{\Outvar}\)</span>, from <code>\lossinfof</code>. For the logarithmic score it is the mutual information <span class="math inline">\(\mutinfof{\Predvar}{\Outvar}\)</span>.</li>
+<li>Minus the entropy of the loss is the convex function <span class="math inline">\(\negentropyf{\truepmf}\)</span>, from <code>\negentropyf</code>. Its subgradient at the forecast <span class="math inline">\(\forecast\)</span> is <span class="math inline">\(\subgradat{\forecast}\)</span>, with the entry <span class="math inline">\(\subgradatf{\forecast}{\classlabel}\)</span> for the outcome <span class="math inline">\(\classlabel\)</span>.</li>
+<li>The convex conjugate of <span class="math inline">\(\negentropy\)</span> is <span class="math inline">\(\convconjf{\negentropy}{\rawpred}\)</span>, from <code>\convconjf</code>.</li>
+</ul>
+<p>A binary outcome with the values <span class="math inline">\(1\)</span> and <span class="math inline">\(-1\)</span> has a real-valued prediction <span class="math inline">\(\rawpred\)</span>, from <code>\rawpred</code>. The margin <span class="math inline">\(\marginval\)</span>, from <code>\marginval</code>, is the prediction times the outcome. A margin loss is <span class="math inline">\(\marginlossf{\marginval}\)</span>, from <code>\marginlossf</code>, and each quantity that it changes has it as a subscript:</p>
+<ul>
+<li>The risk of a prediction function is <span class="math inline">\(\popriskf{\predfn}\)</span> for the error rate and <span class="math inline">\(\marginriskf{\predfn}\)</span> for the margin loss. Their least values are <span class="math inline">\(\leastrisk\)</span> and <span class="math inline">\(\leastmarginrisk\)</span>.</li>
+<li>The conditional risk is <span class="math inline">\(\condmarginriskf{\rawpred}{\prob}\)</span>, from <code>\condmarginriskf</code>.</li>
+<li>The cost of the wrong sign is <span class="math inline">\(\signcostf{\probgap}\)</span>, from <code>\signcostf</code>, where <span class="math inline">\(\probgap\)</span> is the difference between the probabilities of the two outcomes.</li>
+<li>The indicator that the guess differs from the best guess is <span class="math inline">\(\guessdiff\)</span>, from <code>\guessdiff</code>.</li>
+<li>A convex function that bounds the excess error rate is <span class="math inline">\(\comparefnf{\probgap}\)</span>, from <code>\comparefnf</code>.</li>
+</ul>
+<p>The capital letter in <span class="math inline">\(\negentropy\)</span> is also the sample space in some of our notes. A page about losses for finitely many outcomes does not name the sample space, so the two do not meet.</p>
+<p>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information"><a href="#ref-duchi2026information" role="doc-biblioref">[11, Ch. 14]</a> and 16</span> is the main source for these symbols. It denotes a loss by <span class="math inline">\(\ell\)</span>, so its entropy of a loss is <span class="math inline">\(H_\ell\)</span>. It denotes the risks by <span class="math inline">\(L\)</span> and <span class="math inline">\(L_\varphi\)</span>, where we keep <span class="math inline">\(\poprisk\)</span> for a risk. It denotes the probability of the outcome <span class="math inline">\(1\)</span> by <span class="math inline">\(\eta\)</span>, where we use <span class="math inline">\(\prob\)</span>.</p>
+</section>
+<section id="sec-sequential-prediction-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-sequential-prediction-notation">Sequential prediction</h2>
+<p>A sequential forecaster predicts one outcome in each round, from the outcomes before it.</p>
+<ul>
+<li>A round is <span class="math inline">\(\roundidx\)</span>, from <code>\roundidx</code>. The number of rounds is <span class="math inline">\(\nobs\)</span>, because each round adds one observation.</li>
+<li>The outcomes before round <span class="math inline">\(\roundidx\)</span> are <span class="math inline">\(\pastof{\outvar}{\roundidx}\)</span>, from <code>\pastof</code>. The subscript says which terms are included, so no bar or superscript is needed. A history <span class="math inline">\(\hist{A}{k}\)</span> (<a href="#sec-histories" class="quarto-xref">Section&nbsp;66</a>) differs, because it includes the term at time <span class="math inline">\(k\)</span>.</li>
+<li>The forecaster competes with <span class="math inline">\(\nexperts\)</span> experts, from <code>\nexperts</code>. Expert <span class="math inline">\(\expertidx\)</span> gives the probability <span class="math inline">\(\expertpmff{\expertidx}{\vy}\)</span> to a whole sequence.</li>
+<li>The weights of the experts in round <span class="math inline">\(\roundidx\)</span> are a mass function <span class="math inline">\(\expertwt{\roundidx}\)</span>. The weight of one expert is <span class="math inline">\(\expertwtf{\roundidx}{\expertidx}\)</span>. The loss of that expert is <span class="math inline">\(\expertlossf{\roundidx}{\expertidx}\)</span>, which is built from the loss <span class="math inline">\(\obsloss{\roundidx}\)</span> of one observation.</li>
+<li>The regret of a forecaster <span class="math inline">\(\forecast\)</span> on a sequence is <span class="math inline">\(\regretf{\forecast}{\vy}\)</span>, from <code>\regretf</code>.</li>
+<li>The Shtarkov sum for sequences of length <span class="math inline">\(\nobs\)</span> is <span class="math inline">\(\shtarkov{\nobs}\)</span>, from <code>\shtarkov</code>. It looks like the indicator of a competing event at time <span class="math inline">\(\nobs\)</span>, <code>\compevent</code>, and no page uses both.</li>
+</ul>
+<p>Duchi <span class="citation" data-cites="duchi2026information"><a href="#ref-duchi2026information" role="doc-biblioref">[11, Sec. 19.2]</a> and 19.4</span> denotes the outcomes before round <span class="math inline">\(i\)</span> by <span class="math inline">\(x_1^{i-1}\)</span>, which can be read as a power. It denotes the natural logarithm of the Shtarkov sum by <span class="math inline">\(\mathrm{Comp}_n\)</span>.</p>
 </section>
 <section id="sec-lower-bound-notation" class="level2">
 <h2 class="anchored" data-anchor-id="sec-lower-bound-notation">Lower bounds, channels and messages</h2>
