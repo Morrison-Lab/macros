@@ -38,6 +38,12 @@ Brier score: $\brierscoref{\forecast}{\outvar}$, $\brierscoref{\forecast}{\frac{
 
 Classes and groups: $\nclasses$, $\ngroups$, $\groupsize{\groupidx}$, $\groupsize{\groupidx}^2$.
 
+Entropy of a loss: $\lossentropyf{\truepmf}$, $\lossentropyf{\frac{a}{b}}^2$, $\lossentropy$, $\lossinfof{\Predvar}{\Outvar}$, $\lossinfof{\Predvar}{\frac{a}{b}}^2$, $\negentropyf{\truepmf}$, $\negentropyf{\frac{a}{b}}^2$, $\subgradat{\forecast}$, $\subgradatf{\forecast}{\classlabel}$, $\subgradatf{\forecast}{\frac{a}{b}}^2$, $\bregdivf{\negentropy}{\truepmf}{\forecast}$, $\convconj{\genfn}$, $\convconjf{\genfn}{\rawpred}$, $\convconjf{\negentropy}{\frac{a}{b}}^2$.
+
+Margin losses: $\marginval = \outvar \rawpred$, $\marginlossf{\marginval}$, $\marginlossf{\frac{a}{b}}^2$, $\marginriskf{\predfn}$, $\marginriskf{\frac{a}{b}}^2$, $\leastrisk$, $\leastmarginrisk$, $\condmarginriskf{\rawpred}{\prob}$, $\condmarginriskf{\rawpred}{\frac{a}{b}}^2$, $\guessdiff$, $\guessdiff_i^2$, $\signcostf{\probgap}$, $\signcostf{\frac{a}{b}}^2$, $\comparefnf{\probgap}$, $\comparefnf{\frac{a}{b}}^2$.
+
+Sequential prediction: $\pastof{\outvar}{\roundidx}$, $\pastof{\outvar}{\roundidx}^2$, $\nexperts$, $\expertpmf{\expertidx}$, $\expertpmff{\expertidx}{\vy}$, $\expertpmff{\expertidx}{\frac{a}{b}}^2$, $\regretf{\forecast}{\vy}$, $\regretf{\forecast}{\frac{a}{b}}^2$, $\expertwt{\roundidx}$, $\expertwtf{\roundidx}{\expertidx}$, $\expertwtf{\roundidx + 1}{\frac{a}{b}}^2$, $\expertlossf{\roundidx}{\expertidx}$, $\expertlossf{\roundidx}{\frac{a}{b}}^2$, $\shtarkov{\nobs}$, $\shtarkov{\nobs}^2$.
+
 Antiderivatives: $\antideriv^2$, $\antiderivf{\realvar}^2$, $\antiderivf{\frac{a}{b}}^2$, $\antideriv_{\param_0}$, $\condE{\realvar}{\antiderivf{\realvar}}^2$.
 
 Least squares: $\normsq{\linrhs - \genmat\lssol}$, $\tp{\linrhs}\linrhs$, $\lssol_1$, $\linrhs^2$.

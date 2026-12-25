@@ -1765,6 +1765,44 @@
 \def\ngroups{G}
 \def\groupidx{g}
 \providecommand{\groupsize}[1]{{\nobs_{#1}}}
+\def\lossentropy{{\entropy_{\loss}}}
+\providecommand{\lossentropyf}[1]{{\lossentropy\paren{#1}}}
+\def\lossinfo{{\mutinfo_{\loss}}}
+\providecommand{\lossinfof}[2]{{\lossinfo\paren{#1 ; #2}}}
+\def\negentropy{\Omega}
+\providecommand{\negentropyf}[1]{{\negentropy\paren{#1}}}
+\providecommand{\subgradat}[1]{{g_{#1}}}
+\providecommand{\subgradatf}[2]{{\subgradat{#1}\paren{#2}}}
+\providecommand{\convconj}[1]{{{#1}^{*}}}
+\providecommand{\convconjf}[2]{{\convconj{#1}\paren{#2}}}
+\def\rawpred{s}
+\def\marginval{t}
+\def\marginloss{\varphi}
+\providecommand{\marginlossf}[1]{{\marginloss\paren{#1}}}
+\def\marginrisk{{\poprisk_{\marginloss}}}
+\providecommand{\marginriskf}[1]{{\marginrisk\paren{#1}}}
+\def\leastrisk{{\poprisk^{*}}}
+\def\leastmarginrisk{{\poprisk^{*}_{\marginloss}}}
+\def\condmarginrisk{{C_{\marginloss}}}
+\providecommand{\condmarginriskf}[2]{{\condmarginrisk\paren{#1, #2}}}
+\def\probgap{\delta}
+\def\signcost{{\Delta_{\marginloss}}}
+\providecommand{\signcostf}[1]{{\signcost\paren{#1}}}
+\def\guessdiff{D}
+\def\comparefn{\psi}
+\providecommand{\comparefnf}[1]{{\comparefn\paren{#1}}}
+\def\roundidx{t}
+\def\nexperts{N}
+\def\expertidx{j}
+\providecommand{\expertpmf}[1]{{\truepmf_{#1}}}
+\providecommand{\expertpmff}[2]{{\expertpmf{#1}\paren{#2}}}
+\providecommand{\pastof}[2]{{#1_{<#2}}}
+\def\regret{\operatorname{Reg}}
+\providecommand{\regretf}[2]{{\regret\paren{#1, #2}}}
+\providecommand{\expertwt}[1]{{w_{#1}}}
+\providecommand{\expertwtf}[2]{{\expertwt{#1}\paren{#2}}}
+\providecommand{\expertlossf}[2]{{\obsloss{#1}\paren{#2}}}
+\providecommand{\shtarkov}[1]{{C_{#1}}}
 \providecommand{\iidpmf}[2]{{#1^{\otimes #2}}}
 \def\ncomp{k}
 \def\compidx{j}
