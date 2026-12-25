@@ -48,6 +48,6 @@ More divergences: $\renyidiv_{\alpha}$, $\renyidivf{\alpha}{p}{q}^2$, $\renyidiv
 
 $f$-divergences: $\fdivf{\divgen}{p}{q}^2$, $\fdivf{\divgen}{\frac{a}{b}}{q}_{\param_0}$, $\divgenf{\frac{a}{b}}^2$, $\divgenconjf{\frac{a}{b}}^2$, $\divgenconj_{\param_0}$, $\chisqdivf{p}{q}^2$, $\chisqdivf{\frac{a}{b}}{q}_{\param_0}$, $\chisqdiv_{\param_0}$, $\helldistf{p}{q}^2$, $\helldistf{\frac{a}{b}}{q}_{\param_0}$, $\helldist^2$, $\bhattcoeff{p}{q}^2$, $\bhattcoeff{\frac{a}{b}}{q}_{\param_0}$, $\bhattcoef^2$.
 
-Generic matrices:$\genmatb^2$, $\genmatc_1$, $\genmatd^2_1$, $\genent{\rowidx}{\colidx}^2$, $\genentb{\rowidxalt}{\colidxalt}^2$, $\genentc{\rowidx}{\colidx}^2$, $\genentd{\rowidx}{\colidx}^2$, $\matorder^2$, $\matorderb_1$, $\sumidxinner^2$.
+Generic matrices: $\genmatb^2$, $\genmatc_1$, $\genmatd^2_1$, $\genent{\rowidx}{\colidx}^2$, $\genentb{\rowidxalt}{\colidxalt}^2$, $\genentc{\rowidx}{\colidx}^2$, $\genentd{\rowidx}{\colidx}^2$, $\matorder^2$, $\matorderb_1$, $\sumidxinner^2$.
 
 Second eigendecomposition: $\eigvalb_{\rowidx}^2$, $\eigvecmatb\Eigvalsb^2\tp{\eigvecmatb}$, $\Eigvalsb_1$, $\eigvecmatb_1$.

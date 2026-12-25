@@ -473,19 +473,23 @@ Duchi writes $D_f(P \,\Vert\, Q)$ [@duchi2026information, section 2.2.3].
 
 The chi-squared divergence is written $\chisqdivf{p}{q}$, from `\chisqdivf{p}{q}`.
 It has a double bar because it is not symmetric.
-Other sources write $\dchisqf{P \,\Vert\, Q}$,
-which looks like our notation for a chi-square distribution, $\dchisqf{\nobs}$.
+Other sources, such as the [Wikipedia article on f-divergences](https://en.wikipedia.org/wiki/F-divergence), write $\dchisqf{P ; Q}$.
+We keep the bare $\dchisq$ for the chi-square distribution $\dchisq_{\df}$.
 
-The Hellinger distance is a metric, so it is written $\helldistf{p}{q}$, from `\helldistf{p}{q}`,
+The Hellinger distance is a metric.
+It is written $\helldistf{p}{q}$, from `\helldistf{p}{q}`,
 in the same form as the total variation distance.
 Its square is $\tfrac{1}{2} \sum_k \powf{\sqrt{p_k} - \sqrt{q_k}}{2}$,
 so the distance is at most $1$.
 Some sources leave out the factor $\tfrac{1}{2}$,
 and their squared distance is twice ours.
-The capital $H$ without a $d$ stays free for entropy.
-The sum $\sum_k \sqrt{p_k q_k}$ is the Bhattacharyya coefficient, $\bhattcoeff{p}{q}$, from `\bhattcoeff{p}{q}`.
-Duchi calls this sum the affinity and writes it out in full [@duchi2026information, section 2.2.3].
+Duchi writes $d_{\mathrm{hel}}(P, Q)$ [@duchi2026information, section 2.2.3].
+The [Wikipedia article on the Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance) writes $H(P, Q)$.
+We do not use a bare $H$, because it is our symbol for entropy.
 
+The squared Hellinger distance is one minus the sum $\sum_k \sqrt{p_k q_k}$.
+This sum is the Bhattacharyya coefficient, $\bhattcoeff{p}{q}$, from `\bhattcoeff{p}{q}`.
+Duchi calls this sum the affinity and writes it out in full [@duchi2026information, section 2.2.3].
 
 We denote by $\hyptestf{x}$ a test that decides which of two distributions produced an outcome $x$, from `\hyptest` and `\hyptestf`,
 and it is $0$ for the first distribution and $1$ for the second.
