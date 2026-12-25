@@ -464,6 +464,29 @@ Other sources write $\delta(P, Q)$ [@wikipedia_total_variation].
 The total variation distance here is the largest difference $\abs{P(A) - Q(A)}$ over events $A$, which equals $\tfrac{1}{2} \sum_k \abs{p_k - q_k}$ [@wikipedia_total_variation].
 Some sources define the total variation distance as the sum $\sum_k \abs{p_k - q_k}$, which is twice ours, so check the scaling before comparing a formula with ours.
 
+The $f$-divergence that a convex function $\divgen$ generates is written $\fdivf{\divgen}{p}{q}$, from `\fdivf{\divgen}{p}{q}`,
+in the same form as the Rényi divergence.
+The generating function is $\divgenf{t}$, from `\divgenf{t}`,
+and its convex conjugate is $\divgenconjf{s}$, from `\divgenconjf{s}`.
+The name `\divgen` keeps this $\divgen$ apart from the other functions that a page may call $f$.
+Duchi writes $D_f(P \,\Vert\, Q)$ [@duchi2026information, section 2.2.3].
+
+The chi-squared divergence is written $\chisqdivf{p}{q}$, from `\chisqdivf{p}{q}`.
+It has a double bar because it is not symmetric.
+Other sources write $\dchisqf{P \,\Vert\, Q}$,
+which looks like our notation for a chi-square distribution, $\dchisqf{\nobs}$.
+
+The Hellinger distance is a metric, so it is written $\helldistf{p}{q}$, from `\helldistf{p}{q}`,
+in the same form as the total variation distance.
+Its square is $\tfrac{1}{2} \sum_k \powf{\sqrt{p_k} - \sqrt{q_k}}{2}$,
+so the distance is at most $1$.
+Some sources leave out the factor $\tfrac{1}{2}$,
+and their squared distance is twice ours.
+The capital $H$ without a $d$ stays free for entropy.
+The sum $\sum_k \sqrt{p_k q_k}$ is the Bhattacharyya coefficient, $\bhattcoeff{p}{q}$, from `\bhattcoeff{p}{q}`.
+Duchi calls this sum the affinity and writes it out in full [@duchi2026information, section 2.2.3].
+
+
 We denote by $\hyptestf{x}$ a test that decides which of two distributions produced an outcome $x$, from `\hyptest` and `\hyptestf`,
 and it is $0$ for the first distribution and $1$ for the second.
 Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 2.3.1] uses the same capital letter,
