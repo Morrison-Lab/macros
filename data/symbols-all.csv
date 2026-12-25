@@ -1032,7 +1032,7 @@ macros,symbol,interpretation
 \minf,\minf{a},"minimum of a comma-separated list, min(·)"
 \minimaxrisk,\minimaxrisk{a},"minimax risk symbol for a number of observations, given as the argument (prints \poprisk^{*}_{n})"
 \minimaxriskf,\minimaxriskf{a}{b},"minimax risk: the smallest worst-case mean squared error, over all estimators, for the number of observations in the first argument and the parameter space in the second (prints R^{*}_{n}(\Paramspace))"
-\mnnwt,\mnnwt,"a weight matrix of a neural network, one column per unit of the layer it feeds (prints bold \Omega)"
+\mnnwt,\mnnwt,"a weight matrix of a neural network, with one column or one row per unit of the layer it feeds, as the page states (prints bold \Omega)"
 \mnnwtof,\mnnwtof{a},the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
@@ -1074,6 +1074,7 @@ macros,symbol,interpretation
 \nheld \nreps \modmem \msgval \predfn \horizon \sumlast \splitidx \blocksize,\nheld,"number of observations in a held-out set (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or value of a message \Msg (prints m); or symbol for a prediction function, which maps predictor values to a predicted outcome (prints \modmem, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model); or last value of the index \sumidxalt in a finite sum (prints m); or index of the last random variable in the first group, when a list of random variables is split into two groups (prints m); or number of neighboring points in one block (prints m)"
 \NNE,\NNE,"number needed to evaluate, the reciprocal of the positive predictive value (prints NNE, upright)"
 \nnint,\nnint,"the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)"
+\nnintlayer,\nnintlayer{a},the intercept term of the one-unit layer given as the argument (prints \omega_0 with the layer as a parenthesized superscript)
 \nnintof,\nnintof{a},the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
 \nnwtof,\nnwtof{a},"a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)"
 \nobs \nrows \nrvars \termidx \matorder \treesize,\nobs,"sample size n: the number of observations or training examples; or the number n of rows of a generic matrix, such as a random matrix; or number of random variables in a list, as in \Rvar_1, ..., \Rvar_{\nrvars} (prints n); or index of a term of a sequence, as in the limit of the sequence as the index grows (prints n); or order of the square matrix \genmat: its number of rows and of columns (prints n); or size of a tree: the number of its vertices (prints n)"
@@ -1515,6 +1516,7 @@ macros,symbol,interpretation
 \vnnint,\vnnint,the vector of a layer's intercept terms in a neural network (prints \vecf{\omega}_0)
 \vnnintof,\vnnintof{a},the vector of intercept terms of the layer given as the argument (prints \vecf{\omega}_0 with the layer as a parenthesized superscript)
 \vnnwt,\vnnwt,a unit's weight vector in a neural network (prints \vecf{\omega})
+\vnnwtof,\vnnwtof{a},the weight vector of the one-unit layer given as the argument (prints \vecf{\omega} with the layer as a parenthesized superscript)
 \vNoise,\vNoise,a vector of noise random variables (prints \vecf{\Noise})
 \vnoise,\vnoise,a vector of realized noise values (prints \vecf{\noise})
 \vone,\vone,vector of ones

@@ -1582,10 +1582,12 @@ name	interpretation
 \keepindof	dropout keep indicator of the unit given as the argument, \delta with the unit as subscript
 \nnwt	a weight of a neural network: the number multiplying one input of a unit (prints \omega)
 \vnnwt	a unit's weight vector in a neural network (prints \vecf{\omega})
-\mnnwt	a weight matrix of a neural network, one column per unit of the layer it feeds (prints bold \Omega)
+\vnnwtof	the weight vector of the one-unit layer given as the argument (prints \vecf{\omega} with the layer as a parenthesized superscript)
+\mnnwt	a weight matrix of a neural network, with one column or one row per unit of the layer it feeds, as the page states (prints bold \Omega)
 \mnnwtof	the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)
 \nnint	the intercept term of a unit in a neural network, which neural network texts call the bias (prints \omega_0)
 \nnintof	the intercept term of the unit given as the argument (prints \omega with subscript 0 followed by the unit)
+\nnintlayer	the intercept term of the one-unit layer given as the argument (prints \omega_0 with the layer as a parenthesized superscript)
 \vnnint	the vector of a layer's intercept terms in a neural network (prints \vecf{\omega}_0)
 \nnwtof	a weight in the layer given as the argument; write its indices as a subscript, as in \nnwtof{1}_{dj} (prints \omega with the layer as a parenthesized superscript)
 \vnnintof	the vector of intercept terms of the layer given as the argument (prints \vecf{\omega}_0 with the layer as a parenthesized superscript)
