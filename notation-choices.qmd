@@ -151,15 +151,22 @@ Other sources also write the false positive and false negative rates as $\alpha$
 or as one minus the specificity and one minus the sensitivity,
 and call the positive predictive value precision.
 
-We write a classifier's accuracy, the probability that it classifies a new example correctly, as $\acc$,
-and an estimate of it, such as the fraction of test examples it classifies correctly, as $\eacc$,
-from the macros `\acc` and `\eacc`.
-The accuracy is one number, written in upright letters like $\TPR$,
-and its estimate takes a hat like every other estimate (see `\Est`).
-Other sources write the accuracy as $\mathrm{ACC}$, as Wikipedia's [Confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) page does,
-or use the one word "accuracy" for both the probability and the fraction,
-which hides that the fraction only estimates the probability.
-The error rate is $1 - \acc$ and has its own macros, the risk `\popriskf` under the 0-1 loss and its empirical version `\empriskf`.
+We denote a classifier's accuracy by $\acc$,
+the probability that it classifies a new example correctly.
+We denote an estimate of it by $\eacc$,
+such as the fraction of test examples it classifies correctly.
+They come from the macros `\acc` and `\eacc`.
+The accuracy is one number and prints in upright letters like $\TPR$.
+Its estimate takes a hat like every other estimate (see `\Est`).
+Other sources denote the accuracy by $\mathrm{ACC}$,
+as Wikipedia's [Confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) page does.
+Some use the one word "accuracy" for both the probability and the fraction.
+Using one word for both makes the fraction look like the probability,
+although the fraction only estimates it.
+The error rate is $1 - \acc$.
+It has its own macros:
+the risk `\popriskf` under the 0-1 loss,
+and its estimate `\epopriskf`.
 
 We denote the negative predictive value by $\NPV$ and the number needed to evaluate by $\NNE$,
 from the macros `\NPV` and `\NNE`.
