@@ -485,7 +485,7 @@ Some sources leave out the factor $\tfrac{1}{2}$,
 and their squared distance is twice ours.
 Duchi writes $d_{\mathrm{hel}}(P, Q)$ [@duchi2026information, section 2.2.3].
 The [Wikipedia article on the Hellinger distance](https://en.wikipedia.org/wiki/Hellinger_distance) writes $H(P, Q)$.
-We do not use a bare $H$, because it is our symbol for entropy.
+We do not use the letter $H$, because it is the letter of our entropy symbol, $\entropy$.
 
 The squared Hellinger distance is one minus the sum $\sum_k \sqrt{p_k q_k}$.
 This sum is the Bhattacharyya coefficient, $\bhattcoeff{p}{q}$, from `\bhattcoeff{p}{q}`.
