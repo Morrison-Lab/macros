@@ -4,7 +4,7 @@ macros,symbol,interpretation
 \a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \reprcoef \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or one coefficient of a kernel expansion over the training inputs, as in kernel ridge regression (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
 \abs,\abs{a},absolute value |·|
 \aCov,\aCov{a},asymptotic covariance aCov(·)
-\actfn,\actfn,activation function of a neural network unit (prints \varphi)
+\actfn \marginloss,\actfn,"activation function of a neural network unit (prints \varphi); or margin loss: a loss that depends only on the margin, without its argument (prints \varphi)"
 \actfnf,\actfnf{a},activation function applied to its argument (prints \actfn\paren{#1})
 \addcomp \modmemof \weaklearner,\addcomp{a},component function of an additive model for the input variable given as the argument (prints \modmem with subscript #1); or member (or fit) of the model family given as the argument (prints \modmem with the family as subscript); or weak learner that boosting fits in the round given as the argument (prints \modmem with subscript #1)
 \addcompf,\addcompf{a}{b},component function #1 of an additive model at the value #2 (prints \addcomp{#1}\paren{#2})
@@ -226,6 +226,7 @@ macros,symbol,interpretation
 \colortermc,\colortermc{a},"third color for a recurring term in a long expression (prints the argument in violet, RGB 176,64,248)"
 \colspace,\colspace{a},"column space of a matrix, the set of all its products with vectors (prints \colspacesym followed by its argument in parentheses)"
 \colspacesym,\colspacesym,column space symbol (prints \mathcal{C})
+\comparefnf,\comparefnf{a},"convex function that bounds the excess error rate by the excess margin risk, at one excess error rate (prints \psi(\delta))"
 \compcshazf,\compcshazf{a},cause-specific hazard of the competing event in the interval given as the argument (prints \h^{c}(#1))
 \compevent,\compevent{a},indicator that a competing event has happened by the interval given as the argument (prints C_{#1})
 \compose,\compose,"composition of functions or relations: g \compose f applies f first, then g (prints a small circle)"
@@ -237,6 +238,8 @@ macros,symbol,interpretation
 \condE,\condE{a}{b},"conditional expected value E[A | B], \condE{A}{B}"
 \condhaz,\condhaz{a}{b},"conditional hazard function: the hazard at the time in the first argument given the covariates in the second, \condhaz{t}{\vx} (prints \haz of A given B)"
 \condloghaz,\condloghaz{a}{b},"conditional log-hazard function: the log-hazard at the time in the first argument given the covariates in the second, \condloghaz{t}{\vx} (prints \loghaz of A given B)"
+\condmarginrisk,\condmarginrisk,"conditional risk under a margin loss, without its arguments (prints C_\varphi)"
+\condmarginriskf,\condmarginriskf{a}{b},"expected margin loss of the real-valued prediction in the first argument, when the outcome is 1 with the probability in the second (prints C_\varphi(s, \pi))"
 \condp,\condp{a}{b},"conditional probability mass function or density p(A | B), \condp{A}{B} (prints \p of A given B; for the probability of an event use \condPr)"
 \condpdf,\condpdf{a}{b},"conditional probability density function f(A | B), \condpdf{A}{B}"
 \condpmf,\condpmf{a}{b},"conditional probability mass function (prints \pmf of A given B), \condpmf{A}{B}"
@@ -245,6 +248,8 @@ macros,symbol,interpretation
 \condVar,\condVar{a}{b},"conditional variance Var(A | B), \condVar{A}{B}"
 \cons,\cons,"function that builds a list from its first element and the list of the rest, prints cons in upright type"
 \consf,\consf{a}{b},"list whose first element is x and whose rest is the list L, prints \cons\paren{x, L}"
+\convconj,\convconj{a},convex conjugate of the function in the argument (prints f^*)
+\convconjf,\convconjf{a}{b},"convex conjugate of the function in the first argument, at the slope in the second (prints f^*(s))"
 \Cor,\Cor{a},correlation function Cor(·)
 \Corf,\Corf{a},correlation function (alias for \Cor)
 \Corr,\Corr{a},correlation Corr(·) applied to argument
@@ -537,7 +542,7 @@ macros,symbol,interpretation
 \eRMSEt,\eRMSEt,estimated root mean squared error operator (composable \Est form)
 \eror,\eror,"estimated odds ratio ϙ̂_ω (\eratio subscripted by \odds, so the hat covers only the main symbol)"
 \eRR,\eRR,estimated risk ratio RR̂ (via \Est)
-\errcov \universe \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega); or a universal set (prints \Omega); or a sample space (prints \Omega)
+\errcov \universe \negentropy \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega); or a universal set (prints \Omega); or convex function that generates a proper loss: minus the entropy of the loss (prints \Omega); or a sample space (prints \Omega)
 \errsym,\errsym,"the error symbol, double-struck lowercase e 𝕖, for an error: an estimate or prediction minus its estimand (\esterr, \erf, \prederrf); distinct from the noise \Noise, which prints ε, and from Euler's number \euler (the PDF needs bbm, see macros-pdf-header.tex)"
 \ersurv \esurvr \esurvratio,\ersurv,"estimated survival ratio ϙ̂_S (\eratio subscripted by \surv, so the hat covers only the main symbol)"
 \ersurvf \esurvrf,\ersurvf{a},estimated survival ratio function (alias for \esurvratiof)
@@ -594,6 +599,11 @@ macros,symbol,interpretation
 \eventnocens,\eventnocens{a},event indicator at time m under the intervention that eliminates censoring (prints D^{\bar{c}=0}_m)
 \evparam,\evparam,an estimated parameter vector (forward-looking form) (prints \est{\vparam})
 \exp \expf,\exp{a},"exponential function exp{·}; takes one argument, so never write it bare: use \expf{·} or \expt with your own delimiters"
+\expertlossf,\expertlossf{a}{b},"loss, in the round in the first argument, of the expert in the second (prints \ell_t(j))"
+\expertpmf,\expertpmf{a},joint mass function that the expert in the argument gives to a sequence of outcomes (prints p_j)
+\expertpmff,\expertpmff{a}{b},probability that the expert in the first argument gives to the outcomes in the second (prints p_j(y))
+\expertwt,\expertwt{a},"weights of the experts, as a mass function, in the round in the argument (prints w_t)"
+\expertwtf,\expertwtf{a}{b},"weight, in the round in the first argument, of the expert in the second (prints w_t(j))"
 \Expfc,\Expfc{a}{b},conditional expected value (prints \Expp with the conditioning subscript c and the argument in square brackets)
 \expfn,\expfn{a},exponential function (alias for \exp)
 \expgenerr,\expgenerr{a}{b},"expected generalization error of fitting procedure g trained on n observations, averaged over training sets, Err^g(n); \expgenerr{g}{n}"
@@ -655,7 +665,7 @@ macros,symbol,interpretation
 \gatehidwt,\gatehidwt{a},hidden-to-gate weight matrix of the gate given as the argument (prints bold U with the argument as subscript)
 \gateinwt,\gateinwt{a},input-to-gate weight matrix of the gate given as the argument (prints bold W with the argument as subscript)
 \Gaus,\Gaus,Gaussian distribution label
-\gd \kron \step \event \tolin \backerr \errfrac \keepind \failprob \truthind \mahaldist,\gd,"Greek letter delta (δ); or Kronecker delta; write \kron_{ij} (prints \delta); or an optimization step (scalar) (prints \delta); or an event indicator (1 = event, 0 = censored) (prints \delta); or an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta); or a backpropagation error signal (prints \delta); or fraction of a received word's positions that are corrupted, delta; or dropout keep indicator: 1 if dropout keeps a unit and 0 if it drops it (prints \delta); or failure probability delta of a probabilistic bound (one minus the confidence level); or a 0/1 truth indicator written delta(condition) (prints \delta); or a Mahalanobis distance value (prints \delta)"
+\gd \kron \step \event \tolin \backerr \errfrac \keepind \probgap \failprob \truthind \mahaldist,\gd,"Greek letter delta (δ); or Kronecker delta; write \kron_{ij} (prints \delta); or an optimization step (scalar) (prints \delta); or an event indicator (1 = event, 0 = censored) (prints \delta); or an input radius (the delta of an epsilon-delta statement), or a small allowed failure probability (prints \delta); or a backpropagation error signal (prints \delta); or fraction of a received word's positions that are corrupted, delta; or dropout keep indicator: 1 if dropout keeps a unit and 0 if it drops it (prints \delta); or difference between the probabilities of the two values of a binary outcome (prints \delta); or failure probability delta of a probabilistic bound (one minus the confidence level); or a 0/1 truth indicator written delta(condition) (prints \delta); or a Mahalanobis distance value (prints \delta)"
 \gen \ngroups \antideriv,\gen,"a GAN's generator, the network that maps noise to a made-up point (prints G); or number of groups that a sample is divided into (prints G); or an antiderivative of the generic function \genfn: a function whose derivative is \genfn (prints G)"
 \gendens,\gendens,density of a GAN generator's made-up points (prints \p_g)
 \gendensf,\gendensf{a},density of a GAN generator's made-up points at a point (prints \p_g(·))
@@ -868,7 +878,7 @@ macros,symbol,interpretation
 \hyptestf,\hyptestf{a},"test between two distributions, applied to an outcome (prints \Psi(x))"
 \icand \model,\icand,"a candidate model, the model of a candidate fitting procedure (prints \model, the M-script, so a search over candidates names its candidates as models rather than by an index letter); or model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
 \idmat,\idmat,identity matrix 𝕀
-\ifold \colidx \tidxalt \sumidxalt \coordidxalt,\ifold,"index of a cross-validation fold, j; or index of a column of a generic matrix, or of a column of blocks (prints j); or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j); or a second index of a term of a sum or series, beside \sumidx, as when a sum is split into even and odd terms (prints j); or a second coordinate index, beside \coordidx, as in a second partial derivative (prints j)"
+\ifold \colidx \tidxalt \expertidx \sumidxalt \coordidxalt,\ifold,"index of a cross-validation fold, j; or index of a column of a generic matrix, or of a column of blocks (prints j); or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j); or index of an expert in sequential prediction (prints j); or a second index of a term of a sum or series, beside \sumidx, as when a sum is split into even and odd terms (prints j); or a second coordinate index, beside \coordidx, as in a second partial derivative (prints j)"
 \iid,\iid,i.i.d. label
 \iidpmf,\iidpmf{a}{b},"joint probability mass function of n independent observations from one distribution, with the distribution and n as its arguments (prints p^{\otimes n})"
 \imgwidth,\imgwidth,"width of an image or feature map, in pixels"
@@ -887,7 +897,7 @@ macros,symbol,interpretation
 \inprob,\inprob,convergence in probability arrow
 \Intcoef,\Intcoef,uppercase regression intercept (B_0)
 \intcoef,\intcoef,regression intercept (β_0)
-\interest,\interest,a parameter of interest (prints \psi)
+\interest \comparefn,\interest,a parameter of interest (prints \psi); or convex function that bounds the excess error rate by the excess margin risk (prints \psi)
 \intvar \ubound \candval,\intvar,"the variable of integration after a substitution in an integral, with no meaning outside the integral (prints u); or an upper bound of a set (u); or value of one coordinate of the candidate state of a gated recurrent layer (prints u)"
 \inv,\inv{a},multiplicative inverse (·)^{−1} with parentheses
 \invcb,\invcb{a},inverse with curly braces {·}^{−1}
@@ -923,6 +933,10 @@ macros,symbol,interpretation
 \layernorm,\layernorm,layer normalization symbol (prints LayerNorm)
 \layernormf,\layernormf{a},layer normalization applied to its input (prints LayerNorm(·))
 \lds,\lds,lower ellipsis (…)
+\leastcondmarginrisk,\leastcondmarginrisk,"least conditional risk under a margin loss, without its argument (prints C^*_\varphi)"
+\leastcondmarginriskf,\leastcondmarginriskf{a},"least expected margin loss of any real-valued prediction, when the outcome is 1 with the probability in the argument (prints C^*_\varphi(\pi))"
+\leastmarginrisk,\leastmarginrisk,the least risk of any prediction function under a margin loss (prints R^*_\varphi)
+\leastrisk,\leastrisk,the least risk of any prediction function (prints R^*)
 \len,\len,"length function of a list (number of elements), prints len in upright type"
 \lenf,\lenf{a},"length of a list applied to its argument, prints \len\paren{x}"
 \lev \leverage,\lev{a},"leverage h_i of observation i (diagonal of the hat matrix); or leverage of the observation given as the argument, h with the observation as subscript"
@@ -953,7 +967,11 @@ macros,symbol,interpretation
 \logoddst,\logoddst,log-odds text label
 \logpartitionf,\logpartitionf{a},log-partition function of an exponential family at its argument (prints A(#1))
 \logt,\logt,log operator symbol
+\lossentropy,\lossentropy,"entropy of a loss function, without its argument: the least expected loss of a forecast (prints H_L, blackboard bold)"
+\lossentropyf,\lossentropyf{a},"entropy of a loss function at a mass function: the least expected loss of a forecast when the outcome has that mass function (prints H_L(p), blackboard bold)"
 \lossf,\lossf{a},"loss function applied to its arguments, L(·)"
+\lossinfo,\lossinfo,"information measured by a loss function, without its arguments (prints I_L, blackboard bold)"
+\lossinfof,\lossinfof{a}{b},"information that the first argument gives about the second, measured by a loss function: the drop in the least expected loss (prints I_L(X; Y))"
 \lp,\lp{a},linear predictor x′β
 \lpdp,\lpdp,linear predictor at x (dot product x⃗·β⃗)
 \lpnorm \obsloss,\lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p); or loss on one observation, ℓ_i (argument: the observation index)"
@@ -965,6 +983,9 @@ macros,symbol,interpretation
 \magenta,\magenta{a},typeset argument in magenta
 \mahalf,\mahalf{a},Mahalanobis distance of the point x from the center (prints \mahal\paren{x})
 \mahalsqf,\mahalsqf{a},"squared Mahalanobis distance of the point x from the center, as in the exponent of a multivariate Gaussian density (prints \mahalf{x} squared)"
+\marginlossf,\marginlossf{a},margin loss at a margin (prints \varphi(t))
+\marginrisk,\marginrisk,"risk of a prediction function under a margin loss, without its argument (prints R with the margin loss as its subscript)"
+\marginriskf,\marginriskf{a},risk of a prediction function under a margin loss (prints R_\varphi(f))
 \marglikf,\marglikf{a}{b},marginal likelihood of the outcomes in the first argument given the inputs in the second (prints \marglik\paren{#1 \given #2})
 \masspt \cellval \fnscale \levelval \classrule,\masspt,"the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a positive number that multiplies a function, as in scaling a cost function (prints c); or value of a function at which a level set is taken, as in \levelsetof{\levelval}{\optfn} (prints c); or a classification rule, which maps features to a class (prints c)"
 \mat \matr,\mat{a},matrix notation (bold style)
@@ -1010,9 +1031,10 @@ macros,symbol,interpretation
 \NB \NegBin,\NB,Negative Binomial distribution label; or Negative Binomial label (long form)
 \Ncexp,\Ncexp,negative control exposure (prints E)
 \ncols \marglik \truepmf \coorddim \inputdim \matorderb \ninputvars,\ncols,"the number p of columns of a generic matrix, such as a random matrix; or marginal likelihood: the density of the observed outcomes with the model's random function integrated out (prints p); or the true probability mass function of an outcome, when it is compared with a probability forecast (prints p); or dimension p of a real coordinate space \reals^{\coorddim}: the number of entries of each of its vectors, not the number of input variables (prints p); or order of the square matrix \genmatb (prints p); or number p of input variables (predictors): the columns of the data matrix, not the number of inputs"
-\Ncout,\Ncout,negative control outcome (prints N)
+\Ncout \nexperts,\Ncout,"negative control outcome (prints N); or number of experts, the forecasters that a sequential forecaster competes with (prints N)"
 \ndist,\ndist{a},Normal distribution expression N(·)
 \negclass,\negclass,negative class or negative test result in binary classification (prints a minus sign)
+\negentropyf,\negentropyf{a},"convex function that generates a proper loss, at a mass function (prints \Omega(p))"
 \newoutval,\newoutval,"outcome value of a new observation (fixed), y with subscript star"
 \newoutvar,\newoutvar,"outcome of a new observation (random), Y with subscript star"
 \newpredval,\newpredval,"covariate value of a new observation (fixed), x with subscript star"
@@ -1078,6 +1100,7 @@ macros,symbol,interpretation
 \P \mass \pmass,\P,probability operator ℙ (blackboard bold)
 \p \pr \dens \pdens,\p,probability density/mass function symbol p
 \paren,\paren{a},auto-sized parentheses around argument
+\pastof,\pastof{a}{b},the terms of the sequence in the first argument that come before the round in the second (prints y_{<t})
 \penllik,\penllik,"penalized log-likelihood, the log-likelihood minus a penalty scaled by the regularization parameter (prints \llik with subscript \regpar)"
 \penllikf,\penllikf{a},penalized log-likelihood at its argument (prints \penllik\paren{#1})
 \perplexity,\perplexity,perplexity symbol PP
@@ -1182,6 +1205,8 @@ macros,symbol,interpretation
 \regbetasum,\regbetasum,expanded regression sum β₁x₁+⋯+βₚxₚ
 \Regcoef \ballsym \brierscore,\Regcoef,"uppercase regression coefficient symbol B (italic, because a coefficient is a variable); or open ball symbol B; or the Brier score, without its arguments (prints B)"
 \reglincomb,\reglincomb,regression linear combination x̰·β̰
+\regret,\regret,"regret operator: a total loss minus the least total loss of the experts (prints Reg, upright)"
+\regretf,\regretf{a}{b},"regret of the forecaster in the first argument on the sequence in the second (prints Reg(q, y))"
 \relates,\relates{a}{b}{c},"relation statement: \relates{R}{a}{b} means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)"
 \relu,\relu,rectified linear unit function symbol (prints ReLU)
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
@@ -1257,8 +1282,11 @@ macros,symbol,interpretation
 \settestf,\settestf{a},"the test applied to an element, true or false (prints \settest followed by its argument in parentheses)"
 \Sf,\Sf{a},survival function S(·) applied to argument
 \sfacf,\sfacf{a}{b},"the statistic factor evaluated at a statistic value and a parameter, \sfacf{t}{\param} (prints g(t ; \theta))"
+\shtarkov,\shtarkov{a},"Shtarkov sum: the largest probabilities of the sequences of the length in the argument, added over the sequences (prints C_n)"
 \sigmoidf,\sigmoidf{a},"logistic (sigmoid) function applied to its argument, expit(·)"
 \sign \signt,\sign,sign operator symbol
+\signcost,\signcost,"cost of the wrong sign under a margin loss, without its argument (prints \Delta_\varphi)"
+\signcostf,\signcostf{a},"cost of the wrong sign: how much larger the least conditional risk gets when the prediction must have the wrong sign, for the difference in the argument between the two probabilities (prints \Delta_\varphi(\delta))"
 \signf,\signf{a},sign function sign{·}
 \signoutvar,\signoutvar,"binary outcome coded -1 or +1, 2y - 1 for a 0/1 outcome y (prints a tilde over y)"
 \siid \simiid \distiid,\siid,i.i.d. distributed relation
@@ -1314,6 +1342,8 @@ macros,symbol,interpretation
 \strflipf,\strflipf{a},"the binary string s with every 0 changed to 1 and every 1 to 0, prints \strflip\paren{s}"
 \strpad,\strpad,"function that puts a 0 at the end of a binary string, prints pad in upright type"
 \strpadf,\strpadf{a},"the binary string s followed by 0, prints \strpad\paren{s}"
+\subgradat,\subgradat{a},"subgradient of a convex function of a mass function, at the mass function in the argument (prints g with that mass function as its subscript)"
+\subgradatf,\subgradatf{a}{b},"the entry, for the outcome in the second argument, of the subgradient at the mass function in the first (prints g_q(k))"
 \successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
 \successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
 \sumidxinner,\sumidxinner,index of the inner sum of a double sum whose outer index is \sumidx (prints l)
@@ -1336,7 +1366,7 @@ macros,symbol,interpretation
 \sumover,\sumover{a},"sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints \sum_{l} for \sumover{l}, and \sum_{l \in A} for \sumover{l \in A})"
 \sumoverf,\sumoverf{a}{b},"sum over what the first argument names, as in \sumover, of the second argument (·)"
 \Sumsym \descset,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)
-\sumsym \nevents \steplen \attnscore \colidxalt,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s)"
+\sumsym \nevents \rawpred \steplen \attnscore \colidxalt,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or real-valued prediction of a binary outcome, before it is turned into a probability or a class (prints s); or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s)"
 \sumto,\sumto{a}{b},sum over the first argument from 1 to the second
 \sumtof,\sumtof{a}{b}{c},sum over the first argument from 1 to the second of the third argument (·)
 \surprisal,\surprisal,surprisal symbol s
@@ -1366,7 +1396,7 @@ macros,symbol,interpretation
 \thmHessij,\thmHessij,"formula for (i,j) element of the Hessian"
 \tidx \gpcov \nfolds \sumidx \classlabel,\tidx,"index of an interval of discrete time, such as a month of follow-up (prints k); or covariance function (kernel) of a Gaussian process (prints k); or number of cross-validation folds, k; or index of a term of a sum or series that is not over observations (prints k); or a class label: one of the values the outcome can take in a classification problem (prints k)"
 \TNR,\TNR,"true negative rate (specificity) of a binary classifier (prints TNR, upright)"
-\tol \iter \setparam \lineparam,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or a parameter of a generative description (prints t); or the scalar parameter along a line through a point, as in \vbasept + \lineparam \vdisp (prints t)"
+\tol \iter \roundidx \setparam \lineparam \marginval,\tol,"the tolerance in a concentration bound such as Hoeffding's inequality, the distance by which an average may miss its mean; used instead of \tolout where an estimation error \erf appears in the same expression (prints t); or index t of the step of an iterative algorithm, such as gradient descent; or index of a round of sequential prediction (prints t); or a parameter of a generative description (prints t); or the scalar parameter along a line through a point, as in \vbasept + \lineparam \vdisp (prints t); or margin: a real-valued prediction times the outcome 1 or -1 (prints t)"
 \totloss,\totloss,"total loss, the sum of the losses over a data set (prints \sumof{\loss}, s_L)"
 \totlossf,\totlossf{a},"total loss applied to its arguments, s_L(·)"
 \tp,\tp{a},transpose of argument x′
