@@ -1693,6 +1693,28 @@ with a superscript naming the exposure;
 other sources write $w$, $w_i$ or $sw_i$.
 We drop the superscript because each of our pages weights for one exposure at a time.
 
+## Treatment, covariate and censoring histories {#sec-histories}
+
+Our convention is to denote the history of a time-varying variable through time $\tidx$ by an overbar with a subscript,
+as in $\trthist{\tidx}$, with `\trthist`, for the treatment history $(A_0, A_1, \ldots, A_{\tidx})$.
+The history through the end of follow-up drops the subscript:
+$\trtfullhist$, with `\trtfullhist`.
+The covariate and censoring histories follow the same pattern:
+`\covhist` and `\covfullhist` print $\covhist{\tidx}$ and $\covfullhist$,
+and `\censhist` and `\censfullhist` print $\censhist{\tidx}$ and $\censfullhist$.
+Each has a value form in lower case,
+such as $\trtvalhist{\tidx}$ and $\trtvalfullhist$, with `\trtvalhist` and `\trtvalfullhist`.
+The base macro `\hist` takes a variable and a time.
+The base macro `\fullhist` takes a variable only.
+
+We follow Hernán and Robins.
+They denote the history through $k$ by $\bar{A}_k$,
+and they drop the subscript for the history through the last time $K$ [@hernan2020whatif, p. 255].
+Some sources, mostly in sequential decision-making, denote the history by $A_{0:k}$ instead.
+Others keep the subscript on the whole history, as in $\bar{A}_K$.
+So check which form a source uses
+before reading a bare $\bar{A}$ as the whole history.
+
 ## Discrete-time competing events {#sec-competing-events}
 
 Our convention is to denote the index of an interval of follow-up, such as a month, by $\tidx$, with `\tidx`,
