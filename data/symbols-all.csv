@@ -957,7 +957,7 @@ macros,symbol,interpretation
 \koppa \qoppa \ratio,\koppa,"archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios); or generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)"
 \l \gl \lam \eigval \mgfarg \regpar \tuning \lagmult \lebesgue \nuisance,\l,"Greek letter lambda (λ); or an eigenvalue (prints \lambda); or the argument of a moment generating function, or the free parameter of an exponential bound (prints \lambda); or a regularization penalty (tuning) parameter (prints \lambda); or a generic tuning parameter (prints \lambda); or a Lagrange multiplier (prints \lambda); or Lebesgue measure (prints \lambda); or a nuisance parameter (prints \lambda)"
 \lagrf,\lagrf{a},"the Lagrangian applied to its arguments, the decision variables and the Lagrange multipliers (prints \lagr\paren{#1})"
-\latent \cplxvar \stdgauss \updategate,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z); or a generic complex number, as in the input of a complex polynomial (prints z); or a value of a standard Gaussian random variable (prints z); or value of one coordinate of the update gate of a gated recurrent unit (prints z)"
+\latent \preact \cplxvar \stdgauss \updategate,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z); or pre-activation of one unit of a neural network: its weighted inputs plus its bias, before the activation function is applied (prints z); or a generic complex number, as in the input of a complex polynomial (prints z); or a value of a standard Gaussian random variable (prints z); or value of one coordinate of the update gate of a gated recurrent unit (prints z)"
 \layernorm,\layernorm,layer normalization symbol (prints LayerNorm)
 \layernormf,\layernormf{a},layer normalization applied to its input (prints LayerNorm(·))
 \lds,\lds,lower ellipsis (…)
@@ -1174,6 +1174,7 @@ macros,symbol,interpretation
 \ppi,\ppi{a},potential outcome probability π_a (shorthand for \potprob)
 \PPV,\PPV,"positive predictive value of a binary classifier (prints PPV, upright)"
 \PPVf,\PPVf{a},"positive predictive value as a function of its argument, such as the prevalence (prints \PPV\paren{#1})"
+\preactof,\preactof{a},pre-activation of one unit for the example or unit given as the argument (prints \preact with the argument as subscript)
 \predbar,\predbar,sample mean of the predictor values (prints \bar{\predvar})
 \prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}"
 \prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
@@ -1524,6 +1525,7 @@ macros,symbol,interpretation
 \vp,\vp,"vector p, such as a probability distribution (p̰)"
 \vphi,\vphi,"vector φ, such as features (φ̰)"
 \vpi \vprob,\vpi,vector of probabilities π (π̰); or a vector of probabilities (prints \vecf{\pi})
+\vpreact,\vpreact,"pre-activation vector of a neural network layer, the weighted inputs plus the bias before the activation function is applied (prints \vecf{\preact})"
 \vprederr,\vprederr,"vector of prediction errors, predicted minus observed outcomes (prints \vecf{\errsym} followed by \veoutvar in parentheses)"
 \vPredvar,\vPredvar,random vector of predictors (prints X̰)
 \vpredvar,\vpredvar,vector of one observation's predictor values (prints x̰)
@@ -1549,7 +1551,7 @@ macros,symbol,interpretation
 \vY,\vY,uppercase outcome vector Y (Y̰)
 \vy,\vy,outcome vector y (y̰)
 \vZ,\vZ,random vector Z (Z̰)
-\vz \vbasept \vpreact,\vz,"vector z (z̰); or the point at which a Taylor expansion is taken or a derivative is evaluated (prints \vecf{z}); or pre-activation vector of a neural network layer, the weighted inputs plus the bias before the activation function is applied (prints \vecf{z})"
+\vz \vbasept,\vz,vector z (z̰); or the point at which a Taylor expansion is taken or a derivative is evaluated (prints \vecf{z})
 \vzero,\vzero,zero vector
 \walkedge,\walkedge{a},"edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)"
 \walkvertex,\walkvertex{a},"vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)"
