@@ -2775,7 +2775,8 @@ when the function is used for an upper bound on a probability.
 The variance proxy of a sub-Gaussian variable is $\varproxy$, from `\varproxy`.
 It is the number that takes the place of the variance in
 $\E{\expf{\mgfarg \paren{\Rvar - \mean}}} \le \expf{\mgfarg^2 \varproxy / 2}$.
-Many texts write $\varpar$ for this number, and so use one symbol for two quantities [@duchi2026information, definition 4.1].
+Many texts denote this number by $\varpar$ [@duchi2026information, definition 4.1].
+Then one symbol has two meanings.
 We keep $\varpar$ for the variance,
 because the two numbers differ for most variables.
 For a fair coin that shows $0$ or $1$ both are $\tfrac{1}{4}$.
@@ -2789,7 +2790,8 @@ The width of an interval that contains every value of a variable is $\intwidth$,
 
 A martingale has the terms $\martingale{0}, \martingale{1}, \ldots$, from `\martingale`,
 and the differences $\martdiff{\iobs} = \martingale{\iobs} - \martingale{\iobs - 1}$, from `\martdiff`.
-The most that a function can change when its argument $\iobs$ alone changes is $\bdiff{\iobs}$, from `\bdiff`.
+Suppose that a change in argument $\iobs$ alone changes a function of $\nobs$ arguments by at most some constant.
+That constant is $\bdiff{\iobs}$, from `\bdiff`.
 
 A set of functions is $\fnset$, from `\fnset`.
 The largest absolute difference over $\fnset$ between a sample mean and its expected value is $\unifdev{\nobs}$, from `\unifdev`.
