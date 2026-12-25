@@ -1732,6 +1732,18 @@
 \providecommand{\bregdivf}[3]{{\bregdiv_{#1}\paren{#2, #3}}}
 \def\tvdist{{d_{\mathrm{TV}}}}
 \providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
+\def\fdiv{D}
+\providecommand{\fdivf}[3]{{\fdiv_{#1}\paren{#2 \,\Vert\, #3}}}
+\def\divgen{f}
+\providecommand{\divgenf}[1]{{\divgen\paren{#1}}}
+\def\divgenconj{{\divgen^{*}}}
+\providecommand{\divgenconjf}[1]{{\divgenconj\paren{#1}}}
+\def\chisqdiv{{\fdiv_{\dchisq}}}
+\providecommand{\chisqdivf}[2]{{\chisqdiv\paren{#1 \,\Vert\, #2}}}
+\def\helldist{{d_{\mathrm{H}}}}
+\providecommand{\helldistf}[2]{{\helldist\paren{#1, #2}}}
+\def\bhattcoef{\operatorname{BC}}
+\providecommand{\bhattcoeff}[2]{{\bhattcoef\paren{#1, #2}}}
 \def\hyptest{\Psi}
 \providecommand{\hyptestf}[1]{{\hyptest\paren{#1}}}
 \providecommand{\hyptesterr}[2]{{\operatorname{err}_{#1, #2}}}
@@ -2063,3 +2075,19 @@
 \def\coordidx{i}
 \def\coordidxalt{j}
 \providecommand{\hessmatf}[2]{{\matr{H}_{#1}\paren{#2}}}
+\def\mgfarg{\lambda}
+\def\varproxy{{\nu^2}}
+\providecommand{\varproxyof}[1]{{\nu_{#1}^2}}
+\def\expscale{b}
+\def\intwidth{w}
+\providecommand{\martingale}[1]{M_{#1}}
+\providecommand{\martdiff}[1]{D_{#1}}
+\providecommand{\bdiff}[1]{c_{#1}}
+\def\fnset{\mathcal{F}}
+\providecommand{\unifdev}[1]{{\Delta_{#1}}}
+\providecommand{\randsign}[1]{\varepsilon_{#1}}
+\providecommand{\radcomp}[1]{{\mathfrak{R}_{#1}}}
+\def\covnum{N}
+\providecommand{\covnumf}[1]{{\covnum\paren{#1}}}
+\def\mincurv{\kappa}
+\def\bestparam{{\param^{*}}}
