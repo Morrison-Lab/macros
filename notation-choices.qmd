@@ -1702,14 +1702,18 @@ $\trtfullhist$, with `\trtfullhist`.
 The covariate and censoring histories follow the same pattern:
 `\covhist` and `\covfullhist` print $\covhist{\tidx}$ and $\covfullhist$,
 and `\censhist` and `\censfullhist` print $\censhist{\tidx}$ and $\censfullhist$.
-Each has a value form in lower case, such as $\trtvalhist{\tidx}$ and $\trtvalfullhist$, with `\trtvalhist` and `\trtvalfullhist`.
-The base macros are `\hist`, which takes a variable and a time, and `\fullhist`, which takes a variable only.
+Each has a value form in lower case,
+such as $\trtvalhist{\tidx}$ and $\trtvalfullhist$, with `\trtvalhist` and `\trtvalfullhist`.
+The base macro `\hist` takes a variable and a time.
+The base macro `\fullhist` takes a variable only.
 
-We follow Hernán and Robins, who write $\bar{A}_k$ for the history through $k$
-and drop the subscript for the history through the last time $K$ [@hernan2020whatif, p. 255].
-Some sources, mostly in sequential decision-making, write the history as $A_{0:k}$ instead.
-Others keep the subscript on the whole history, as in $\bar{A}_K$,
-so check which form a source uses before reading a bare $\bar{A}$ as the whole history.
+We follow Hernán and Robins.
+They denote the history through $k$ by $\bar{A}_k$,
+and they drop the subscript for the history through the last time $K$ [@hernan2020whatif, p. 255].
+Some sources, mostly in sequential decision-making, denote the history by $A_{0:k}$ instead.
+Others keep the subscript on the whole history, as in $\bar{A}_K$.
+So check which form a source uses
+before reading a bare $\bar{A}$ as the whole history.
 
 ## Discrete-time competing events {#sec-competing-events}
 
