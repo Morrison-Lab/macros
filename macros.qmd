@@ -1662,6 +1662,13 @@
 \providecommand{\covvalhist}[1]{\hist{l}{#1}}
 \providecommand{\censhist}[1]{\hist{C}{#1}}
 \providecommand{\censvalhist}[1]{\hist{c}{#1}}
+\providecommand{\fullhist}[1]{\bar{#1}}
+\def\trtfullhist{\fullhist{A}}
+\def\trtvalfullhist{\fullhist{a}}
+\def\covfullhist{\fullhist{L}}
+\def\covvalfullhist{\fullhist{l}}
+\def\censfullhist{\fullhist{C}}
+\def\censvalfullhist{\fullhist{c}}
 \providecommand{\eventnocens}[1]{D^{\bar{c}=0}_{#1}}
 \def\tidx{k}
 \def\tidxalt{j}
