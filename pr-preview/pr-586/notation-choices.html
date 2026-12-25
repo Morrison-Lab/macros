@@ -1121,8 +1121,9 @@ window.Quarto = {
 <p>A binary outcome with the values <span class="math inline">\(1\)</span> and <span class="math inline">\(-1\)</span> has a real-valued prediction <span class="math inline">\(\rawpred\)</span>, from <code>\rawpred</code>. The margin <span class="math inline">\(\marginval\)</span>, from <code>\marginval</code>, is the prediction times the outcome. A margin loss is <span class="math inline">\(\marginlossf{\marginval}\)</span>, from <code>\marginlossf</code>, and each quantity that it changes has it as a subscript:</p>
 <ul>
 <li>The risk of a prediction function is <span class="math inline">\(\popriskf{\predfn}\)</span> for the error rate and <span class="math inline">\(\marginriskf{\predfn}\)</span> for the margin loss. Their least values are <span class="math inline">\(\leastrisk\)</span> and <span class="math inline">\(\leastmarginrisk\)</span>.</li>
-<li>The conditional risk is <span class="math inline">\(\condmarginriskf{\rawpred}{\prob}\)</span>, and its least value is <span class="math inline">\(\leastcondmarginriskf{\prob}\)</span>.</li>
+<li>The conditional risk is <span class="math inline">\(\condmarginriskf{\rawpred}{\prob}\)</span>, from <code>\condmarginriskf</code>.</li>
 <li>The cost of the wrong sign is <span class="math inline">\(\signcostf{\probgap}\)</span>, from <code>\signcostf</code>, where <span class="math inline">\(\probgap\)</span> is the difference between the probabilities of the two outcomes.</li>
+<li>The indicator that the guess differs from the best guess is <span class="math inline">\(\guessdiff\)</span>, from <code>\guessdiff</code>.</li>
 <li>A convex function that bounds the excess error rate is <span class="math inline">\(\comparefnf{\probgap}\)</span>, from <code>\comparefnf</code>.</li>
 </ul>
 <p>The capital letter in <span class="math inline">\(\negentropy\)</span> is also the sample space in some of our notes. A page about losses for finitely many outcomes does not name the sample space, so the two do not meet.</p>

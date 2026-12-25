@@ -1773,11 +1773,10 @@
 \def\leastmarginrisk{{\poprisk^{*}_{\marginloss}}}
 \def\condmarginrisk{{C_{\marginloss}}}
 \providecommand{\condmarginriskf}[2]{{\condmarginrisk\paren{#1, #2}}}
-\def\leastcondmarginrisk{{C^{*}_{\marginloss}}}
-\providecommand{\leastcondmarginriskf}[1]{{\leastcondmarginrisk\paren{#1}}}
 \def\probgap{\delta}
 \def\signcost{{\Delta_{\marginloss}}}
 \providecommand{\signcostf}[1]{{\signcost\paren{#1}}}
+\def\guessdiff{D}
 \def\comparefn{\psi}
 \providecommand{\comparefnf}[1]{{\comparefn\paren{#1}}}
 \def\roundidx{t}
