@@ -1855,6 +1855,8 @@ name	interpretation
 \PPV	positive predictive value of a binary classifier (prints PPV, upright)
 \TPR	true positive rate (recall, sensitivity) of a binary classifier (prints TPR, upright)
 \TNR	true negative rate (specificity) of a binary classifier (prints TNR, upright)
+\acc	accuracy of a classifier, the probability that it classifies a new example correctly (prints Acc, upright)
+\eacc	estimated accuracy of a classifier, such as the fraction of test examples it classifies correctly (prints \Est{\acc})
 \classrule	a classification rule, which maps features to a class (prints c)
 \classrulef	classification rule applied to an argument: the predicted class (prints c(·))
 \classlabel	a class label: one of the values the outcome can take in a classification problem (prints k)

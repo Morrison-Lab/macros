@@ -1918,6 +1918,8 @@
 \def\spec{\mathrm{spec}}
 \def\TPR{\mathrm{TPR}}
 \def\TNR{\mathrm{TNR}}
+\def\acc{\mathrm{Acc}}
+\def\eacc{\Est{\acc}}
 \def\classrule{c}
 \providecommand{\classrulef}[1]{{\classrule\paren{#1}}}
 \def\classlabel{k}

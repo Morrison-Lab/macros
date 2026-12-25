@@ -3,6 +3,7 @@ macros,symbol,interpretation
 \1,\1{a},indicator function 1_{·} (upright subscript style)
 \a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \reprcoef \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or one coefficient of a kernel expansion over the training inputs, as in kernel ridge regression (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
 \abs,\abs{a},absolute value |·|
+\acc,\acc,"accuracy of a classifier, the probability that it classifies a new example correctly (prints Acc, upright)"
 \aCov,\aCov{a},asymptotic covariance aCov(·)
 \actfn \marginloss,\actfn,"activation function of a neural network unit (prints \varphi); or margin loss: a loss that depends only on the margin, without its argument (prints \varphi)"
 \actfnf,\actfnf{a},activation function applied to its argument (prints \actfn\paren{#1})
@@ -417,6 +418,7 @@ macros,symbol,interpretation
 \E,\E{a},"expected value (prints \Expp, with the argument in square brackets)"
 \e,\e{a},e^(·) exponential notation
 \ea,\ba a\ea,end aligned math environment
+\eacc,\eacc,"estimated accuracy of a classifier, such as the fraction of test examples it classifies correctly (prints \Est{\acc})"
 \eaddcomp \emodmemat \emodmemof,\eaddcomp{a},"fitted component function of an additive model for the input variable given as the argument (prints \emodmem with subscript #1); or fitted model indexed by the input value, which is the subscript (stochastic-process style; prints \emodmem with subscript x); or fitted model with its model family as subscript (via \est)"
 \eaddcompf,\eaddcompf{a}{b},fitted component function #1 of an additive model at the value #2 (prints \eaddcomp{#1}\paren{#2})
 \eATT,\eATT,estimated average treatment effect on the treated ATT̂ (via \Est)
