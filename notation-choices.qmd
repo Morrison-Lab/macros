@@ -840,7 +840,8 @@ Its symbols are built from the ones for the loss $\loss$, the entropy $\entropy$
 
 A binary outcome with the values $1$ and $-1$ has a real-valued prediction $\rawpred$, from `\rawpred`.
 The margin $\marginval$, from `\marginval`, is the prediction times the outcome.
-A margin loss is $\marginlossf{\marginval}$, from `\marginlossf`, and each quantity that it changes has it as a subscript:
+A margin loss is $\marginlossf{\marginval}$, from `\marginlossf`,
+and each quantity that it changes has it as a subscript:
 
 -   The risk of a prediction function is $\popriskf{\predfn}$ for the error rate and $\marginriskf{\predfn}$ for the margin loss.
     Their least values are $\leastrisk$ and $\leastmarginrisk$.
@@ -851,31 +852,43 @@ A margin loss is $\marginlossf{\marginval}$, from `\marginlossf`, and each quant
 -   A convex function that bounds the excess error rate is $\comparefnf{\probgap}$, from `\comparefnf`.
 
 The capital letter in $\negentropy$ is also the sample space in some of our notes.
-A page about losses for finitely many outcomes does not name the sample space, so the two do not meet.
+A page about losses for finitely many outcomes does not name the sample space,
+so the two do not meet.
 
 Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, chapters 14 and 16] is the main source for these symbols.
-It denotes a loss by $\ell$, so its entropy of a loss is $H_\ell$.
-It denotes the risks by $L$ and $L_\varphi$, where we keep $\poprisk$ for a risk,
-and the probability of the outcome $1$ by $\eta$, where we use $\prob$.
+It denotes a loss by $\ell$,
+so its entropy of a loss is $H_\ell$.
+It denotes the risks by $L$ and $L_\varphi$,
+where we keep $\poprisk$ for a risk.
+It denotes the probability of the outcome $1$ by $\eta$,
+where we use $\prob$.
 
 ## Sequential prediction {#sec-sequential-prediction-notation}
 
 A sequential forecaster predicts one outcome in each round, from the outcomes before it.
 
--   A round is $\roundidx$, from `\roundidx`, and the number of rounds is $\nobs$, because each round adds one observation.
+-   A round is $\roundidx$, from `\roundidx`.
+    The number of rounds is $\nobs$,
+    because each round adds one observation.
 -   The outcomes before round $\roundidx$ are $\pastof{\outvar}{\roundidx}$, from `\pastof`.
-    The subscript says which terms are included, so no bar or superscript is needed.
-    A history $\hist{A}{k}$ (@sec-histories) differs, because it includes the term at time $k$.
+    The subscript says which terms are included,
+    so no bar or superscript is needed.
+    A history $\hist{A}{k}$ (@sec-histories) differs,
+    because it includes the term at time $k$.
 -   The forecaster competes with $\nexperts$ experts, from `\nexperts`.
     Expert $\expertidx$ gives the probability $\expertpmff{\expertidx}{\vy}$ to a whole sequence.
--   The weights of the experts in round $\roundidx$ are a mass function $\expertwt{\roundidx}$, and the weight of one expert is $\expertwtf{\roundidx}{\expertidx}$.
-    The loss of that expert is $\expertlossf{\roundidx}{\expertidx}$, which is built from the loss $\obsloss{\roundidx}$ of one observation.
+-   The weights of the experts in round $\roundidx$ are a mass function $\expertwt{\roundidx}$.
+    The weight of one expert is $\expertwtf{\roundidx}{\expertidx}$.
+    The loss of that expert is $\expertlossf{\roundidx}{\expertidx}$,
+    which is built from the loss $\obsloss{\roundidx}$ of one observation.
 -   The regret of a forecaster $\forecast$ on a sequence is $\regretf{\forecast}{\vy}$, from `\regretf`.
 -   The Shtarkov sum for sequences of length $\nobs$ is $\shtarkov{\nobs}$, from `\shtarkov`.
-    It looks like the indicator of a competing event at time $\nobs$, `\compevent`, and no page uses both.
+    It looks like the indicator of a competing event at time $\nobs$, `\compevent`,
+    and no page uses both.
 
-Duchi [@duchi2026information, sections 19.2 and 19.4] denotes the outcomes before round $i$ by $x_1^{i-1}$, which can be read as a power,
-and the natural logarithm of the Shtarkov sum by $\mathrm{Comp}_n$.
+Duchi [@duchi2026information, sections 19.2 and 19.4] denotes the outcomes before round $i$ by $x_1^{i-1}$,
+which can be read as a power.
+It denotes the natural logarithm of the Shtarkov sum by $\mathrm{Comp}_n$.
 
 ## Lower bounds, channels and messages {#sec-lower-bound-notation}
 
