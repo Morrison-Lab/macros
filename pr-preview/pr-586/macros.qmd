@@ -1732,6 +1732,18 @@
 \providecommand{\bregdivf}[3]{{\bregdiv_{#1}\paren{#2, #3}}}
 \def\tvdist{{d_{\mathrm{TV}}}}
 \providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
+\def\fdiv{D}
+\providecommand{\fdivf}[3]{{\fdiv_{#1}\paren{#2 \,\Vert\, #3}}}
+\def\divgen{f}
+\providecommand{\divgenf}[1]{{\divgen\paren{#1}}}
+\def\divgenconj{{\divgen^{*}}}
+\providecommand{\divgenconjf}[1]{{\divgenconj\paren{#1}}}
+\def\chisqdiv{{\fdiv_{\dchisq}}}
+\providecommand{\chisqdivf}[2]{{\chisqdiv\paren{#1 \,\Vert\, #2}}}
+\def\helldist{{d_{\mathrm{H}}}}
+\providecommand{\helldistf}[2]{{\helldist\paren{#1, #2}}}
+\def\bhattcoef{\operatorname{BC}}
+\providecommand{\bhattcoeff}[2]{{\bhattcoef\paren{#1, #2}}}
 \def\hyptest{\Psi}
 \providecommand{\hyptestf}[1]{{\hyptest\paren{#1}}}
 \providecommand{\hyptesterr}[2]{{\operatorname{err}_{#1, #2}}}
@@ -1792,6 +1804,34 @@
 \providecommand{\expertlossf}[2]{{\obsloss{#1}\paren{#2}}}
 \providecommand{\shtarkov}[1]{{C_{#1}}}
 \providecommand{\iidpmf}[2]{{#1^{\otimes #2}}}
+\def\ncomp{k}
+\def\compidx{j}
+\def\bitlist{v}
+\providecommand{\flipbit}[2]{{{#1}^{(#2)}}}
+\providecommand{\compmixpmf}[2]{{\smean{\truepmf}_{#1, #2}}}
+\providecommand{\compmixpmff}[3]{{\compmixpmf{#1}{#2}\paren{#3}}}
+\def\blocksize{m}
+\def\blocktarget{s}
+\def\lipconst{L}
+\providecommand{\bumpfn}[1]{{g_{#1}}}
+\providecommand{\bumpfnf}[2]{{\bumpfn{#1}\paren{#2}}}
+\def\altpmf{q}
+\providecommand{\altpmff}[1]{{\altpmf\paren{#1}}}
+\def\chankernel{W}
+\providecommand{\chankernelf}[2]{{\chankernel\paren{#1 \given #2}}}
+\providecommand{\chanoutpmf}[2]{{#1#2}}
+\providecommand{\chanoutpmff}[3]{{\paren{\chanoutpmf{#1}{#2}}\paren{#3}}}
+\def\dobrushin{\eta}
+\providecommand{\dobrushinf}[1]{{\dobrushin\paren{#1}}}
+\def\flipprob{\epsilon}
+\providecommand{\pospart}[1]{{{\paren{#1}}_{+}}}
+\def\excesslevel{\gamma}
+\def\excessdiv{E}
+\providecommand{\excessdivf}[3]{{\excessdiv_{#1}\paren{#2 \,\Vert\, #3}}}
+\def\Msg{M}
+\def\msgval{m}
+\def\nmsgbits{b}
+\def\infobudget{B}
 \def\mutinfo{\distop{I}}
 \providecommand{\mutinfof}[2]{{\mutinfo\paren{#1 ; #2}}}
 \providecommand{\cmutinfof}[3]{{\mutinfo\paren{#1 ; #2 \mid #3}}}
@@ -2063,3 +2103,19 @@
 \def\coordidx{i}
 \def\coordidxalt{j}
 \providecommand{\hessmatf}[2]{{\matr{H}_{#1}\paren{#2}}}
+\def\mgfarg{\lambda}
+\def\varproxy{{\nu^2}}
+\providecommand{\varproxyof}[1]{{\nu_{#1}^2}}
+\def\expscale{b}
+\def\intwidth{w}
+\providecommand{\martingale}[1]{M_{#1}}
+\providecommand{\martdiff}[1]{D_{#1}}
+\providecommand{\bdiff}[1]{c_{#1}}
+\def\fnset{\mathcal{F}}
+\providecommand{\unifdev}[1]{{\Delta_{#1}}}
+\providecommand{\randsign}[1]{\varepsilon_{#1}}
+\providecommand{\radcomp}[1]{{\mathfrak{R}_{#1}}}
+\def\covnum{N}
+\providecommand{\covnumf}[1]{{\covnum\paren{#1}}}
+\def\mincurv{\kappa}
+\def\bestparam{{\param^{*}}}
