@@ -186,7 +186,9 @@ macros,symbol,interpretation
 \cds,\cds,centered ellipsis (⋯)
 \ceil,\ceil{a},ceiling function (alias for \ceiling)
 \ceiling,\ceiling{a},ceiling function ⌈·⌉
+\censfullhist,\censfullhist,censoring history through the end of follow-up (prints \bar{C})
 \censhist,\censhist{a},censoring history through time k (prints \bar{C}_k)
+\censvalfullhist,\censvalfullhist,a censoring-history value through the end of follow-up (prints \bar{c})
 \censvalhist,\censvalhist{a},a censoring-history value through time k (prints \bar{c}_k)
 \cent,\cent{a},mark for the centered version of the argument (the data with its mean subtracted)
 \charpoly,\charpoly{a},characteristic polynomial of the matrix given as the argument (prints \chi with the matrix as subscript)
@@ -256,12 +258,14 @@ macros,symbol,interpretation
 \cossimf,\cossimf{a}{b},"cosine similarity applied to two arguments, cossim(x, y)"
 \Cov,\Cov{a},covariance function Cov(·)
 \Covf,\Covf{a},covariance function (alias for \Cov)
+\covfullhist,\covfullhist,covariate history through the end of follow-up (prints \bar{L})
 \covh,\covh{a},estimated covariance function Ĉov(·)
 \covhf \hcovf,\covhf{a},estimated covariance function (alias)
 \covhist,\covhist{a},covariate history through time k (prints \bar{L}_k)
 \covmat \codealph,\covmat,"a covariance matrix (prints \Sigma); or alphabet of a block code (the set of symbols codewords use), Sigma"
 \Covs,\Covs{a}{b},"bivariate covariance Cov(·,·)"
 \Covt,\Covt,covariance operator symbol Cov
+\covvalfullhist,\covvalfullhist,a covariate-history value through the end of follow-up (prints \bar{l})
 \covvalhist,\covvalhist{a},a covariate-history value through time k (prints \bar{l}_k)
 \cprob,\cprob{a},"complementary probability, the probability 1 - p of the complement (prints p^{\mathsf{c}})"
 \CPVE,\CPVE,cumulative proportion of variance explained; write \CPVE_M for the first M principal components together (prints CPVE in upright type)
@@ -640,6 +644,7 @@ macros,symbol,interpretation
 \friskf \riskff,\friskf{a},risk factor function (alias for \riskfactorf)
 \fsurv \survfactor,\fsurv,survival factor θ_S (factor symbol with survival subscript; survival for a covariate pattern vs. baseline)
 \fsurvf \survff,\fsurvf{a},survival factor function (alias for \survfactorf)
+\fullhist,\fullhist{a},"history of a variable through the end of follow-up, as in \fullhist{X} (prints \bar{X})"
 \fwddiff,\fwddiff{a}{b}{c},forward difference of the function #1 at the input #2 with step #3 (prints \fwddiffop{#3} #1\paren{#2})
 \fwddiffop,\fwddiffop{a},forward-difference operator with step #1 (prints \change_{#1})
 \g \gg \resp \decay,\g,Greek letter gamma (γ); or a mixture component's responsibility for a point (prints \gamma); or a multiplicative learning-rate decay factor (prints \gamma)
@@ -1379,7 +1384,9 @@ macros,symbol,interpretation
 \treenode,\treenode,"function that builds a binary tree from the label of its root and its left and right subtrees, prints node in upright type"
 \treenodef,\treenodef{a}{b}{c},"binary tree whose root has the label x, with left subtree L and right subtree R, prints \treenode\paren{x, L, R}"
 \trf,\trf{a},matrix trace applied to argument
+\trtfullhist,\trtfullhist,treatment history through the end of follow-up (prints \bar{A})
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
+\trtvalfullhist,\trtvalfullhist,a treatment-history value through the end of follow-up (prints \bar{a})
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)
 \truemeanf,\truemeanf{a},"true mean function applied to its argument, \mu(·); replaces the deprecated \truemeanfnf"
 \truemeanfnf,\truemeanfnf{a},"true mean function applied to its argument, \mu(·); deprecated, use \truemeanf"
