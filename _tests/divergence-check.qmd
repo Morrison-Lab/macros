@@ -51,3 +51,13 @@ $f$-divergences: $\fdivf{\divgen}{p}{q}^2$, $\fdivf{\divgen}{\frac{a}{b}}{q}_{\p
 Generic matrices: $\genmatb^2$, $\genmatc_1$, $\genmatd^2_1$, $\genent{\rowidx}{\colidx}^2$, $\genentb{\rowidxalt}{\colidxalt}^2$, $\genentc{\rowidx}{\colidx}^2$, $\genentd{\rowidx}{\colidx}^2$, $\matorder^2$, $\matorderb_1$, $\sumidxinner^2$.
 
 Second eigendecomposition: $\eigvalb_{\rowidx}^2$, $\eigvecmatb\Eigvalsb^2\tp{\eigvecmatb}$, $\Eigvalsb_1$, $\eigvecmatb_1$.
+
+Lists of zeros and ones: $\flipbit{\bitlist}{\compidx}$, $\truepmf_{\flipbit{\bitlist}{\compidx}}$, $\compmixpmf{\compidx}{0}$, $\compmixpmff{\compidx}{1}{\frac{a}{b}}^2$, $2^{\ncomp}$.
+
+Blocks and bumps: $\blocktarget^2$, $\bumpfnf{\compidx}{\frac{a}{b}}^2$, $\bumpfn{\compidx}^2$, $\paren{\lipconst \blocksize}^2$.
+
+Channels: $\chankernelf{\outvar}{\predvar}^2$, $\chankernelf{\frac{a}{b}}{\predvar}^2$, $\chanoutpmf{\truepmf}{\chankernel}$, $\chanoutpmff{\altpmf}{\chankernel}{\frac{a}{b}}^2$, $\altpmff{\predvar}$, $\dobrushinf{\chankernel}^2$, $\dobrushinf{\frac{a}{b}}^2$, $(1 - 2\flipprob)^2$.
+
+Excess: $\pospart{\frac{a}{b}}^2$, $\excessdivf{\excesslevel}{\truepmf}{\altpmf}$, $\excessdivf{\excesslevel}{\frac{a}{b}}{\altpmf}^2$.
+
+Messages: $\Msg_1$, $\msgval^2$, $\nmsgbits$, $\infobudget$.
