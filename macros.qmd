@@ -1754,6 +1754,33 @@
 \def\groupidx{g}
 \providecommand{\groupsize}[1]{{\nobs_{#1}}}
 \providecommand{\iidpmf}[2]{{#1^{\otimes #2}}}
+\def\ncomp{k}
+\def\compidx{j}
+\def\bitlist{v}
+\providecommand{\flipbit}[2]{{{#1}^{(#2)}}}
+\providecommand{\compmixpmf}[2]{{\smean{\truepmf}_{#1, #2}}}
+\providecommand{\compmixpmff}[3]{{\compmixpmf{#1}{#2}\paren{#3}}}
+\def\blocksize{m}
+\def\lipconst{L}
+\providecommand{\bumpfn}[1]{{g_{#1}}}
+\providecommand{\bumpfnf}[2]{{\bumpfn{#1}\paren{#2}}}
+\def\altpmf{q}
+\providecommand{\altpmff}[1]{{\altpmf\paren{#1}}}
+\def\chankernel{W}
+\providecommand{\chankernelf}[2]{{\chankernel\paren{#1 \given #2}}}
+\providecommand{\chanoutpmf}[2]{{#1#2}}
+\providecommand{\chanoutpmff}[3]{{\paren{\chanoutpmf{#1}{#2}}\paren{#3}}}
+\def\dobrushin{\eta}
+\providecommand{\dobrushinf}[1]{{\dobrushin\paren{#1}}}
+\def\flipprob{\epsilon}
+\providecommand{\pospart}[1]{{{\paren{#1}}_{+}}}
+\def\excesslevel{\gamma}
+\def\excessdiv{E}
+\providecommand{\excessdivf}[3]{{\excessdiv_{#1}\paren{#2 \,\Vert\, #3}}}
+\def\Msg{M}
+\def\msgval{m}
+\def\nmsgbits{b}
+\def\infobudget{B}
 \def\mutinfo{\distop{I}}
 \providecommand{\mutinfof}[2]{{\mutinfo\paren{#1 ; #2}}}
 \providecommand{\cmutinfof}[3]{{\mutinfo\paren{#1 ; #2 \mid #3}}}
