@@ -1761,6 +1761,7 @@
 \providecommand{\compmixpmf}[2]{{\smean{\truepmf}_{#1, #2}}}
 \providecommand{\compmixpmff}[3]{{\compmixpmf{#1}{#2}\paren{#3}}}
 \def\blocksize{m}
+\def\blocktarget{s}
 \def\lipconst{L}
 \providecommand{\bumpfn}[1]{{g_{#1}}}
 \providecommand{\bumpfnf}[2]{{\bumpfn{#1}\paren{#2}}}

@@ -52,7 +52,7 @@ Second eigendecomposition: $\eigvalb_{\rowidx}^2$, $\eigvecmatb\Eigvalsb^2\tp{\e
 
 Lists of zeros and ones: $\flipbit{\bitlist}{\compidx}$, $\truepmf_{\flipbit{\bitlist}{\compidx}}$, $\compmixpmf{\compidx}{0}$, $\compmixpmff{\compidx}{1}{\frac{a}{b}}^2$, $2^{\ncomp}$.
 
-Blocks and bumps: $\bumpfnf{\compidx}{\frac{a}{b}}^2$, $\bumpfn{\compidx}^2$, $\paren{\lipconst \blocksize}^2$.
+Blocks and bumps: $\blocktarget^2$, $\bumpfnf{\compidx}{\frac{a}{b}}^2$, $\bumpfn{\compidx}^2$, $\paren{\lipconst \blocksize}^2$.
 
 Channels: $\chankernelf{\outvar}{\predvar}^2$, $\chankernelf{\frac{a}{b}}{\predvar}^2$, $\chanoutpmf{\truepmf}{\chankernel}$, $\chanoutpmff{\altpmf}{\chankernel}{\frac{a}{b}}^2$, $\altpmff{\predvar}$, $\dobrushinf{\chankernel}^2$, $\dobrushinf{\frac{a}{b}}^2$, $(1 - 2\flipprob)^2$.
 

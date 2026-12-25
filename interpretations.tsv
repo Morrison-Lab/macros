@@ -2029,6 +2029,7 @@ name	interpretation
 \compmixpmf	average of the mass functions \truepmf_{\bitlist} over the lists \bitlist whose entry #1 is #2 (prints \smean{\truepmf}_{j, 0})
 \compmixpmff	value of the average mass function \compmixpmf{#1}{#2} at #3
 \blocksize	number of neighboring points in one block (prints m)
+\blocktarget	block size that a calculation asks for, before it is rounded to an integer \blocksize (prints s)
 \lipconst	Lipschitz constant: the largest allowed ratio of the change in a function to the change in its input (prints L)
 \bumpfn	function that is positive only inside block #1 and is added there to a constant function (prints g_j)
 \bumpfnf	value of the function \bumpfn{#1} at #2
@@ -2036,7 +2037,7 @@ name	interpretation
 \altpmff	value of the second mass function at #1 (prints q(x))
 \chankernel	channel: the function that gives the conditional probability of each output given each input (prints W)
 \chankernelf	probability that the channel gives the output #1 when its input is #2 (prints W(y \given x))
-\chanoutpmf	mass function of the output of the channel #2 when its input has the mass function #1, written as the product of a row vector and a matrix (prints pW)
+\chanoutpmf	mass function of the output of the channel #2 when its input has the mass function #1 (prints pW, the product of a row vector and a matrix)
 \chanoutpmff	value at #3 of the mass function \chanoutpmf{#1}{#2} of a channel output
 \dobrushin	contraction coefficient of a channel, also called the Dobrushin coefficient, without its argument (prints \eta)
 \dobrushinf	contraction coefficient of the channel #1: the largest total variation distance between its output distributions for two inputs (prints \eta(W))

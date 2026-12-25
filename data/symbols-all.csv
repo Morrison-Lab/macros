@@ -197,7 +197,7 @@ macros,symbol,interpretation
 \censvalhist,\censvalhist{a},a censoring-history value through time k (prints \bar{c}_k)
 \cent,\cent{a},mark for the centered version of the argument (the data with its mean subtracted)
 \chankernelf,\chankernelf{a}{b},probability that the channel gives the output #1 when its input is #2 (prints W(y \given x))
-\chanoutpmf,\chanoutpmf{a}{b},"mass function of the output of the channel #2 when its input has the mass function #1, written as the product of a row vector and a matrix (prints pW)"
+\chanoutpmf,\chanoutpmf{a}{b},"mass function of the output of the channel #2 when its input has the mass function #1 (prints pW, the product of a row vector and a matrix)"
 \chanoutpmff,\chanoutpmff{a}{b}{c},value at #3 of the mass function \chanoutpmf{#1}{#2} of a channel output
 \charpoly,\charpoly{a},characteristic polynomial of the matrix given as the argument (prints \chi with the matrix as subscript)
 \charpolyf,\charpolyf{a}{b},characteristic polynomial of the matrix #1 at the number #2 (prints \charpoly{#1}\paren{#2})
@@ -1348,7 +1348,7 @@ macros,symbol,interpretation
 \sumover,\sumover{a},"sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints \sum_{l} for \sumover{l}, and \sum_{l \in A} for \sumover{l \in A})"
 \sumoverf,\sumoverf{a}{b},"sum over what the first argument names, as in \sumover, of the second argument (·)"
 \Sumsym \descset,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)
-\sumsym \nevents \steplen \attnscore \colidxalt,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s)"
+\sumsym \nevents \steplen \attnscore \colidxalt \blocktarget,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s); or block size that a calculation asks for, before it is rounded to an integer \blocksize (prints s)"
 \sumto,\sumto{a}{b},sum over the first argument from 1 to the second
 \sumtof,\sumtof{a}{b}{c},sum over the first argument from 1 to the second of the third argument (·)
 \surprisal,\surprisal,surprisal symbol s

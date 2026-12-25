@@ -801,7 +801,8 @@ Other sources use other symbols:
 
 A lower bound for a parameter with many components compares distributions that are indexed by lists of zeros and ones:
 
--   The parameter has $\ncomp$ components, from `\ncomp`, and $\compidx$ is the index of one of them, from `\compidx`.
+-   The parameter has $\ncomp$ components, from `\ncomp`,
+    and $\compidx$ is the index of one of them, from `\compidx`.
 -   A list of $\ncomp$ zeros and ones is $\bitlist$, from `\bitlist`.
     The list $\flipbit{\bitlist}{\compidx}$, from `\flipbit`, is $\bitlist$ with entry $\compidx$ changed.
     The parentheses in the superscript show that it is not an exponent.
@@ -809,12 +810,16 @@ A lower bound for a parameter with many components compares distributions that a
     Its average over the lists whose entry $\compidx$ is $0$ is $\compmixpmf{\compidx}{0}$, from `\compmixpmf`.
     The bar marks an average, as in $\smean{\outvar}$.
 
-A second mass function for the same outcomes is $\altpmf$, from `\altpmf`, and `\altpmff{\predvar}` prints $\altpmff{\predvar}$.
-It prints the same letter as the forecast $\forecast$, because both are the second argument of a divergence.
-The two macros differ in role: a forecast is chosen by a person, and $\altpmf$ is another distribution that the data might have.
+A second mass function for the same outcomes is $\altpmf$, from `\altpmf`,
+and `\altpmff{\predvar}` prints $\altpmff{\predvar}$.
+It prints the same letter as the forecast $\forecast$,
+because both are the second argument of a divergence.
+The two macros differ in role: a forecast is chosen by a person,
+and $\altpmf$ is another distribution that the data might have.
 
 A regression function with a bounded slope has the Lipschitz constant $\lipconst$, from `\lipconst`.
-A block has $\blocksize$ neighboring points, from `\blocksize`,
+A block has $\blocksize$ neighboring points, from `\blocksize`.
+The value before it is rounded to an integer is $\blocktarget$, from `\blocktarget`,
 and the function that is added on block $\compidx$ is $\bumpfn{\compidx}$, from `\bumpfn`.
 
 A channel is $\chankernel$, from `\chankernel`:
@@ -827,15 +832,18 @@ A channel is $\chankernel$, from `\chankernel`:
 -   The excess of $\truepmf$ over $\excesslevel$ times $\altpmf$ is $\excessdivf{\excesslevel}{\truepmf}{\altpmf}$, from `\excessdivf`.
     It adds the positive parts $\pospart{\truepmff{\predvar} - \excesslevel \altpmff{\predvar}}$, from `\pospart`.
 
-The message of one person is $\Msg$, from `\Msg`, and $\msgval$ is one of its values, from `\msgval`.
+The message of one person is $\Msg$, from `\Msg`,
+and $\msgval$ is one of its values, from `\msgval`.
 A message has $\nmsgbits$ bits, from `\nmsgbits`,
 and at most $\infobudget$ nats of information about the observation, from `\infobudget`.
 
 Other sources use other symbols:
 
 - Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, chapters 9 and 10] indexes the distributions by a list of $-1$ and $+1$,
-  denotes a channel by $Q$, and denotes the contraction coefficient by $\alpha_{\mathrm{TV}}(Q)$.
-  We do not use $Q$, because it is the random forecast $\Forecast$.
+  denotes a channel by $Q$,
+  and denotes the contraction coefficient by $\alpha_{\mathrm{TV}}(Q)$.
+  We do not use $Q$,
+  because it is the random forecast $\Forecast$.
 - That book denotes the output distributions by $M_0$ and $M_1$.
   Our $\chanoutpmf{\truepmf}{\chankernel}$ shows the input distribution and the channel in the symbol.
 
