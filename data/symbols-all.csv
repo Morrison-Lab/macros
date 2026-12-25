@@ -1032,7 +1032,7 @@ macros,symbol,interpretation
 \minf,\minf{a},"minimum of a comma-separated list, min(·)"
 \minimaxrisk,\minimaxrisk{a},"minimax risk symbol for a number of observations, given as the argument (prints \poprisk^{*}_{n})"
 \minimaxriskf,\minimaxriskf{a}{b},"minimax risk: the smallest worst-case mean squared error, over all estimators, for the number of observations in the first argument and the parameter space in the second (prints R^{*}_{n}(\Paramspace))"
-\mnnwt,\mnnwt,"a weight matrix of a neural network, with one column or one row per unit of the layer it feeds, as the page states (prints bold \Omega)"
+\mnnwt,\mnnwt,"a weight matrix of a neural network, with one column per unit of the layer it feeds in this guide, and one row per unit in the deep learning notes (prints bold \Omega)"
 \mnnwtof,\mnnwtof{a},the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))

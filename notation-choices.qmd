@@ -310,7 +310,9 @@ We write every parameter of a model with a Greek letter, so the weights and inte
     For layer $\layeridx$ they are $\vnnwtof{\layeridx}$, from `\vnnwtof{\layeridx}`, and $\nnintlayer{\layeridx}$, from `\nnintlayer{\layeridx}`.
 
 The deep learning notes use the same letters with the matrix the other way round:
-the rows of $\mnnwt$ are the units and its columns are the inputs, so a layer computes $\mnnwt \vx + \vnnint$.
+the rows of $\mnnwt$ are the units
+and its columns are the inputs,
+so a layer computes $\mnnwt \vx + \vnnint$.
 PyTorch's `nn.Linear` stores its weights in that shape,
 and those notes compare each formula with PyTorch code.
 A page that uses `\mnnwt` states which shape it means.
@@ -1276,8 +1278,11 @@ ISO 80000-2:2019 ([link](https://www.iso.org/standard/64973.html)) sets the type
 -   **`\mathbf{...}`** prints upright bold roman letters.
     The `\bfA` family uses it, for a symbol that is bold but not italic.
     It does not change lowercase Greek letters, so use `\boldsymbol` for those.
-    In a PDF made with LuaLaTeX, it prints nothing for a Greek capital, such as the one `\mnnwt` prints.
-    A site that makes such PDFs adds `\AtBeginDocument{\let\mathbf\symbfup}` to its LaTeX header, which prints the same upright bold and has the Greek capitals.
+    In a PDF made with LuaLaTeX, it prints nothing for a Greek capital,
+    such as the Omega of `\mnnwt`.
+    A site that makes such PDFs adds `\AtBeginDocument{\let\mathbf\symbfup}` to its LaTeX header.
+    The replacement `\symbfup` prints the same upright bold
+    and has the Greek capitals.
     ISO 80000-2 sets vectors and matrices in bold italic, so this upright form departs from the standard.
 
 -   **`\boldsymbol{...}`** prints bold letters that keep the slant of the symbol.
