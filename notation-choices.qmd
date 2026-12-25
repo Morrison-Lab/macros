@@ -816,9 +816,10 @@ A margin loss is $\marginlossf{\marginval}$, from `\marginlossf`, and each quant
 
 -   The risk of a prediction function is $\popriskf{\predfn}$ for the error rate and $\marginriskf{\predfn}$ for the margin loss.
     Their least values are $\leastrisk$ and $\leastmarginrisk$.
--   The conditional risk is $\condmarginriskf{\rawpred}{\prob}$, and its least value is $\leastcondmarginriskf{\prob}$.
+-   The conditional risk is $\condmarginriskf{\rawpred}{\prob}$, from `\condmarginriskf`.
 -   The cost of the wrong sign is $\signcostf{\probgap}$, from `\signcostf`,
     where $\probgap$ is the difference between the probabilities of the two outcomes.
+-   The indicator that the guess differs from the best guess is $\guessdiff$, from `\guessdiff`.
 -   A convex function that bounds the excess error rate is $\comparefnf{\probgap}$, from `\comparefnf`.
 
 The capital letter in $\negentropy$ is also the sample space in some of our notes.
