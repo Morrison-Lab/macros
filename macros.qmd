@@ -2014,7 +2014,9 @@
 \providecommand{\discrimf}[2]{{\discrim{#1}\paren{#2}}}
 \def\actfn{\varphi}
 \providecommand{\actfnf}[1]{{\actfn\paren{#1}}}
-\def\vpreact{\vecf{z}}
+\def\preact{z}
+\providecommand{\preactof}[1]{\preact_{#1}}
+\def\vpreact{\vecf{\preact}}
 \providecommand{\vonehot}[1]{{\vecf{e}_{#1}}}
 \providecommand{\sqerrlossf}[2]{{\frac{1}{2}\sqf{#1 - #2}}}
 \providecommand{\addcomp}[1]{\modmem_{#1}}

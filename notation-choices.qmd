@@ -333,6 +333,11 @@ Backpropagation exercises name three more objects, each with a macro named for i
 
 -   A layer's pre-activation vector is $\vpreact$, from `\vpreact`: the layer's weighted inputs plus its intercept terms, before the activation function $\actfn$ is applied.
     It prints the same symbol as `\vz`, but names the role, so a reader of the source sees what the vector is.
+    One unit's pre-activation is $\preact$, from `\preact`,
+    and `\preactof{i}` prints $\preactof{i}$, for the unit's value on example $i$ or for entry $i$ of the vector;
+    the sentence that introduces it says which.
+    The pair follows `\hidval` and `\hidvalof` for the unit's output.
+    A variational autoencoder's latent variable also prints $\latent$, from `\latent`, but it is a different object, so it keeps its own macro.
     The intercept vector $\vnnint$ keeps its own macro, so `\vb`, the coefficient vector, is not reused for it.
 -   The one-hot vector for class or position $j$ is $\vonehot{j}$, from `\vonehot{j}`: it has a $1$ in entry $j$ and $0$ in every other entry.
     It prints the letter of `\ve` with a subscript, but it is a macro of its own, because `\ve` names the residual vector.
