@@ -6,20 +6,28 @@
 # with no change to this repository.
 defaults:
   paths-ignore: '_extensions/**'
+  # This repository is the macros library, so its files are at the root.
+  macros-file: 'macros.qmd'
 checks:
   check-double-transposes: false
+  check-number-sets: false
   # It reads .github/own-works.yml, which this repository does not have.
   check-self-credits: false
-  check-number-sets: false
-  # This repository is where macros are defined.
+  # Macros are defined here.
   check-local-macros: false
-  # These read the macros library from a latex-macros submodule, which this
-  # repository does not have, because it is that library.
   check-fform-paren: false
-  check-macro-expansions: false
-  check-mixed-macro-forms: false
-  check-tautological-equations: false
-  # notation-choices.qmd is one long table of choices, over the page limit and
-  # with no figures by design.
-  check-page-figures: false
-  check-page-length: false
+  check-mixed-macro-forms:
+    forms-file: 'data/equivalent-forms.csv'
+  # Several scripts here define more than one function, and this check judges a
+  # touched file whole.
+  check-one-function-per-file: false
+  # The pages here are about the letters themselves.
+  check-literal-math-letters: false
+  # notation-choices.qmd is one long list of choices, with a heading for each,
+  # over the page limit and with no figures by design.
+  check-heading-siblings:
+    paths-ignore: '_extensions/**,notation-choices.qmd'
+  check-page-figures:
+    paths-ignore: '_extensions/**,notation-choices.qmd'
+  check-page-length:
+    paths-ignore: '_extensions/**,notation-choices.qmd'

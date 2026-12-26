@@ -2,7 +2,7 @@
 # lines a pull request adds. A check added to gha runs here after gha's next
 # tag slide, with no change to this file. Turn checks off or set their inputs
 # in .github/content-checks.yml (see the reference page for its format).
-# No push trigger: a push has no base to diff against, so every check would skip.
+# No push or manual trigger: neither has a base to diff against, so every check would skip.
 name: Content checks
 
 on:
@@ -11,7 +11,10 @@ on:
     # (size-exempt, mixed-ok) is added or removed: the labels come from the
     # event payload, and "Re-run all jobs" replays the old payload.
     types: [opened, synchronize, reopened, labeled, unlabeled]
-  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
 
 jobs:
   check:
