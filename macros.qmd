@@ -1734,6 +1734,10 @@
 \providecommand{\bregdivf}[3]{{\bregdiv_{#1}\paren{#2, #3}}}
 \def\tvdist{{d_{\mathrm{TV}}}}
 \providecommand{\tvdistf}[2]{{\tvdist\paren{#1, #2}}}
+\def\wassdist{W}
+\providecommand{\wassdistf}[3]{{\wassdist_{#1}\paren{#2, #3}}}
+\def\couplingset{\Pi}
+\providecommand{\couplingsetf}[2]{{\couplingset\paren{#1, #2}}}
 \def\fdiv{D}
 \providecommand{\fdivf}[3]{{\fdiv_{#1}\paren{#2 \,\Vert\, #3}}}
 \def\divgen{f}

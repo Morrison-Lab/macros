@@ -496,6 +496,17 @@ Other sources write $\delta(P, Q)$ [@wikipedia_total_variation].
 The total variation distance here is the largest difference $\abs{P(A) - Q(A)}$ over events $A$, which equals $\tfrac{1}{2} \sum_k \abs{p_k - q_k}$ [@wikipedia_total_variation].
 Some sources define the total variation distance as the sum $\sum_k \abs{p_k - q_k}$, which is twice ours, so check the scaling before comparing a formula with ours.
 
+The Wasserstein distance of order 1 is written $\wassdistf{1}{p}{q}$, from `\wassdistf{1}{p}{q}`,
+with a comma, because it is a metric like the total variation distance.
+The order is always printed, because distances of different orders differ.
+The set of couplings of $p$ and $q$, over which it takes an infimum, is written $\couplingsetf{p}{q}$, from `\couplingsetf{p}{q}`.
+Arjovsky, Chintala and Bottou write this set the same way, and write $W(p, q)$ for the distance of order 1 without the order
+([*Wasserstein GAN*](https://arxiv.org/abs/1701.07875), section 2).
+Peyré and Cuturi write a calligraphic $\mathcal{W}_p$ for the distance and $\mathcal{U}$ for the set of couplings
+([*Computational Optimal Transport*](https://arxiv.org/abs/1803.00567), sections 2.3 and 2.4).
+The growth function also prints a capital $\Pi$, but always with the prediction function family as its subscript.
+A channel also prints a $W$, but it has no order as a subscript, and its two arguments are separated by a bar rather than a comma.
+
 We denote by $\fdivf{\divgen}{p}{q}$ the $f$-divergence that a convex function $\divgen$ generates, from `\fdivf{\divgen}{p}{q}`,
 in the same form as the Rényi divergence.
 We denote the generating function by $\divgenf{t}$, from `\divgenf{t}`,
