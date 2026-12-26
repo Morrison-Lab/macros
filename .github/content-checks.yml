@@ -1,0 +1,25 @@
+# Settings for gha's content-checks.yml, which runs every bundled diff-scoped
+# content check in one job (reference page:
+# https://morrison-lab.github.io/gha/reference/content-checks.html).
+# The checks this repository already runs through its own caller workflows
+# are off here; the bundle runs the rest, and any check gha adds later,
+# with no change to this repository.
+defaults:
+  paths-ignore: '_extensions/**'
+checks:
+  check-double-transposes: false
+  # It reads .github/own-works.yml, which this repository does not have.
+  check-self-credits: false
+  check-number-sets: false
+  # This repository is where macros are defined.
+  check-local-macros: false
+  # These read the macros library from a latex-macros submodule, which this
+  # repository does not have, because it is that library.
+  check-fform-paren: false
+  check-macro-expansions: false
+  check-mixed-macro-forms: false
+  check-tautological-equations: false
+  # notation-choices.qmd is one long table of choices, over the page limit and
+  # with no figures by design.
+  check-page-figures: false
+  check-page-length: false
