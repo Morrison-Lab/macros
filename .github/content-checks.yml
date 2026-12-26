@@ -1,0 +1,35 @@
+# Settings for gha's content-checks.yml, which runs every bundled diff-scoped
+# content check in one job (reference page:
+# https://morrison-lab.github.io/gha/reference/content-checks.html).
+# A check is off here when this repository already runs it in its own workflow,
+# or when it does not fit this repository.
+# The bundle runs its other checks, and any check gha adds to it later,
+# with no change to this repository.
+defaults:
+  paths-ignore: '_extensions/**'
+  # This repository is the macros library, so its files are at the root.
+  macros-file: 'macros.qmd'
+checks:
+  check-double-transposes: false
+  check-number-sets: false
+  # It reads .github/own-works.yml, which this repository does not have.
+  check-self-credits: false
+  # Macros are defined here.
+  check-local-macros: false
+  check-fform-paren:
+    paths-ignore: '_extensions/**,macros.qmd'
+  check-mixed-macro-forms:
+    forms-file: 'data/equivalent-forms.csv'
+  # Several scripts here define more than one function, and this check judges a
+  # touched file whole.
+  check-one-function-per-file: false
+  # The pages here are about the letters themselves.
+  check-literal-math-letters: false
+  # notation-choices.qmd is one long list of choices, with a heading for each,
+  # over the page limit and with no figures by design.
+  check-heading-siblings:
+    paths-ignore: '_extensions/**,notation-choices.qmd'
+  check-page-figures:
+    paths-ignore: '_extensions/**,notation-choices.qmd'
+  check-page-length:
+    paths-ignore: '_extensions/**,notation-choices.qmd'
