@@ -1,8 +1,9 @@
 # Settings for gha's content-checks.yml, which runs every bundled diff-scoped
 # content check in one job (reference page:
 # https://morrison-lab.github.io/gha/reference/content-checks.html).
-# The checks this repository already runs through its own caller workflows
-# are off here; the bundle runs the rest, and any check gha adds later,
+# A check is off here when this repository already runs it in its own workflow,
+# or when it does not fit this repository.
+# The bundle runs its other checks, and any check gha adds to it later,
 # with no change to this repository.
 defaults:
   paths-ignore: '_extensions/**'
@@ -15,7 +16,8 @@ checks:
   check-self-credits: false
   # Macros are defined here.
   check-local-macros: false
-  check-fform-paren: false
+  check-fform-paren:
+    paths-ignore: '_extensions/**,macros.qmd'
   check-mixed-macro-forms:
     forms-file: 'data/equivalent-forms.csv'
   # Several scripts here define more than one function, and this check judges a
