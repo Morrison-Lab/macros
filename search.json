@@ -728,6 +728,13 @@
     "text": "Divisibility\nWe write “\\(a\\) divides \\(b\\)” for integers \\(a\\) and \\(b\\) as \\(a \\divides b\\). The macro \\divides prints it. For example, \\(3 \\divides 12\\), because \\(12 = 3 \\mult 4\\).\nWe chose this because the divisibility bar and the conditioning bar, \\(\\given\\), print the same symbol. The macro names say which one a formula means, so a reader of the source can tell \\(\\condPr{A}{B}\\) from \\(3 \\divides 12\\), and a search for \\given finds conditioning and nothing else.\nOther sources print the same bar, typed as a bare \\mid or a plain |. Some write \\(b \\equiv 0 \\pmod{a}\\) instead, which states the same fact as a congruence. When you read a formula from another source, check whether its bar means divisibility or conditioning before you compare it with ours."
   },
   {
+    "objectID": "notation-choices.html#sec-logic-order-plain",
+    "href": "notation-choices.html#sec-logic-order-plain",
+    "title": "Notation Choices",
+    "section": "Logical connectives, order relations, and predicates",
+    "text": "Logical connectives, order relations, and predicates\nWe write the logical connectives as plain LaTeX: \\(\\land\\), \\(\\lor\\), and \\(\\lnot\\). We write the order relations the same way: \\(\\le\\), \\(\\ge\\), and \\(\\neq\\). We write a predicate \\(P\\) applied to an argument \\(x\\) as \\(P(x)\\). The file macros.qmd defines no macro for any of them.\nWe chose plain LaTeX because each symbol already has one meaning in the notes that use it, so a macro would add a second name for the same glyph and tell a reader nothing more. The macros exist to name a concept that a bare symbol leaves unclear, such as the bar that \\(\\divides\\) and \\(\\given\\) both print. A connective or an order relation has no such second reading in our notes. A predicate is written with the same parentheses as any function applied to its argument, and its letter already says which predicate it is.\nOther sources print the connective for “and” as an ampersand. Some print “not” as a tilde or as a bar over the formula. Some print “less than or equal to” with a slanted bar, typed as \\leqslant. Some type the same glyphs as ours under other LaTeX names, such as \\wedge, \\neg, or \\leq. When you read a formula from another source, check which glyph it uses for each connective before you compare it with ours."
+  },
+  {
     "objectID": "notation-choices.html#sec-successor",
     "href": "notation-choices.html#sec-successor",
     "title": "Notation Choices",
