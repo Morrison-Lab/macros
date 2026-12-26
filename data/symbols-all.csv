@@ -276,6 +276,8 @@ macros,symbol,interpretation
 \cosf,\cosf{a},"cosine function applied to its argument, cos(·)"
 \cossim,\cossim,cosine similarity: dot product divided by the product of the lengths
 \cossimf,\cossimf{a}{b},"cosine similarity applied to two arguments, cossim(x, y)"
+\couplingset,\couplingset,set of couplings symbol (prints \Pi)
+\couplingsetf,\couplingsetf{a}{b},"set of couplings of two distributions: the joint distributions with these two marginals, Π(p, q)"
 \Cov,\Cov{a},covariance function Cov(·)
 \Covf,\Covf{a},covariance function (alias for \Cov)
 \covfullhist,\covfullhist,covariate history through the end of follow-up (prints \bar{L})
@@ -940,7 +942,7 @@ macros,symbol,interpretation
 \iobs \rvidx \rowidx \coordidx \imagunit \inputgate,\iobs,"index of an observation, i; or index of a random variable in a list of random variables, as in \Rvar_{\rvidx} (prints i); or index of a row of a generic matrix, or of a row of blocks (prints i); or index of a coordinate (an entry) of a vector in \reals^{\coorddim} (prints i); or the imaginary unit, the number whose square is -1 (prints i); or value of one coordinate of the input gate of a long short-term memory layer (prints i)"
 \iprod,\iprod{a}{b},"inner product ⟨x, y⟩"
 \iprodf,\iprodf{a}{b},inner product (alias for \iprod)
-\ipw \chankernel,\ipw,an inverse probability weight: one over the probability of the observed exposure given the covariates (prints W); or channel: the function that gives the conditional probability of each output given each input (prints W)
+\ipw \wassdist \chankernel,\ipw,an inverse probability weight: one over the probability of the observed exposure given the covariates (prints W); or Wasserstein distance symbol (prints W; give it the order as a subscript); or channel: the function that gives the conditional probability of each output given each input (prints W)
 \IQR,\IQR,interquartile range operator symbol
 \IQRf,\IQRf{a},interquartile range function IQR(·)
 \jsdiv,\jsdiv,Jensen–Shannon divergence symbol D_JS
@@ -1557,6 +1559,7 @@ macros,symbol,interpretation
 \vzero,\vzero,zero vector
 \walkedge,\walkedge{a},"edge with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph, joining vertices i - 1 and i (prints e_i)"
 \walkvertex,\walkvertex{a},"vertex with the given index in a walk v_0, e_1, v_1, ..., e_n, v_n of a graph (prints v_i)"
+\wassdistf,\wassdistf{a}{b}{c},"Wasserstein distance of the given order between two distributions, W_1(p, q)"
 \weaklearnerf,\weaklearnerf{a}{b},weak learner of boosting round #1 at the input #2 (prints \weaklearner{#1}\paren{#2})
 \white,\white{a},typeset argument in white
 \xbar,\xbar,sample mean x̄
