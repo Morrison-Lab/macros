@@ -2030,6 +2030,26 @@ When you read a formula from another source,
 check whether its bar means divisibility or conditioning
 before you compare it with ours.
 
+## Logical connectives, order relations, and predicates {#sec-logic-order-plain}
+
+We write the logical connectives as plain LaTeX: $\land$, $\lor$, and $\lnot$.
+We write the order relations the same way: $\le$, $\ge$, and $\neq$.
+We write a predicate $P$ applied to an argument $x$ as $P(x)$.
+The file `macros.qmd` defines no macro for any of them.
+
+We chose plain LaTeX because each symbol already has one meaning in the notes that use it,
+so a macro would add a second name for the same glyph and tell a reader nothing more.
+The macros exist to name a concept that a bare symbol leaves unclear, such as the bar that $\divides$ and $\given$ both print.
+A connective or an order relation has no such second reading in our notes.
+A predicate is written with the same parentheses as any function applied to its argument,
+and its letter already says which predicate it is.
+
+Other sources print the connective for "and" as an ampersand.
+Some print "not" as a tilde or as a bar over the formula.
+Some print "less than or equal to" with a slanted bar, typed as `\leqslant`.
+Some type the same glyphs as ours under other LaTeX names, such as `\wedge`, `\neg`, or `\leq`.
+When you read a formula from another source, check which glyph it uses for each connective before you compare it with ours.
+
 ## The successor function {#sec-successor}
 
 We write the successor of a nonnegative integer $n$, the integer $n + 1$, as $\successorf{n}$.
