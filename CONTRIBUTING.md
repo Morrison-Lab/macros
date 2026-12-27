@@ -116,6 +116,12 @@ Repositories of grading materials are listed but not counted,
 so search those yourself before you remove a macro.
 A repository missing from the list needs a row there first.
 
+Its `pin_updates` column says how each repository gets a new macro:
+
+- `dependabot`: Dependabot opens a weekly pull request that updates the submodule;
+- `by hand`: the repository's Dependabot settings say that people update it on purpose;
+- `none`: nothing updates it, and no file says why.
+
 [`check-macro-changes.yml`](.github/workflows/check-macro-changes.yml) fails a pull request
 that removes a macro in use, or changes how many arguments it takes.
 Change the uses in the repositories it names first.
