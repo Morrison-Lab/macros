@@ -186,7 +186,7 @@
 \def\poprisk{R}
 \providecommand{\popriskf}[1]{{\poprisk\paren{#1}}}
 \providecommand{\condpopriskf}[2]{{\poprisk\paren{#1 \mid #2}}}
-\def\modelfam{\mathcal{H}}
+\def\modelfam{\model}
 \def\hyperplane{\mathcal{H}}
 \def\halfspacepos{{\hyperplane^{+}}}
 \def\halfspaceneg{{\hyperplane^{-}}}
@@ -2004,7 +2004,7 @@
 \def\edistmem{\est{\distmem}}
 \providecommand{\edistmemof}[1]{\edistmem_{#1}}
 \def\model{\mathcal{M}}
-\def\fitmodel{\est{\model}}
+\def\fitmodel{\emodmem}
 \providecommand{\meanfnof}[1]{\mean_{#1}}
 \providecommand{\meanfnoff}[2]{{\meanfnof{#1}\paren{#2}}}
 \def\gpfn{f}
