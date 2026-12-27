@@ -13,4 +13,11 @@ exclude = [
   # Morrison-Lab/lds is a private repository, so its issues answer 404 to a
   # visitor who is not signed in. The lds website is public and stays checked.
   "^https://github\\.com/Morrison-Lab/lds(/.*)?$",
+  # These sites answer a link checker with 403 (2026-12-27, macros#602).
+  # A web search finds the first two pages, and Crossref lists the DOI.
+  # The MIT Press page of Murphy's 2012 book could not be opened to confirm it.
+  "^https://www\\.iso\\.org/standard/64973\\.html$",
+  "^https://stackoverflow\\.com/questions/76398554/",
+  "^https://doi\\.org/10\\.1121/1\\.2016299$",
+  "^https://mitpress\\.mit\\.edu/9780262018029/",
 ]
