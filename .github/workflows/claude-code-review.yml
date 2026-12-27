@@ -4,9 +4,8 @@
 # per-PR concurrency on its own job; a PR-scoped group here deadlocks Actions
 # against the nested job and cancels the run (gha#437).
 #
-# Secrets are passed explicitly rather than via `secrets: inherit`, since this
-# repo is d-morrison-owned and gha is Morrison-Lab-owned; inheritance across
-# owners yields an empty token.
+# The one secret it needs is named rather than sent with `secrets: inherit`,
+# so the called workflow never sees the repository's other secrets.
 #
 # The `pull_request:` trigger reviews every PR when it opens and on each push,
 # with the same event types mds and the other notes repositories use.

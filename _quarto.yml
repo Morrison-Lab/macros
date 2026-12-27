@@ -13,7 +13,7 @@ filters:
 
 website:
   title: "macros"
-  repo-url: https://github.com/d-morrison/macros
+  repo-url: https://github.com/Morrison-Lab/macros
   repo-actions: [source]
   page-footer:
     center: "Built with [Quarto](https://quarto.org/)"
@@ -34,7 +34,7 @@ website:
         text: Demo (include shortcode strategy)
     right:
       - icon: github
-        href: https://github.com/d-morrison/macros
+        href: https://github.com/Morrison-Lab/macros
 
 format:
   html:

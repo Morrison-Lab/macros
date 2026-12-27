@@ -1,0 +1,23 @@
+# Thin caller of Morrison-Lab/gha's reusable typo check (crate-ci/typos).
+#
+# gha's spellcheck.yml needs an R package with a DESCRIPTION file, which this
+# repository is not. This check knows a list of common misspellings instead, so
+# it needs no word list.
+# It reads the lines a pull request adds; a manual run reads the whole tree.
+name: Check typos
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-typos.yml@v3
+    with:
+      globs: '*.md *.qmd *.py *.tsv'
+      # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
+      paths-ignore: '_extensions/**'
+      # A manual run has no pull request to compare with, so it would skip.
+      base-ref: ${{ github.event_name == 'workflow_dispatch' && 'all' || '' }}
