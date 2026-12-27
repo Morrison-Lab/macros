@@ -725,6 +725,7 @@ window.Quarto = {
   <li><a href="#sec-map-matrix" id="toc-sec-map-matrix" class="nav-link" data-scroll-target="#sec-map-matrix">The matrix of a linear or affine map</a></li>
   <li><a href="#sec-noise-deviation-error" id="toc-sec-noise-deviation-error" class="nav-link" data-scroll-target="#sec-noise-deviation-error">Noise, deviation and error</a></li>
   <li><a href="#sec-deviation-difference" id="toc-sec-deviation-difference" class="nav-link" data-scroll-target="#sec-deviation-difference">A deviation and a difference</a></li>
+  <li><a href="#sec-delta-letters" id="toc-sec-delta-letters" class="nav-link" data-scroll-target="#sec-delta-letters">The letter delta</a></li>
   <li><a href="#sec-italic-upright" id="toc-sec-italic-upright" class="nav-link" data-scroll-target="#sec-italic-upright">Italic and upright</a></li>
   <li><a href="#sec-math-fonts" id="toc-sec-math-fonts" class="nav-link" data-scroll-target="#sec-math-fonts">Math-mode fonts</a></li>
   <li><a href="#sec-design-notation" id="toc-sec-design-notation" class="nav-link" data-scroll-target="#sec-design-notation">The design matrix and the design vector</a></li>
@@ -1148,7 +1149,7 @@ window.Quarto = {
 <p>A sequential forecaster predicts one outcome in each round, from the outcomes before it.</p>
 <ul>
 <li>A round is <span class="math inline">\(\roundidx\)</span>, from <code>\roundidx</code>. The number of rounds is <span class="math inline">\(\nobs\)</span>, because each round adds one observation.</li>
-<li>The outcomes before round <span class="math inline">\(\roundidx\)</span> are <span class="math inline">\(\pastof{\outvar}{\roundidx}\)</span>, from <code>\pastof</code>. The subscript says which terms are included, so no bar or superscript is needed. A history <span class="math inline">\(\hist{A}{k}\)</span> (<a href="#sec-histories" class="quarto-xref">Section&nbsp;66</a>) differs, because it includes the term at time <span class="math inline">\(k\)</span>.</li>
+<li>The outcomes before round <span class="math inline">\(\roundidx\)</span> are <span class="math inline">\(\pastof{\outvar}{\roundidx}\)</span>, from <code>\pastof</code>. The subscript says which terms are included, so no bar or superscript is needed. A history <span class="math inline">\(\hist{A}{k}\)</span> (<a href="#sec-histories" class="quarto-xref">Section&nbsp;67</a>) differs, because it includes the term at time <span class="math inline">\(k\)</span>.</li>
 <li>The forecaster competes with <span class="math inline">\(\nexperts\)</span> experts, from <code>\nexperts</code>. Expert <span class="math inline">\(\expertidx\)</span> gives the probability <span class="math inline">\(\expertpmff{\expertidx}{\vy}\)</span> to a whole sequence.</li>
 <li>The weights of the experts in round <span class="math inline">\(\roundidx\)</span> are a mass function <span class="math inline">\(\expertwt{\roundidx}\)</span>. The weight of one expert is <span class="math inline">\(\expertwtf{\roundidx}{\expertidx}\)</span>. The loss of that expert is <span class="math inline">\(\expertlossf{\roundidx}{\expertidx}\)</span>, which is built from the loss <span class="math inline">\(\obsloss{\roundidx}\)</span> of one observation.</li>
 <li>The regret of a forecaster <span class="math inline">\(\forecast\)</span> on a sequence is <span class="math inline">\(\regretf{\forecast}{\vy}\)</span>, from <code>\regretf</code>.</li>
@@ -1268,6 +1269,134 @@ window.Quarto = {
 </ul>
 <p>We keep two symbols because the two ideas answer different questions. A deviation answers “how far is this from where it should be?”. A difference answers “how much does this change between two values?”. The deviance of a fitted model is a difference, between the minus twice log-likelihood at the fitted model and at the saturated model, so it is named <span class="math inline">\(\deviance\)</span> rather than written with either symbol.</p>
 <p>The word “discrepancy” is not a defined term here. In prose, use the defined term that fits: a deviation, a difference, an error or a residual. The phrase “low-discrepancy sequence” is a standard name, so we keep it as it is.</p>
+</section>
+<section id="sec-delta-letters" class="level2">
+<h2 class="anchored" data-anchor-id="sec-delta-letters">The letter delta</h2>
+<p>Many other macros print a lowercase delta, <span class="math inline">\(\gd\)</span>, or a capital one, <span class="math inline">\(\Deviation\)</span>, each for a meaning that its own field writes with that letter. <a href="#tbl-delta-letters" class="quarto-xref">Table&nbsp;1</a> gives them.</p>
+<div id="tbl-delta-letters" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-delta-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Meanings of the letter delta, lowercase first, other than a difference
+</figcaption>
+<div aria-describedby="tbl-delta-letters-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: center;">Letter</th>
+<th>Meaning</th>
+<th>Macro</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\failprob\)</span></td>
+<td>the failure probability of a probabilistic bound</td>
+<td><code>\failprob</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\tolin\)</span></td>
+<td>the input radius of a limit statement</td>
+<td><code>\tolin</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\step\)</span></td>
+<td>an optimization step, and <span class="math inline">\(\stepvec\)</span> for a vector</td>
+<td><code>\step</code>, <code>\stepvec</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\backerr\)</span></td>
+<td>a backpropagation error signal, and <span class="math inline">\(\vbackerr\)</span> for a vector</td>
+<td><code>\backerr</code>, <code>\vbackerr</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\kron\)</span></td>
+<td>the Kronecker delta</td>
+<td><code>\kron</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\event\)</span></td>
+<td>an event indicator in survival analysis</td>
+<td><code>\event</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\keepind\)</span></td>
+<td>the keep indicator of dropout</td>
+<td><code>\keepind</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\mahaldist\)</span></td>
+<td>one value of the Mahalanobis distance</td>
+<td><code>\mahaldist</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\errfrac\)</span></td>
+<td>the corrupted fraction of a received word</td>
+<td><code>\errfrac</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\probgap\)</span></td>
+<td>the gap between the two probabilities of a binary outcome</td>
+<td><code>\probgap</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\discrim{\classlabel}\)</span></td>
+<td>the discriminant function of class <span class="math inline">\(\classlabel\)</span></td>
+<td><code>\discrim</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\change\)</span></td>
+<td>a change in the quantity written after it</td>
+<td><code>\change</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\mahal\)</span></td>
+<td>the Mahalanobis distance function</td>
+<td><code>\mahal</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\mbackerr\)</span></td>
+<td>a batch matrix of backpropagation error signals</td>
+<td><code>\mbackerr</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\degmat\)</span></td>
+<td>the degree matrix of a similarity graph</td>
+<td><code>\degmat</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\subdiv\)</span></td>
+<td>a subdivision of a region into rectangles</td>
+<td><code>\subdiv</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\estimand\)</span></td>
+<td>the quantity of interest in Bayesian model averaging</td>
+<td><code>\estimand</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\hamdist{\vx}{\vz}\)</span></td>
+<td>the Hamming distance between two strings</td>
+<td><code>\hamdist</code></td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;"><span class="math inline">\(\signcost\)</span></td>
+<td>the cost of the wrong sign under a margin loss</td>
+<td><code>\signcost</code></td>
+</tr>
+<tr class="even">
+<td style="text-align: center;"><span class="math inline">\(\unifdev{\nobs}\)</span></td>
+<td>the uniform <a href="https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation">deviation</a> of a set of functions</td>
+<td><code>\unifdev</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>We keep these letters, because a reader meets them in the books and papers of each field, and because each macro has its own name. A macro’s name records the meaning, so we can change one symbol later without touching the others.</p>
+<p>The rule is about the page: one page uses each letter for one meaning. When a page needs two of the meanings in <a href="#tbl-delta-letters" class="quarto-xref">Table&nbsp;1</a> that share a letter, change the symbol of the one that is less common in that page’s field.</p>
+<p>The macros <code>\truthind</code> and <code>\truthindf</code> also print a lowercase delta, for the indicator of a condition. Both are deprecated. Use <code>\indicp</code>, which prints <span class="math inline">\(\indicp{\cdot}\)</span>, or <code>\indic</code>, because the indicator already has that symbol in our notes.</p>
+<p>The macros <code>\gd</code>, <code>\vdelta</code>, <code>\bfdelta</code>, and <code>\bfDelta</code> name the letter and not a meaning. Use a macro from <a href="#tbl-delta-letters" class="quarto-xref">Table&nbsp;1</a> instead.</p>
 </section>
 <section id="sec-italic-upright" class="level2">
 <h2 class="anchored" data-anchor-id="sec-italic-upright">Italic and upright</h2>
@@ -1730,11 +1859,11 @@ window.Quarto = {
 </section>
 <section id="sec-two-by-two-tables" class="level2">
 <h2 class="anchored" data-anchor-id="sec-two-by-two-tables">Two-by-two and stratified tables</h2>
-<p>The four counts of a two-by-two table are <span class="math inline">\(\cella\)</span>, <span class="math inline">\(\cellb\)</span>, <span class="math inline">\(\cellc\)</span>, and <span class="math inline">\(\celld\)</span>, from <code>\cella</code>, <code>\cellb</code>, <code>\cellc</code>, and <code>\celld</code>, in reading order, as in <a href="#tbl-two-by-two-cells" class="quarto-xref">Table&nbsp;1</a>.</p>
+<p>The four counts of a two-by-two table are <span class="math inline">\(\cella\)</span>, <span class="math inline">\(\cellb\)</span>, <span class="math inline">\(\cellc\)</span>, and <span class="math inline">\(\celld\)</span>, from <code>\cella</code>, <code>\cellb</code>, <code>\cellc</code>, and <code>\celld</code>, in reading order, as in <a href="#tbl-two-by-two-cells" class="quarto-xref">Table&nbsp;2</a>.</p>
 <div id="tbl-two-by-two-cells" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-two-by-two-cells-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1: The four counts of a two-by-two table
+Table&nbsp;2: The four counts of a two-by-two table
 </figcaption>
 <div aria-describedby="tbl-two-by-two-cells-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
