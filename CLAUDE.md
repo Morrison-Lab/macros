@@ -108,11 +108,9 @@ read both before editing `macros.qmd`.
   our convention, the reason for it, and the other conventions readers will meet in other sources.
   If the page is already accurate after your change, add the `no-notation-change` label.
   Then explain in the PR description why the page needs no change.
-  CI will fail a PR that changes `macros.qmd` without changing `notation-choices.qmd`
-  once two things have happened:
-  `Morrison-Lab/gha` has published its `check-paired-file-change` check in the `v3` tag,
-  and a caller workflow for it is added here ([#248](https://github.com/Morrison-Lab/macros/issues/248)).
-  Until then nothing catches the omission, so check it yourself.
+  [`check-notation-choices.yml`](.github/workflows/check-notation-choices.yml) fails a PR
+  that changes `macros.qmd` without changing `notation-choices.qmd`, unless it has the label.
+  It cannot tell whether the entry is right, so read the entry against the macro yourself.
   (Directive from the maintainer, Ezra, 2026-10-19.)
 
 - **Notes repositories never define a macro locally, even as a stopgap.**

@@ -1,0 +1,40 @@
+# Thin caller of Morrison-Lab/gha's paired-file check.
+#
+# A pull request that changes `macros.qmd` must also change
+# `notation-choices.qmd`, the page that states each convention and its reason.
+# When that page is already accurate after the change, add the
+# `no-notation-change` label and say why in the pull request description.
+# The check reads the label live, so rerun this job after adding it.
+#
+# Why it exists: Ezra, 2026-10-19, "make sure every time we change or add
+# macros, we update the notation-choices page accordingly"
+# (Morrison-Lab/macros#248).
+
+name: Check notation choices
+
+on:
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions: {}
+
+jobs:
+  check:
+    permissions:
+      contents: read
+      # The check reads the skip label from the API.
+      issues: read
+      pull-requests: read
+    uses: Morrison-Lab/gha/.github/workflows/check-paired-file-change.yml@v3
+    with:
+      trigger-paths: 'macros.qmd'
+      required-paths: 'notation-choices.qmd'
+      message: >-
+        macros.qmd changed and notation-choices.qmd did not.
+        Add or edit the entry for the macro there: our convention,
+        the reason for it, and what other sources write.
+        If the page is already accurate, add the no-notation-change label,
+        say why in the pull request description, and rerun this job.
