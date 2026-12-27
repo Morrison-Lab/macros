@@ -11,10 +11,12 @@ Accepted
 The decision stands, but this record's list of consumers is out of date.
 [`data/consumers.csv`](../../data/consumers.csv) replaces it, with 17 repositories so far.
 
-Two checks now catch a change that would break them at their next bump:
+Three checks now catch a change that would break them at their next bump:
 
 - `tools/check_macro_changes.py` fails a pull request that removes a macro in use or changes its number of arguments;
-- `tools/count_macro_usage.py` counts the uses that the first check looks up.
+- `tools/count_macro_usage.py` counts the uses that the first check looks up;
+- `tools/check_consumer_math.py` typesets the math of the public repositories with the old and the new macros,
+  and fails on an expression that only the new ones break.
 
 See [macros#418](https://github.com/Morrison-Lab/macros/issues/418).
 
