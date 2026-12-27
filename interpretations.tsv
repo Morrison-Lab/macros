@@ -340,6 +340,10 @@ name	interpretation
 \Expfc	conditional expected value (prints \Expp with the conditioning subscript c and the argument in square brackets)
 \ATT	average treatment effect on the treated label ATT
 \ATTf	average treatment effect on the treated function ATT(·)
+\ATE	average treatment effect label ATE
+\ATEf	average treatment effect function ATE(·)
+\ATU	average treatment effect on the untreated label ATU
+\ATUf	average treatment effect on the untreated function ATU(·)
 \evalbar	expression followed by an evaluation bar ·|
 \evalAt	evaluate expression at a given point
 \Varr	variance operator symbol Var
@@ -949,6 +953,10 @@ name	interpretation
 \eodds	estimated odds ω̂
 \eATT	estimated average treatment effect on the treated ATT̂ (via \Est)
 \eATTf	estimated average treatment effect on the treated function ATT̂(·) (via \Est)
+\eATE	estimated average treatment effect ATÊ (via \Est)
+\eATEf	estimated average treatment effect function ATÊ(·) (via \Est)
+\eATU	estimated average treatment effect on the untreated ATÛ (via \Est)
+\eATUf	estimated average treatment effect on the untreated function ATÛ(·) (via \Est)
 \erate	estimated rate λ̂
 \ehaz	estimated hazard ĥ
 \ecuhaz	estimated cumulative hazard Ĥ

@@ -438,6 +438,10 @@
 \providecommand{\Expfc}[2]{{\mathbb{E}_{#1}\sb{#2}}}
 \def\ATT{\operatorname{ATT}}
 \providecommand{\ATTf}[1]{{\ATT\paren{#1}}}
+\def\ATE{\operatorname{ATE}}
+\providecommand{\ATEf}[1]{{\ATE\paren{#1}}}
+\def\ATU{\operatorname{ATU}}
+\providecommand{\ATUf}[1]{{\ATU\paren{#1}}}
 \providecommand{\evalbar}[1]{\left.{#1}\right|}
 \providecommand{\evalAt}[2]{\evalbar{#1}_{#2}}
 \def\Varr{\operatorname{Var}}
@@ -1345,6 +1349,10 @@
 \def\eodds{\est{\odds}}
 \def\eATT{\Est{\ATT}}
 \providecommand{\eATTf}[1]{{\eATT\paren{#1}}}
+\def\eATE{\Est{\ATE}}
+\providecommand{\eATEf}[1]{{\eATE\paren{#1}}}
+\def\eATU{\Est{\ATU}}
+\providecommand{\eATUf}[1]{{\eATU\paren{#1}}}
 \def\erate{\est{\rate}}
 \def\ehaz{\est{\haz}}
 \def\ecuhaz{\est{\cuhaz}}
