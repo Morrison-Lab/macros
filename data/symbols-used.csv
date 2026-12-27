@@ -38,8 +38,8 @@ symbol,meaning
 \avgfit,"average fit: the population mean over training sets of the fitted model, written as the population mean with the model as subscript (mu_h; no bar or hat)"
 \avgiN,average over i from 1 to N: one over N times the sum
 \avgin,average over i from 1 to n: one over n times the sum
-\bestmodf{a},"best-in-family model applied to its argument, h*(·)"
-\bestmod,best-in-family model h*: the member of the model family closest to the target function
+\bestmodf{a},best-in-family model applied to its argument (prints \bestmod\paren{·})
+\bestmod,"best-in-family model (prints \modmem^*_{\modelfam}, the letter of one model with the family as a subscript): the member of the model family closest to the target function; \bestpredfn, with no subscript, is the best of all prediction functions"
 \vbeta,beta coefficient vector
 \bias{a},bias function
 \Covs{a}{b},"bivariate covariance Cov(·,·)"

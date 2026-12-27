@@ -58,8 +58,8 @@ macros,symbol,interpretation
 \Ber,\Ber,Bernoulli distribution label
 \Bernoulli,\Bernoulli,Bernoulli distribution label (long form)
 \bestfeatset,\bestfeatset{a},set of feature indices that best subset selection keeps for the given size: \bestfeatset{\subsetsize} is the \featset of that size whose model has the smallest residual sum of squares (prints \featset_{\subsetsize})
-\bestmod,\bestmod,best-in-family model h*: the member of the model family closest to the target function
-\bestmodf,\bestmodf{a},"best-in-family model applied to its argument, h*(·)"
+\bestmod,\bestmod,"best-in-family model (prints \modmem^*_{\modelfam}, the letter of one model with the family as a subscript): the member of the model family closest to the target function; \bestpredfn, with no subscript, is the best of all prediction functions"
+\bestmodf,\bestmodf{a},best-in-family model applied to its argument (prints \bestmod\paren{·})
 \bestparam,\bestparam,the parameter value that minimizes the risk (prints \theta^*)
 \bestpredfn,\bestpredfn,"best prediction function m*: the prediction function that minimizes the risk under the loss in use (the conditional mean of the outcome given the inputs under squared-error loss, the Bayes classifier under 0-1 loss)"
 \bestpredfnf,\bestpredfnf{a},best prediction function applied to its argument (prints \bestpredfn\paren{·})
