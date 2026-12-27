@@ -241,7 +241,7 @@
 \def\trainidx{I_{\text{train}}}
 \def\validx{I_{\text{val}}}
 \def\testidx{I_{\text{test}}}
-\def\bestmod{h^*}
+\def\bestmod{{\modmem^*_{\modelfam}}}
 \providecommand{\bestmodf}[1]{{\bestmod\paren{#1}}}
 \def\avgfit{\popmean_{\predval}}
 \providecommand{\avgfitf}[1]{{\avgfit\paren{#1}}}
