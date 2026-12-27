@@ -61,6 +61,8 @@ EXPECTED = {
     "landau-exponent": ["BIGOEXPRISES", "LITTLEOEXPRISES", "ASYMUBEXPRISES", "CTRLSTUCK"],
     # An exponent after \modef rises over a tall argument.
     "mode-exponent": ["MODEFEXPRISES", "CTRLSTUCK"],
+    # An exponent after the star of \measured rises over a tall argument.
+    "measured-exponent": ["MEASUREDEXPRISES", "CTRLSTUCK"],
     # An exponent after either cause-specific hazard rises over a tall argument.
     "hazard-exponent": ["CSHAZEXPRISES", "COMPCSHAZEXPRISES", "CTRLSTUCK"],
     # An exponent after \classrulef rises over a tall argument, and

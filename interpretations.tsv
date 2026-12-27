@@ -1994,6 +1994,7 @@ name	interpretation
 \NNE	number needed to evaluate, the reciprocal of the positive predictive value (prints NNE, upright)
 \sens	sensitivity of a diagnostic test, the same quantity as \TPR (prints sens, upright)
 \spec	specificity of a diagnostic test, the same quantity as \TNR (prints spec, upright)
+\measured	measured version of the variable or quantity given as the argument, which can differ from its true value (prints the argument with a star)
 \dualobj	dual objective function of a constrained optimization problem, such as the support vector machine dual (prints \objfn with an upright D subscript)
 \dualobjf	dual objective function at its argument, such as the dual variables (prints \dualobj\paren{#1})
 \penllik	penalized log-likelihood, the log-likelihood minus a penalty scaled by the regularization parameter (prints \llik with subscript \regpar)

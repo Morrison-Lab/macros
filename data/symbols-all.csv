@@ -271,7 +271,7 @@ macros,symbol,interpretation
 \condVar,\condVar{a}{b},"conditional variance Var(A | B), \condVar{A}{B}"
 \cons,\cons,"function that builds a list from its first element and the list of the rest, prints cons in upright type"
 \consf,\consf{a}{b},"list whose first element is x and whose rest is the list L, prints \cons\paren{x, L}"
-\convconj,\convconj{a},convex conjugate of the function in the argument (prints f^*)
+\convconj \measured,\convconj{a},"convex conjugate of the function in the argument (prints f^*); or measured version of the variable or quantity given as the argument, which can differ from its true value (prints the argument with a star)"
 \convconjf,\convconjf{a}{b},"convex conjugate of the function in the first argument, at the slope in the second (prints f^*(s))"
 \Cor,\Cor{a},correlation function Cor(·)
 \Corf,\Corf{a},correlation function (alias for \Cor)

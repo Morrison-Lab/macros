@@ -161,6 +161,15 @@ Other sources also write the false positive and false negative rates as $\alpha$
 or as one minus the specificity and one minus the sensitivity,
 and call the positive predictive value precision.
 
+When a study measures a variable $\Outvar$ with error,
+we denote its measured version by $\measured{\Outvar}$, from `\measured`,
+and keep $\Outvar$ for the true value.
+The macro takes the variable as its argument, as in `\measured{\Outvar}`,
+and also a quantity computed from measured values, such as a [prevalence](https://en.wikipedia.org/wiki/Prevalence) $\measured{\prev}$.
+The star follows @hernan2009measurement and @hernan2020whatif.
+@vansmeden2020myths write $T$ for the true value and $O$ for the observed one.
+A star also marks an optimum, as in $\bestparam$, so the page says which one it means where the symbol first appears.
+
 We denote a classifier's accuracy by $\acc$,
 the probability that it classifies a new example correctly.
 We denote an estimate of it by $\eacc$,
