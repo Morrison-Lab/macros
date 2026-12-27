@@ -39,6 +39,10 @@ A loss scores this function's predictions, so the [total loss](#sec-compose-symb
 -   It is a plain italic letter, because a calligraphic letter marks a set, such as the family $\modelfam$ it belongs to or the data set $\dataset$.
 -   It is a letter for the function, not $\hat{Y}$, because a hat marks an estimate and a capital marks a random variable:
     $\hat{y} = \emodmemf{x}$ is one fitted value, and the function itself has no hat until it is fitted.
+-   The best member of the family, `\bestmod`, carries the family as a subscript, $\bestmod$.
+    The subscript keeps it apart from `\bestpredfn` ($\bestpredfn$), the best of all prediction functions, which may lie outside the family.
+    The gap between the two is the error that a larger family can reduce.
+    It printed $h^*$ until 2026-12-26, a letter that no longer matched the member's.
 -   Before 2026-12-19 the member of a model family printed $h$, the learning-theory letter for a hypothesis, and the prediction function printed $f$, as in ISL and ESL.
     Two letters for one object broke the [consistency rule](#sec-compose-symbols).
     Readers will still meet $h$ in learning-theory texts and $f$ or $\hat{f}$ in ISL and ESL.

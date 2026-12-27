@@ -1570,8 +1570,8 @@ name	interpretation
 \vcdim	Vapnik-Chervonenkis dimension d_VC: the largest number of points the model family shatters
 \vcdimf	VC dimension of a model family, d_VC(·)
 \failprob	failure probability delta of a probabilistic bound (one minus the confidence level)
-\bestmod	best-in-family model h*: the member of the model family closest to the target function
-\bestmodf	best-in-family model applied to its argument, h*(·)
+\bestmod	best-in-family model (prints \modmem^*_{\modelfam}, the letter of one model with the family as a subscript): the member of the model family closest to the target function; \bestpredfn, with no subscript, is the best of all prediction functions
+\bestmodf	best-in-family model applied to its argument (prints \bestmod\paren{·})
 \avgfit	average fit: the population mean over training sets of the prediction, written as the population mean with the prediction as subscript (prints \popmean_{\predval}; no bar, and no hat on the mean)
 \avgfitf	average fit at the covariate value given as the argument: the population mean over training sets of the prediction at that value (prints \avgfit\paren{x}, the same quantity as \Epredvalf{x})
 \hidval	value of a hidden unit in a neural network, h
