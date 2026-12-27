@@ -9,7 +9,7 @@ Accepted
 ## Update, 2026-12-27
 
 The decision stands, but this record's list of consumers is out of date.
-[`data/consumers.csv`](../../data/consumers.csv) replaces it, with 17 repositories so far.
+[`data/consumers.csv`](../../data/consumers.csv) replaces it, with 27 repositories so far.
 
 Three checks now catch a change that would break them at their next bump:
 
