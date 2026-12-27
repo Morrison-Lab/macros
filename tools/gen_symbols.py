@@ -8,18 +8,26 @@ to that macro, so an alias chain collapses to its end.
 
 Usage:
     python3 tools/gen_symbols.py            # write data/symbols-all.csv
-    python3 tools/gen_symbols.py --check    # exit 1 if the file is stale or
-                                            # a macro has no interpretation
+    python3 tools/gen_symbols.py --check    # exit 1 if the file is stale, a
+                                            # macro has no interpretation, or
+                                            # a deprecated macro names no
+                                            # live macro to use instead
 
 Why a failing check and not a warning: the page lists every symbol, and a
 stale generated file would let a new macro go unlisted (macros#334).
 """
+# check-one-function-per-file: allow-multiple
+# One command-line script, run by path; only the self-test imports its functions.
 import argparse
 import csv
 import re
 import sys
 from collections import defaultdict
 from pathlib import Path
+
+# CI runs this file with `python3 -I`, which leaves its folder off the path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from deprecation_problems import deprecation_problems  # noqa: E402
 
 BS = chr(92)
 ROOT = Path(__file__).resolve().parent.parent
@@ -218,6 +226,10 @@ def main():
             bad = True
         if missing:
             print("Rows with no interpretation:", *missing[:20], sep="\n  ")
+            bad = True
+        problems = deprecation_problems(defs, interp)
+        if problems:
+            print("Deprecated macros with no live replacement:", *problems, sep="\n  ")
             bad = True
         if not OUT.exists() or OUT.read_text(encoding="utf-8") != text:
             print(f"{OUT.relative_to(ROOT)} is stale; run tools/gen_symbols.py")
