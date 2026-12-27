@@ -2,19 +2,31 @@
 title: "macros"
 ---
 
-This repository contains LaTeX macros for mathematical notation used in statistical and regression modeling, originally from the [rme repository](https://github.com/d-morrison/rme).
+The [macros repository](https://github.com/Morrison-Lab/macros) holds the LaTeX macros for the math in the Morrison Lab's course notes.
+The notes cover statistics, probability, machine learning, mathematics, and computer science.
+The macros began in the [notes on regression models for epidemiology](https://github.com/Morrison-Lab/rme).
 
 ## Contents
 
-- `macros.qmd`: LaTeX macro definitions for use in Quarto documents
-- [Macro Reference](macros-table.qmd): Searchable table of all macros
+The pages of this site:
 
-These macros provide convenient shorthand for common mathematical expressions used in:
+- A searchable [reference table](macros-table.qmd) of every macro, what it prints, and what it means
+- The [notation that the lab chose](notation-choices.qmd), the reasons, and the alternatives readers will meet
+- A [comparison of notation](notation-across-sources.qmd): how textbooks and course notes write the same quantities
+- Two demos, one for each way to load the macros:
+  [in the document header](demo-include-in-header.qmd) and [with the `include` shortcode](demo-shortcode.qmd)
 
-- Probability and statistics
-- Regression models (linear, logistic, Poisson, survival analysis)
-- Maximum likelihood estimation
-- Mathematical notation (vectors, matrices, derivatives, etc.)
+The files that other repositories use:
+
+- `macros.qmd`: the macro definitions
+- `macros-header.html`: loads the macros into MathJax, for HTML and RevealJS
+- `macros-pdf-header.tex`: keeps LaTeX packages from redefining the macros, for PDF
+- `expand-macros.lua` and `docx-vecf.lua`: filters that expand the macros, for EPUB and Word
+- `interpretations.tsv`: the meaning of each macro
+- `data/`: the symbols, notation comparisons, and equivalent forms as CSV files
+
+`tools/` and `_tests/` hold the scripts and documents that check the macros.
+[`CONTRIBUTING.md`](https://github.com/Morrison-Lab/macros/blob/main/CONTRIBUTING.md) says how to add or change a macro.
 
 ## Using as a Git Submodule
 
@@ -23,7 +35,7 @@ These macros provide convenient shorthand for common mathematical expressions us
 From the root of your project repository, run:
 
 ```bash
-git submodule add https://github.com/d-morrison/macros.git macros
+git submodule add https://github.com/Morrison-Lab/macros.git macros
 git commit -m "Add macros submodule"
 ```
 
@@ -103,6 +115,41 @@ format:
 > Without it, `$\b_s$` stops pdflatex, and prints only the subscript in lualatex.
 > Outside math, the first seven keep their text meaning, so names such as Erdős and Łukasz still print.
 > Documents that use the `{{\< include \>}}` shortcode are unaffected, because Pandoc expands the macros before LaTeX runs.
+>
+> **Note on `\exp`:** `macros.qmd` redefines the built-in `\exp` to take one argument and wrap it in curly braces,
+> so `\exp{x}` prints exp{x}.
+> A bare `\exp` followed by a delimiter therefore breaks:
+> `\exp(x)` renders as exp{(}x),
+> and `\exp\left( ... \right)` fails the LaTeX compile with `Missing delimiter (. inserted)`.
+> Never write a bare `\exp` (see [macros#107](https://github.com/Morrison-Lab/macros/issues/107)).
+> Write `\expf{...}` for the braced form.
+> For parentheses, write `\expt` followed by your own delimiters, such as `\expt\left( ... \right)` or `\expt(x)`.
+> `\dexpf{...}` is the derivative.
+
+#### EPUB and Word output
+
+EPUB and Word have neither MathJax nor a LaTeX preamble,
+so Pandoc converts the math itself and knows only standard LaTeX.
+With only `include-in-header`, every formula that uses a macro prints as raw TeX,
+and Pandoc warns `Could not convert TeX math` for each one.
+Add the Lua filter `expand-macros.lua`, which expands the macros in each formula from `macros.qmd`,
+and then `docx-vecf.lua`, which rewrites the vector mark into a form Pandoc can convert.
+Quarto already sends EPUB math out as MathML,
+which `docx-vecf.lua` relies on to keep the vector tilde under the letter:
+
+```yaml
+format:
+  epub:
+    filters:
+      - macros/expand-macros.lua
+      - macros/docx-vecf.lua
+  docx:
+    filters:
+      - macros/expand-macros.lua
+      - macros/docx-vecf.lua
+```
+
+Do not add these filters to HTML or PDF, which already load the macros.
 
 #### Via the Quarto `include` shortcode
 

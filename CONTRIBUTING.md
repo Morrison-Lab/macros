@@ -33,7 +33,7 @@ following these rules:
 4. **Add an entry for every new macro to `interpretations.tsv`** — the
    `macros-table.qmd` build fails if any macro is missing an interpretation.
 
-See [issue #58](https://github.com/d-morrison/macros/issues/58) for background
+See [issue #58](https://github.com/Morrison-Lab/macros/issues/58) for background
 and motivation on the estimator macros.
 
 ## `\h...` vs `\e...` estimator macros
