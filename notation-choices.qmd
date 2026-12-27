@@ -1255,7 +1255,8 @@ The phrase "low-discrepancy sequence" is a standard name, so we keep it as it is
 
 ## The letter delta {#sec-delta-letters}
 
-Several more macros print a lowercase delta, $\gd$, or a capital one, $\Deviation$, each for a meaning that its own field writes with that letter.
+Many other macros print a lowercase delta, $\gd$, or a capital one, $\Deviation$,
+each for a meaning that its own field writes with that letter.
 @tbl-delta-letters gives them.
 
 :::: {#tbl-delta-letters}
@@ -1286,7 +1287,8 @@ Several more macros print a lowercase delta, $\gd$, or a capital one, $\Deviatio
 Meanings of the letter delta, lowercase first, other than a difference
 ::::
 
-We keep these letters, because a reader meets them in the books and papers of each field,
+We keep these letters,
+because a reader meets them in the books and papers of each field,
 and because each macro has its own name.
 A macro's name records the meaning,
 so we can change one symbol later without touching the others.
@@ -1298,7 +1300,9 @@ change the symbol of the one that is less common in that page's field.
 
 The macros `\truthind` and `\truthindf` also print a lowercase delta, for the indicator of a condition.
 Both are deprecated.
-Use `\indicp`, which prints $\indicp{\cdot}$, or `\indic`,
+Use `\indicp`,
+which prints $\indicp{\cdot}$,
+or `\indic`,
 because the indicator already has that symbol in our notes.
 
 The macros `\gd`, `\vdelta`, `\bfdelta`, and `\bfDelta` name the letter and not a meaning.
