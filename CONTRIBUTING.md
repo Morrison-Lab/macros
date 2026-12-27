@@ -99,6 +99,25 @@ Name each macro in inline code, as in `` `\modelfam` ``, in the section that exp
 the macro reference finds the macro there and links its row to that section.
 The end of the reference lists the sections that name no macro.
 
+## Check who uses a macro before you change it
+
+[`data/macro-usage.csv`](data/macro-usage.csv) says how many lines and files of each notes repository use each macro.
+[`data/consumers.csv`](data/consumers.csv) lists the repositories that load `macros.qmd` as a submodule and whether they are counted.
+Repositories of grading materials are listed but not counted,
+so search those yourself before you remove a macro.
+A repository missing from the list needs a row there first.
+
+`python3 tools/count_macro_usage.py --check` fails when `macros.qmd` no longer defines a macro that a counted repository uses.
+Refresh the counts from a folder that holds clones of those repositories, after a `git fetch` in each:
+
+```bash
+python3 tools/count_macro_usage.py --clones <folder>
+```
+
+A repository with no clone there keeps its earlier counts.
+To find raw uses of a symbol that a macro should print, add `--command`, as in `--command Phi`:
+the script then prints the counts and writes no file.
+
 ## Before pushing
 
 Render the site and both demos to make sure nothing broke across the four
