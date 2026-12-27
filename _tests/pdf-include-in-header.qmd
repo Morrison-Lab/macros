@@ -39,7 +39,7 @@ Sum of the elements, plain, squared and with a tall argument: $\sumof{\vy}$, $\S
 
 Fitted prediction function, plain, squared and applied: $\epredfn^2$, $\epredfnf{x}^2$, $\predfnf{x}_i$, $\bestpredfnf{x}^2$.
 
-Best model in its family, plain, squared, subscripted and applied: $\bestmod$, $\bestmod^2$, $\bestmod_i$, $\bestmodf{x}^2$, $\bestmodf{\frac{a}{b}}$.
+Best model in its family, plain, squared, subscripted, and applied: $\bestmod$, $\bestmod^2$, $\bestmod_i$, $\bestmodf{x}^2$, $\bestmodf{\frac{a}{b}}$.
 
 Conditional risk, plain, squared, subscripted and with a tall argument: $\condpopriskf{\modmem}{x}$, $\condpopriskf{\modmem}{x}^2$, $\condpopriskf{\modmem}{x}_i$, $\condpopriskf{\modmem}{\frac{a}{b}}^2$.
 
