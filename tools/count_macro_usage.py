@@ -93,7 +93,7 @@ def count_page(text):
     return counts
 
 
-def read_pages(clone, ref):
+def read_pages(clone, ref, suffixes=SUFFIXES):
     """Yield the text of each page a clone has at ref."""
     listing = subprocess.run(
         ["git", "-C", str(clone), "ls-tree", "-r", "-z", ref],
@@ -103,7 +103,7 @@ def read_pages(clone, ref):
     for entry in filter(None, listing.split("\0")):
         meta, path = entry.split("\t", 1)
         mode, kind, sha = meta.split()
-        wanted = path.endswith(SUFFIXES) and Path(path).name != "macros.qmd"
+        wanted = path.endswith(suffixes) and Path(path).name != "macros.qmd"
         # 120000 is a symbolic link, whose content is another path.
         if kind == "blob" and mode != "120000" and wanted:
             blobs.append(sha)

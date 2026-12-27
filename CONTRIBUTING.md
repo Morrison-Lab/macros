@@ -125,7 +125,12 @@ Then add one line per macro to the pull request description, with a link to that
 macro-change-ok: \oldname https://github.com/Morrison-Lab/lds/pull/123
 ```
 
-The check cannot see a changed symbol, only a removed name or a changed number of arguments,
+[`check-consumer-math.yml`](.github/workflows/check-consumer-math.yml) goes further for the public repositories:
+it typesets the math on their pages with the old and the new macros,
+and fails on an expression that only the new macros break, such as one that needs a macro you deleted.
+The same `macro-change-ok:` line allows it.
+
+Neither check can see that a macro prints a different symbol,
 so say in the description what a macro prints before and after.
 
 `python3 tools/count_macro_usage.py --check` fails when `macros.qmd` no longer defines a macro that a counted repository uses.

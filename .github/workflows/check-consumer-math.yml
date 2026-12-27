@@ -1,0 +1,47 @@
+# Typesets the math of the public repositories that load macros.qmd with the
+# macros of a pull request, and fails on an expression that worked before.
+# See tools/check_consumer_math.py (#418).
+name: Check consumer math
+
+on:
+  pull_request:
+    # `edited` reruns the check when a macro-change-ok line is added.
+    types: [opened, synchronize, reopened, edited]
+    paths:
+      - macros.qmd
+      - data/consumers.csv
+      - tools/check_consumer_math.py
+      - tools/check_macro_changes.py
+      - tools/check_symbols_mathjax.py
+      - tools/check_symbols_mathjax.js
+      - tools/count_macro_usage.py
+      - tools/gen_symbols.py
+      - tools/tests/test_check_consumer_math.py
+      - .github/workflows/check-consumer-math.yml
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          # The merge commit and its first parent, which is the base.
+          fetch-depth: 2
+      - name: Install mathjax-full
+        run: npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/mj" mathjax-full@3.2.2
+      - name: Run the self-test
+        env:
+          NODE_PATH: ${{ runner.temp }}/mj/node_modules
+        run: python3 -I tools/tests/test_check_consumer_math.py
+      - name: Clone the public repositories that load macros.qmd
+        run: python3 -I tools/check_consumer_math.py --clone-into "$RUNNER_TEMP/clones"
+      - name: Typeset their math with the old and the new macros
+        env:
+          NODE_PATH: ${{ runner.temp }}/mj/node_modules
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: python3 -I tools/check_consumer_math.py --base HEAD^1 --clones "$RUNNER_TEMP/clones"
