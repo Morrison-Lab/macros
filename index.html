@@ -452,27 +452,33 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<p>This repository contains LaTeX macros for mathematical notation used in statistical and regression modeling, originally from the <a href="https://github.com/d-morrison/rme">rme repository</a>.</p>
+<p>The <a href="https://github.com/Morrison-Lab/macros">macros repository</a> holds the LaTeX macros for the math in the Morrison Lab’s course notes. The notes cover statistics, probability, machine learning, mathematics, and computer science. The macros began in the <a href="https://github.com/Morrison-Lab/rme">notes on regression models for epidemiology</a>.</p>
 <section id="contents" class="level2">
 <h2 class="anchored" data-anchor-id="contents">Contents</h2>
+<p>The pages of this site:</p>
 <ul>
-<li><code>macros.qmd</code>: LaTeX macro definitions for use in Quarto documents</li>
-<li><a href="./macros-table.html">Macro Reference</a>: Searchable table of all macros</li>
+<li>A searchable <a href="./macros-table.html">reference table</a> of every macro, what it prints, and what it means</li>
+<li>The <a href="./notation-choices.html">notation that the lab chose</a>, the reasons, and the alternatives readers will meet</li>
+<li>A <a href="./notation-across-sources.html">comparison of notation</a>: how textbooks and course notes write the same quantities</li>
+<li>Two demos, one for each way to load the macros: <a href="./demo-include-in-header.html">in the document header</a> and <a href="./demo-shortcode.html">with the <code>include</code> shortcode</a></li>
 </ul>
-<p>These macros provide convenient shorthand for common mathematical expressions used in:</p>
+<p>The files that other repositories use:</p>
 <ul>
-<li>Probability and statistics</li>
-<li>Regression models (linear, logistic, Poisson, survival analysis)</li>
-<li>Maximum likelihood estimation</li>
-<li>Mathematical notation (vectors, matrices, derivatives, etc.)</li>
+<li><code>macros.qmd</code>: the macro definitions</li>
+<li><code>macros-header.html</code>: loads the macros into MathJax, for HTML and RevealJS</li>
+<li><code>macros-pdf-header.tex</code>: keeps LaTeX packages from redefining the macros, for PDF</li>
+<li><code>expand-macros.lua</code> and <code>docx-vecf.lua</code>: filters that expand the macros, for EPUB and Word</li>
+<li><code>interpretations.tsv</code>: the meaning of each macro</li>
+<li><code>data/</code>: the symbols, notation comparisons, and equivalent forms as CSV files</li>
 </ul>
+<p><code>tools/</code> and <code>_tests/</code> hold the scripts and documents that check the macros. <a href="https://github.com/Morrison-Lab/macros/blob/main/CONTRIBUTING.md"><code>CONTRIBUTING.md</code></a> says how to add or change a macro.</p>
 </section>
 <section id="using-as-a-git-submodule" class="level2">
 <h2 class="anchored" data-anchor-id="using-as-a-git-submodule">Using as a Git Submodule</h2>
 <section id="adding-the-submodule-to-your-project" class="level3">
 <h3 class="anchored" data-anchor-id="adding-the-submodule-to-your-project">Adding the submodule to your project</h3>
 <p>From the root of your project repository, run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> submodule add https://github.com/d-morrison/macros.git macros</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> submodule add https://github.com/Morrison-Lab/macros.git macros</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"Add macros submodule"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>This will clone the <code>macros</code> repository into a <code>macros/</code> subdirectory and record it as a submodule.</p>
 </section>
@@ -525,7 +531,22 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <blockquote class="blockquote">
 <p><strong>Why two files?</strong> <code>macros.qmd</code> remains the single source of macro definitions. For PDF, it is inserted verbatim into the LaTeX preamble. For HTML/RevealJS, <code>macros-header.html</code> is just a loader that reads <code>macros.qmd</code> and registers those same macros with MathJax.</p>
 <p><strong>Note on names that LaTeX packages take back:</strong> Quarto loads hyperref after your header files, and unicode-math sets its symbols when the document starts, although Quarto loads it earlier. hyperref redefines seven of the names in <code>macros.qmd</code> (<code>\H</code>, <code>\b</code>, <code>\k</code>, <code>\l</code>, <code>\ss</code>, <code>\th</code> and <code>\v</code>), because each is also a text accent or letter, and unicode-math redefines four more (<code>\Mu</code>, <code>\eqdef</code>, <code>\gg</code> and <code>\vec</code>). <code>macros-pdf-header.tex</code> puts all eleven back when the document starts, so list it before <code>macros.qmd</code>. Without it, <code>$\b_s$</code> stops pdflatex, and prints only the subscript in lualatex. Outside math, the first seven keep their text meaning, so names such as Erdős and Łukasz still print. Documents that use the <code>{{\&lt; include \&gt;}}</code> shortcode are unaffected, because Pandoc expands the macros before LaTeX runs.</p>
+<p><strong>Note on <code>\exp</code>:</strong> <code>macros.qmd</code> redefines the built-in <code>\exp</code> to take one argument and wrap it in curly braces, so <code>\exp{x}</code> prints exp{x}. A bare <code>\exp</code> followed by a delimiter therefore breaks: <code>\exp(x)</code> renders as exp{(}x), and <code>\exp\left( ... \right)</code> fails the LaTeX compile with <code>Missing delimiter (. inserted)</code>. Never write a bare <code>\exp</code> (see <a href="https://github.com/Morrison-Lab/macros/issues/107">macros#107</a>). Write <code>\expf{...}</code> for the braced form. For parentheses, write <code>\expt</code> followed by your own delimiters, such as <code>\expt\left( ... \right)</code> or <code>\expt(x)</code>. <code>\dexpf{...}</code> is the derivative.</p>
 </blockquote>
+</section>
+<section id="epub-and-word-output" class="level4">
+<h4 class="anchored" data-anchor-id="epub-and-word-output">EPUB and Word output</h4>
+<p>EPUB and Word have neither MathJax nor a LaTeX preamble, so Pandoc converts the math itself and knows only standard LaTeX. With only <code>include-in-header</code>, every formula that uses a macro prints as raw TeX, and Pandoc warns <code>Could not convert TeX math</code> for each one. Add the Lua filter <code>expand-macros.lua</code>, which expands the macros in each formula from <code>macros.qmd</code>, and then <code>docx-vecf.lua</code>, which rewrites the vector mark into a form Pandoc can convert. Quarto already sends EPUB math out as MathML, which <code>docx-vecf.lua</code> relies on to keep the vector tilde under the letter:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">epub</span><span class="kw">:</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">filters</span><span class="kw">:</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/expand-macros.lua</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/docx-vecf.lua</span></span>
+<span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">docx</span><span class="kw">:</span></span>
+<span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">filters</span><span class="kw">:</span></span>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/expand-macros.lua</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/docx-vecf.lua</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Do not add these filters to HTML or PDF, which already load the macros.</p>
 </section>
 <section id="via-the-quarto-include-shortcode" class="level4">
 <h4 class="anchored" data-anchor-id="via-the-quarto-include-shortcode">Via the Quarto <code>include</code> shortcode</h4>
