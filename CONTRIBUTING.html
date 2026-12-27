@@ -522,16 +522,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="check-who-uses-a-macro-before-you-change-it" class="level2">
 <h2 class="anchored" data-anchor-id="check-who-uses-a-macro-before-you-change-it">Check who uses a macro before you change it</h2>
 <p><a href="data/macro-usage.csv"><code>data/macro-usage.csv</code></a> says how many lines and files of each notes repository use each macro. <a href="data/consumers.csv"><code>data/consumers.csv</code></a> lists the repositories that load <code>macros.qmd</code> as a submodule and whether they are counted. Repositories of grading materials are listed but not counted, so search those yourself before you remove a macro. A repository missing from the list needs a row there first.</p>
+<p><a href=".github/workflows/check-macro-changes.yml"><code>check-macro-changes.yml</code></a> fails a pull request that removes a macro in use, or changes how many arguments it takes. Change the uses in the repositories it names first. Then add one line per macro to the pull request description, with a link to that work:</p>
+<pre class="text"><code>macro-change-ok: \oldname https://github.com/Morrison-Lab/lds/pull/123</code></pre>
+<p>The check cannot see a changed symbol, only a removed name or a changed number of arguments, so say in the description what a macro prints before and after.</p>
 <p><code>python3 tools/count_macro_usage.py --check</code> fails when <code>macros.qmd</code> no longer defines a macro that a counted repository uses. Refresh the counts from a folder that holds clones of those repositories, after a <code>git fetch</code> in each:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/count_macro_usage.py <span class="at">--clones</span> <span class="op">&lt;</span>folder<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python3</span> tools/count_macro_usage.py <span class="at">--clones</span> <span class="op">&lt;</span>folder<span class="op">&gt;</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>A repository with no clone there keeps its earlier counts. To find raw uses of a symbol that a macro should print, add <code>--command</code>, as in <code>--command Phi</code>: the script then prints the counts and writes no file.</p>
 </section>
 <section id="before-pushing" class="level2">
 <h2 class="anchored" data-anchor-id="before-pushing">Before pushing</h2>
 <p>Render the site and both demos to make sure nothing broke across the four consumption paths above:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render                                  <span class="co"># whole site (HTML)</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render demo-include-in-header.qmd <span class="at">--to</span> pdf</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render demo-shortcode.qmd <span class="at">--to</span> pdf</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render                                  <span class="co"># whole site (HTML)</span></span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render demo-include-in-header.qmd <span class="at">--to</span> pdf</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="ex">quarto</span> render demo-shortcode.qmd <span class="at">--to</span> pdf</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 
 
 </section>
