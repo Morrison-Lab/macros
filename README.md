@@ -10,8 +10,11 @@ Its home page is [`index.qmd`](index.qmd), so edit that file to change those ins
 To add the macros to a repository as a Git submodule:
 
 ```bash
-git submodule add https://github.com/Morrison-Lab/macros.git macros
+git submodule add https://github.com/Morrison-Lab/macros.git latex-macros
 ```
+
+Use the path `latex-macros` in a new repository, as nearly all of ours do.
+[`data/consumers.csv`](data/consumers.csv) lists them and their paths; add a row for yours.
 
 To add or change a macro, read [`CONTRIBUTING.md`](CONTRIBUTING.md) first.
 
