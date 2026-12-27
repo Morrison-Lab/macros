@@ -107,6 +107,18 @@ Repositories of grading materials are listed but not counted,
 so search those yourself before you remove a macro.
 A repository missing from the list needs a row there first.
 
+[`check-macro-changes.yml`](.github/workflows/check-macro-changes.yml) fails a pull request
+that removes a macro in use, or changes how many arguments it takes.
+Change the uses in the repositories it names first.
+Then add one line per macro to the pull request description, with a link to that work:
+
+```text
+macro-change-ok: \oldname https://github.com/Morrison-Lab/lds/pull/123
+```
+
+The check cannot see a changed symbol, only a removed name or a changed number of arguments,
+so say in the description what a macro prints before and after.
+
 `python3 tools/count_macro_usage.py --check` fails when `macros.qmd` no longer defines a macro that a counted repository uses.
 Refresh the counts from a folder that holds clones of those repositories, after a `git fetch` in each:
 

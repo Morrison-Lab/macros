@@ -6,6 +6,18 @@ Date: 2026-06-17
 
 Accepted
 
+## Update, 2026-12-27
+
+The decision stands, but this record's list of consumers is out of date.
+[`data/consumers.csv`](../../data/consumers.csv) replaces it, with 17 repositories so far.
+
+Two checks now catch a change that would break them at their next bump:
+
+- `tools/check_macro_changes.py` fails a pull request that removes a macro in use or changes its number of arguments;
+- `tools/count_macro_usage.py` counts the uses that the first check looks up.
+
+See [macros#418](https://github.com/Morrison-Lab/macros/issues/418).
+
 ## Context
 
 `macros` is consumed as a **git submodule** by several downstream repositories:
