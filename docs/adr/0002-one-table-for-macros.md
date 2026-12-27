@@ -57,7 +57,7 @@ A rule can produce 644 of the 2,147 bodies (30%):
 ### Do the checks get simpler?
 
 They mostly move.
-A missing or repeated meaning could no longer happen, so those two checks would go.
+A missing or repeated meaning could no longer happen, so the checks for them would go.
 `macros.qmd` must stay in the repository, because the consumers load it from there.
 It would become a generated file, so it would need its own check that it matches the table.
 
@@ -70,13 +70,14 @@ and 129 of them changed `interpretations.tsv` as well.
 Keep the two files.
 Do not add a table that generates them.
 
-A table is possible, but it would save one hand edit per macro and catch nothing that CI misses today.
+A table is possible, but it would save one hand edit per macro and catch nothing that CI misses.
 The move would also disrupt every open pull request that edits either file,
 and every guide and tool that tells a reader to edit `macros.qmd`.
 
 ## Consequences
 
-- A new macro still needs a definition and a row, and `tools/gen_symbols.py --check` still catches a missing or repeated row.
+- A new macro still needs a definition and a row, and `tools/gen_symbols.py --check` catches a missing row,
+  and from this change also a repeated row and a row for a macro that is not defined.
 - The status of a macro stays in the text of its row ("deprecated, use"), and the macro reference shows it as a column.
 - The definitions can be regrouped or sorted when that helps a reader, because their order does not matter.
 
