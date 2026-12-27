@@ -12,3 +12,4 @@ marked as such and points at the record that replaces it.
 ## Records
 
 - [0001 — Versioning strategy for `macros` as a git submodule](0001-macros-submodule-versioning.md)
+- [0002 — Keep `macros.qmd` and `interpretations.tsv` as two hand-edited files](0002-one-table-for-macros.md)

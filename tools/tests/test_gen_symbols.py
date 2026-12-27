@@ -121,6 +121,20 @@ def test_deprecated_macro_must_name_a_live_replacement():
     assert "names no macro" in problems[2], problems
 
 
+def test_each_interpretation_row_must_match_one_macro():
+    defs = make([BS + "def" + BS + "a{x}", BS + "def" + BS + "b{y}"])
+    rows = ["name\tinterpretation", BS + "a\tfirst", BS + "b\tsecond"]
+    assert g.interpretation_problems(defs, "\n".join(rows) + "\n") == []
+    rows += [BS + "a\tagain", BS + "gone\tthird"]
+    problems = g.interpretation_problems(defs, "\n".join(rows) + "\n")
+    assert problems == [BS + "a has 2 rows", BS + "gone has a row but no definition"]
+
+
+def test_every_interpretation_row_matches_one_macro():
+    defs = g.parse_definitions(g.MACROS.read_text(encoding="utf-8"))
+    assert g.interpretation_problems(defs, g.INTERP.read_text(encoding="utf-8")) == []
+
+
 def test_every_deprecated_macro_names_a_live_replacement():
     defs = g.parse_definitions(g.MACROS.read_text(encoding="utf-8"))
     interp = g.read_interpretations(g.INTERP)

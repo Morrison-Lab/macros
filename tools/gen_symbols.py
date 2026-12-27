@@ -9,9 +9,11 @@ to that macro, so an alias chain collapses to its end.
 Usage:
     python3 tools/gen_symbols.py            # write data/symbols-all.csv
     python3 tools/gen_symbols.py --check    # exit 1 if the file is stale, a
-                                            # macro has no interpretation, or
-                                            # a deprecated macro names no
-                                            # live macro to use instead
+                                            # macro has no interpretation,
+                                            # interpretations.tsv repeats a
+                                            # name or has one that no macro
+                                            # defines, or a deprecated macro
+                                            # names no live macro to use
 
 Why a failing check and not a warning: the page lists every symbol, and a
 stale generated file would let a new macro go unlisted (macros#334).
@@ -28,6 +30,7 @@ from pathlib import Path
 # CI runs this file with `python3 -I`, which leaves its folder off the path.
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from deprecation_problems import deprecation_problems  # noqa: E402
+from interpretation_problems import interpretation_problems  # noqa: E402
 
 BS = chr(92)
 ROOT = Path(__file__).resolve().parent.parent
@@ -226,6 +229,10 @@ def main():
             bad = True
         if missing:
             print("Rows with no interpretation:", *missing[:20], sep="\n  ")
+            bad = True
+        unmatched = interpretation_problems(defs, INTERP.read_text(encoding="utf-8"))
+        if unmatched:
+            print("Rows of interpretations.tsv that match no single macro:", *unmatched, sep="\n  ")
             bad = True
         problems = deprecation_problems(defs, interp)
         if problems:
