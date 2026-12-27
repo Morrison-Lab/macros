@@ -45,6 +45,12 @@ cat('$$\n:::\n')
 @tbl-macros is a searchable table of all macros defined in `macros.qmd`.
 The "Why this notation" column links each macro to the sections of the [Notation Choices](notation-choices.qmd) page that name it,
 where we give the reasons for a symbol and the forms other sources use.
+The "Used in" column names the repositories of notes whose pages use the macro,
+with the number of lines that use it in each one.
+"In code" marks a repository that names the macro only inside code,
+where a short name can match something else.
+Those counts come from [`data/macro-usage.csv`](https://github.com/Morrison-Lab/macros/blob/main/data/macro-usage.csv),
+and [`data/consumers.csv`](https://github.com/Morrison-Lab/macros/blob/main/data/consumers.csv) names the repositories we count.
 
 ```{r}
 #| label: notation-section-functions
@@ -221,6 +227,16 @@ macros$why <- unname(links_by_macro[macros$name])
 has_entry <- !is.na(macros$why)
 macros$why[!has_entry] <- ""
 
+# List the repositories that use each macro, the heaviest user first.
+usage <- read.csv("data/macro-usage.csv", encoding = "UTF-8")
+usage <- usage[order(-usage$lines, usage$repository), ]
+usage_count <- ifelse(usage$lines > 0, usage$lines, "in code")
+usage_label <- sprintf("%s (%s)", basename(usage$repository), usage_count)
+usage_by_macro <- tapply(usage_label, usage$macro, paste, collapse = ", ")
+macros$used_in <- unname(usage_by_macro[macros$name])
+is_used <- !is.na(macros$used_in)
+macros$used_in[!is_used] <- ""
+
 # Build example usage strings based on argument count.
 # 0-arg macros: \name  |  n-arg macros: \name{x}{y}...
 arg_placeholders <- c("x", "y", "z", "w")
@@ -247,17 +263,17 @@ macros$example_rendered <- paste0("\\(", example_call, "\\)")
 
 ```{r}
 #| label: tbl-macros
-#| tbl-cap: "The macros defined in `macros.qmd`, with what each one means, the reason for its notation, and an example."
+#| tbl-cap: "The macros defined in `macros.qmd`, with what each one means, the reason for its notation, an example, and the notes that use it."
 #| echo: false
 
 DT::datatable(
   macros[, c(
     "name", "args", "interpretation", "why",
-    "example_source", "example_rendered", "definition"
+    "example_source", "example_rendered", "definition", "used_in"
   )],
   colnames  = c(
     "Macro", "# Args", "Interpretation", "Why this notation",
-    "Example Source", "Example", "Definition"
+    "Example Source", "Example", "Definition", "Used in"
   ),
   rownames  = FALSE,
   escape    = 3,
@@ -279,6 +295,8 @@ DT::datatable(
 ```
 
 # Macros and sections without a match {#sec-notation-coverage}
+
+We found no use of `r sum(!is_used)` of the `r nrow(macros)` macros in @tbl-macros in the repositories we count.
 
 ```{r}
 #| label: notation-coverage
