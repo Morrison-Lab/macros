@@ -527,6 +527,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="check-who-uses-a-macro-before-you-change-it" class="level2">
 <h2 class="anchored" data-anchor-id="check-who-uses-a-macro-before-you-change-it">Check who uses a macro before you change it</h2>
 <p><a href="data/macro-usage.csv"><code>data/macro-usage.csv</code></a> says how many lines and files of each notes repository use each macro. <a href="data/consumers.csv"><code>data/consumers.csv</code></a> lists the repositories that load <code>macros.qmd</code> as a submodule and whether they are counted. Repositories of grading materials are listed but not counted, so search those yourself before you remove a macro. A repository missing from the list needs a row there first.</p>
+<p>Its <code>pin_updates</code> column says how each repository gets a new macro:</p>
+<ul>
+<li><code>dependabot</code>: Dependabot opens a weekly pull request that updates the submodule;</li>
+<li><code>by hand</code>: the repository’s Dependabot settings say that people update it on purpose;</li>
+<li><code>none</code>: nothing updates it, and no file says why.</li>
+</ul>
 <p><a href=".github/workflows/check-macro-changes.yml"><code>check-macro-changes.yml</code></a> fails a pull request that removes a macro in use, or changes how many arguments it takes. Change the uses in the repositories it names first. Then add one line per macro to the pull request description, with a link to that work:</p>
 <pre class="text"><code>macro-change-ok: \oldname https://github.com/Morrison-Lab/lds/pull/123</code></pre>
 <p><a href=".github/workflows/check-consumer-math.yml"><code>check-consumer-math.yml</code></a> goes further for the public repositories: it typesets the math on their pages with the old and the new macros, and fails on an expression that only the new macros break, such as one that needs a macro you deleted. The same <code>macro-change-ok:</code> line allows it.</p>
