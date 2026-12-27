@@ -40,7 +40,68 @@ cat(paste(lines, collapse = "\n"), "\n")
 cat('$$\n:::\n')
 ```
 
-This page provides a searchable table of all macros defined in `macros.qmd`.
+# All macros {#sec-all-macros}
+
+@tbl-macros is a searchable table of all macros defined in `macros.qmd`.
+The "Why this notation" column links each macro to the sections of the [Notation Choices](notation-choices.qmd) page that name it,
+where we give the reasons for a symbol and the forms other sources use.
+
+```{r}
+#| label: notation-section-functions
+#| echo: false
+
+# List the headings of a Quarto page that have an id.
+#
+# Takes the page's lines and returns one row per heading, with the columns:
+#   line:  the line number of the heading
+#   id:    its id, such as "sec-one-prediction-model"
+#   title: its text, without the attributes
+notation_headings <- function(lines) {
+  pattern <- "^#+\\s+(.*?)\\s*\\{#([A-Za-z0-9_-]+)[^}]*\\}\\s*$"
+  heading_lines <- grep(pattern, lines, perl = TRUE)
+  headings <- lines[heading_lines]
+  data.frame(
+    line = heading_lines,
+    id = sub(pattern, "\\2", headings, perl = TRUE),
+    title = sub(pattern, "\\1", headings, perl = TRUE)
+  )
+}
+
+# Find the sections of a page that name each macro in inline code.
+#
+# Takes the page's lines and its headings, from notation_headings(),
+# and returns one row per macro and section, with the columns:
+#   name:  the macro, with its backslash
+#   id:    the id of the section
+#   title: the section's heading
+#   count: how many times the section names the macro
+# A section runs from a heading that has an id to the next one,
+# so a subsection with no id counts toward the section around it.
+notation_sections <- function(lines, headings) {
+  # Which heading each line falls under; 0 is the text before the first one.
+  section_of_line <- findInterval(seq_along(lines), headings$line)
+
+  code_spans <- regmatches(lines, gregexpr("`[^`]+`", lines))
+  names_in_line <- lapply(code_spans, function(spans) {
+    matches <- gregexpr("[\\][A-Za-z]+", spans)
+    unlist(regmatches(spans, matches))
+  })
+  named <- data.frame(
+    name = as.character(unlist(names_in_line)),
+    section = rep(section_of_line, lengths(names_in_line)),
+    count = 1L
+  )
+  named <- named[named$section > 0, ]
+
+  counts <- aggregate(count ~ name + section, data = named, FUN = sum)
+  data.frame(
+    name = counts$name,
+    id = headings$id[counts$section],
+    title = headings$title[counts$section],
+    count = counts$count
+  )
+}
+```
 
 ```{r}
 #| label: parse-macros
@@ -141,6 +202,25 @@ if (any(missing_interpretations)) {
 # Restore the original row order (merge() sorts by the key column)
 macros <- macros[order(match(macros$name, macro_order)), ]
 
+# Link each macro to the Notation Choices sections that name it,
+# with the section that names it most often first.
+choices_lines <- readLines("notation-choices.qmd", warn = FALSE, encoding = "UTF-8")
+choices_headings <- notation_headings(choices_lines)
+sections <- notation_sections(choices_lines, choices_headings)
+sections <- sections[sections$name %in% macro_order, ]
+sections <- sections[order(-sections$count), ]
+# DataTables cells are plain HTML, so math in a heading needs \\( \\) here.
+section_titles <- gsub("\\$([^$]+)\\$", "\\\\(\\1\\\\)", sections$title)
+section_links <- sprintf(
+  '<a href="notation-choices.html#%s">%s</a>',
+  sections$id,
+  section_titles
+)
+links_by_macro <- tapply(section_links, sections$name, paste, collapse = "<br>")
+macros$why <- unname(links_by_macro[macros$name])
+has_entry <- !is.na(macros$why)
+macros$why[!has_entry] <- ""
+
 # Build example usage strings based on argument count.
 # 0-arg macros: \name  |  n-arg macros: \name{x}{y}...
 arg_placeholders <- c("x", "y", "z", "w")
@@ -166,12 +246,19 @@ macros$example_rendered <- paste0("\\(", example_call, "\\)")
 ```
 
 ```{r}
-#| label: macros-table
+#| label: tbl-macros
+#| tbl-cap: "The macros defined in `macros.qmd`, with what each one means, the reason for its notation, and an example."
 #| echo: false
 
 DT::datatable(
-  macros[, c("name", "args", "interpretation", "example_source", "example_rendered", "definition")],
-  colnames  = c("Macro", "# Args", "Interpretation", "Example Source", "Example", "Definition"),
+  macros[, c(
+    "name", "args", "interpretation", "why",
+    "example_source", "example_rendered", "definition"
+  )],
+  colnames  = c(
+    "Macro", "# Args", "Interpretation", "Why this notation",
+    "Example Source", "Example", "Definition"
+  ),
   rownames  = FALSE,
   escape    = 3,
   filter    = "top",
@@ -189,4 +276,33 @@ DT::datatable(
     )
   )
 )
+```
+
+# Macros and sections without a match {#sec-notation-coverage}
+
+```{r}
+#| label: notation-coverage
+#| echo: false
+
+is_section <- startsWith(choices_headings$id, "sec-")
+is_matched <- choices_headings$id %in% sections$id
+unmatched <- choices_headings[is_section & !is_matched, ]
+```
+
+The Notation Choices page names `r sum(has_entry)` of the `r nrow(macros)` macros in @tbl-macros.
+The others have a blank cell in the "Why this notation" column.
+
+These sections of that page name no macro:
+
+```{r}
+#| label: sections-without-macro
+#| echo: false
+#| results: asis
+
+unmatched_items <- sprintf(
+  "- [%s](notation-choices.qmd#%s)",
+  unmatched$title,
+  unmatched$id
+)
+cat(unmatched_items, sep = "\n")
 ```
