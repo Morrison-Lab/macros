@@ -1475,8 +1475,8 @@ name	interpretation
 \PVE	proportion of variance explained; write \PVE_m for principal component m (prints PVE in upright type)
 \CPVE	cumulative proportion of variance explained; write \CPVE_M for the first M principal components together (prints CPVE in upright type)
 \svfrac	the nu-SVM bound on the fraction of margin errors (prints \nu)
-\truthind	a 0/1 truth indicator written delta(condition) (prints \delta)
-\truthindf	prints \truthind\paren{...}, the truth indicator of its condition
+\truthind	a 0/1 truth indicator written delta(condition) (prints \delta); deprecated, use \indicp
+\truthindf	prints \truthind\paren{...}, the truth indicator of its condition; deprecated, use \indicp
 \typetwoerr	the probability of a type II error (prints \beta)
 \unitthresh	a neuron's firing threshold (prints \Theta)
 \votewt	an AdaBoost vote weight (prints \alpha)

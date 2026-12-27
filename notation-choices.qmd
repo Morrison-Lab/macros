@@ -1253,6 +1253,57 @@ The word "discrepancy" is not a defined term here.
 In prose, use the defined term that fits: a deviation, a difference, an error or a residual.
 The phrase "low-discrepancy sequence" is a standard name, so we keep it as it is.
 
+## The letter delta {#sec-delta-letters}
+
+Several more macros print a lowercase delta, $\gd$, or a capital one, $\Deviation$, each for a meaning that its own field writes with that letter.
+@tbl-delta-letters gives them.
+
+:::: {#tbl-delta-letters}
+
+| Letter | Meaning | Macro |
+|:------:|---------|-------|
+| $\failprob$ | the failure probability of a probabilistic bound | `\failprob` |
+| $\tolin$ | the input radius of a limit statement | `\tolin` |
+| $\step$ | an optimization step, and $\stepvec$ for a vector | `\step`, `\stepvec` |
+| $\backerr$ | a backpropagation error signal, and $\vbackerr$ for a vector | `\backerr`, `\vbackerr` |
+| $\kron$ | the Kronecker delta | `\kron` |
+| $\event$ | an event indicator in survival analysis | `\event` |
+| $\keepind$ | the keep indicator of dropout | `\keepind` |
+| $\mahaldist$ | one value of the Mahalanobis distance | `\mahaldist` |
+| $\errfrac$ | the corrupted fraction of a received word | `\errfrac` |
+| $\probgap$ | the gap between the two probabilities of a binary outcome | `\probgap` |
+| $\discrim{\classlabel}$ | the discriminant function of class $\classlabel$ | `\discrim` |
+| $\change$ | a change in the quantity written after it | `\change` |
+| $\mahal$ | the Mahalanobis distance function | `\mahal` |
+| $\mbackerr$ | a batch matrix of backpropagation error signals | `\mbackerr` |
+| $\degmat$ | the degree matrix of a similarity graph | `\degmat` |
+| $\subdiv$ | a subdivision of a region into rectangles | `\subdiv` |
+| $\estimand$ | the quantity of interest in Bayesian model averaging | `\estimand` |
+| $\hamdist{\vx}{\vz}$ | the Hamming distance between two strings | `\hamdist` |
+| $\signcost$ | the cost of the wrong sign under a margin loss | `\signcost` |
+| $\unifdev{\nobs}$ | the uniform [deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation) of a set of functions | `\unifdev` |
+
+Meanings of the letter delta, lowercase first, other than a difference
+::::
+
+We keep these letters, because a reader meets them in the books and papers of each field,
+and because each macro has its own name.
+A macro's name records the meaning,
+so we can change one symbol later without touching the others.
+
+The rule is about the page:
+one page uses each letter for one meaning.
+When a page needs two of the meanings in @tbl-delta-letters that share a letter,
+change the symbol of the one that is less common in that page's field.
+
+The macros `\truthind` and `\truthindf` also print a lowercase delta, for the indicator of a condition.
+Both are deprecated.
+Use `\indicp`, which prints $\indicp{\cdot}$, or `\indic`,
+because the indicator already has that symbol in our notes.
+
+The macros `\gd`, `\vdelta`, `\bfdelta`, and `\bfDelta` name the letter and not a meaning.
+Use a macro from @tbl-delta-letters instead.
+
 ## Italic and upright {#sec-italic-upright}
 
 We use italic and upright type to carry meaning.
