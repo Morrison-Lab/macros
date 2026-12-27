@@ -30,7 +30,7 @@ and to give each symbol one meaning across the notes (Ezra, 2026-12-19: "as a ge
 Many textbooks pick a fresh letter for each quantity, such as $C$ or $J$ for a cost and $E$ for an error function.
 Those letters are short, but a reader has to learn each one separately, and the same letter often means different things in different chapters.
 
-## One prediction model {#sec-one-prediction-model}
+## One prediction model and its family {#sec-one-prediction-model}
 
 One member of a model family, a single prediction function such as a regression function, a classifier or a score function, is $\modmem$ (the macro `\modmem`), and its fitted version is $\emodmem$.
 The prediction function `\predfn` prints the same letter, because it is the same object (Ezra, 2026-12-19, choosing $m$ "for one prediction model (replacing both h and f)").
@@ -43,6 +43,13 @@ A loss scores this function's predictions, so the [total loss](#sec-compose-symb
     The subscript keeps it apart from `\bestpredfn` ($\bestpredfn$), the best of all prediction functions, which may lie outside the family.
     The gap between the two is the error that a larger family can reduce.
     It printed $h^*$ until 2026-12-26, a letter that no longer matched the member's.
+-   The family $\modelfam$, from `\modelfam`, is the capital of its member's letter, in the calligraphic style of a set,
+    so $\modmem \in \modelfam$ reads as one model among the candidate models.
+    It prints the same symbol as `\model`, [the model as a whole](#sec-model-fitted-model),
+    because a model that is not yet fitted is a set of candidates.
+    Ezra chose one letter for both on 2026-12-14.
+    Until 2026-12-27 the family printed a calligraphic H,
+    which readers will still meet in learning-theory texts.
 -   Before 2026-12-19 the member of a model family printed $h$, the learning-theory letter for a hypothesis, and the prediction function printed $f$, as in ISL and ESL.
     Two letters for one object broke the [consistency rule](#sec-compose-symbols).
     Readers will still meet $h$ in learning-theory texts and $f$ or $\hat{f}$ in ISL and ESL.
@@ -50,7 +57,6 @@ A loss scores this function's predictions, so the [total loss](#sec-compose-symb
 -   Three counts still print $m$: the number of replicates `\nreps`, the forecast horizon `\horizon` and the number of held-out points `\nheld`.
     None of them appears in the lds notes (checked 2026-12-19), so the overlap was accepted when $m$ was chosen; each one's row in `interpretations.tsv` points here.
     A page that needs one of them beside a model should pick a different letter for the count.
-    The letter for the family, and for the model as a whole, is still open in [lds#4167](https://github.com/Morrison-Lab/lds/issues/4167).
 
 ## The vector mark {#sec-vector-mark}
 
@@ -1466,9 +1472,8 @@ where the function is positive and where it is negative,
 are $\halfspacepos$ and $\halfspaceneg$,
 from `\halfspacepos` and `\halfspaceneg`.
 The macros name the role, not the letter,
-because $\mathcal{H}$ is also the model family `\modelfam`.
-A page that needs both can then change how one of them prints in this file,
-without editing the notes.
+so we can change how one of them prints in this file without editing the notes.
+Until 2026-12-27 the model family `\modelfam` printed the same calligraphic H as `\hyperplane`. <!-- no-figure: a note on which letter two macros print -->
 Hastie, Tibshirani and Friedman write the hyperplane as $L$, an affine set
 [@hastie2009esl, Section 4.5].
 
@@ -2248,9 +2253,19 @@ conditionally independent observations,
 constant variance,
 a linear mean function
 and the identity link.
-The fitted model, the same model with its parameters estimated from data, is $\fitmodel$, through `\fitmodel`, which puts the estimate hat of `\est` on $\model$.
-The distribution model family $\distfam$ is the set of distributions that meet the assumptions of $\model$,
-and the fitted distribution model $\edistmem$ is the member of $\distfam$ that $\fitmodel$ picks out.
+The fitted model is the one member that estimating the parameters from data chooses.
+It is $\fitmodel$, through `\fitmodel`, the same symbol as `\emodmem`.
+The set takes the capital letter and its member takes the lowercase one,
+as in the section [One prediction model and its family](#sec-one-prediction-model).
+Until 2026-12-27 `\fitmodel` printed $\est{\model}$,
+which put a hat on the whole set although fitting chooses one member of it.
+
+Some pages compare a model's distributions with their mean functions.
+There, the distribution model family is $\distfam$, the set of distributions that meet the assumptions of $\model$,
+and the fitted distribution model $\edistmem$ is its fitted member.
+They keep the letter of a probability distribution, as in $\popdist$,
+so a distribution is not mistaken for the prediction function $\modmem$ on the same page.
+
 @james2021islr [Algorithm 6.1] write $\model_0, \ldots, \model_p$ for the best models of each size in best subset selection;
 a subscript on `\model` prints the same symbols.
 Other sources write a statistical model as a pair of a sample space and a set of distributions,

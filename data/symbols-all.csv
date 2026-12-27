@@ -507,7 +507,7 @@ macros,symbol,interpretation
 \el,\el,estimated lambda λ̂
 \emean,\emean,an estimated mean (forward-looking form) (prints \est{\mean})
 \emhor,\emhor,Mantel-Haenszel estimate of the odds ratio that the strata share (prints \est{\ror} with subscript MH)
-\emodmem,\emodmem,fitted model: estimate of a member of a model family (via \est)
+\emodmem \fitmodel,\emodmem,"fitted model: estimate of a member of a model family (via \est); or fitted model (prints \emodmem, m with a hat): the member of the model \model that estimating its parameters from data chooses"
 \emodmematf,\emodmematf{a}{b},"fitted model indexed by the input value in the subscript, applied to the data set in parentheses (prints \emodmem_{x}\paren{\dataset})"
 \emodmemf,\emodmemf{a},fitted model applied to its argument (prints \emodmem\paren{·})
 \emp,\emp,"empirical estimator label (""emp"" subscript)"
@@ -662,7 +662,6 @@ macros,symbol,interpretation
 \fhazf \hazff,\fhazf{a},hazard factor function (alias for \hazfactorf)
 \fib,\fib,"Fibonacci sequence: \fibf{n} is its entry with index n, where each entry after the first two is the sum of the two before it (prints F)"
 \fibf,\fibf{a},entry of the Fibonacci sequence with the given index: \fibf{n} = \fibf{n-1} + \fibf{n-2} (prints F_n)
-\fitmodel,\fitmodel,"fitted model, M-script with a hat: the model \model with its parameters estimated from data (via \est)"
 \fitmodf \candfitted,\fitmodf{a},"fitted model obtained from the training set given as the argument, the prediction function ŷ with the training set as subscript (prints \fitted_{D}, where the subscript is a data set, not an observation index); \fitmodf{D}\paren{x} is its prediction at x, and \fitprocf{D} is the same model written as the fitting procedure g applied to D; or fitted model of the candidate procedure with the candidate model given as the argument, the prediction function that the candidate fits to the training set (prints \fitted_{\model}, where the subscript is the candidate model, not an observation index; the candidate counterpart of \fitted, which names the fitted model of the single fitting procedure; unlike \candproc, which is the procedure and takes a data set, this is the model that results and takes a covariate value)"
 \fitmodvalf,\fitmodvalf{a}{b},"prediction at the covariate value given as the second argument, from the model that the fitting procedure fits to the data set given as the first argument (prints \fitmodf{D}\paren{x}, that is the fitted model ŷ_D applied to x; the counterpart of \predvalf for a data set other than the full training set, such as the observations outside a fold; unlike \candpredvalf, which indexes a candidate procedure rather than a data set; unlike \predval and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the fit to that data set)"
 \fitprocf,\fitprocf{a},"fitting procedure applied to its argument, g(·); write \fitprocf{D} for the model g(D) fitted to the data set D, and \fitprocf{D}\paren{x} for its prediction at x"
@@ -913,11 +912,12 @@ macros,symbol,interpretation
 \hvb \hvcoef \vhcoef,\hvb,"estimated beta vector (β̂-vector); deprecated, use \evb"
 \hvparam,\hvparam,"an estimated parameter vector (prints \hat{\vec{\theta}}); deprecated, use \evparam"
 \hy \yh,\hy,"fitted / predicted value ŷ; deprecated, use \ey"
+\hyperplane,\hyperplane,hyperplane: the set of points where an affine function is zero (prints \mathcal{H})
 \hyptest,\hyptest,test between two distributions: the function that maps each outcome to 0 (the first distribution) or 1 (the second) (prints \Psi)
 \hyptesterr,\hyptesterr{a}{b},"total error of a test between two distributions, as a function of the test (prints err with both distributions as its subscript)"
 \hyptesterrf,\hyptesterrf{a}{b}{c},"total error of a test between the first two arguments: the probability of a wrong answer under the first distribution plus the probability of a wrong answer under the second (prints err_{p, q}(\Psi))"
 \hyptestf,\hyptestf{a},"test between two distributions, applied to an outcome (prints \Psi(x))"
-\icand \model,\icand,"a candidate model, the model of a candidate fitting procedure (prints \model, the M-script, so a search over candidates names its candidates as models rather than by an index letter); or model as a whole, M-script: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them)"
+\icand \model \modelfam,\icand,"a candidate model, the model of a candidate fitting procedure (prints \model, the M-script, so a search over candidates names its candidates as models rather than by an index letter); or model as a whole, M-script, the same symbol as \modelfam, because a statistical model is a set of candidates: the full set of assumptions that a statistical model makes, such as the outcome distribution, conditional independence, the variance structure, the functional form and the link function (the distribution model family \distfam is the set of distributions that meet them); or model family (hypothesis class), M-script, the same symbol as \model: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is \distfam)"
 \idmat,\idmat,identity matrix 𝕀
 \ifold \colidx \compidx \tidxalt \expertidx \sumidxalt \coordidxalt,\ifold,"index of a cross-validation fold, j; or index of a column of a generic matrix, or of a column of blocks (prints j); or index of a component, or of a block of components, of a parameter vector (prints j); or a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j); or index of an expert in sequential prediction (prints j); or a second index of a term of a sum or series, beside \sumidx, as when a sum is split into even and odd terms (prints j); or a second coordinate index, beside \coordidx, as in a second partial derivative (prints j)"
 \iid,\iid,i.i.d. label
@@ -1049,7 +1049,6 @@ macros,symbol,interpretation
 \mnnwtof,\mnnwtof{a},the weight matrix of the layer given as the argument (prints bold \Omega with the layer as a parenthesized superscript)
 \mnoise,\mnoise,"noise matrix of a multivariate linear model: the noise vectors of all n observations, one per row (prints bold E)"
 \modef,\modef{a},set of modes of a density or mass function (prints mode(f))
-\modelfam \hyperplane,\modelfam,"model family (hypothesis class) H: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is \distfam); or hyperplane: the set of points where an affine function is zero (prints \mathcal{H})"
 \modmemf,\modmemf{a},generic member of a model family applied to its argument (prints \modmem\paren{·})
 \ModResid \modresid \ModResidual \modresidual,\ModResid,modified residual ε̂*
 \moutvar,\moutvar,"outcome matrix: the outcome vectors of all n observations, one per row (prints bold Y, like \mpredvar prints bold X)"
