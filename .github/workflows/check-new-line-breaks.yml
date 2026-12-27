@@ -1,0 +1,19 @@
+# Thin caller of Morrison-Lab/gha's reusable semantic-line-break check.
+#
+# It flags a line that a pull request adds with more than one sentence on it.
+# It reads added lines only, so older prose is not reported.
+# No push or manual trigger: neither has a pull request's base to compare with.
+name: Check new markdown lines for missing semantic breaks
+
+on:
+  pull_request:
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-new-line-breaks.yml@v3
+    with:
+      globs: '*.md *.qmd'
+      # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
+      paths-ignore: '_extensions/**'

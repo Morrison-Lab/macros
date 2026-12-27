@@ -1,0 +1,24 @@
+# Thin caller of Morrison-Lab/gha's reusable Quarto link check.
+#
+# It fails when a page links to a page, or to an #anchor, that does not exist.
+# Quarto only warns about these, and check-links does not read relative links
+# in .qmd files.
+# It reads source files and renders nothing.
+name: Check Quarto links
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-quarto-links.yml@v3
+    with:
+      # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
+      paths-ignore: '_extensions/**'
+      check-fragments: true

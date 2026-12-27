@@ -1,0 +1,27 @@
+# Thin caller of Morrison-Lab/gha's reusable external-link check (lychee).
+#
+# It reads every .qmd, .md and .html file, on each pull request and every week,
+# and opens an issue when a link breaks on main.
+# The label `links checked by hand` skips it on a pull request.
+name: Check links
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+  schedule:
+    # Mondays at 9:00 UTC, to catch links that die between edits.
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  check:
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: read
+    uses: Morrison-Lab/gha/.github/workflows/check-links.yml@v3
+    with:
+      lychee-config: lychee.toml

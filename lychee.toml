@@ -1,0 +1,16 @@
+# Settings for the link check, .github/workflows/check-links.yml.
+# This file replaces gha's default settings, so the general ones are repeated.
+# https://github.com/lycheeverse/lychee#configuration-file
+
+max_retries = 3
+max_concurrency = 10
+timeout = 20
+user_agent = "Mozilla/5.0 (compatible; Lychee/0.15; +https://github.com/lycheeverse/lychee)"
+accept = [200, 201, 202, 203, 204, 206, 301, 302, 303, 307, 308, 429]
+
+exclude = [
+  "^https?://(localhost|127\\.0\\.0\\.1).*",
+  # Morrison-Lab/lds is a private repository, so its issues answer 404 to a
+  # visitor who is not signed in. The lds website is public and stays checked.
+  "^https://github\\.com/Morrison-Lab/lds(/.*)?$",
+]
