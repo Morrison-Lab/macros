@@ -1,7 +1,10 @@
 # Fails when data/symbols-all.csv, which lists one row per distinct symbol,
 # is stale against macros.qmd, when a macro has no interpretation, or when
 # MathJax rejects a symbol in it.
-# See tools/gen_symbols.py (#334) and tools/check_symbols_mathjax.py (#407).
+# Also fails when macros.qmd drops a macro that data/macro-usage.csv shows
+# in use in another repository.
+# See tools/gen_symbols.py (#334), tools/check_symbols_mathjax.py (#407)
+# and tools/count_macro_usage.py (#417).
 name: Check symbols
 
 on:
@@ -14,6 +17,10 @@ on:
       - tools/check_symbols_mathjax.py
       - tools/check_symbols_mathjax.js
       - tools/tests/test_gen_symbols.py
+      - data/consumers.csv
+      - data/macro-usage.csv
+      - tools/count_macro_usage.py
+      - tools/tests/test_count_macro_usage.py
       - .github/workflows/check-symbols.yml
   push:
     branches: [main]
@@ -25,6 +32,10 @@ on:
       - tools/check_symbols_mathjax.py
       - tools/check_symbols_mathjax.js
       - tools/tests/test_gen_symbols.py
+      - data/consumers.csv
+      - data/macro-usage.csv
+      - tools/count_macro_usage.py
+      - tools/tests/test_count_macro_usage.py
       - .github/workflows/check-symbols.yml
 
 permissions:
@@ -41,6 +52,10 @@ jobs:
         run: python3 -I tools/tests/test_gen_symbols.py
       - name: Check the symbol list is current
         run: python3 -I tools/gen_symbols.py --check
+      - name: Run the usage census's self-test
+        run: python3 -I tools/tests/test_count_macro_usage.py
+      - name: Check that every macro in use is still defined
+        run: python3 -I tools/count_macro_usage.py --check
       - name: Install mathjax-full
         run: npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/mj" mathjax-full@3.2.2
       - name: Typeset every symbol with MathJax
