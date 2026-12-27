@@ -95,6 +95,10 @@ Then explain in the pull request description why the page needs no change.
 that changes `macros.qmd` without changing `notation-choices.qmd`, unless it has the label.
 It cannot tell whether the entry is right, so read the entry against the macro yourself.
 
+Name each macro in inline code, as in `` `\modelfam` ``, in the section that explains it:
+the macro reference finds the macro there and links its row to that section.
+The end of the reference lists the sections that name no macro.
+
 ## Before pushing
 
 Render the site and both demos to make sure nothing broke across the four
