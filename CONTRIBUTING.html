@@ -513,7 +513,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="deprecating-a-macro" class="level2">
 <h2 class="anchored" data-anchor-id="deprecating-a-macro">Deprecating a macro</h2>
-<p>Never remove a macro that a page still uses. End its row in <code>interpretations.tsv</code> with “deprecated, use” and the macro to use instead, as in <code>deprecated, use \truemean</code>. The macro reference then shows it as deprecated, <code>tools/gen_symbols.py --check</code> confirms that the replacement is defined and not deprecated itself, and gha’s <code>check-literal-math-letters</code> reports a new use in each repository that passes the file in <code>LML_DEPRECATED_FILES</code>.</p>
+<p>Never remove a macro that a page still uses. End its row in <code>interpretations.tsv</code> with “deprecated, use” and the macro to use instead, as in <code>deprecated, use \truemean</code>. The macro reference then shows it as deprecated, <code>tools/gen_symbols.py --check</code> confirms that the replacement is defined and not deprecated itself, and gha’s <code>check-literal-math-letters</code> reports a new use in each repository that runs it with this submodule at <code>latex-macros/</code>.</p>
 </section>
 <section id="brace-a-definition-that-ends-in-a-delimiter-macro" class="level2">
 <h2 class="anchored" data-anchor-id="brace-a-definition-that-ends-in-a-delimiter-macro">Brace a definition that ends in a delimiter macro</h2>
