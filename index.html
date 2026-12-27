@@ -478,9 +478,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="adding-the-submodule-to-your-project" class="level3">
 <h3 class="anchored" data-anchor-id="adding-the-submodule-to-your-project">Adding the submodule to your project</h3>
 <p>From the root of your project repository, run:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> submodule add https://github.com/Morrison-Lab/macros.git macros</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> submodule add https://github.com/Morrison-Lab/macros.git latex-macros</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"Add macros submodule"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>This will clone the <code>macros</code> repository into a <code>macros/</code> subdirectory and record it as a submodule.</p>
+<p>This command clones the <code>macros</code> repository into a <code>latex-macros/</code> subdirectory and records it as a submodule.</p>
 </section>
 <section id="cloning-a-project-that-already-uses-this-submodule" class="level3">
 <h3 class="anchored" data-anchor-id="cloning-a-project-that-already-uses-this-submodule">Cloning a project that already uses this submodule</h3>
@@ -492,7 +492,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="updating-the-submodule" class="level3">
 <h3 class="anchored" data-anchor-id="updating-the-submodule">Updating the submodule</h3>
 <p>To pull the latest changes from this repository into your project:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> submodule update <span class="at">--remote</span> macros</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> submodule update <span class="at">--remote</span> latex-macros</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> commit <span class="at">-m</span> <span class="st">"Update macros submodule"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="including-the-macros-in-a-quarto-document" class="level3">
@@ -510,24 +510,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
-<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros-header.html</span><span class="co">   # MathJax macro config script</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros-header.html</span><span class="co">   # MathJax macro config script</span></span>
 <span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">pdf</span><span class="kw">:</span></span>
 <span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
-<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros-pdf-header.tex</span><span class="co">  # loads bbm, and keeps other packages from redefining macros</span></span>
-<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros.qmd</span><span class="co">           # raw LaTeX goes into preamble</span></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros-pdf-header.tex</span><span class="co">  # loads bbm, and keeps other packages from redefining macros</span></span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros.qmd</span><span class="co">           # raw LaTeX goes into preamble</span></span>
 <span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a><span class="pp">---</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Or, in a shared <code>_quarto.yml</code> configuration file:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
-<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros-header.html</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros-header.html</span></span>
 <span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">pdf</span><span class="kw">:</span></span>
 <span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
-<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros-pdf-header.tex</span></span>
-<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros.qmd</span></span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros-pdf-header.tex</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros.qmd</span></span>
 <span id="cb6-9"><a href="#cb6-9" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">revealjs</span><span class="kw">:</span></span>
 <span id="cb6-10"><a href="#cb6-10" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">include-in-header</span><span class="kw">:</span></span>
-<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/macros-header.html</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb6-11"><a href="#cb6-11" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/macros-header.html</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <blockquote class="blockquote">
 <p><strong>Why two files?</strong> <code>macros.qmd</code> remains the single source of macro definitions. For PDF, it is inserted verbatim into the LaTeX preamble. For HTML/RevealJS, <code>macros-header.html</code> is just a loader that reads <code>macros.qmd</code> and registers those same macros with MathJax.</p>
 <p><strong>Note on names that LaTeX packages take back:</strong> Quarto loads hyperref after your header files, and unicode-math sets its symbols when the document starts, although Quarto loads it earlier. hyperref redefines seven of the names in <code>macros.qmd</code> (<code>\H</code>, <code>\b</code>, <code>\k</code>, <code>\l</code>, <code>\ss</code>, <code>\th</code> and <code>\v</code>), because each is also a text accent or letter, and unicode-math redefines four more (<code>\Mu</code>, <code>\eqdef</code>, <code>\gg</code> and <code>\vec</code>). <code>macros-pdf-header.tex</code> puts all eleven back when the document starts, so list it before <code>macros.qmd</code>. Without it, <code>$\b_s$</code> stops pdflatex, and prints only the subscript in lualatex. Outside math, the first seven keep their text meaning, so names such as Erdős and Łukasz still print. Documents that use the <code>{{\&lt; include \&gt;}}</code> shortcode are unaffected, because Pandoc expands the macros before LaTeX runs.</p>
@@ -540,12 +540,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode yaml code-with-copy"><code class="sourceCode yaml"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">format</span><span class="kw">:</span></span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">epub</span><span class="kw">:</span></span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">filters</span><span class="kw">:</span></span>
-<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/expand-macros.lua</span></span>
-<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/docx-vecf.lua</span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/expand-macros.lua</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/docx-vecf.lua</span></span>
 <span id="cb7-6"><a href="#cb7-6" aria-hidden="true" tabindex="-1"></a><span class="at">  </span><span class="fu">docx</span><span class="kw">:</span></span>
 <span id="cb7-7"><a href="#cb7-7" aria-hidden="true" tabindex="-1"></a><span class="at">    </span><span class="fu">filters</span><span class="kw">:</span></span>
-<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/expand-macros.lua</span></span>
-<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> macros/docx-vecf.lua</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb7-8"><a href="#cb7-8" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/expand-macros.lua</span></span>
+<span id="cb7-9"><a href="#cb7-9" aria-hidden="true" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> latex-macros/docx-vecf.lua</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Do not add these filters to HTML or PDF, which already load the macros.</p>
 </section>
 <section id="via-the-quarto-include-shortcode" class="level4">
@@ -553,12 +553,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <p>Alternatively, you can load the macros inline using Quarto’s <a href="https://quarto.org/docs/authoring/includes.html"><code>include</code> shortcode</a>. Place the following block at the top of your <code>.qmd</code> file (after the YAML front matter):</p>
 <pre class="qmd"><code>::: {.hidden}
 $$
-{{\&lt; include macros/macros.qmd \&gt;}}
+{{\&lt; include latex-macros/macros.qmd \&gt;}}
 $$
 :::</code></pre>
 <p>The <code>$$...$$</code> delimiters cause MathJax to process the macro definitions and make them available throughout the document. The outer <code>::: {.hidden}</code> div hides the block from view (<a href="https://quarto.org/docs/authoring/markdown-basics.html#equations">Quarto’s recommended approach</a> for defining custom TeX macros).</p>
 <blockquote class="blockquote">
-<p><strong>Note:</strong> The <code>\&lt;</code> and <code>\&gt;</code> in the example above are Quarto escape sequences used on this page to prevent the shortcode from being processed. In your own <code>.qmd</code> file, write the shortcode without backslashes: <code>{{&lt; include macros/macros.qmd &gt;}}</code>.</p>
+<p><strong>Note:</strong> The <code>\&lt;</code> and <code>\&gt;</code> in that example are Quarto escapes, which keep this page from processing the shortcode. In your own <code>.qmd</code> file, write the shortcode without backslashes: <code>{{&lt; include latex-macros/macros.qmd &gt;}}</code>.</p>
 </blockquote>
 <blockquote class="blockquote">
 <p><strong>Note for HTML output:</strong> In this repository’s shortcode demo, <code>\providecommand</code> macros from <code>macros.qmd</code> (e.g., <code>\floor</code>) do render in HTML/RevealJS. The included macro block is processed inline before slide/body math is emitted. If you need predictable project-wide behavior across pages, use <code>include-in-header</code> with <code>macros-header.html</code> and ensure <code>macros.qmd</code> is published as a static resource.</p>
