@@ -195,6 +195,14 @@ macros,symbol,interpretation
 \cds,\cds,centered ellipsis (⋯)
 \ceil,\ceil{a},ceiling function (alias for \ceiling)
 \ceiling,\ceiling{a},ceiling function ⌈·⌉
+\cella \reterm \trtvar \groupvar,\cella,"count in the first row and first column (exposed, with the outcome) of a two-by-two table (prints a); or real part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints a); or treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
+\cellaof,\cellaof{a},count \cella in the table of the stratum given as the argument (prints a_g)
+\cellb \imterm \expscale \nmsgbits,\cellb,"count in the first row and second column (exposed, without the outcome) of a two-by-two table (prints b); or imaginary part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints b); or scale of a sub-exponential random variable: its moment generating function is bounded for arguments up to 1 / \expscale in absolute value (prints b); or number of bits in one message (prints b)"
+\cellbof,\cellbof{a},count \cellb in the table of the stratum given as the argument (prints b_g)
+\cellc \masspt \cellval \fnscale \levelval \classrule,\cellc,"count in the second row and first column (unexposed, with the outcome) of a two-by-two table (prints c); or the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a positive number that multiplies a function, as in scaling a cost function (prints c); or value of a function at which a level set is taken, as in \levelsetof{\levelval}{\optfn} (prints c); or a classification rule, which maps features to a class (prints c)"
+\cellcof,\cellcof{a},count \cellc in the table of the stratum given as the argument (prints c_g)
+\celld \diffl \polydeg \subsetsize,\celld,"count in the second row and second column (unexposed, without the outcome) of a two-by-two table (prints d); or the differential that names the variable of integration, written before that variable, as in \diffl\rvar (prints d); or degree of a polynomial model, d; or number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)"
+\celldof,\celldof{a},count \celld in the table of the stratum given as the argument (prints d_g)
 \censfullhist,\censfullhist,censoring history through the end of follow-up (prints \bar{C})
 \censhist,\censhist{a},censoring history through time k (prints \bar{C}_k)
 \censvalfullhist,\censvalfullhist,a censoring-history value through the end of follow-up (prints \bar{c})
@@ -364,7 +372,6 @@ macros,symbol,interpretation
 \dicdevf,\dicdevf{a},"Bayesian deviance at a parameter value, dev_DIC(·) (prints \dicdev followed by its argument in parentheses)"
 \dif,\dif{a}{b},"total derivative fraction dF/dt (numerator first, denominator second)"
 \diffeta,\diffeta,difference in eta Δη (alias for \difflogodds)
-\diffl \polydeg \subsetsize,\diffl,"the differential that names the variable of integration, written before that variable, as in \diffl\rvar (prints d); or degree of a polynomial model, d; or number of input variables that a subset model uses, out of the \ninputvars candidates, as in best subset, forward and backward selection (prints d)"
 \diffloghaz,\diffloghaz,difference in log-hazard Δη
 \difflogodds,\difflogodds,difference in log-odds Δη
 \diffquot,\diffquot{a}{b}{c},difference quotient of the function #1 at the input #2 with step #3 (prints \frac{#1\paren{#2 + #3} - #1\paren{#2}}{#3})
@@ -499,6 +506,7 @@ macros,symbol,interpretation
 \ekoppa \eqoppa,\ekoppa,estimated koppa ϙ̂ (estimator-wrapped \koppa)
 \el,\el,estimated lambda λ̂
 \emean,\emean,an estimated mean (forward-looking form) (prints \est{\mean})
+\emhor,\emhor,Mantel-Haenszel estimate of the odds ratio that the strata share (prints \est{\ror} with subscript MH)
 \emodmem,\emodmem,fitted model: estimate of a member of a model family (via \est)
 \emodmematf,\emodmematf{a}{b},"fitted model indexed by the input value in the subscript, applied to the data set in parentheses (prints \emodmem_{x}\paren{\dataset})"
 \emodmemf,\emodmemf{a},fitted model applied to its argument (prints \emodmem\paren{·})
@@ -564,6 +572,7 @@ macros,symbol,interpretation
 \eRMSEf,\eRMSEf{a},estimated root mean squared error applied to argument (alias for \eRMSE)
 \eRMSEt,\eRMSEt,estimated root mean squared error operator (composable \Est form)
 \eror,\eror,"estimated odds ratio ϙ̂_ω (\eratio subscripted by \odds, so the hat covers only the main symbol)"
+\erorof,\erorof{a},estimated odds ratio within the stratum given as the argument (prints \est{\ror}_g)
 \eRR,\eRR,estimated risk ratio RR̂ (via \Est)
 \errcov \universe \negentropy \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega); or a universal set (prints \Omega); or convex function that generates a proper loss: minus the entropy of the loss (prints \Omega); or a sample space (prints \Omega)
 \errsym,\errsym,"the error symbol, double-struck lowercase e 𝕖, for an error: an estimate or prediction minus its estimand (\esterr, \erf, \prederrf); distinct from the noise \Noise, which prints ε, and from Euler's number \euler (the PDF needs bbm, see macros-pdf-header.tex)"
@@ -621,12 +630,13 @@ macros,symbol,interpretation
 \evb \evcoef \evhcoef,\evb,estimated beta vector (β̂-vector)
 \eventnocens,\eventnocens{a},event indicator at time m under the intervention that eliminates censoring (prints D^{\bar{c}=0}_m)
 \evparam,\evparam,an estimated parameter vector (forward-looking form) (prints \est{\vparam})
+\ewoolfvar,\ewoolfvar{a},"estimated variance of the log odds ratio of the stratum given as the argument, 1/\cella + 1/\cellb + 1/\cellc + 1/\celld in that stratum (prints \est{V}_g)"
 \excessdivf,\excessdivf{a}{b}{c},excess of the mass function #2 over #1 times the mass function #3: the sum of the positive parts of the differences (prints E_{\gamma}(p \Vert q))
 \exp \expf,\exp{a},"exponential function exp{·}; takes one argument, so never write it bare: use \expf{·} or \expt with your own delimiters"
 \expertlossf,\expertlossf{a}{b},"loss, in the round in the first argument, of the expert in the second (prints \ell_t(j))"
 \expertpmf,\expertpmf{a},joint mass function that the expert in the argument gives to a sequence of outcomes (prints p_j)
 \expertpmff,\expertpmff{a}{b},probability that the expert in the first argument gives to the outcomes in the second (prints p_j(y))
-\expertwt,\expertwt{a},"weights of the experts, as a mass function, in the round in the argument (prints w_t)"
+\expertwt \mhweight,\expertwt{a},"weights of the experts, as a mass function, in the round in the argument (prints w_t); or Mantel-Haenszel weight of the stratum given as the argument, \cellb \cellc / \nobs in that stratum (prints w_g)"
 \expertwtf,\expertwtf{a}{b},"weight, in the round in the first argument, of the expert in the second (prints w_t(j))"
 \Expfc,\Expfc{a}{b},conditional expected value (prints \Expp with the conditioning subscript c and the argument in square brackets)
 \expfn,\expfn{a},exponential function (alias for \exp)
@@ -913,7 +923,6 @@ macros,symbol,interpretation
 \iid,\iid,i.i.d. label
 \iidpmf,\iidpmf{a}{b},"joint probability mass function of n independent observations from one distribution, with the distribution and n as its arguments (prints p^{\otimes n})"
 \imgwidth \intwidth,\imgwidth,"width of an image or feature map, in pixels; or width of an interval that contains every value of a random variable or function (prints w)"
-\imterm \expscale \nmsgbits,\imterm,"imaginary part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints b); or scale of a sub-exponential random variable: its moment generating function is bounded for arguments up to 1 / \expscale in absolute value (prints b); or number of bits in one message (prints b)"
 \inas,\inas,convergence almost surely arrow
 \incidence,\incidence,incidence rate (average hazard)
 \ind \indpt,\ind,statistical independence symbol (⊥⊥)
@@ -1017,7 +1026,6 @@ macros,symbol,interpretation
 \marglikf,\marglikf{a}{b},marginal likelihood of the outcomes in the first argument given the inputs in the second (prints \marglik\paren{#1 \given #2})
 \martdiff \outevent,\martdiff{a},difference #1 of a martingale: its term #1 minus the term before (prints D_{#1}); or indicator that the outcome event has happened by the interval given as the argument (prints D_{#1})
 \martingale,\martingale{a},term #1 of a martingale (prints M_{#1})
-\masspt \cellval \fnscale \levelval \classrule,\masspt,"the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a positive number that multiplies a function, as in scaling a cost function (prints c); or value of a function at which a level set is taken, as in \levelsetof{\levelval}{\optfn} (prints c); or a classification rule, which maps features to a class (prints c)"
 \mat \matr,\mat{a},matrix notation (bold style)
 \mathbbm,\mathbbm{a},"double-struck letter that includes lowercase (alias for \mathbb where bbm is not loaded, as in MathJax)"
 \mathscr,\mathscr{a},script font operator (fallback to \mathcal)
@@ -1030,6 +1038,9 @@ macros,symbol,interpretation
 \meanmat \Eigvalsb,\meanmat,"the mean matrix of a matrix normal distribution: the expected value of the random matrix (prints bold M); or a diagonal matrix of eigenvalues of a second matrix, beside \Eigvals for the first (prints bold M)"
 \med,\med,median operator symbol
 \medf,\medf{a},median function med(·)
+\mhexpect,\mhexpect{a},"expected value of the count \cella under the null hypothesis, in the stratum given as the argument (prints E_g)"
+\mhstat,\mhstat,Mantel-Haenszel test statistic (prints X^2 with subscript MH)
+\mhvar,\mhvar{a},"variance of the count \cella under the null hypothesis, in the stratum given as the argument (prints V_g)"
 \midpt \sdest \sdprior \schedlen \sdbetween \clipthresh,\midpt,an intermediate point in a mean-value or Taylor remainder (prints \tau); or the standard deviation of an estimator (prints \tau); or the standard deviation of a Gaussian prior (prints \tau); or the number of updates a learning-rate schedule runs over (prints \tau); or a between-group standard deviation (prints \tau); or a gradient-clipping threshold (prints \tau)
 \minf,\minf{a},"minimum of a comma-separated list, min(·)"
 \minimaxrisk,\minimaxrisk{a},"minimax risk symbol for a number of observations, given as the argument (prints \poprisk^{*}_{n})"
@@ -1249,7 +1260,6 @@ macros,symbol,interpretation
 \Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
-\reterm \trtvar \groupvar,\reterm,"real part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints a); or treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \rfac \hidval \fwdstep \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
@@ -1562,6 +1572,8 @@ macros,symbol,interpretation
 \wassdistf,\wassdistf{a}{b}{c},"Wasserstein distance of the given order between two distributions, W_1(p, q)"
 \weaklearnerf,\weaklearnerf{a}{b},weak learner of boosting round #1 at the input #2 (prints \weaklearner{#1}\paren{#2})
 \white,\white{a},typeset argument in white
+\woolfstat,\woolfstat,Woolf's statistic for testing that the odds ratio is the same in every stratum (prints X^2 with subscript W)
+\woolfweight,\woolfweight{a},"Woolf weight of the stratum given as the argument, one over \ewoolfvar (prints u_g)"
 \xbar,\xbar,sample mean x̄
 \xderiv,\xderiv{a}{b},cross partial derivative ∂²/∂x∂y
 \xderivf,\xderivf{a}{b}{c},cross partial ∂²f/∂x∂y with numerator
