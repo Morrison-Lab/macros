@@ -35,11 +35,11 @@ The files that other repositories use:
 From the root of your project repository, run:
 
 ```bash
-git submodule add https://github.com/Morrison-Lab/macros.git macros
+git submodule add https://github.com/Morrison-Lab/macros.git latex-macros
 git commit -m "Add macros submodule"
 ```
 
-This will clone the `macros` repository into a `macros/` subdirectory and record it as a submodule.
+This command clones the `macros` repository into a `latex-macros/` subdirectory and records it as a submodule.
 
 ### Cloning a project that already uses this submodule
 
@@ -60,7 +60,7 @@ git submodule update --init
 To pull the latest changes from this repository into your project:
 
 ```bash
-git submodule update --remote macros
+git submodule update --remote latex-macros
 git commit -m "Update macros submodule"
 ```
 
@@ -82,11 +82,11 @@ In your Quarto document's YAML front matter, reference the appropriate header fi
 format:
   html:
     include-in-header:
-      - macros/macros-header.html   # MathJax macro config script
+      - latex-macros/macros-header.html   # MathJax macro config script
   pdf:
     include-in-header:
-      - macros/macros-pdf-header.tex  # loads bbm, and keeps other packages from redefining macros
-      - macros/macros.qmd           # raw LaTeX goes into preamble
+      - latex-macros/macros-pdf-header.tex  # loads bbm, and keeps other packages from redefining macros
+      - latex-macros/macros.qmd           # raw LaTeX goes into preamble
 ---
 ```
 
@@ -96,14 +96,14 @@ Or, in a shared `_quarto.yml` configuration file:
 format:
   html:
     include-in-header:
-      - macros/macros-header.html
+      - latex-macros/macros-header.html
   pdf:
     include-in-header:
-      - macros/macros-pdf-header.tex
-      - macros/macros.qmd
+      - latex-macros/macros-pdf-header.tex
+      - latex-macros/macros.qmd
   revealjs:
     include-in-header:
-      - macros/macros-header.html
+      - latex-macros/macros-header.html
 ```
 
 > **Why two files?** `macros.qmd` remains the single source of macro definitions. For PDF, it is inserted verbatim into the LaTeX preamble. For HTML/RevealJS, `macros-header.html` is just a loader that reads `macros.qmd` and registers those same macros with MathJax.
@@ -141,12 +141,12 @@ which `docx-vecf.lua` relies on to keep the vector tilde under the letter:
 format:
   epub:
     filters:
-      - macros/expand-macros.lua
-      - macros/docx-vecf.lua
+      - latex-macros/expand-macros.lua
+      - latex-macros/docx-vecf.lua
   docx:
     filters:
-      - macros/expand-macros.lua
-      - macros/docx-vecf.lua
+      - latex-macros/expand-macros.lua
+      - latex-macros/docx-vecf.lua
 ```
 
 Do not add these filters to HTML or PDF, which already load the macros.
@@ -158,14 +158,15 @@ Alternatively, you can load the macros inline using Quarto's [`include` shortcod
 ````qmd
 ::: {.hidden}
 $$
-{{\< include macros/macros.qmd \>}}
+{{\< include latex-macros/macros.qmd \>}}
 $$
 :::
 ````
 
 The `$$...$$` delimiters cause MathJax to process the macro definitions and make them available throughout the document. The outer `::: {.hidden}` div hides the block from view ([Quarto's recommended approach](https://quarto.org/docs/authoring/markdown-basics.html#equations) for defining custom TeX macros).
 
-> **Note:** The `\<` and `\>` in the example above are Quarto escape sequences used on this page to prevent the shortcode from being processed. In your own `.qmd` file, write the shortcode without backslashes: `{{< include macros/macros.qmd >}}`.
+> **Note:** The `\<` and `\>` in that example are Quarto escapes, which keep this page from processing the shortcode.
+> In your own `.qmd` file, write the shortcode without backslashes: `{{< include latex-macros/macros.qmd >}}`.
 
 > **Note for HTML output:** In this repository's shortcode demo, `\providecommand` macros from `macros.qmd` (e.g., `\floor`) do render in HTML/RevealJS. The included macro block is processed inline before slide/body math is emitted. If you need predictable project-wide behavior across pages, use `include-in-header` with `macros-header.html` and ensure `macros.qmd` is published as a static resource.
 
