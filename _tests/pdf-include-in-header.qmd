@@ -59,4 +59,6 @@ Partial derivative with a slash, with a compound numerator, subscripted and squa
 
 Step length and iterate, plain, squared and with a tall argument: $\steplen$, $\steplen^2$, $\iterpoint{\vx}{\iter}$, $\iterpoint{\vx}{\iter + 1}$, $\iterpoint{\steplen}{\iter}$, $\iterpoint{\vx}{\iter}^2$, $\iterpoint{\E{\frac{a}{b}}}{\iter}^2$.
 
+Average treatment effects, plain, squared, subscripted, and with a tall argument: $\ATE^2$, $\ATU_i$, $\ATEf{\frac{a}{b}}^2$, $\ATUf{x}_i$, $\eATE^2$, $\eATU_i$, $\eATEf{\frac{a}{b}}^2$, $\eATUf{x}_i$, $\ATE = \Prf{\Trtvar = 1} \cdot \ATT + \Prf{\Trtvar = 0} \cdot \ATU$.
+
 Measured version, plain, squared, subscripted, and with a tall argument: $\measured{\Outvar}$, $\measured{\Outvar}^2$, $\measured{\prev}_1$, $\measured{\frac{a}{b}}^2$, $\Prf{\measured{\Outvar} = 1 \given \Outvar = 1}$.

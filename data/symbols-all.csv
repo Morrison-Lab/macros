@@ -23,12 +23,16 @@ macros,symbol,interpretation
 \armijo,\armijo,the Armijo sufficient-decrease constant of a backtracking line search (prints c_1)
 \asymlb,\asymlb{a},"big-Omega asymptotic lower bound applied to its argument (prints Omega(g), upright Greek capital)"
 \asymtb,\asymtb{a},"big-Theta asymptotic tight bound applied to its argument (prints Theta(g), upright Greek capital)"
+\ATE,\ATE,average treatment effect label ATE
+\ATEf,\ATEf{a},average treatment effect function ATE(·)
 \ATT,\ATT,average treatment effect on the treated label ATT
 \attention,\attention,scaled dot-product attention symbol (prints Attention)
 \attentionf,\attentionf{a},"scaled dot-product attention applied to queries, keys and values (prints Attention(·))"
 \ATTf,\ATTf{a},average treatment effect on the treated function ATT(·)
 \attnhead,\attnhead,"one head of multi-head attention, indexed by a subscript (prints head)"
 \attnkey,\attnkey,an attention key vector (prints \vecf{k})
+\ATU,\ATU,average treatment effect on the untreated label ATU
+\ATUf,\ATUf{a},average treatment effect on the untreated function ATU(·)
 \aug,\aug{a},mark for the augmented version of the argument (extended with additional entries)
 \augfnf,\augfnf{a},copy of the input x transformed by one data augmentation function (prints \augfn\paren{x})
 \augset,\augset,set of the functions that data augmentation applies to each input (prints calligraphic G)
@@ -430,8 +434,12 @@ macros,symbol,interpretation
 \eacc,\eacc,"estimated accuracy of a classifier, such as the fraction of test examples it classifies correctly (prints \Est{\acc})"
 \eaddcomp \emodmemat \emodmemof,\eaddcomp{a},"fitted component function of an additive model for the input variable given as the argument (prints \emodmem with subscript #1); or fitted model indexed by the input value, which is the subscript (stochastic-process style; prints \emodmem with subscript x); or fitted model with its model family as subscript (via \est)"
 \eaddcompf,\eaddcompf{a}{b},fitted component function #1 of an additive model at the value #2 (prints \eaddcomp{#1}\paren{#2})
+\eATE,\eATE,estimated average treatment effect ATÊ (via \Est)
+\eATEf,\eATEf{a},estimated average treatment effect function ATÊ(·) (via \Est)
 \eATT,\eATT,estimated average treatment effect on the treated ATT̂ (via \Est)
 \eATTf,\eATTf{a},estimated average treatment effect on the treated function ATT̂(·) (via \Est)
+\eATU,\eATU,estimated average treatment effect on the untreated ATÛ (via \Est)
+\eATUf,\eATUf{a},estimated average treatment effect on the untreated function ATÛ(·) (via \Est)
 \eb,\eb,estimated beta coefficient β̂
 \Ebar,\Ebar,expectation operator with bar
 \Ebarf,\Ebarf{a},expectation with bar applied to subscript

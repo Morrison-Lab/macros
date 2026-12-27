@@ -2015,6 +2015,25 @@ and an unmeasured confounder is $\Unmconf$, with `\Unmconf`.
 Lipsitch and colleagues denote the negative control outcome by $N$ too,
 but the negative control exposure by $B$ [@lipsitch2010negative, figs. 2 and 3].
 
+## Average treatment effects {#sec-average-treatment-effects}
+
+Our convention is to denote an average treatment effect by its upright acronym:
+
+- $\ATE$, with `\ATE`, for the whole population
+- $\ATT$, with `\ATT`, for the treated units
+- $\ATU$, with `\ATU`, for the untreated units
+
+An estimate takes the hat:
+$\eATE$, with `\eATE`,
+$\eATT$, with `\eATT`,
+and $\eATU$, with `\eATU`.
+Each macro has a call form, such as `\ATEf`, for an effect that depends on an argument.
+
+The acronym is upright because it is one name and not a product of three variables.
+Słoczyński puts the acronyms in the subscript of one letter instead,
+as in $\tau_{ATE}$, $\tau_{ATT}$, and $\tau_{ATU}$ [@sloczynski2022interpreting].
+We drop the $\tau$ because the acronym already names the effect.
+
 ## A vector of standard deviations {#sec-sd-vector}
 
 We write a vector of standard deviations as $\vs$, with `\vs`, beside the mean vector $\vm$, with `\vm`.
