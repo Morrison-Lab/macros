@@ -1939,6 +1939,7 @@
 \def\NNE{\mathrm{NNE}}
 \def\sens{\mathrm{sens}}
 \def\spec{\mathrm{spec}}
+\providecommand{\measured}[1]{{{#1}^{*}}}
 \def\TPR{\mathrm{TPR}}
 \def\TNR{\mathrm{TNR}}
 \def\acc{\mathrm{Acc}}
