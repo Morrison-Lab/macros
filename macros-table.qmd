@@ -45,6 +45,9 @@ cat('$$\n:::\n')
 @tbl-macros is a searchable table of all macros defined in `macros.qmd`.
 The "Why this notation" column links each macro to the sections of the [Notation Choices](notation-choices.qmd) page that name it,
 where we give the reasons for a symbol and the forms other sources use.
+The "Status" column marks a macro as current, as an alias (another name for a macro that prints the same symbol), or as deprecated.
+A deprecated macro still works,
+and its interpretation names the macro to use instead.
 The "Used in" column names the repositories of notes whose pages use the macro,
 with the number of lines that use it in each one.
 "In code" marks a repository that names the macro only inside code,
@@ -208,6 +211,14 @@ if (any(missing_interpretations)) {
 # Restore the original row order (merge() sorts by the key column)
 macros <- macros[order(match(macros$name, macro_order)), ]
 
+# Read each macro's status from the wording of its interpretation.
+# A factor gives the column a menu to filter by.
+is_alias <- grepl("\\balias\\b", macros$interpretation, ignore.case = TRUE)
+is_deprecated <- grepl("deprecated, use", macros$interpretation, fixed = TRUE)
+status <- ifelse(is_alias, "alias", "current")
+status[is_deprecated] <- "deprecated"
+macros$status <- factor(status, levels = c("current", "alias", "deprecated"))
+
 # Link each macro to the Notation Choices sections that name it,
 # with the section that names it most often first.
 choices_lines <- readLines("notation-choices.qmd", warn = FALSE, encoding = "UTF-8")
@@ -263,16 +274,16 @@ macros$example_rendered <- paste0("\\(", example_call, "\\)")
 
 ```{r}
 #| label: tbl-macros
-#| tbl-cap: "The macros defined in `macros.qmd`, with what each one means, the reason for its notation, an example, and the notes that use it."
+#| tbl-cap: "The macros defined in `macros.qmd`, with what each one means, its status, the reason for its notation, an example, and the notes that use it."
 #| echo: false
 
 DT::datatable(
   macros[, c(
-    "name", "args", "interpretation", "why",
+    "name", "args", "interpretation", "status", "why",
     "example_source", "example_rendered", "definition", "used_in"
   )],
   colnames  = c(
-    "Macro", "# Args", "Interpretation", "Why this notation",
+    "Macro", "# Args", "Interpretation", "Status", "Why this notation",
     "Example Source", "Example", "Definition", "Used in"
   ),
   rownames  = FALSE,
