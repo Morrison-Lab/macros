@@ -418,10 +418,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="update-2026-12-27" class="level2">
 <h2 class="anchored" data-anchor-id="update-2026-12-27">Update, 2026-12-27</h2>
 <p>The decision stands, but this record’s list of consumers is out of date. <a href="../../data/consumers.csv"><code>data/consumers.csv</code></a> replaces it, with 17 repositories so far.</p>
-<p>Two checks now catch a change that would break them at their next bump:</p>
+<p>Three checks now catch a change that would break them at their next bump:</p>
 <ul>
 <li><code>tools/check_macro_changes.py</code> fails a pull request that removes a macro in use or changes its number of arguments;</li>
-<li><code>tools/count_macro_usage.py</code> counts the uses that the first check looks up.</li>
+<li><code>tools/count_macro_usage.py</code> counts the uses that the first check looks up;</li>
+<li><code>tools/check_consumer_math.py</code> typesets the math of the public repositories with the old and the new macros, and fails on an expression that only the new ones break.</li>
 </ul>
 <p>See <a href="https://github.com/Morrison-Lab/macros/issues/418">macros#418</a>.</p>
 </section>
