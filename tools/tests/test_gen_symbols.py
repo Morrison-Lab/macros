@@ -4,6 +4,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import gen_symbols as g  # noqa: E402
+from deprecation_problems import DEPRECATED  # noqa: E402
 
 BS = chr(92)
 
@@ -102,6 +103,29 @@ def test_meanings_that_differ_only_in_parentheses_are_one():
     defs = make([BS + "def" + BS + "p{q}", BS + "def" + BS + "r{q}"])
     rows = g.build_rows(defs, {"p": "real numbers (R)", "r": "real numbers"})
     assert rows[0]["interpretation"] == "real numbers (R)", rows
+
+
+def test_deprecated_macro_must_name_a_live_replacement():
+    defs = make([BS + "def" + BS + n + "{" + n + "}" for n in "abcde"])
+    interp = {
+        "a": "current",
+        "b": "old a; deprecated, use " + BS + "a",
+        "c": "older a; deprecated, use " + BS + "b",
+        "d": "oldest a; deprecated, use " + BS + "gone",
+        "e": "lost; deprecated, use the word",
+    }
+    problems = g.deprecation_problems(defs, interp)
+    assert len(problems) == 3, problems
+    assert problems[0].endswith("deprecated too"), problems
+    assert problems[1].endswith("not defined"), problems
+    assert "names no macro" in problems[2], problems
+
+
+def test_every_deprecated_macro_names_a_live_replacement():
+    defs = g.parse_definitions(g.MACROS.read_text(encoding="utf-8"))
+    interp = g.read_interpretations(g.INTERP)
+    assert any(DEPRECATED in meaning for meaning in interp.values())
+    assert g.deprecation_problems(defs, interp) == []
 
 
 def test_every_definition_line_in_macros_qmd_is_parsed():

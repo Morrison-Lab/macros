@@ -1,6 +1,7 @@
 # Fails when data/symbols-all.csv, which lists one row per distinct symbol,
-# is stale against macros.qmd, when a macro has no interpretation, or when
-# MathJax rejects a symbol in it.
+# is stale against macros.qmd, when a macro has no interpretation, when a
+# deprecated macro names no live macro to use instead, or when MathJax
+# rejects a symbol in it.
 # Also fails when macros.qmd drops a macro that data/macro-usage.csv shows
 # in use in another repository.
 # See tools/gen_symbols.py (#334), tools/check_symbols_mathjax.py (#407)
@@ -14,6 +15,7 @@ on:
       - interpretations.tsv
       - data/symbols-all.csv
       - tools/gen_symbols.py
+      - tools/deprecation_problems.py
       - tools/check_symbols_mathjax.py
       - tools/check_symbols_mathjax.js
       - tools/tests/test_gen_symbols.py
@@ -29,6 +31,7 @@ on:
       - interpretations.tsv
       - data/symbols-all.csv
       - tools/gen_symbols.py
+      - tools/deprecation_problems.py
       - tools/check_symbols_mathjax.py
       - tools/check_symbols_mathjax.js
       - tools/tests/test_gen_symbols.py

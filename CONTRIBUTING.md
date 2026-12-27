@@ -65,6 +65,15 @@ When adding a new estimator macro group, define both:
 
 See issue #75's follow-up discussion for background on this split.
 
+## Deprecating a macro
+
+Never remove a macro that a page still uses.
+End its row in `interpretations.tsv` with "deprecated, use" and the macro to use instead,
+as in `deprecated, use \truemean`.
+The macro reference then shows it as deprecated,
+`tools/gen_symbols.py --check` confirms that the replacement is defined and not deprecated itself,
+and gha's `check-literal-math-letters` reports a new use in each repository that passes the file in `LML_DEPRECATED_FILES`.
+
 ## Brace a definition that ends in a delimiter macro
 
 A script after a delimiter macro attaches to the empty `\mathclose{}` atom.
