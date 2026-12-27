@@ -516,6 +516,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="update-notation-choices.qmd-with-every-macro-change" class="level2">
 <h2 class="anchored" data-anchor-id="update-notation-choices.qmd-with-every-macro-change">Update <code>notation-choices.qmd</code> with every macro change</h2>
 <p>Whenever you add, rename, remove or change the output of a macro in <code>macros.qmd</code>, update <a href="./notation-choices.html"><code>notation-choices.qmd</code></a> in the same pull request. Each entry there states our convention, the reasons for it, and the other conventions readers will meet in other sources. If the page is already accurate after your change, add the <code>no-notation-change</code> label. Then explain in the pull request description why the page needs no change. <a href=".github/workflows/check-notation-choices.yml"><code>check-notation-choices.yml</code></a> fails a pull request that changes <code>macros.qmd</code> without changing <code>notation-choices.qmd</code>, unless it has the label. It cannot tell whether the entry is right, so read the entry against the macro yourself.</p>
+<p>Name each macro in inline code, as in <code>`\modelfam`</code>, in the section that explains it: the macro reference finds the macro there and links its row to that section. The end of the reference lists the sections that name no macro.</p>
 </section>
 <section id="before-pushing" class="level2">
 <h2 class="anchored" data-anchor-id="before-pushing">Before pushing</h2>
