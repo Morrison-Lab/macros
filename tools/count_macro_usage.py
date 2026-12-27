@@ -26,6 +26,9 @@ Usage:
         Exit 1 if the file names a macro that macros.qmd no longer defines,
         or a repository that data/consumers.csv does not count.
 """
+# check-one-function-per-file: allow-multiple
+# One command-line script, run by path with "python3 -I" like gen_symbols.py;
+# the functions are its steps, and only the self-test imports them.
 import argparse
 import csv
 import io
