@@ -72,7 +72,7 @@ End its row in `interpretations.tsv` with "deprecated, use" and the macro to use
 as in `deprecated, use \truemean`.
 The macro reference then shows it as deprecated,
 `tools/gen_symbols.py --check` confirms that the replacement is defined and not deprecated itself,
-and gha's `check-literal-math-letters` reports a new use in each repository that passes the file in `LML_DEPRECATED_FILES`.
+and gha's `check-literal-math-letters` reports a new use in each repository that runs it with this submodule at `latex-macros/`.
 
 ## Brace a definition that ends in a delimiter macro
 
