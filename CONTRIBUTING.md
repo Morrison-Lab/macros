@@ -150,6 +150,17 @@ A repository with no clone there keeps its earlier counts.
 To find raw uses of a symbol that a macro should print, add `--command`, as in `--command Phi`:
 the script then prints the counts and writes no file.
 
+To find notation whose reasons are not recorded yet, run:
+
+```bash
+python3 tools/notation_gaps.py
+```
+
+It lists the much-used macros that no section of [`notation-choices.qmd`](notation-choices.qmd) names,
+and the sections that name no macro, so no row of the macro reference links to them.
+The summary page of each [`check-symbols.yml`](.github/workflows/check-symbols.yml) run shows the same list.
+It is a report and fails nothing, because many macros need no reasons.
+
 ## Before pushing
 
 Render the site and both demos to make sure nothing broke across the four
