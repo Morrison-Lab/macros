@@ -1205,11 +1205,13 @@ An estimation error is labeled by the estimate, written as the estimand's symbol
 `\erf{\est{\theta}}` prints $\erf{\est{\theta}}$,
 and the hat says that the estimand is $\theta$.
 An estimate may also have a symbol that does not name its estimand,
-as the fitted value $\fitted$ does when it estimates the mean $\mean$.
-Then state the equality once, $\emean = \fitted$,
-and write the error as `\erf{\emean}`, which prints $\erf{\emean}$.
-The older macro `\esterr{a}{b}` printed the estimand as a subscript instead, $\errsym_{b}\paren{a}$.
-It is deprecated,
+as a fitted value does when it is an [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate) of a mean.
+Then state once that the two are equal,
+as in $\emean = \fitted$.
+The error then takes the hatted symbol:
+`\erf{\emean}` prints $\erf{\emean}$.
+The older form $\esterr{a}{b}$ [denotes](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the same error with the estimand as a subscript.
+Its macro `\esterr` is deprecated,
 because it gave the same error a second notation
 (Ezra, 2026-12-28, on a table that wrote the error of $\emean$ as the error of $\fitted$ for $\mean$).
 A prediction error is labeled by an argument instead: the prediction being judged, in parentheses.
@@ -1225,7 +1227,7 @@ Earlier versions printed $\varepsilon_{\text{pred}}$, with an upright label;
 we dropped it for the shorter form that names what is judged (Ezra, 2026-11-29: "why not put yhat in the subscript of the glyph", then "daytb" on putting the index in the subscript and the prediction in parentheses).
 The older macros `\err` and `\eps` print the bare $\varepsilon$, the same symbol as the noise.
 They are deprecated for both meanings, and so are `\veps`, `\epsp` and `\epsf`:
-write `\noise`, `\Noise` or `\vnoise` for the noise, and `\erf`, `\prederr` or `\vprederr` for an error.
+write `\noise`, `\Noise`, or `\vnoise` for the noise, and `\erf`, `\prederr`, or `\vprederr` for an error.
 Their rows in `interpretations.tsv` say "deprecated, use", the form that gha's `check-literal-math-letters` reads,
 so a caller that passes this file in `LML_DEPRECATED_FILES` fails a new use of any of them.
 
