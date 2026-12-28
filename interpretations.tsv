@@ -620,6 +620,10 @@ name	interpretation
 \OR	odds ratio label OR
 \RD	risk difference label RD
 \RR	risk ratio label RR
+\OMRD	observed marginal risk difference label OMRD
+\OMRR	observed marginal risk ratio label OMRR
+\CMRD	causal marginal risk difference label CMRD
+\CMRR	causal marginal risk ratio label CMRR
 \ratio	generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)
 \ratiof	generic ratio function ϙ(·)
 \ror	odds ratio ϙ_ω (ratio symbol with odds subscript)
@@ -635,6 +639,7 @@ name	interpretation
 \riskt	risk operator label
 \logoddst	log-odds text label
 \prob	probability symbol π
+\probf	probability as a function of its inputs, such as an exposure level and covariate values (prints \prob\paren{x})
 \probs	probability symbol (alias for \prob)
 \risk	risk symbol π (used as the subscript for \riskratio)
 \prev	prevalence symbol π (used as the subscript for \prevratio)
@@ -986,6 +991,10 @@ name	interpretation
 \eriskrf	estimated risk ratio function (alias for \eriskratiof)
 \eRD	estimated risk difference RD̂ (via \Est)
 \eRR	estimated risk ratio RR̂ (via \Est)
+\eOMRD	estimated observed marginal risk difference (prints \Est{\OMRD})
+\eOMRR	estimated observed marginal risk ratio (prints \Est{\OMRR})
+\eCMRD	estimated causal marginal risk difference (prints \Est{\CMRD})
+\eCMRR	estimated causal marginal risk ratio (prints \Est{\CMRR})
 \eprevratio	estimated prevalence ratio ϙ̂_π (\eratio subscripted by \prev, so the hat covers only the main symbol)
 \eprr	estimated prevalence ratio (alias for \eprevratio)
 \eprevratiof	estimated prevalence ratio function ϙ̂_π(·)

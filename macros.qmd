@@ -730,6 +730,10 @@
 \def\OR{\operatorname{OR}}
 \def\RD{\operatorname{RD}}
 \def\RR{\operatorname{RR}}
+\def\OMRD{\operatorname{OMRD}}
+\def\OMRR{\operatorname{OMRR}}
+\def\CMRD{\operatorname{CMRD}}
+\def\CMRR{\operatorname{CMRR}}
 \def\koppa{\text{ϙ}}
 \def\Koppa{\text{Ϙ}}
 \def\qoppa{\koppa}
@@ -751,6 +755,7 @@
 \def\riskt{\operatorname{risk}}
 \def\logoddst{\text{log-odds}}
 \def\prob{\pi}
+\providecommand{\probf}[1]{{\prob\paren{#1}}}
 \def\probs{\pi}
 \def\risk{\pi}
 \def\prev{\pi}
@@ -1388,6 +1393,10 @@
 \def\eriskrf{\eriskratiof}
 \def\eRD{\Est{\RD}}
 \def\eRR{\Est{\RR}}
+\def\eOMRD{\Est{\OMRD}}
+\def\eOMRR{\Est{\OMRR}}
+\def\eCMRD{\Est{\CMRD}}
+\def\eCMRR{\Est{\CMRR}}
 \def\eprevratio{\eratio_{\prev}}
 \def\eprr{\eprevratio}
 \providecommand{\eprevratiof}[1]{{\eprevratio\paren{#1}}}
