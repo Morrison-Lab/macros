@@ -758,6 +758,7 @@ window.Quarto = {
   <li><a href="#sec-competing-events" id="toc-sec-competing-events" class="nav-link" data-scroll-target="#sec-competing-events">Discrete-time competing events</a></li>
   <li><a href="#sec-treatment-negative-controls" id="toc-sec-treatment-negative-controls" class="nav-link" data-scroll-target="#sec-treatment-negative-controls">Treatment and negative controls</a></li>
   <li><a href="#sec-average-treatment-effects" id="toc-sec-average-treatment-effects" class="nav-link" data-scroll-target="#sec-average-treatment-effects">Average treatment effects</a></li>
+  <li><a href="#sec-marginal-risk-contrasts" id="toc-sec-marginal-risk-contrasts" class="nav-link" data-scroll-target="#sec-marginal-risk-contrasts">Marginal risk differences and ratios</a></li>
   <li><a href="#sec-sd-vector" id="toc-sec-sd-vector" class="nav-link" data-scroll-target="#sec-sd-vector">A vector of standard deviations</a></li>
   <li><a href="#sec-brace-delimited-forms" id="toc-sec-brace-delimited-forms" class="nav-link" data-scroll-target="#sec-brace-delimited-forms">An exponent on a function with built-in delimiters</a></li>
   <li><a href="#sec-inverse-single-symbol" id="toc-sec-inverse-single-symbol" class="nav-link" data-scroll-target="#sec-inverse-single-symbol">The inverse of a single symbol</a></li>
@@ -1630,6 +1631,19 @@ Table&nbsp;1: Meanings of the letter delta, lowercase first, other than a differ
 </ul>
 <p>An estimate takes the hat: <span class="math inline">\(\eATE\)</span>, with <code>\eATE</code>, <span class="math inline">\(\eATT\)</span>, with <code>\eATT</code>, and <span class="math inline">\(\eATU\)</span>, with <code>\eATU</code>. Each macro has a call form, such as <code>\ATEf</code>, for an effect that depends on an argument.</p>
 <p>The acronym is upright because it is one name and not a product of three variables. Słoczyński puts the acronyms in the subscript of one letter instead, as in <span class="math inline">\(\tau_{ATE}\)</span>, <span class="math inline">\(\tau_{ATT}\)</span>, and <span class="math inline">\(\tau_{ATU}\)</span> <span class="citation" data-cites="sloczynski2022interpreting"><a href="#ref-sloczynski2022interpreting" role="doc-biblioref">[34]</a></span>. We drop the <span class="math inline">\(\tau\)</span> because the acronym already names the effect.</p>
+</section>
+<section id="sec-marginal-risk-contrasts" class="level2">
+<h2 class="anchored" data-anchor-id="sec-marginal-risk-contrasts">Marginal risk differences and ratios</h2>
+<p>Our convention is to denote a marginal risk difference or ratio by an upright acronym of four letters:</p>
+<ul>
+<li><span class="math inline">\(\OMRD\)</span>, with <code>\OMRD</code>, for the observed marginal risk difference <span class="math inline">\(\obsprob{1} - \obsprob{0}\)</span></li>
+<li><span class="math inline">\(\OMRR\)</span>, with <code>\OMRR</code>, for the observed marginal risk ratio <span class="math inline">\(\obsprob{1} / \obsprob{0}\)</span></li>
+<li><span class="math inline">\(\CMRD\)</span>, with <code>\CMRD</code>, for the causal marginal risk difference <span class="math inline">\(\potprob{1} - \potprob{0}\)</span></li>
+<li><span class="math inline">\(\CMRR\)</span>, with <code>\CMRR</code>, for the causal marginal risk ratio <span class="math inline">\(\potprob{1} / \potprob{0}\)</span></li>
+</ul>
+<p>An estimate takes the hat: <span class="math inline">\(\eOMRD\)</span>, <span class="math inline">\(\eOMRR\)</span>, <span class="math inline">\(\eCMRD\)</span>, and <span class="math inline">\(\eCMRR\)</span>, with <code>\eOMRD</code>, <code>\eOMRR</code>, <code>\eCMRD</code>, and <code>\eCMRR</code>. A risk that depends on the exposure level and the <a href="https://morrison-lab.github.io/sds/model-validation.html#def-covariate">covariates</a> is <span class="math inline">\(\probf{\trtvar, z}\)</span>, with <code>\probf</code>, and its estimate is <span class="math inline">\(\eprobf{\trtvar, z}\)</span>, with <code>\eprobf</code>. The macro <code>\obsprob</code> prints the same expression as <code>\probf</code>, and its name says that the input is an observed exposure level.</p>
+<p>The first letter says whether the two risks are observed or causal. In the symbols for the risks themselves, only the place of the exposure level says so, as in <span class="math inline">\(\obsprob{1}\)</span> and <span class="math inline">\(\potprob{1}\)</span>.</p>
+<p>Hernán and Robins use no symbol for these quantities. They write out the two probabilities, and they call the quantities the associational and the causal risk difference and risk ratio <span class="citation" data-cites="hernan2020whatif"><a href="#ref-hernan2020whatif" role="doc-biblioref">[2, Ch. 1]</a></span>. For an outcome that is 0 or 1, <span class="math inline">\(\CMRD\)</span> is the average treatment effect <span class="math inline">\(\ATE\)</span>.</p>
 </section>
 <section id="sec-sd-vector" class="level2">
 <h2 class="anchored" data-anchor-id="sec-sd-vector">A vector of standard deviations</h2>

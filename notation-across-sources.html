@@ -3657,6 +3657,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">conditional population mean of the outcome given the predictor at x, <code>\cmeanf{x}</code>; the same as <code>\truemeansubf{\Outvar \given \Predvar}{x}</code> and <code>\condE{\Outvar}{\Predvar = x}</code></td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\CMRD\)</span></td>
+<td style="text-align: left;"><code>\CMRD</code></td>
+<td style="text-align: left;">causal marginal risk difference label CMRD</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\CMRR\)</span></td>
+<td style="text-align: left;"><code>\CMRR</code></td>
+<td style="text-align: left;">causal marginal risk ratio label CMRR</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\cmutinfof{a}{b}{c}\)</span></td>
 <td style="text-align: left;"><code>\cmutinfof</code></td>
 <td style="text-align: left;">mutual information of two random variables given a third, I(X; Y &amp;#124; Z)</td>
@@ -4707,6 +4717,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">estimated class prior π̂ (prints <code>\est{\classprior}</code>); write <code>\eclassprior_k</code> for the prior of class k</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\eCMRD\)</span></td>
+<td style="text-align: left;"><code>\eCMRD</code></td>
+<td style="text-align: left;">estimated causal marginal risk difference (prints <code>\Est{\CMRD}</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\eCMRR\)</span></td>
+<td style="text-align: left;"><code>\eCMRR</code></td>
+<td style="text-align: left;">estimated causal marginal risk ratio (prints <code>\Est{\CMRR}</code>)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ecoef{a}\)</span></td>
 <td style="text-align: left;"><code>\ecoef</code></td>
 <td style="text-align: left;">estimated regression coefficient for covariate (β̂_x)</td>
@@ -5110,6 +5130,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\eoddsfactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\eoddsfactorf</code></td>
 <td style="text-align: left;">estimated odds factor function θ̂_ω(·)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\eOMRD\)</span></td>
+<td style="text-align: left;"><code>\eOMRD</code></td>
+<td style="text-align: left;">estimated observed marginal risk difference (prints <code>\Est{\OMRD}</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\eOMRR\)</span></td>
+<td style="text-align: left;"><code>\eOMRR</code></td>
+<td style="text-align: left;">estimated observed marginal risk ratio (prints <code>\Est{\OMRR}</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\eorf{a}\)</span></td>
@@ -8052,494 +8082,504 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">observed outcome mean μ(a) (given observed exposure a)</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><span class="math inline">\(\obsprob{a}\)</span></td>
-<td style="text-align: left;"><code>\obsprob</code></td>
-<td style="text-align: left;">observed outcome probability π(a) (given observed exposure a)</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\oddsf{a}\)</span></td>
 <td style="text-align: left;"><code>\oddsf</code></td>
 <td style="text-align: left;">odds function odds{·}</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\oddsfactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\oddsfactorf</code></td>
 <td style="text-align: left;">odds factor function θ_ω(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\oddsinv\)</span></td>
 <td style="text-align: left;"><code>\oddsinv</code></td>
 <td style="text-align: left;">inverse odds operator</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\oddsinvf{a}\)</span></td>
 <td style="text-align: left;"><code>\oddsinvf</code></td>
 <td style="text-align: left;">inverse odds function</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\oddst\)</span></td>
 <td style="text-align: left;"><code>\oddst</code></td>
 <td style="text-align: left;">odds operator label</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\oinf\)</span></td>
 <td style="text-align: left;"><code>\oinf \obsidx</code></td>
 <td style="text-align: left;">observed information symbol I; or index set of the observations of a data set, I</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\oinff{a}\)</span></td>
 <td style="text-align: left;"><code>\oinff</code></td>
 <td style="text-align: left;">observed information function I(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\oinfm\)</span></td>
 <td style="text-align: left;"><code>\oinfm</code></td>
 <td style="text-align: left;">observed information matrix symbol</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\olive{a}\)</span></td>
 <td style="text-align: left;"><code>\olive</code></td>
 <td style="text-align: left;">typeset argument in olive</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\om\)</span></td>
 <td style="text-align: left;"><code>\om \nnwt \odds \outcome</code></td>
 <td style="text-align: left;">Greek letter omega (ω); or a weight of a neural network: the number multiplying one input of a unit (prints <code>\omega</code>); or odds symbol ω; or an outcome (sample point) (prints <code>\omega</code>)</td>
 </tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\OMRD\)</span></td>
+<td style="text-align: left;"><code>\OMRD</code></td>
+<td style="text-align: left;">observed marginal risk difference label OMRD</td>
+</tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\OMRR\)</span></td>
+<td style="text-align: left;"><code>\OMRR</code></td>
+<td style="text-align: left;">observed marginal risk ratio label OMRR</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\omu{a}\)</span></td>
 <td style="text-align: left;"><code>\omu</code></td>
 <td style="text-align: left;">observed outcome mean μ(a) (shorthand for <code>\obsmean</code>); deprecated, use <code>\obsmean</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\opi{a}\)</span></td>
 <td style="text-align: left;"><code>\opi</code></td>
 <td style="text-align: left;">observed outcome probability π(a) (shorthand for <code>\obsprob</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\oprod{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\oprod</code></td>
 <td style="text-align: left;">outer product x y′</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\optalg\)</span></td>
 <td style="text-align: left;"><code>\optalg</code></td>
 <td style="text-align: left;">optimization algorithm that searches a model family for a minimizer of the objective function (prints <code>\mathcal{A}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\optdisc\)</span></td>
 <td style="text-align: left;"><code>\optdisc</code></td>
 <td style="text-align: left;">the discriminator that maximizes a GAN’s value for a fixed generator (prints <code>\disc</code>^*)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\optdiscf{a}\)</span></td>
 <td style="text-align: left;"><code>\optdiscf</code></td>
 <td style="text-align: left;">the optimal discriminator applied to a point (prints <code>\disc</code>^*(·))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\optfnf{a}\)</span></td>
 <td style="text-align: left;"><code>\optfnf</code></td>
 <td style="text-align: left;">the function an optimization problem minimizes, applied to its argument (prints <code>\optfn\paren{#1}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\OR\)</span></td>
 <td style="text-align: left;"><code>\OR</code></td>
 <td style="text-align: left;">odds ratio label OR</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\orange{a}\)</span></td>
 <td style="text-align: left;"><code>\orange</code></td>
 <td style="text-align: left;">typeset argument in orange</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\orf{a}\)</span></td>
 <td style="text-align: left;"><code>\orf</code></td>
 <td style="text-align: left;">odds ratio function ϙ_ω(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\outbar\)</span></td>
 <td style="text-align: left;"><code>\outbar</code></td>
 <td style="text-align: left;">sample mean of the outcome values (prints <code>\bar{\outvar}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\outeventunder{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\outeventunder</code></td>
 <td style="text-align: left;">indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\outputgate\)</span></td>
 <td style="text-align: left;"><code>\outputgate</code></td>
 <td style="text-align: left;">value of one coordinate of the output gate of a long short-term memory layer (prints o)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Outspace\)</span></td>
 <td style="text-align: left;"><code>\Outspace</code></td>
 <td style="text-align: left;">set of possible outcomes (prints a Fraktur Y, not the calligraphic Y of <code>\predfam</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Outvar\)</span></td>
 <td style="text-align: left;"><code>\Outvar \fnRvar</code></td>
 <td style="text-align: left;">outcome variable, random variable (prints Y); or a random variable computed as a function of other random variables (prints Y)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\outvari\)</span></td>
 <td style="text-align: left;"><code>\outvari</code></td>
 <td style="text-align: left;">outcome value of the i-th observation (prints <code>\outvar_{\iobs}</code>); <code>\outvari^2</code> prints its square</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\P\)</span></td>
 <td style="text-align: left;"><code>\P \mass \pmass</code></td>
 <td style="text-align: left;">probability operator ℙ (blackboard bold)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\p\)</span></td>
 <td style="text-align: left;"><code>\p \pr \dens \pdens</code></td>
 <td style="text-align: left;">probability density/mass function symbol p</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\paren{a}\)</span></td>
 <td style="text-align: left;"><code>\paren</code></td>
 <td style="text-align: left;">auto-sized parentheses around argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pastof{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\pastof</code></td>
 <td style="text-align: left;">the terms of the sequence in the first argument that come before the round in the second (prints y_{&lt;t})</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\penllik\)</span></td>
 <td style="text-align: left;"><code>\penllik</code></td>
 <td style="text-align: left;">penalized log-likelihood, the log-likelihood minus a penalty scaled by the regularization parameter (prints <code>\llik</code> with subscript <code>\regpar</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\penllikf{a}\)</span></td>
 <td style="text-align: left;"><code>\penllikf</code></td>
 <td style="text-align: left;">penalized log-likelihood at its argument (prints <code>\penllik\paren{#1}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\perplexity\)</span></td>
 <td style="text-align: left;"><code>\perplexity</code></td>
 <td style="text-align: left;">perplexity symbol PP</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\perplexityf{a}\)</span></td>
 <td style="text-align: left;"><code>\perplexityf</code></td>
 <td style="text-align: left;">perplexity of a random variable, PP(X) = b^{H_b(X)}, the geometric mean of the rarities</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Pf{a}\)</span></td>
 <td style="text-align: left;"><code>\Pf</code></td>
 <td style="text-align: left;">probability (prints <code>\P</code> with the argument in parentheses)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pf{a}\)</span></td>
 <td style="text-align: left;"><code>\pf</code></td>
 <td style="text-align: left;">probability density/mass p(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\phaz\)</span></td>
 <td style="text-align: left;"><code>\phaz</code></td>
 <td style="text-align: left;">expected hazard E[h] (Poisson hazard)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\piecepoly{a}\)</span></td>
 <td style="text-align: left;"><code>\piecepoly</code></td>
 <td style="text-align: left;">polynomial that a spline uses on the piece given as the argument (prints q with subscript #1)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\piecepolyf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\piecepolyf</code></td>
 <td style="text-align: left;">polynomial on spline piece #1 at the value #2 (prints <code>\piecepoly{#1}\paren{#2}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pink{a}\)</span></td>
 <td style="text-align: left;"><code>\pink</code></td>
 <td style="text-align: left;">typeset argument in pink</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pinv{a}\)</span></td>
 <td style="text-align: left;"><code>\pinv</code></td>
 <td style="text-align: left;">Moore-Penrose inverse (pseudoinverse) of the argument (prints A^{+})</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pinvp{a}\)</span></td>
 <td style="text-align: left;"><code>\pinvp</code></td>
 <td style="text-align: left;">Moore-Penrose inverse of the parenthesized argument (prints (A)^{+})</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\plim\)</span></td>
 <td style="text-align: left;"><code>\plim</code></td>
 <td style="text-align: left;">probability limit operator (plim)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\plimf{a}\)</span></td>
 <td style="text-align: left;"><code>\plimf</code></td>
 <td style="text-align: left;">probability limit applied to argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pMAE{a}\)</span></td>
 <td style="text-align: left;"><code>\pMAE</code></td>
 <td style="text-align: left;">population mean absolute error pMAE(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pMAEf{a}\)</span></td>
 <td style="text-align: left;"><code>\pMAEf</code></td>
 <td style="text-align: left;">population mean absolute error pMAE(·) applied to argument (alias for <code>\pMAE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pMAEt\)</span></td>
 <td style="text-align: left;"><code>\pMAEt</code></td>
 <td style="text-align: left;">population mean absolute error operator pMAE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pmat{a}\)</span></td>
 <td style="text-align: left;"><code>\pmat</code></td>
 <td style="text-align: left;">matrix formatted with parentheses (pmatrix)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pmf{a}\)</span></td>
 <td style="text-align: left;"><code>\pmf</code></td>
 <td style="text-align: left;">probability mass function ℙ(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pmfset{a}\)</span></td>
 <td style="text-align: left;"><code>\pmfset</code></td>
 <td style="text-align: left;">set of probability mass functions on {1, …, K}, with K as the subscript (prints P-script sub K)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pMSE{a}\)</span></td>
 <td style="text-align: left;"><code>\pMSE</code></td>
 <td style="text-align: left;">population mean squared error pMSE(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pMSEf{a}\)</span></td>
 <td style="text-align: left;"><code>\pMSEf</code></td>
 <td style="text-align: left;">population mean squared error pMSE(·) applied to argument (alias for <code>\pMSE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pMSEt\)</span></td>
 <td style="text-align: left;"><code>\pMSEt</code></td>
 <td style="text-align: left;">population mean squared error operator pMSE</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pmu{a}\)</span></td>
 <td style="text-align: left;"><code>\pmu</code></td>
 <td style="text-align: left;">potential outcome mean μ_a (shorthand for <code>\potmean</code>); deprecated, use <code>\potmean</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Pois\)</span></td>
 <td style="text-align: left;"><code>\Pois</code></td>
 <td style="text-align: left;">Poisson distribution label</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Poisson\)</span></td>
 <td style="text-align: left;"><code>\Poisson</code></td>
 <td style="text-align: left;">Poisson distribution label (long form)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\polycoef{a}\)</span></td>
 <td style="text-align: left;"><code>\polycoef</code></td>
 <td style="text-align: left;">coefficient of the power #1 in a polynomial (prints a with subscript #1)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\polyroot\)</span></td>
 <td style="text-align: left;"><code>\polyroot \resetgate \rowidxalt</code></td>
 <td style="text-align: left;">a root of a polynomial, a number at which it equals 0; number several roots with subscripts, as in <code>\polyroot_1</code> (prints r); or value of one coordinate of the reset gate of a gated recurrent unit (prints r); or a second row index, beside <code>\rowidx</code>, such as a row within a block (prints r)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\popdevf{a}\)</span></td>
 <td style="text-align: left;"><code>\popdevf</code></td>
 <td style="text-align: left;">deviation of the argument from its population mean (prints <code>\popdev</code> with the argument in parentheses, the way <code>\Var</code> takes its argument)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\poprisk\)</span></td>
 <td style="text-align: left;"><code>\poprisk</code></td>
 <td style="text-align: left;">population (true) risk symbol R: the expected loss of a model</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\popriskf{a}\)</span></td>
 <td style="text-align: left;"><code>\popriskf</code></td>
 <td style="text-align: left;">population risk of a model, R(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\posclass\)</span></td>
 <td style="text-align: left;"><code>\posclass</code></td>
 <td style="text-align: left;">positive class or positive test result in binary classification (prints a plus sign)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\posenc\)</span></td>
 <td style="text-align: left;"><code>\posenc</code></td>
 <td style="text-align: left;">positional encoding symbol (prints PE)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\posencf{a}\)</span></td>
 <td style="text-align: left;"><code>\posencf</code></td>
 <td style="text-align: left;">positional encoding of a position (prints PE(·))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\posints\)</span></td>
 <td style="text-align: left;"><code>\posints</code></td>
 <td style="text-align: left;">positive integers {1, 2, 3, …} (prints <code>\bbZ_{&gt; 0}</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pospart{a}\)</span></td>
 <td style="text-align: left;"><code>\pospart</code></td>
 <td style="text-align: left;">positive part: the larger of #1 and 0</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\postorder\)</span></td>
 <td style="text-align: left;"><code>\postorder</code></td>
 <td style="text-align: left;">postorder traversal function of a binary tree, prints postorder in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\postorderf{a}\)</span></td>
 <td style="text-align: left;"><code>\postorderf</code></td>
 <td style="text-align: left;">postorder traversal of the binary tree T: the list of its labels with the left subtree first, then the right subtree, then the root, prints <code>\postorder\paren{T}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\potmean{a}\)</span></td>
 <td style="text-align: left;"><code>\potmean \meanfnof</code></td>
 <td style="text-align: left;">potential outcome mean μ_a (e.g.&nbsp;E[Y_a]); or mean function of the distribution model given as the argument, <code>\mean</code> with the model below: the mean-function component of a distribution model (for the true distribution <code>\popdist</code> it is the same function as <code>\targetfn</code>, though it prints mu with the distribution as the subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\potout{a}\)</span></td>
 <td style="text-align: left;"><code>\potout</code></td>
 <td style="text-align: left;">potential outcome Y_a (outcome under intervened exposure a)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\potprob{a}\)</span></td>
 <td style="text-align: left;"><code>\potprob</code></td>
 <td style="text-align: left;">potential outcome probability π_a (e.g.&nbsp;Pr(Y_a=1) for binary Y)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\powerset{a}\)</span></td>
 <td style="text-align: left;"><code>\powerset</code></td>
 <td style="text-align: left;">power set of a set, the set of all its subsets 𝒫(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\powf{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\powf</code></td>
 <td style="text-align: left;">first argument (·) raised to the power of the second argument, with parentheses around the base</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\ppi{a}\)</span></td>
 <td style="text-align: left;"><code>\ppi</code></td>
 <td style="text-align: left;">potential outcome probability π_a (shorthand for <code>\potprob</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\PPV\)</span></td>
 <td style="text-align: left;"><code>\PPV</code></td>
 <td style="text-align: left;">positive predictive value of a binary classifier (prints PPV, upright)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\PPVf{a}\)</span></td>
 <td style="text-align: left;"><code>\PPVf</code></td>
 <td style="text-align: left;">positive predictive value as a function of its argument, such as the prevalence (prints <code>\PPV\paren{#1}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\preactof{a}\)</span></td>
 <td style="text-align: left;"><code>\preactof</code></td>
 <td style="text-align: left;">pre-activation of one unit for the example or unit given as the argument (prints <code>\preact</code> with the argument as subscript)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predbar\)</span></td>
 <td style="text-align: left;"><code>\predbar</code></td>
 <td style="text-align: left;">sample mean of the predictor values (prints <code>\bar{\predvar}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prederr\)</span></td>
 <td style="text-align: left;"><code>\prederr</code></td>
 <td style="text-align: left;">prediction error of the prediction <code>\eoutvar</code>, predicted minus observed outcome (prints <code>\prederrf{\eoutvar}</code>); same meaning as <code>\esterr{\predval}{\Outvar}</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prederri{a}\)</span></td>
 <td style="text-align: left;"><code>\prederri</code></td>
 <td style="text-align: left;">prediction error of observation i, its prediction minus its observed outcome (prints <code>\prederrif{i}{\eoutvar}</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prederrif{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\prederrif</code></td>
 <td style="text-align: left;">prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol <code>\errsym</code> with the index as its subscript, followed by the predictor in parentheses)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predfam\)</span></td>
 <td style="text-align: left;"><code>\predfam</code></td>
 <td style="text-align: left;">prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is <code>\predfn</code>, a fitted member is <code>\epredfn</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\predfamof{a}\)</span></td>
 <td style="text-align: left;"><code>\predfamof</code></td>
 <td style="text-align: left;">prediction function family with its label as the subscript, Y-script with the label below</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predfnf{a}\)</span></td>
 <td style="text-align: left;"><code>\predfnf</code></td>
 <td style="text-align: left;">prediction function applied to the argument</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Predspace\)</span></td>
 <td style="text-align: left;"><code>\Predspace</code></td>
 <td style="text-align: left;">set of possible predictions, through <code>\est</code> (prints a hat over a Fraktur Y)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\predvalf{a}\)</span></td>
 <td style="text-align: left;"><code>\predvalf</code></td>
 <td style="text-align: left;">prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints <code>\fitted\paren{x}</code>, the fitted prediction function applied to x; unlike <code>\predval</code>, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike <code>\epredfnf</code>, which applies any estimated prediction function, it is fixed to the training-set fit)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\predvari\)</span></td>
 <td style="text-align: left;"><code>\predvari</code></td>
 <td style="text-align: left;">predictor value of the i-th observation (prints <code>\predvar_{\iobs}</code>); <code>\predvari^2</code> prints its square</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\preimage{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\preimage</code></td>
 <td style="text-align: left;">preimage of the set given as the second argument under the function given as the first, written as the function with exponent -1 applied to the set (prints f^{-1}(S))</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\preorder\)</span></td>
 <td style="text-align: left;"><code>\preorder</code></td>
 <td style="text-align: left;">preorder traversal function of a binary tree, prints preorder in upright type</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\preorderf{a}\)</span></td>
 <td style="text-align: left;"><code>\preorderf</code></td>
 <td style="text-align: left;">preorder traversal of the binary tree T: the list of its labels with the root first, then the left subtree, then the right subtree, prints <code>\preorder\paren{T}</code></td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prev\)</span></td>
 <td style="text-align: left;"><code>\prev \prob \risk \probs \circconst \classprior \prevalence \stationary</code></td>
 <td style="text-align: left;">prevalence symbol π (used as the subscript for <code>\prevratio</code>); or probability symbol π; or risk symbol π (used as the subscript for <code>\riskratio</code>); or the circle constant, the ratio of a circle’s circumference to its diameter (prints <code>\pi</code>); or class prior: the probability that an observation belongs to a class before we see its predictors; write <code>\classprior_k</code> for class k (prints <code>\pi</code>); or the prevalence of the positive class (prints <code>\pi</code>); or the stationary distribution of a Markov chain (prints <code>\pi</code>)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prevfactorf{a}\)</span></td>
 <td style="text-align: left;"><code>\prevfactorf</code></td>
 <td style="text-align: left;">prevalence factor function θ_π(·)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prevratiof{a}\)</span></td>
 <td style="text-align: left;"><code>\prevratiof</code></td>
 <td style="text-align: left;">prevalence ratio function ϙ_π(·)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\Prf{a}\)</span></td>
 <td style="text-align: left;"><code>\Prf</code></td>
 <td style="text-align: left;">Pr(·) probability expression</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pRMSE{a}\)</span></td>
 <td style="text-align: left;"><code>\pRMSE</code></td>
 <td style="text-align: left;">population root mean squared error pRMSE(·) applied to argument</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\pRMSEf{a}\)</span></td>
 <td style="text-align: left;"><code>\pRMSEf</code></td>
 <td style="text-align: left;">population root mean squared error pRMSE(·) applied to argument (alias for <code>\pRMSE</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\pRMSEt\)</span></td>
 <td style="text-align: left;"><code>\pRMSEt</code></td>
 <td style="text-align: left;">population root mean squared error operator pRMSE</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\probf{a}\)</span></td>
+<td style="text-align: left;"><code>\probf \obsprob</code></td>
+<td style="text-align: left;">probability as a function of its inputs, such as an exposure level and covariate values (prints <code>\prob\paren{x}</code>); or observed outcome probability π(a) (given observed exposure a)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\probit\)</span></td>
