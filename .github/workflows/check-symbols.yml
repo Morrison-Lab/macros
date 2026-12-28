@@ -6,6 +6,9 @@
 # in use in another repository.
 # See tools/gen_symbols.py (#334), tools/check_symbols_mathjax.py (#407)
 # and tools/count_macro_usage.py (#417).
+# The run's summary page lists the macros and the Notation Choices sections
+# that do not point to each other (tools/notation_gaps.py, #416).
+# That list never fails the job.
 name: Check symbols
 
 on:
@@ -24,6 +27,9 @@ on:
       - data/macro-usage.csv
       - tools/count_macro_usage.py
       - tools/tests/test_count_macro_usage.py
+      - notation-choices.qmd
+      - tools/notation_gaps.py
+      - tools/tests/test_notation_gaps.py
       - .github/workflows/check-symbols.yml
   push:
     branches: [main]
@@ -41,6 +47,9 @@ on:
       - data/macro-usage.csv
       - tools/count_macro_usage.py
       - tools/tests/test_count_macro_usage.py
+      - notation-choices.qmd
+      - tools/notation_gaps.py
+      - tools/tests/test_notation_gaps.py
       - .github/workflows/check-symbols.yml
 
 permissions:
@@ -61,6 +70,10 @@ jobs:
         run: python3 -I tools/tests/test_count_macro_usage.py
       - name: Check that every macro in use is still defined
         run: python3 -I tools/count_macro_usage.py --check
+      - name: Run the notation report's self-test
+        run: python3 -I tools/tests/test_notation_gaps.py
+      - name: List the notation that has no recorded reasons
+        run: python3 -I tools/notation_gaps.py >> "$GITHUB_STEP_SUMMARY"
       - name: Install mathjax-full
         run: npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/mj" mathjax-full@3.2.2
       - name: Typeset every symbol with MathJax
