@@ -552,6 +552,8 @@ macros,symbol,interpretation
 \eprecision,\eprecision,an estimated precision (forward-looking form) (prints \est{\precision})
 \epredfn,\epredfn,"estimated prediction function, such as one fitted from training data; replaces the deprecated \hf"
 \epredfnf,\epredfnf{a},estimated prediction function applied to the argument; replaces the deprecated \hfx
+\epredmargin,\epredmargin,estimated predictive margin (prints \Est{\predmargin})
+\epredmarginf,\epredmarginf{a},estimated predictive margin at an exposure level (prints \epredmargin with its argument in parentheses)
 \Epredval,\Epredval,"expected predicted value when no covariate value is salient: the population expectation over training sets of \predval (prints the expectation over \Trainset, the random training set)"
 \Epredvalf,\Epredvalf{a},"expected predicted value at the covariate value given as the argument: the population expectation over training sets of the fitted model's prediction at that value (prints the expectation over \Trainset, the random training set, of \fitted\paren{x}; the same quantity \avgfitf prints as the population mean with the prediction as subscript, written here as an expectation of a prediction; unlike \Epredval, it names the covariate value)"
 \eprev \eprob \erisk \eprobs,\eprev,estimated probability π̂
@@ -1214,6 +1216,8 @@ macros,symbol,interpretation
 \predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
 \predfnf,\predfnf{a},prediction function applied to the argument
+\predmargin,\predmargin,predictive margin label PM
+\predmarginf,\predmarginf{a},predictive margin at an exposure level: PM(·)
 \Predspace,\Predspace,"set of possible predictions, through \est (prints a hat over a Fraktur Y)"
 \predvalf,\predvalf{a},"prediction at the covariate value given as the argument, from the model that a fitting procedure fits to the training set (prints \fitted\paren{x}, the fitted prediction function applied to x; unlike \predval, which takes no argument and names no covariate value, this applies the fitted function to the covariate value given, and unlike \epredfnf, which applies any estimated prediction function, it is fixed to the training-set fit)"
 \predvari,\predvari,predictor value of the i-th observation (prints \predvar_{\iobs}); \predvari^2 prints its square

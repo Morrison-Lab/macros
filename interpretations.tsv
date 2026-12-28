@@ -624,6 +624,8 @@ name	interpretation
 \OMRR	observed marginal risk ratio label OMRR
 \CMRD	causal marginal risk difference label CMRD
 \CMRR	causal marginal risk ratio label CMRR
+\predmargin	predictive margin label PM
+\predmarginf	predictive margin at an exposure level: PM(·)
 \ratio	generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)
 \ratiof	generic ratio function ϙ(·)
 \ror	odds ratio ϙ_ω (ratio symbol with odds subscript)
@@ -997,6 +999,8 @@ name	interpretation
 \eOMRR	estimated observed marginal risk ratio (prints \Est{\OMRR})
 \eCMRD	estimated causal marginal risk difference (prints \Est{\CMRD})
 \eCMRR	estimated causal marginal risk ratio (prints \Est{\CMRR})
+\epredmargin	estimated predictive margin (prints \Est{\predmargin})
+\epredmarginf	estimated predictive margin at an exposure level (prints \epredmargin with its argument in parentheses)
 \eprevratio	estimated prevalence ratio ϙ̂_π (\eratio subscripted by \prev, so the hat covers only the main symbol)
 \eprr	estimated prevalence ratio (alias for \eprevratio)
 \eprevratiof	estimated prevalence ratio function ϙ̂_π(·)

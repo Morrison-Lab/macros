@@ -2078,6 +2078,22 @@ They write out the two probabilities,
 and they call the quantities the associational and the causal risk difference and risk ratio [@hernan2020whatif, chap. 1].
 For an outcome that is 0 or 1, $\CMRD$ is the average treatment effect $\ATE$.
 
+## The predictive margin {#sec-predictive-margin-notation}
+
+Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) a [predictive margin](https://morrison-lab.github.io/rme/chapters/odds-ratio-alternatives.html#def-predictive-margins)
+by the upright acronym $\predmargin$, with `\predmargin`.
+We always compute it from [fitted risks](https://morrison-lab.github.io/rme/chapters/Linear-models-overview.html#def-fitted-value), so on a page it takes the hat: $\epredmargin$, with `\epredmargin`.
+
+- $\epredmarginf{a}$, with `\epredmarginf{a}`, is the margin at exposure level $a$ over the whole [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample).
+- $\epredmarginf{a \given S}$, with `\epredmarginf{a \given S}`, is the margin over the [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) in the set $S$.
+
+The acronym matches those of the [marginal risk differences and ratios](#sec-marginal-risk-contrasts).
+Over the whole sample, the margin equals $\eprob_a$, the [g-computation](https://morrison-lab.github.io/rme/chapters/odds-ratio-alternatives.html#def-g-computation) [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate)
+of the [causal marginal risk](https://morrison-lab.github.io/rme/chapters/odds-ratio-alternatives.html#def-causal-marginal-risk).
+
+Sources also use other names for this average.
+The `svypredmeans` function in R's `survey` package computes it under the name ["predictive marginal means"](https://www.rdocumentation.org/packages/survey/versions/4.5/topics/svypredmeans).
+
 ## A vector of standard deviations {#sec-sd-vector}
 
 We write a vector of standard deviations as $\vs$, with `\vs`, beside the mean vector $\vm$, with `\vm`.
