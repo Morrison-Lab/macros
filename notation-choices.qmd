@@ -477,7 +477,7 @@ The [estimates](https://morrison-lab.github.io/sds/estimation.html#def-estimate)
 
 A factor compares one covariate pattern with the baseline,
 and its subscript says which quantity it multiplies.
-The acceleration factor multiplies time, so its subscript is the event time $T$. <!-- check-term-links: allow: a happening such as a death, not a probability event -->
+The acceleration factor multiplies time, so its subscript is $T$, the survival time.
 The factor $\hazfactor$ multiplies the [hazard](https://morrison-lab.github.io/rme/chapters/intro-to-survival-analysis.html#def-hazard).
 
 The two need different symbols because they are different numbers.
