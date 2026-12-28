@@ -80,11 +80,11 @@ name	interpretation
 \gb	Greek letter beta (alias for \b)
 \gg	Greek letter gamma (alias for \g)
 \gd	Greek letter delta (δ)
-\eps	the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf or \esterr for an error (which prints \errsym), or \smallconst for a small constant
+\eps	the letter ε (prints \varepsilon), named for the letter, not a concept; deprecated, use \noise for the noise, \erf for an error (which prints \errsym), or \smallconst for a small constant
 \cdev	deviation from conditional mean (alias for \popdev, symbol 𝕕; the noise is \Noise, which prints ε)
 \veps	the vector accent on ε (prints \vecf{\varepsilon}), named for the letter; deprecated, use \vnoise for a noise vector, or \vprederr for a vector of prediction errors
-\epsp	the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf
-\epsf	the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \esterr or \prederrf
+\epsp	the letter ε applied to an argument (prints \eps\paren{·}); deprecated, use \erf for an error, which prints \errsym, or \prederrf
+\epsf	the letter ε applied to an argument (alias for \epsp); deprecated, use \erf for an error, which prints \errsym, or \prederrf
 \om	Greek letter omega (ω)
 \m	Greek letter mu / population mean (μ)
 \mean	population mean symbol μ
@@ -217,11 +217,11 @@ name	interpretation
 \ModResidual	modified residual ε̂* (alias for \modresidual)
 \ModResid	modified residual (alias)
 \devof	deviation of the first argument from the reference value in the second (prints the first minus the second inside parentheses; see notation-choices for compound references)
-\esterr	estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}
-\prederr	prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); same meaning as \esterr{\predval}{\Outvar}
+\esterr	estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}; deprecated, use \erf of the estimand's symbol with a hat, as in \erf{\est{\theta}} or \erf{\emean}, and state once what that estimate equals, as in \emean = \fitted
+\prederr	prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); an estimation error whose estimand is the new outcome \Outvar
 \sqprederr	squared prediction error, the square of \prederr (prints \sqf{\prederr})
 \sqprederrf	squared prediction error of the predictor in the argument (prints \sqf{\prederrf{·}})
-\prederrf	prediction error of the predictor in the argument (prints the error symbol \errsym followed by its argument in parentheses); the estimation error of that predictor for the new outcome, \esterr{predictor}{\Outvar}
+\prederrf	prediction error of the predictor in the argument (prints the error symbol \errsym followed by its argument in parentheses); the estimation error of that predictor for the new outcome \Outvar
 \prederri	prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})
 \prederrif	prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol \errsym with the index as its subscript, followed by the predictor in parentheses)
 \score	score function ℓ′
@@ -485,8 +485,8 @@ name	interpretation
 \devsq	squared deviation of the first argument from the reference value in the second (𝔻_r(z))²
 \ssdev	sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq
 \sq	square superscript ² (postfix)
-\err	the letter ε (alias for \eps), the same symbol as the noise \Noise; deprecated, use \noise or \Noise for the noise, and \erf, \esterr or \prederr for an error, which print \errsym (𝕖)
-\erf	error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write \esterr{estimate}{estimand} when the estimate does not name its estimand
+\err	the letter ε (alias for \eps), the same symbol as the noise \Noise; deprecated, use \noise or \Noise for the noise, and \erf or \prederr for an error, which print \errsym (𝕖)
+\erf	error function 𝕖(·), the error symbol \errsym applied to an estimate (prints \errsym\paren{·}); for an estimate written as its estimand's symbol with a hat, the estimation error 𝕖(estimate), estimate minus estimand; when the estimate has another symbol, such as a fitted value, state the equality once (\emean = \fitted) and write \erf{\emean}
 \vec	vector notation (undertilde style)
 \vecf	vector notation (alias for \vec)
 \v	vector shorthand (alias for \vecf)

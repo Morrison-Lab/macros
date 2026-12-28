@@ -1163,11 +1163,11 @@ Each of the three has its own reference.
 
 Our convention is to write a deviation as $\devof{a}{b}$, the quantity $a$ minus the reference value $b$.
 The noise is the deviation of an outcome from its mean given the input, $\Noise = \devof{\Outvar}{\truemeanf{\predvar}}$.
-An estimation error is the deviation of an estimate from its estimand, $\devof{\est{\theta}}{\theta}$, and we write it $\esterr{\est{\theta}}{\theta}$.
+An estimation error is the deviation of an estimate from its estimand, $\devof{\est{\theta}}{\theta}$, and we write it $\erf{\est{\theta}}$.
 A prediction error is the estimation error whose estimand is the new outcome.
 In meaning, these three differ only in the reference.
 The macro `\devof` states that shared structure, and prints the difference itself.
-The macro `\esterr` prints the error symbol $\errsym$, with the estimand as a subscript, so an error is not mistaken for another deviation.
+The macro `\erf` prints the error symbol $\errsym$, so an error is not mistaken for another deviation.
 The noise has its own symbol, $\Noise$, and the prediction error is $\prederr$.
 In all three we subtract the reference from the quantity.
 So an estimate or prediction that is too large has a positive error.
@@ -1201,15 +1201,21 @@ of which an error is a case.
 It is not Euler's number $\euler$, which is upright, nor the expectation $\E{\cdot}$, which is a capital.
 ESL writes the prediction error only inside a loss, as $Y - f(X)$, and ISL writes the residual $e_i$, so neither book gives the error a symbol of its own [@hastie2009esl, Section 2.4].
 Every error also carries a label, which says what is judged.
-The macro `\esterr{a}{b}` prints $\esterr{a}{b}$, the error of the estimate $a$ for the estimand $b$.
-When the estimate's own notation names its estimand,
-as a hat does,
-drop the label and write `\erf{\est{\theta}}`, which prints $\erf{\est{\theta}}$:
-the estimand of $\est{\theta}$ is $\theta$.
+An estimation error is labeled by the estimate, written as the estimand's symbol with a hat:
+`\erf{\est{\theta}}` prints $\erf{\est{\theta}}$,
+and the hat says that the estimand is $\theta$.
+An estimate may also have a symbol that does not name its estimand,
+as the fitted value $\fitted$ does when it estimates the mean $\mean$.
+Then state the equality once, $\emean = \fitted$,
+and write the error as `\erf{\emean}`, which prints $\erf{\emean}$.
+The older macro `\esterr{a}{b}` printed the estimand as a subscript instead, $\errsym_{b}\paren{a}$.
+It is deprecated,
+because it gave the same error a second notation
+(Ezra, 2026-12-28, on a table that wrote the error of $\emean$ as the error of $\fitted$ for $\mean$).
 A prediction error is labeled by an argument instead: the prediction being judged, in parentheses.
 The macro `\prederr` prints $\prederr$, the prediction error of the prediction $\eoutvar$.
 The macro `\prederrf{g}` prints $\prederrf{g}$, the prediction error of the predictor $g$.
-It is the short form of the estimation error of $g$ for the new outcome, `\esterr{g}{\Outvar}`.
+It is the estimation error of $g$ whose estimand is the new outcome.
 An observation index goes in the subscript, as everywhere in these notes (@sec-subscripts-parentheses):
 `\prederri{i}` prints $\prederri{i}$, the prediction error of observation $i$,
 and `\prederrif{i}{g}` prints $\prederrif{i}{g}$, the prediction error of the predictor $g$ on observation $i$.
@@ -1219,7 +1225,7 @@ Earlier versions printed $\varepsilon_{\text{pred}}$, with an upright label;
 we dropped it for the shorter form that names what is judged (Ezra, 2026-11-29: "why not put yhat in the subscript of the glyph", then "daytb" on putting the index in the subscript and the prediction in parentheses).
 The older macros `\err` and `\eps` print the bare $\varepsilon$, the same symbol as the noise.
 They are deprecated for both meanings, and so are `\veps`, `\epsp` and `\epsf`:
-write `\noise`, `\Noise` or `\vnoise` for the noise, and `\erf`, `\esterr`, `\prederr` or `\vprederr` for an error.
+write `\noise`, `\Noise` or `\vnoise` for the noise, and `\erf`, `\prederr` or `\vprederr` for an error.
 Their rows in `interpretations.tsv` say "deprecated, use", the form that gha's `check-literal-math-letters` reads,
 so a caller that passes this file in `LML_DEPRECATED_FILES` fails a new use of any of them.
 
