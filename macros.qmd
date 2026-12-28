@@ -1705,6 +1705,12 @@
 \providecommand{\compevent}[1]{C_{#1}}
 \providecommand{\cshazf}[1]{{\h\paren{#1}}}
 \providecommand{\compcshazf}[1]{{{\h^{c}}\paren{#1}}}
+\providecommand{\cuminc}[1]{{\cdf_{#1}}}
+\providecommand{\cumincf}[2]{{\cuminc{#1}\paren{#2}}}
+\providecommand{\ecuminc}[1]{{\ecdf_{#1}}}
+\providecommand{\ecumincf}[2]{{\ecuminc{#1}\paren{#2}}}
+\providecommand{\subdisthaz}[1]{{\haz_{#1}^{*}}}
+\providecommand{\subdisthazf}[2]{{{\subdisthaz{#1}}\paren{#2}}}
 \def\Trtvar{A}
 \def\trtvar{a}
 \def\Ncout{N}
