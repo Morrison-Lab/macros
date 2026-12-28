@@ -775,6 +775,8 @@ name	interpretation
 \prevff	prevalence factor function (shorthand for \prevfactorf)
 \cuhazff	cumulative hazard factor function (shorthand for \cuhazfactorf)
 \survff	survival factor function (shorthand for \survfactorf)
+\accelfactor	acceleration factor θ_T (factor symbol with the event time as its subscript; speed at which time passes for a covariate pattern vs. baseline, in an accelerated failure time model)
+\accelfactorf	acceleration factor function θ_T(·)
 \hprob	estimated probability π̂; deprecated, use \eprob
 \hprobs	estimated probability symbol π̂ (alias for \hprob); deprecated, use \eprobs
 \hPr	estimated probability (prints the hat of \Pr, with the argument in parentheses); deprecated, use \ePr
@@ -1049,6 +1051,8 @@ name	interpretation
 \efsurv	estimated survival factor (alias for \esurvfactor)
 \efsurvf	estimated survival factor function (alias for \esurvfactorf)
 \esurvff	estimated survival factor function (shorthand for \esurvfactorf)
+\eaccelfactor	estimated acceleration factor θ̂_T (\efactor subscripted by the event time, so the hat covers only the main symbol)
+\eaccelfactorf	estimated acceleration factor function θ̂_T(·)
 \bbN	blackboard bold N (natural numbers); whether it holds 0 varies by source, so prefer \nonnegints or \posints
 \bbZ	blackboard bold Z (integers)
 \nonnegints	nonnegative integers {0, 1, 2, ...} (prints \bbZ_{\geq 0})

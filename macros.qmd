@@ -856,6 +856,8 @@
 \def\prevff{\prevfactorf}
 \def\cuhazff{\cuhazfactorf}
 \def\survff{\survfactorf}
+\def\accelfactor{\factor_{T}}
+\providecommand{\accelfactorf}[1]{{\accelfactor\paren{#1}}}
 \def\Surv{\surv}
 \def\incidence{\bar{\haz}}
 \def\phaz{\Expf{\haz}}
@@ -1451,6 +1453,8 @@
 \def\efsurv{\esurvfactor}
 \def\efsurvf{\esurvfactorf}
 \def\esurvff{\esurvfactorf}
+\def\eaccelfactor{\efactor_{T}}
+\providecommand{\eaccelfactorf}[1]{{\eaccelfactor\paren{#1}}}
 \def\eCorrt{\mathop{\Est{\Corrt}}\nolimits}
 \providecommand{\eCorr}[1]{{\eCorrt\paren{#1}}}
 \def\eCorrf{\eCorr}
