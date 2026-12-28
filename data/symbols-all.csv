@@ -318,6 +318,8 @@ macros,symbol,interpretation
 \cuhazratiof,\cuhazratiof{a},cumulative hazard ratio function ϙ_H(·)
 \cuhazrf \rcuhazf,\cuhazrf{a},cumulative hazard ratio function (alias for \cuhazratiof)
 \cum,\cum{a},cumulative-exposure operator cum(·)
+\cuminc,\cuminc{a},cumulative incidence function of the event type given as the argument (prints \cdf_{#1})
+\cumincf,\cumincf{a}{b},cumulative incidence at a time: the event type is the first argument and the time is the second (prints \cdf_{#1}(#2))
 \cumkeep,\cumkeep,"a diffusion model's cumulative signal factor, the product of one minus each noise level so far (prints alpha with a bar over it)"
 \cvest,\cvest{a},"cross-validation estimate of generalization error, Êrr_CV(k)"
 \cvestof,\cvestof{a}{b},"k-fold cross-validation estimate of the generalization error of fitting procedure g, Êrr^g_CV(k); \cvestof{k}{g}"
@@ -475,6 +477,8 @@ macros,symbol,interpretation
 \ecuhazr \ercuhaz \ecuhazratio,\ecuhazr,"estimated cumulative hazard ratio ϙ̂_H (\eratio subscripted by \cuhaz, so the hat covers only the main symbol)"
 \ecuhazratiof,\ecuhazratiof{a},estimated cumulative hazard ratio function ϙ̂_H(·)
 \ecuhazrf \ercuhazf,\ecuhazrf{a},estimated cumulative hazard ratio function (alias for \ecuhazratiof)
+\ecuminc,\ecuminc{a},estimated cumulative incidence function of the event type given as the argument (prints \ecdf_{#1})
+\ecumincf,\ecumincf{a}{b},estimated cumulative incidence at a time: the event type is the first argument and the time is the second (prints \ecdf_{#1}(#2))
 \edf,\edf,estimated degrees of freedom (forward-looking form) (prints \est{\df})
 \edifflogodds,\edifflogodds,estimated difference in log-odds ΔΗ̂
 \edistmem,\edistmem,fitted distribution model: estimate of a member of a distribution model family (via \est)
@@ -1408,6 +1412,8 @@ macros,symbol,interpretation
 \strflipf,\strflipf{a},"the binary string s with every 0 changed to 1 and every 1 to 0, prints \strflip\paren{s}"
 \strpad,\strpad,"function that puts a 0 at the end of a binary string, prints pad in upright type"
 \strpadf,\strpadf{a},"the binary string s followed by 0, prints \strpad\paren{s}"
+\subdisthaz,\subdisthaz{a},subdistribution hazard of the event type given as the argument (prints \haz_{#1}^{*})
+\subdisthazf,\subdisthazf{a}{b},subdistribution hazard at a time: the event type is the first argument and the time is the second (prints \haz_{#1}^{*}(#2))
 \subgradatf,\subgradatf{a}{b},"the entry, for the outcome in the second argument, of the subgradient at the mass function in the first (prints g_q(k))"
 \successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
 \successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
