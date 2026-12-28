@@ -2023,6 +2023,27 @@ Young and colleagues denote the outcome by $Y_k$ and the competing event by $D_k
 so check which letter a source gives the event of interest.
 The hazards here are cause-specific, not the subdistribution hazard of Fine and Gray.
 
+## The cumulative incidence and the subdistribution hazard {#sec-cumulative-incidence}
+
+When a study has [competing risks](https://morrison-lab.github.io/rme/chapters/building-cox-models.html#def-competing-risks),
+our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the [cumulative incidence function](https://morrison-lab.github.io/rme/chapters/building-cox-models.html#def-cumulative-incidence) of failure type $k$ by $\cuminc{k}$, with `\cuminc{k}`.
+
+- $\cumincf{k}{t}$, with `\cumincf{k}{t}`, is the [cumulative incidence](https://morrison-lab.github.io/rme/chapters/building-cox-models.html#def-cumulative-incidence) at time $t$.
+- $\ecumincf{k}{t}$, with `\ecumincf{k}{t}`, is its [estimate](https://morrison-lab.github.io/sds/estimation.html#def-estimate).
+- $\subdisthazf{k}{t}$, with `\subdisthazf{k}{t}`, is the [subdistribution hazard](https://morrison-lab.github.io/rme/chapters/building-cox-models.html#def-subdist-hazard) of the same failure type.
+- $\cumincf{k}{t \given \vx}$, with `\cumincf{k}{t \given \vx}`, is the cumulative incidence given the [covariates](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) $\vx$.
+
+The letter $\cdf$ matches the [cumulative distribution function](https://morrison-lab.github.io/pds/cumulative-distributions.html#def-cdf),
+because $\cumincf{k}{t}$ is also a [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that something has happened by time $t$.
+But $\cuminc{k}$ need not reach 1 as $t$ grows,
+since some participants have a failure of another type first.
+The star on $\subdisthaz{k}$ keeps it apart from $\haz_k$,
+the cause-specific [hazard](https://morrison-lab.github.io/rme/chapters/intro-to-survival-analysis.html#def-hazard).
+
+Klein and Moeschberger denote the estimate by $CI(t)$ [@klein2003survival, p. 128].
+We avoid those letters,
+because CI usually stands for [confidence interval](https://morrison-lab.github.io/sds/inference.html#def-confidence-interval).
+
 ## Treatment and negative controls {#sec-treatment-negative-controls}
 
 Our convention is to denote the treatment or exposure by $\Trtvar$, with `\Trtvar`, and a value of it by $\trtvar$, with `\trtvar`,
