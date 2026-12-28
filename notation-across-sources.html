@@ -5294,17 +5294,17 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\eps\)</span></td>
 <td style="text-align: left;"><code>\eps \err \Noise \noise \wterr \tolout \lsresid \propstep \machineps \privparam \smallconst</code></td>
-<td style="text-align: left;">the letter ε (prints <code>\varepsilon</code>), named for the letter, not a concept; deprecated, use <code>\noise</code> for the noise, <code>\erf</code> or <code>\esterr</code> for an error (which prints <code>\errsym</code>), or <code>\smallconst</code> for a small constant; or the noise: a latent random variable, the deviation <code>\devof{\Outvar}{\truemeanf{\predvar}}</code> of an outcome from its mean given the input (prints ε, following ISL and ESL; <code>\noise</code> prints the same symbol for a realized value); or a realized value of the noise (prints ε, the same symbol as <code>\Noise</code>, following ISL and ESL); or an AdaBoost weighted training error (prints <code>\varepsilon</code>); or an output tolerance (the epsilon of an epsilon-delta statement) (prints <code>\varepsilon</code>); or a residual written as epsilon (prints <code>\varepsilon</code>); or a random-walk proposal increment (prints <code>\varepsilon</code>); or machine epsilon (prints <code>\varepsilon</code>); or privacy parameter of a differentially private mechanism: the natural logarithm of the largest allowed ratio of two output probabilities (prints <code>\varepsilon</code>); or a small positive constant (a small step, cutoff or half-width) (prints <code>\varepsilon</code>)</td>
+<td style="text-align: left;">the letter ε (prints <code>\varepsilon</code>), named for the letter, not a concept; deprecated, use <code>\noise</code> for the noise, <code>\erf</code> for an error (which prints <code>\errsym</code>), or <code>\smallconst</code> for a small constant; or the noise: a latent random variable, the deviation <code>\devof{\Outvar}{\truemeanf{\predvar}}</code> of an outcome from its mean given the input (prints ε, following ISL and ESL; <code>\noise</code> prints the same symbol for a realized value); or a realized value of the noise (prints ε, the same symbol as <code>\Noise</code>, following ISL and ESL); or an AdaBoost weighted training error (prints <code>\varepsilon</code>); or an output tolerance (the epsilon of an epsilon-delta statement) (prints <code>\varepsilon</code>); or a residual written as epsilon (prints <code>\varepsilon</code>); or a random-walk proposal increment (prints <code>\varepsilon</code>); or machine epsilon (prints <code>\varepsilon</code>); or privacy parameter of a differentially private mechanism: the natural logarithm of the largest allowed ratio of two output probabilities (prints <code>\varepsilon</code>); or a small positive constant (a small step, cutoff or half-width) (prints <code>\varepsilon</code>)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\epsf{a}\)</span></td>
 <td style="text-align: left;"><code>\epsf</code></td>
-<td style="text-align: left;">the letter ε applied to an argument (alias for <code>\epsp</code>); deprecated, use <code>\erf</code> for an error, which prints <code>\errsym</code>, or <code>\esterr</code> or <code>\prederrf</code></td>
+<td style="text-align: left;">the letter ε applied to an argument (alias for <code>\epsp</code>); deprecated, use <code>\erf</code> for an error, which prints <code>\errsym</code>, or <code>\prederrf</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\epsp{a}\)</span></td>
 <td style="text-align: left;"><code>\epsp</code></td>
-<td style="text-align: left;">the letter ε applied to an argument (prints <code>\eps\paren{·}</code>); deprecated, use <code>\erf</code> for an error, which prints <code>\errsym</code>, or <code>\esterr</code> or <code>\prederrf</code></td>
+<td style="text-align: left;">the letter ε applied to an argument (prints <code>\eps\paren{·}</code>); deprecated, use <code>\erf</code> for an error, which prints <code>\errsym</code>, or <code>\prederrf</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\eQ\)</span></td>
@@ -5399,7 +5399,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\erf{a}\)</span></td>
 <td style="text-align: left;"><code>\erf \prederrf</code></td>
-<td style="text-align: left;">error function 𝕖(·), the error symbol <code>\errsym</code> applied to an estimate (prints <code>\errsym\paren{·}</code>); for an estimate whose notation names its estimand (such as a hatted quantity, whose estimand is the unhatted one), the estimation error 𝕖(estimate), estimate minus estimand; write <code>\esterr{estimate}{estimand}</code> when the estimate does not name its estimand; or prediction error of the predictor in the argument (prints the error symbol <code>\errsym</code> followed by its argument in parentheses); the estimation error of that predictor for the new outcome, <code>\esterr{predictor}{\Outvar}</code></td>
+<td style="text-align: left;">error function 𝕖(·), the error symbol <code>\errsym</code> applied to an estimate (prints <code>\errsym\paren{·}</code>); for an estimate written as its estimand’s symbol with a hat, the estimation error 𝕖(estimate), estimate minus estimand; when the estimate has another symbol, such as a fitted value, state the equality once (<code>\emean</code> = <code>\fitted</code>) and write <code>\erf{\emean}</code>; or prediction error of the predictor in the argument (prints the error symbol <code>\errsym</code> followed by its argument in parentheses); the estimation error of that predictor for the new outcome <code>\Outvar</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\eriskfactorf{a}\)</span></td>
@@ -5614,7 +5614,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\esterr{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\esterr</code></td>
-<td style="text-align: left;">estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol <code>\errsym</code> (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with <code>\devof{estimate}{estimand}</code></td>
+<td style="text-align: left;">estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol <code>\errsym</code> (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with <code>\devof{estimate}{estimand}</code>; deprecated, use <code>\erf</code> of the estimand’s symbol with a hat, as in <code>\erf{\est{\theta}}</code> or <code>\erf{\emean}</code>, and state once what that estimate equals, as in <code>\emean</code> = <code>\fitted</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\estmeanf{a}\)</span></td>
@@ -8534,7 +8534,7 @@ Table&nbsp;10: Every symbol that a macro prints
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\prederr\)</span></td>
 <td style="text-align: left;"><code>\prederr</code></td>
-<td style="text-align: left;">prediction error of the prediction <code>\eoutvar</code>, predicted minus observed outcome (prints <code>\prederrf{\eoutvar}</code>); same meaning as <code>\esterr{\predval}{\Outvar}</code></td>
+<td style="text-align: left;">prediction error of the prediction <code>\eoutvar</code>, predicted minus observed outcome (prints <code>\prederrf{\eoutvar}</code>); an estimation error whose estimand is the new outcome <code>\Outvar</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\prederri{a}\)</span></td>
