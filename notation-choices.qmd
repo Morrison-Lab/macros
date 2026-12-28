@@ -2047,7 +2047,7 @@ An estimate takes the hat:
 $\eOMRD$, $\eOMRR$, $\eCMRD$, and $\eCMRR$, with `\eOMRD`, `\eOMRR`, `\eCMRD`, and `\eCMRR`.
 A risk that depends on the exposure level and the [covariates](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) is $\probf{\trtvar, z}$, with `\probf`,
 and its estimate is $\eprobf{\trtvar, z}$, with `\eprobf`.
-The macro `\obsprob` prints the same thing as `\probf`,
+The macro `\obsprob` prints the same expression as `\probf`,
 and its name says that the input is an observed exposure level.
 
 The first letter says whether the two risks are observed or causal.
