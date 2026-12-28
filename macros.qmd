@@ -734,6 +734,8 @@
 \def\OMRR{\operatorname{OMRR}}
 \def\CMRD{\operatorname{CMRD}}
 \def\CMRR{\operatorname{CMRR}}
+\def\predmargin{\operatorname{PM}}
+\providecommand{\predmarginf}[1]{{\predmargin\paren{#1}}}
 \def\koppa{\text{ϙ}}
 \def\Koppa{\text{Ϙ}}
 \def\qoppa{\koppa}
@@ -1397,6 +1399,8 @@
 \def\eOMRR{\Est{\OMRR}}
 \def\eCMRD{\Est{\CMRD}}
 \def\eCMRR{\Est{\CMRR}}
+\def\epredmargin{\Est{\predmargin}}
+\providecommand{\epredmarginf}[1]{{\epredmargin\paren{#1}}}
 \def\eprevratio{\eratio_{\prev}}
 \def\eprr{\eprevratio}
 \providecommand{\eprevratiof}[1]{{\eprevratio\paren{#1}}}
