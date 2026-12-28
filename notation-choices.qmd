@@ -2034,6 +2034,28 @@ Słoczyński puts the acronyms in the subscript of one letter instead,
 as in $\tau_{ATE}$, $\tau_{ATT}$, and $\tau_{ATU}$ [@sloczynski2022interpreting].
 We drop the $\tau$ because the acronym already names the effect.
 
+## Marginal risk differences and ratios {#sec-marginal-risk-contrasts}
+
+Our convention is to denote a marginal risk difference or ratio by an upright acronym of four letters:
+
+- $\OMRD$, with `\OMRD`, for the observed marginal risk difference $\obsprob{1} - \obsprob{0}$
+- $\OMRR$, with `\OMRR`, for the observed marginal risk ratio $\obsprob{1} / \obsprob{0}$
+- $\CMRD$, with `\CMRD`, for the causal marginal risk difference $\potprob{1} - \potprob{0}$
+- $\CMRR$, with `\CMRR`, for the causal marginal risk ratio $\potprob{1} / \potprob{0}$
+
+An estimate takes the hat:
+$\eOMRD$, $\eOMRR$, $\eCMRD$, and $\eCMRR$, with `\eOMRD`, `\eOMRR`, `\eCMRD`, and `\eCMRR`.
+A risk that depends on the exposure level and the [covariates](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) is $\probf{\trtvar, z}$, with `\probf`,
+and its estimate is $\eprobf{\trtvar, z}$, with `\eprobf`.
+
+The first letter says whether the two risks are observed or causal.
+In the symbols for the risks themselves, only the place of the exposure level says so, as in $\obsprob{1}$ and $\potprob{1}$.
+
+Hernán and Robins use no symbol for these quantities.
+They write out the two probabilities,
+and they call the quantities the associational and the causal risk difference and risk ratio [@hernan2020whatif, chap. 1].
+For an outcome that is 0 or 1, $\CMRD$ is the average treatment effect $\ATE$.
+
 ## A vector of standard deviations {#sec-sd-vector}
 
 We write a vector of standard deviations as $\vs$, with `\vs`, beside the mean vector $\vm$, with `\vm`.

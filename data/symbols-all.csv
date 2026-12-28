@@ -239,6 +239,8 @@ macros,symbol,interpretation
 \clusterassignf,\clusterassignf{a},"cluster assigned to the argument, C applied to it"
 \cmean,\cmean,"conditional population mean function of the outcome given the predictor, the subscripted \truemean with the subscript \Outvar \given \Predvar and no argument"
 \cmeanf,\cmeanf{a},"conditional population mean of the outcome given the predictor at x, \cmeanf{x}; the same as \truemeansubf{\Outvar \given \Predvar}{x} and \condE{\Outvar}{\Predvar = x}"
+\CMRD,\CMRD,causal marginal risk difference label CMRD
+\CMRR,\CMRR,causal marginal risk ratio label CMRR
 \cmutinfof,\cmutinfof{a}{b}{c},"mutual information of two random variables given a third, I(X; Y | Z)"
 \codelenf,\codelenf{a},"length of the codeword for a symbol, ℓ(x)"
 \codeparams,\codeparams{a}{b}{c}{d},"parameters of a linear code: block length, message length, minimum distance, alphabet size, [n, k, d]_q"
@@ -449,6 +451,8 @@ macros,symbol,interpretation
 \ecdf,\ecdf,estimated cumulative distribution function F̂
 \ecdff,\ecdff{a},estimated cumulative distribution function F̂(·) applied to argument
 \eclassprior,\eclassprior,estimated class prior π̂ (prints \est{\classprior}); write \eclassprior_k for the prior of class k
+\eCMRD,\eCMRD,estimated causal marginal risk difference (prints \Est{\CMRD})
+\eCMRR,\eCMRR,estimated causal marginal risk ratio (prints \Est{\CMRR})
 \ecoef,\ecoef{a},estimated regression coefficient for covariate (β̂_x)
 \eCor,\eCor{a},estimated correlation function Ĉor(·)
 \eCorf,\eCorf{a},estimated correlation function (alias)
@@ -530,6 +534,8 @@ macros,symbol,interpretation
 \enuisance,\enuisance,an estimated nuisance parameter (forward-looking form) (prints \est{\nuisance})
 \eodds,\eodds,estimated odds ω̂
 \eoddsfactorf,\eoddsfactorf{a},estimated odds factor function θ̂_ω(·)
+\eOMRD,\eOMRD,estimated observed marginal risk difference (prints \Est{\OMRD})
+\eOMRR,\eOMRR,estimated observed marginal risk ratio (prints \Est{\OMRR})
 \eorf,\eorf{a},estimated odds ratio function ϙ̂_ω(·)
 \eoutvar \predval,\eoutvar,"predicted outcome, through \est (prints ŷ)"
 \ep,\ep,estimated probability density (hat p)
@@ -1118,7 +1124,6 @@ macros,symbol,interpretation
 \objfn,\objfn,objective function that a fitting procedure minimizes over a model family (prints \mathcal{J})
 \objfnf,\objfnf{a},"value of the objective function at a candidate model, the argument (prints \objfn applied to the argument)"
 \obsmean,\obsmean{a},observed outcome mean μ(a) (given observed exposure a)
-\obsprob,\obsprob{a},observed outcome probability π(a) (given observed exposure a)
 \oddsf,\oddsf{a},odds function odds{·}
 \oddsfactorf,\oddsfactorf{a},odds factor function θ_ω(·)
 \oddsinv,\oddsinv,inverse odds operator
@@ -1129,6 +1134,8 @@ macros,symbol,interpretation
 \oinfm,\oinfm,observed information matrix symbol
 \olive,\olive{a},typeset argument in olive
 \om \nnwt \odds \outcome,\om,Greek letter omega (ω); or a weight of a neural network: the number multiplying one input of a unit (prints \omega); or odds symbol ω; or an outcome (sample point) (prints \omega)
+\OMRD,\OMRD,observed marginal risk difference label OMRD
+\OMRR,\OMRR,observed marginal risk ratio label OMRR
 \omu,\omu{a},"observed outcome mean μ(a) (shorthand for \obsmean); deprecated, use \obsmean"
 \opi,\opi{a},observed outcome probability π(a) (shorthand for \obsprob)
 \oprod,\oprod{a}{b},outer product x y′
@@ -1216,6 +1223,7 @@ macros,symbol,interpretation
 \pRMSE,\pRMSE{a},population root mean squared error pRMSE(·) applied to argument
 \pRMSEf,\pRMSEf{a},population root mean squared error pRMSE(·) applied to argument (alias for \pRMSE)
 \pRMSEt,\pRMSEt,population root mean squared error operator pRMSE
+\probf \obsprob,\probf{a},"probability as a function of its inputs, such as an exposure level and covariate values (prints \prob\paren{x}); or observed outcome probability π(a) (given observed exposure a)"
 \probit,\probit,probit link function
 \probst,\probst,probs operator label
 \probt,\probt,prob operator label
