@@ -468,6 +468,26 @@ Wikipedia's article on [survival analysis](https://en.wikipedia.org/wiki/Surviva
 writes $\lambda(t)$ in later formulas,
 and says that the cumulative hazard function is "conventionally denoted" $\Lambda$ or $H$ (checked 2026-12-24).
 
+## The acceleration factor {#sec-acceleration-factor-notation}
+
+Our convention is to write the [acceleration factor](https://morrison-lab.github.io/rme/chapters/parametric-survival-models.html#def-acceleration-factor)
+of an [accelerated failure time model](https://morrison-lab.github.io/rme/chapters/parametric-survival-models.html#def-aft) as $\accelfactor$, with `\accelfactor`.
+For a [covariate pattern](https://morrison-lab.github.io/sds/logistic-inference.html#def-covariate-pattern) $\vx$ it is $\accelfactorf{\vx}$, with `\accelfactorf{\vx}`.
+The [estimates](https://morrison-lab.github.io/sds/estimation.html#def-estimate) are $\eaccelfactor$ and $\eaccelfactorf{\vx}$, with `\eaccelfactor` and `\eaccelfactorf{\vx}`.
+
+A factor compares one covariate pattern with the baseline,
+and its subscript says which quantity it multiplies.
+The acceleration factor multiplies time, so its subscript is the event time $T$. <!-- check-term-links: allow: a happening such as a death, not a probability event -->
+The factor $\hazfactor$ multiplies the [hazard](https://morrison-lab.github.io/rme/chapters/intro-to-survival-analysis.html#def-hazard).
+
+The two need different symbols because they are different numbers.
+With a Weibull baseline of shape 2, an acceleration factor of 4 gives a [hazard ratio](https://morrison-lab.github.io/rme/chapters/intro-to-survival-analysis.html#def-hazard-ratio) of 16.
+
+Klein and Moeschberger use the same letter without the subscript.
+For two groups, they write the acceleration factor as $\theta$ [@klein2003survival, p. 412].
+For a covariate pattern they use no symbol,
+and write the factor out as the [exponential](https://morrison-lab.github.io/mds/algebra-exponentials.html#def-exponential-function) of the [linear predictor](https://morrison-lab.github.io/rme/chapters/Intro-to-GLMs.html#def-linear-predictor) [@klein2003survival, p. 394].
+
 ## Surprisal and the Kullback--Leibler divergence {#sec-surprisal-kl-notation}
 
 The [surprisal](https://morrison-lab.github.io/pds/entropy.html#def-surprisal) of an outcome $x$ is written $\surprisalf{x}$.
