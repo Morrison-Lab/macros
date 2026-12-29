@@ -2174,11 +2174,11 @@ The relative risk difference divides the risk difference by the risk it is compa
 $$\RRDf{a, b} = \frac{\RDf{a, b}}{b}, \quad b > 0$$ {#eq-relative-risk-difference}
 
 We denote it by $\RRD$, with `\RRD`.
-Its estimate is $\eRRD$, with `\eRRD`, as the estimated risk difference is $\eRD$, with `\eRD`.
+The estimated relative risk difference is $\eRRD$, with `\eRRD`.
+The estimated risk difference is $\eRD$, with `\eRD`.
 
 These two quantities take acronyms, and not Greek letters such as $\delta$ and $\xi$,
-because $\RD$ already names the risk difference in our notes,
-and a reader can expand an acronym without looking up a letter.
+because $\RD$ already names the risk difference in our notes.
 The risk ratio of two risks also has a symbol of its own, $\riskratiof{a, b}$, with `\riskratiof`.
 
 ## Marginal risk differences and ratios {#sec-marginal-risk-contrasts}
