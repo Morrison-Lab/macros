@@ -1402,6 +1402,7 @@ macros,symbol,interpretation
 \sscp \rvset \Trtvar \ambset \Groupvar \logpartition,\sscp,"sum-of-squares-and-cross-products matrix of the term vectors, A; or a set of values that a random variable may fall in, as in the event that \Rvar is in \rvset (prints A); or treatment or exposure variable, random variable (prints A); or the known set whose elements an implicit description tests (prints A); or group of protected attributes of a randomly chosen individual, in fairness definitions (prints A); or log-partition function of an exponential family (prints A)"
 \ssdev,\ssdev{a},"sum over i = 1, ..., n of the squared deviation of the observation from the argument (·), via \devsq"
 \SSE,\SSE,"sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS"
+\ssllik,\ssllik,"maximized log-likelihood of the subject-specific saturated model, which has one mean for each observation"
 \ssout,\ssout,centered sum of squares of the outcome values (prints S_{\outvar\outvar})
 \sspred,\sspred,centered sum of squares of the predictor values (prints S_{\predvar\predvar})
 \sspredout,\sspredout,centered sum of cross-products of the predictor and outcome values (prints S_{\predvar\outvar})

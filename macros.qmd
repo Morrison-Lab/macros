@@ -287,6 +287,7 @@
 \def\deviance{\operatorname{dev}}
 \def\nulldeviance{\deviance_0}
 \def\satllik{\llik_{\mathrm{sat}}}
+\def\ssllik{\llik_{\mathrm{ss}}}
 \def\penllik{{\llik_{\regpar}}}
 \providecommand{\penllikf}[1]{{\penllik\paren{#1}}}
 \def\satdeviance{\deviance_{\mathrm{sat}}}
