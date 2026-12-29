@@ -1854,7 +1854,7 @@ The older macro `\popdist` prints $\popdist$ with no subscript, and the lds note
 
 The decision function of a classifier, whose sign or threshold gives the predicted label, is $\truescore$, from `\truescore`.
 Its fitted form is $\decfn$, so a page can say that $\decfn$ [estimates](https://morrison-lab.github.io/sds/estimation.html#def-estimate) $\truescore$.
-This classifier score is not the derivative of a log-likelihood in the [score entry](#sec-score-notation).
+This classifier score is not the derivative of a [log-likelihood](https://morrison-lab.github.io/sds/intro-MLEs.html#def-loglik) in the [score entry](#sec-score-notation).
 
 ## The logistic function {#sec-logistic-function-symbol}
 
