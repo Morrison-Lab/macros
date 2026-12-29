@@ -11,6 +11,7 @@ macros,symbol,interpretation
 \actfnf,\actfnf{a},activation function applied to its argument (prints \actfn\paren{#1})
 \addcomp \modmemof \weaklearner,\addcomp{a},component function of an additive model for the input variable given as the argument (prints \modmem with subscript #1); or member (or fit) of the model family given as the argument (prints \modmem with the family as subscript); or weak learner that boosting fits in the round given as the argument (prints \modmem with subscript #1)
 \addcompf,\addcompf{a}{b},component function #1 of an additive model at the value #2 (prints \addcomp{#1}\paren{#2})
+\adjcov \sumidxinner,\adjcov,"measured covariate that a causal comparison adjusts for, a given value (prints l); or index of the inner sum of a double sum whose outer index is \sumidx (prints l)"
 \all,\all,universal quantifier (∀)
 \altpmf \planept \forecast \noutvars \poolsize \quadmodel,\altpmf,"second mass function on the same set as \truepmf, for a comparison of the two (prints q); or a generic point of the plane, an ordered pair (prints q); or a probability forecast: a probability mass function chosen before the outcome is observed (prints q); or number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \altpmff,\altpmff{a},value of the second mass function at #1 (prints q(x))
@@ -224,7 +225,7 @@ macros,symbol,interpretation
 \chisqdivf,\chisqdivf{a}{b},"chi-squared divergence of two distributions, D_χ²(p ‖ q)"
 \ci,\ci,full confidence interval expression
 \ciid,\ciid,conditionally i.i.d. label
-\cilo \lagr \loss \ncand \genset \lipconst \expcodelen,\cilo,"lower endpoint statistic of a confidence interval (prints L); or the Lagrangian of a constrained minimization problem: the objective plus each Lagrange multiplier times its constraint (prints L); or loss function symbol (L); or number of candidate models, L; or a set written by a generative description, when it is compared with another description (prints L); or Lipschitz constant: the largest allowed ratio of the change in a function to the change in its input (prints L); or expected code length symbol L, the expected value of \codelenf{X}"
+\cilo \lagr \loss \ncand \Adjcov \genset \lipconst \expcodelen,\cilo,"lower endpoint statistic of a confidence interval (prints L); or the Lagrangian of a constrained minimization problem: the objective plus each Lagrange multiplier times its constraint (prints L); or loss function symbol (L); or number of candidate models, L; or measured covariate that a causal comparison adjusts for, random variable (prints L); or a set written by a generative description, when it is compared with another description (prints L); or Lipschitz constant: the largest allowed ratio of the change in a function to the change in its input (prints L); or expected code length symbol L, the expected value of \codelenf{X}"
 \cilof,\cilof{a},lower endpoint statistic of a confidence interval as a function of the data (prints L\paren{x})
 \cintf,\cintf{a},"confidence interval as the closed interval of its endpoint statistics (prints \sb{\cilof{x}, \ciupf{x}})"
 \cirad,\cirad,confidence interval radius expression
@@ -1422,7 +1423,6 @@ macros,symbol,interpretation
 \subgradatf,\subgradatf{a}{b},"the entry, for the outcome in the second argument, of the subgradient at the mass function in the first (prints g_q(k))"
 \successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
 \successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
-\sumidxinner,\sumidxinner,index of the inner sum of a double sum whose outer index is \sumidx (prints l)
 \sumiN,\sumiN,sum over i from 1 to N
 \sumin,\sumin,sum over i from 1 to n
 \sumiNf,\sumiNf{a},sum over i from 1 to N of the argument (·)
@@ -1511,6 +1511,8 @@ macros,symbol,interpretation
 \V,\V,variance operator symbol Var
 \v \vec,\v{a},vector notation (undertilde style)
 \va,\va,vector a (a̰)
+\vAdjcov,\vAdjcov,"vector of the measured covariates that a causal comparison adjusts for, random vector (prints \vecf{L})"
+\vadjcov,\vadjcov,"vector of the measured covariates that a causal comparison adjusts for, a given value (prints \vecf{l})"
 \valerr,\valerr,"validation error (average loss on the validation set), over-barred err with subscript val"
 \validx,\validx,index set of the validation set (prints I with a val subscript)
 \Valset,\Valset,validation set as a random variable (prints a sans-serif V); \valset is one observed validation set
