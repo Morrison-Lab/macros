@@ -189,6 +189,26 @@ It has its own macros:
 the risk `\popriskf` under the 0-1 loss,
 and its estimate `\epopriskf`.
 
+We denote a binary classifier's balanced accuracy by $\balacc$, from the macro `\balacc`,
+and Youden's J statistic by $\youdenindex$, from the macro `\youdenindex`:
+$\balacc = (\TPR + \TNR) / 2$ and $\youdenindex = \TPR + \TNR - 1$.
+The balanced accuracy is an abbreviation of two words, so it prints upright like $\acc$.
+Youden's statistic keeps the single italic letter that its name gives it.
+The two carry the same information, since $\balacc = (\youdenindex + 1) / 2$.
+Other sources write the balanced accuracy as $\mathrm{BACC}$ or spell it out,
+and call Youden's statistic the Youden index.
+
+We denote the concordance probability of a risk score by $\concordance$, from the macro `\concordance`:
+the probability that the score ranks a random case above a random non-case, with ties counted as one half.
+For a binary outcome it equals the area under the ROC curve.
+We denote its estimate by $\econcordance$, from `\econcordance`,
+such as the fraction of comparable pairs of survival times that the score orders correctly.
+Other sources call the probability the C-statistic.
+They call the estimate the C-index.
+They write either one as $C$, $c$, or $\mathrm{AUC}$.
+We keep one letter and mark the estimate with a hat, like every other estimate (see `\est`),
+rather than with a subscript such as "index".
+
 We denote the negative predictive value by $\NPV$ and the number needed to evaluate by $\NNE$,
 from the macros `\NPV` and `\NNE`.
 The number needed to evaluate is the reciprocal of $\PPV$.

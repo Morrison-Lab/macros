@@ -54,6 +54,7 @@ macros,symbol,interpretation
 \avgtof,\avgtof{a}{b}{c},average over the first argument from 1 to the second of the third argument (·)
 \b \gb \shapeb \combwtb \highend \regcoef \shrinkfac \quantlevel \typetwoerr \recallweight,\b,"Greek letter beta (β); or the second shape parameter of a Beta distribution (prints \beta); or a second scalar weight in a linear combination (prints \beta); or the upper endpoint of an interval (prints \beta); or regression coefficient symbol β; or the factor in (0, 1) by which a backtracking line search multiplies the step length after each rejected step (prints \beta); or a quantile level (prints \beta); or the probability of a type II error (prints \beta); or the F-beta weight on recall (prints \beta)"
 \ba,\ba a\ea,begin aligned math environment
+\balacc,\balacc,"balanced accuracy of a binary classifier, the mean of its true positive and true negative rates (prints BA, upright)"
 \ball,\ball{a}{b},"open ball, the points whose distance from a center is less than a radius (arguments: center, radius; prints B_r(x))"
 \basemeasuref,\basemeasuref{a},base measure of an exponential family at its argument (same as \rfacf; prints h(#1))
 \bbC,\bbC,blackboard bold C (complex numbers)
@@ -460,6 +461,7 @@ macros,symbol,interpretation
 \eCMRD,\eCMRD,estimated causal marginal risk difference (prints \Est{\CMRD})
 \eCMRR,\eCMRR,estimated causal marginal risk ratio (prints \Est{\CMRR})
 \ecoef,\ecoef{a},estimated regression coefficient for covariate (β̂_x)
+\econcordance,\econcordance,"estimated concordance probability (C-index), such as the fraction of comparable pairs that a risk score orders correctly (prints \est{\concordance})"
 \eCor,\eCor{a},estimated correlation function Ĉor(·)
 \eCorf,\eCorf{a},estimated correlation function (alias)
 \eCorr,\eCorr{a},estimated correlation applied to argument (composable \Est form)
@@ -1498,7 +1500,7 @@ macros,symbol,interpretation
 \truepmff,\truepmff{a},the true probability mass function of an outcome at one value (prints p(k))
 \truthindf,\truthindf{a},"prints \truthind\paren{...}, the truth indicator of its condition; deprecated, use \indicp"
 \TSS,\TSS,"total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean"
-\tupset \clusterassign,\tupset,"a set of tuples of values of several random variables (prints C); or cluster-assignment function (the encoder) of a clustering method such as k-means, C"
+\tupset \concordance \clusterassign,\tupset,"a set of tuples of values of several random variables (prints C); or concordance probability (C-statistic) of a risk score: the probability that it ranks a random case above a random non-case, with ties counted as one half (prints C); or cluster-assignment function (the encoder) of a clustering method such as k-means, C"
 \tvdist,\tvdist,total variation distance symbol d_TV
 \tvdistf,\tvdistf{a}{b},"total variation distance between two distributions, d_TV(p, q)"
 \ub,\ub{a},underbrace shorthand (alias for \underbrace)
@@ -1614,5 +1616,6 @@ macros,symbol,interpretation
 \Xxin,\Xxin,"paired sequence X₁=x₁, …, Xₙ=xₙ"
 \yellow,\yellow{a},typeset argument in yellow
 \yin,\yin,"sequence of outcomes y₁, …, yₙ"
+\youdenindex,\youdenindex,"Youden's J statistic of a binary classifier, its true positive rate plus its true negative rate minus 1 (prints J)"
 \za,\za,normal critical value z_{1−α/2}
 \~,\~,approximately equal (≈)
