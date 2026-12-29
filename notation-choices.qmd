@@ -1736,6 +1736,17 @@ The two factors of a generative classifier's score for class $k$ are then $\clas
 
 Hastie, Tibshirani and Friedman write the same estimate as $\hat\pi_k = N_k / N$, with $N_k$ the number of class-$k$ observations [@hastie2009esl, Section 4.3, p. 109].
 
+## The posterior probability of a class {#sec-class-probability}
+
+The posterior probability of class $k$ at an input $\vx$ is the probability that an observation with inputs $\vx$ belongs to class $k$.
+We denote it by $\classprobf{k}{\vx}$, from `\classprobf{k}{\vx}`, and its estimate by $\eclassprobf{k}{\vx}$, from `\eclassprobf{k}{\vx}`.
+`\classprob{k}` and `\eclassprob{k}` print the symbols alone.
+ISL writes the posterior probability as $p_k(x)$, beside the prior $\pi_k$ and the class density $f_k(x)$ [@james2021islr, Section 4.4, p. 142].
+We keep ISL's letter,
+because $\pi$ already names the class prior on the same pages.
+The plain $p$ does not clash with the density symbols $\p$ and $\pdf$, which are blackboard letters.
+A page that wrote the estimate as $\hat p_k$ by hand now writes $\eclassprob{k}$.
+
 ## The discriminant function of a class {#sec-discriminant-function}
 
 A discriminant function of class $k$ gives each input a score, and a classifier predicts the class whose score is largest.
