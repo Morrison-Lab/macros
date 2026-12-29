@@ -762,6 +762,7 @@ window.Quarto = {
   <li><a href="#sec-cumulative-incidence" id="toc-sec-cumulative-incidence" class="nav-link" data-scroll-target="#sec-cumulative-incidence">The cumulative incidence and the subdistribution hazard</a></li>
   <li><a href="#sec-treatment-negative-controls" id="toc-sec-treatment-negative-controls" class="nav-link" data-scroll-target="#sec-treatment-negative-controls">Treatment and negative controls</a></li>
   <li><a href="#sec-average-treatment-effects" id="toc-sec-average-treatment-effects" class="nav-link" data-scroll-target="#sec-average-treatment-effects">Average treatment effects</a></li>
+  <li><a href="#sec-risk-differences" id="toc-sec-risk-differences" class="nav-link" data-scroll-target="#sec-risk-differences">Risk differences and relative risk differences</a></li>
   <li><a href="#sec-marginal-risk-contrasts" id="toc-sec-marginal-risk-contrasts" class="nav-link" data-scroll-target="#sec-marginal-risk-contrasts">Marginal risk differences and ratios</a></li>
   <li><a href="#sec-predictive-margin-notation" id="toc-sec-predictive-margin-notation" class="nav-link" data-scroll-target="#sec-predictive-margin-notation">The predictive margin</a></li>
   <li><a href="#sec-sd-vector" id="toc-sec-sd-vector" class="nav-link" data-scroll-target="#sec-sd-vector">A vector of standard deviations</a></li>
@@ -1669,6 +1670,14 @@ Table&nbsp;1: Meanings of the letter delta, lowercase first, other than a differ
 </ul>
 <p>An estimate takes the hat: <span class="math inline">\(\eATE\)</span>, with <code>\eATE</code>, <span class="math inline">\(\eATT\)</span>, with <code>\eATT</code>, and <span class="math inline">\(\eATU\)</span>, with <code>\eATU</code>. Each macro has a call form, such as <code>\ATEf</code>, for an effect that depends on an argument.</p>
 <p>The acronym is upright because it is one name and not a product of three variables. Słoczyński puts the acronyms in the subscript of one letter instead, as in <span class="math inline">\(\tau_{ATE}\)</span>, <span class="math inline">\(\tau_{ATT}\)</span>, and <span class="math inline">\(\tau_{ATU}\)</span> <span class="citation" data-cites="sloczynski2022interpreting"><a href="#ref-sloczynski2022interpreting" role="doc-biblioref">[36]</a></span>. We drop the <span class="math inline">\(\tau\)</span> because the acronym already names the effect.</p>
+</section>
+<section id="sec-risk-differences" class="level2">
+<h2 class="anchored" data-anchor-id="sec-risk-differences">Risk differences and relative risk differences</h2>
+<p>We <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes">denote</a> the <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-risk-difference">risk difference</a> by the upright acronym <span class="math inline">\(\RD\)</span>, with <code>\RD</code>. The macro <code>\RDf{a, b}</code> prints <span class="math inline">\(\RDf{a, b}\)</span>, the risk difference <span class="math inline">\(a - b\)</span> of two <a href="https://morrison-lab.github.io/sds/categorical-tests.html#def-outcome-risk">risks</a> <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>.</p>
+<p>The relative risk difference divides the risk difference by the risk it is compared with:</p>
+<p><span id="eq-relative-risk-difference"><span class="math display">\[\RRDf{a, b} = \frac{\RDf{a, b}}{b}, \quad b &gt; 0 \tag{2}\]</span></span></p>
+<p>We denote it by <span class="math inline">\(\RRD\)</span>, with <code>\RRD</code>. The estimated relative risk difference is <span class="math inline">\(\eRRD\)</span>, with <code>\eRRD</code>. The estimated risk difference is <span class="math inline">\(\eRD\)</span>, with <code>\eRD</code>.</p>
+<p>These two quantities take acronyms, and not Greek letters such as <span class="math inline">\(\delta\)</span> and <span class="math inline">\(\xi\)</span>, because <span class="math inline">\(\RD\)</span> already names the risk difference in our notes. The risk ratio of two risks also has a symbol of its own, <span class="math inline">\(\riskratiof{a, b}\)</span>, with <code>\riskratiof</code>.</p>
 </section>
 <section id="sec-marginal-risk-contrasts" class="level2">
 <h2 class="anchored" data-anchor-id="sec-marginal-risk-contrasts">Marginal risk differences and ratios</h2>
