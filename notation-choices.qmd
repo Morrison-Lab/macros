@@ -1809,10 +1809,12 @@ We keep "softmax", the name readers meet in software and most deep learning text
 The log-sum-exp function maps a vector of scores $\vecf{z}$ to the number $\log \sum_k \e{z_k}$.
 Our convention is to print it as the upright name $\logsumexpf{\vecf{z}}$,
 with `\logsumexp` for the bare name and `\logsumexpf` for the name applied to an argument in parentheses.
-It is upright because a named function is upright (ISO 80000-2).
+It is upright,
+because a named function is upright (ISO 80000-2).
 The macro has the name that software uses, as in PyTorch's `torch.logsumexp`.
 
-Boyd and Vandenberghe call the function "log-sum-exp" and write it out as a formula [@boyd2004convex, Section 3.1.5].
+Boyd and Vandenberghe call the function "log-sum-exp",
+and give its formula instead of a symbol [@boyd2004convex, Section 3.1.5].
 We did not print the full name "logsumexp".
 The function can appear several times in one line of a derivation,
 where a short name is easier to read.
