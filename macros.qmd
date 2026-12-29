@@ -402,6 +402,8 @@
 \providecommand{\reluf}[1]{{\relu\paren{#1}}}
 \def\softmax{\operatorname{softmax}}
 \providecommand{\softmaxf}[1]{{\softmax\paren{#1}}}
+\def\logsumexp{\operatorname{LSE}}
+\providecommand{\logsumexpf}[1]{{\logsumexp\paren{#1}}}
 \def\posenc{\operatorname{PE}}
 \providecommand{\posencf}[1]{{\posenc\paren{#1}}}
 \def\attention{\operatorname{Attention}}
