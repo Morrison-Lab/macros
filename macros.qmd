@@ -1977,6 +1977,10 @@
 \def\TNR{\mathrm{TNR}}
 \def\acc{\mathrm{Acc}}
 \def\eacc{\Est{\acc}}
+\def\balacc{\mathrm{BA}}
+\def\youdenindex{J}
+\def\concordance{C}
+\def\econcordance{\est{\concordance}}
 \def\classrule{c}
 \providecommand{\classrulef}[1]{{\classrule\paren{#1}}}
 \def\classlabel{k}
