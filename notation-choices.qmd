@@ -1852,8 +1852,9 @@ It is the member $\distmem$ of a distribution model with the subscript 0 for "tr
 We chose the subscript 0 over a star, because a star on $\bestmod$ marks the best member of a family.
 The older macro `\popdist` prints $\popdist$ with no subscript, and the lds notes still use it.
 
-The score function that the fitted score $\decfn$ estimates is $\truescore$, from `\truescore`,
-so a page can say that $\decfn$ estimates $\truescore$.
+The decision function of a classifier, whose sign or threshold gives the predicted label, is $\truescore$, from `\truescore`.
+Its fitted form is $\decfn$, so a page can say that $\decfn$ [estimates](https://morrison-lab.github.io/sds/estimation.html#def-estimate) $\truescore$.
+This classifier score is not the derivative of a log-likelihood in the [score entry](#sec-score-notation).
 
 ## The logistic function {#sec-logistic-function-symbol}
 
