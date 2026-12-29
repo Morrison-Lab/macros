@@ -3048,6 +3048,11 @@ Where a new object is a special case of an existing one, its macro builds on tha
 -   The penalized log-likelihood is $\penllik$, from `\penllik`, and `\penllikf{\vb}` prints $\penllikf{\vb}$.
     It is the log-likelihood $\llik$ of `\llik` with the regularization parameter $\regpar$ of `\regpar` as subscript, as $\satllik$ marks the saturated model.
     Other sources write $\llik_p$, $\llik^{\mathrm{pen}}$ or a plain $f$.
+-   The [saturated model](https://morrison-lab.github.io/sds/exponential-families.html#def-glm-saturated-model) has one mean for each [covariate pattern](https://morrison-lab.github.io/sds/logistic-inference.html#def-covariate-pattern), and its maximized log-likelihood is $\satllik$, from `\satllik`.
+    The subject-specific saturated model has one mean for each [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation), and its maximized log-likelihood is $\ssllik$, from `\ssllik`.
+    The two differ when several observations share a covariate pattern, so each has its own subscript.
+    @dobson4e [Section 5.5] also define the saturated model by covariate pattern.
+    They write its maximized log-likelihood as $l(b_{\max}; y)$ [@dobson4e, Section 5.6].
 -   The dual objective of a constrained problem, such as the support vector machine dual, is $\dualobj$, from `\dualobj`,
     and `\dualobjf{\vecf{\alpha}}` prints $\dualobjf{\vecf{\alpha}}$.
     It is an objective, so it prints the objective symbol $\objfn$ of `\objfn` with an upright D subscript for "dual".
