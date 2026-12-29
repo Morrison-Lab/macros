@@ -1718,6 +1718,10 @@
 \def\Ncout{N}
 \def\Ncexp{E}
 \def\Unmconf{U}
+\def\Adjcov{L}
+\def\adjcov{l}
+\def\vAdjcov{\vecf{\Adjcov}}
+\def\vadjcov{\vecf{\adjcov}}
 \def\codealph{\Sigma}
 \def\srcalph{\mathcal{X}}
 \providecommand{\ffield}[1]{\mathbb{F}_{#1}}
