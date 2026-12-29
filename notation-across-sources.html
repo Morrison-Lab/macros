@@ -3657,6 +3657,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright); or linear projection map, which takes an input vector to its lower-dimensional projection (prints an upright capital P)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\classprob{a}\)</span></td>
+<td style="text-align: left;"><code>\classprob</code></td>
+<td style="text-align: left;">posterior class probability: the probability that an observation is in the class given as the argument, given its inputs (prints p with the class as subscript)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\classprobf{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\classprobf</code></td>
+<td style="text-align: left;">posterior probability of class #1 at the input #2, Pr(Y = #1 &amp;#124; X = #2) (prints <code>\classprob{#1}\paren{#2}</code>)</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\classrulef{a}\)</span></td>
 <td style="text-align: left;"><code>\classrulef</code></td>
 <td style="text-align: left;">classification rule applied to an argument: the predicted class (prints c(·))</td>
@@ -4755,6 +4765,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\eclassprior\)</span></td>
 <td style="text-align: left;"><code>\eclassprior</code></td>
 <td style="text-align: left;">estimated class prior π̂ (prints <code>\est{\classprior}</code>); write <code>\eclassprior_k</code> for the prior of class k</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\eclassprob{a}\)</span></td>
+<td style="text-align: left;"><code>\eclassprob</code></td>
+<td style="text-align: left;">estimated posterior class probability for the class given as the argument (prints <code>\est{p}</code> with the class as subscript)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\eclassprobf{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\eclassprobf</code></td>
+<td style="text-align: left;">estimated posterior probability of class #1 at the input #2 (prints <code>\eclassprob{#1}\paren{#2}</code>)</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\eCMRD\)</span></td>
