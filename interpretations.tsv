@@ -1570,7 +1570,7 @@ name	interpretation
 \censfullhist	censoring history through the end of follow-up (prints \bar{C})
 \censvalfullhist	a censoring-history value through the end of follow-up (prints \bar{c})
 \eventnocens	event indicator at time m under the intervention that eliminates censoring (prints D^{\bar{c}=0}_m)
-\tidx	index of an interval of discrete time, such as a month of follow-up (prints k)
+\tidx	index of an interval of discrete time, such as a month of follow-up, or of a random variable in a stochastic process, whose index set is \procidx (prints k)
 \tidxalt	a second index of an interval of discrete time, such as the index of a product over the intervals up to \tidx (prints j)
 \horizon	the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model)
 \outevent	indicator that the outcome event has happened by the interval given as the argument (prints D_{#1})
