@@ -6268,8 +6268,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\genmat\)</span></td>
-<td style="text-align: left;"><code>\genmat \mapmat</code></td>
-<td style="text-align: left;">a generic matrix in a linear algebra result or example, not data or a model (prints bold A); or the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints <code>\matr{A}</code>)</td>
+<td style="text-align: left;"><code>\genmat \mapmat \constrmat</code></td>
+<td style="text-align: left;">a generic matrix in a linear algebra result or example, not data or a model (prints bold A); or the matrix of a linear or affine map, a parameter written as a capital Greek Alpha, which TeX prints as an upright A (prints <code>\matr{A}</code>); or coefficient matrix of the linear equality constraints of an optimization problem, with one column per constraint, as in <code>\ccprod{\constrmat}{\vx}</code> = <code>\linrhs</code> (prints <code>\matr{A}</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\genmatb\)</span></td>
@@ -8128,8 +8128,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\nheld\)</span></td>
-<td style="text-align: left;"><code>\nheld \nreps \modmem \msgval \predfn \horizon \sumlast \splitidx \blocksize</code></td>
-<td style="text-align: left;">number of observations in a held-out set (prints m, the same letter as one model <code>\modmem</code>; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as <code>\nreps_k</code> (prints m, the same letter as one model <code>\modmem</code>; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or value of a message <code>\Msg</code> (prints m); or symbol for a prediction function, which maps predictor values to a predicted outcome (prints <code>\modmem</code>, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model <code>\modmem</code>; see notation-choices #sec-one-prediction-model); or last value of the index <code>\sumidxalt</code> in a finite sum (prints m); or index of the last random variable in the first group, when a list of random variables is split into two groups (prints m); or number of neighboring points in one block (prints m)</td>
+<td style="text-align: left;"><code>\nheld \nreps \modmem \msgval \predfn \horizon \nconstr \sumlast \splitidx \blocksize</code></td>
+<td style="text-align: left;">number of observations in a held-out set (prints m, the same letter as one model <code>\modmem</code>; see notation-choices #sec-one-prediction-model); or number m of replicates (observations) that share one covariate pattern; written with a pattern index, as <code>\nreps_k</code> (prints m, the same letter as one model <code>\modmem</code>; see notation-choices #sec-one-prediction-model); or generic member m of a model family (prints m): one prediction function, such as a regression function, a classifier or a score function; or value of a message <code>\Msg</code> (prints m); or symbol for a prediction function, which maps predictor values to a predicted outcome (prints <code>\modmem</code>, m); or the last interval of follow-up at which a risk is evaluated (prints m, the same letter as one model <code>\modmem</code>; see notation-choices #sec-one-prediction-model); or number of equality constraints of an optimization problem (prints m); or last value of the index <code>\sumidxalt</code> in a finite sum (prints m); or index of the last random variable in the first group, when a list of random variables is split into two groups (prints m); or number of neighboring points in one block (prints m)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\NNE\)</span></td>

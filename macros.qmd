@@ -1587,6 +1587,8 @@
 \def\vlagmult{\vecf{\lambda}}
 \def\lagr{L}
 \providecommand{\lagrf}[1]{{\lagr\paren{#1}}}
+\def\constrmat{\matr{A}}
+\def\nconstr{m}
 \def\decvar{x}
 \def\siglevel{\alpha}
 \def\thresh{\theta}
