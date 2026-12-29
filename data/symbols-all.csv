@@ -205,7 +205,7 @@ macros,symbol,interpretation
 \ceiling,\ceiling{a},ceiling function ⌈·⌉
 \cella \reterm \trtvar \groupvar,\cella,"count in the first row and first column (exposed, with the outcome) of a two-by-two table (prints a); or real part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints a); or treatment or exposure variable, a given value (prints a); or group of protected attributes, a given value, as in the event \Groupvar = \groupvar that an individual belongs to that group (prints a)"
 \cellaof,\cellaof{a},count \cella in the table of the stratum given as the argument (prints a_g)
-\cellb \imterm \expscale \nmsgbits,\cellb,"count in the first row and second column (exposed, without the outcome) of a two-by-two table (prints b); or imaginary part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints b); or scale of a sub-exponential random variable: its moment generating function is bounded for arguments up to 1 / \expscale in absolute value (prints b); or number of bits in one message (prints b)"
+\cellb \imterm \raneff \expscale \nmsgbits,\cellb,"count in the first row and second column (exposed, without the outcome) of a two-by-two table (prints b); or imaginary part of a term of a sequence of complex numbers, with the index of the term as a subscript (prints b); or random effect of a group in a random-intercept model: how far the group's intercept is from the overall intercept (prints b); or scale of a sub-exponential random variable: its moment generating function is bounded for arguments up to 1 / \expscale in absolute value (prints b); or number of bits in one message (prints b)"
 \cellbof,\cellbof{a},count \cellb in the table of the stratum given as the argument (prints b_g)
 \cellc \masspt \cellval \fnscale \levelval \classrule,\cellc,"count in the second row and first column (unexposed, with the outcome) of a two-by-two table (prints c); or the location of a point mass, the one value that has positive probability (prints c); or value of one coordinate of the cell state of a long short-term memory layer (prints c); or a positive number that multiplies a function, as in scaling a cost function (prints c); or value of a function at which a level set is taken, as in \levelsetof{\levelval}{\optfn} (prints c); or a classification rule, which maps features to a class (prints c)"
 \cellcof,\cellcof{a},count \cellc in the table of the stratum given as the argument (prints c_g)
@@ -1265,6 +1265,7 @@ macros,symbol,interpretation
 \quantilef,\quantilef{a},quantile function applied to argument (alias for \Qf)
 \radcomp,\radcomp{a},Rademacher complexity of a set of functions for #1 observations (prints Fraktur R with subscript #1)
 \randsign,\randsign{a},"random sign with index #1, equal to 1 or -1 with probability 1/2 each (prints \varepsilon_{#1})"
+\raneffof,\raneffof{a},random effect of the group named by the argument (prints b_g)
 \rangef,\rangef{a},range of a function ℛ(·)
 \rank,\rank,matrix rank operator (rank)
 \rankf,\rankf{a},matrix rank applied to argument
@@ -1521,6 +1522,7 @@ macros,symbol,interpretation
 \valset,\valset,validation set: the held-out observations used to choose among fitted models (prints a calligraphic V)
 \var,\var{a},variance function Var(·)
 \Var \Varf \varf,\Var{a},variance function (alias for \var)
+\varbetween,\varbetween,"between-group variance: the variance of the random effects, the square of \sdbetween (prints \tau^{2})"
 \varh,\varh{a},estimated variance function (alias)
 \varhf,\varhf{a},estimated variance function (alias)
 \varht,\varht,"estimated variance operator (hat, alias); deprecated, use \evar"
