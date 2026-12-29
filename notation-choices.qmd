@@ -939,6 +939,8 @@ so the macro names the same quantity on every page that used it.
 The random effect gets the letter $\raneff$, from `\raneff`,
 because $\alpha$ already names a significance level and a learning rate here,
 and $\grouppred$ names a group-level predictor.
+A page that wrote the standard deviation as $\sigma_\alpha$ and the random effect as $\alpha_j$ by hand
+now writes $\sdbetween$ and $\raneffof{j}$.
 
 Other sources use other symbols:
 
