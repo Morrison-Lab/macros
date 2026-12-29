@@ -239,6 +239,8 @@ macros,symbol,interpretation
 \classfeatdensf,\classfeatdensf{a}{b}{c},"naive Bayes density of input variable #2 in class #1, at the value #3 (prints \classfeatdens{#1}{#2}\paren{#3})"
 \classNP,\classNP,complexity class NP: the decision problems whose yes answers a polynomial-time algorithm can check (prints NP upright)
 \classP \projmap,\classP,"complexity class P: the decision problems some algorithm solves in polynomial time (prints P upright); or linear projection map, which takes an input vector to its lower-dimensional projection (prints an upright capital P)"
+\classprob,\classprob{a},"posterior class probability: the probability that an observation is in the class given as the argument, given its inputs (prints p with the class as subscript)"
+\classprobf,\classprobf{a}{b},"posterior probability of class #1 at the input #2, Pr(Y = #1 | X = #2) (prints \classprob{#1}\paren{#2})"
 \classrulef,\classrulef{a},classification rule applied to an argument: the predicted class (prints c(·))
 \clusterassignf,\clusterassignf{a},"cluster assigned to the argument, C applied to it"
 \cmean,\cmean,"conditional population mean function of the outcome given the predictor, the subscripted \truemean with the subscript \Outvar \given \Predvar and no argument"
@@ -459,6 +461,8 @@ macros,symbol,interpretation
 \ecdf,\ecdf,estimated cumulative distribution function F̂
 \ecdff,\ecdff{a},estimated cumulative distribution function F̂(·) applied to argument
 \eclassprior,\eclassprior,estimated class prior π̂ (prints \est{\classprior}); write \eclassprior_k for the prior of class k
+\eclassprob,\eclassprob{a},estimated posterior class probability for the class given as the argument (prints \est{p} with the class as subscript)
+\eclassprobf,\eclassprobf{a}{b},estimated posterior probability of class #1 at the input #2 (prints \eclassprob{#1}\paren{#2})
 \eCMRD,\eCMRD,estimated causal marginal risk difference (prints \Est{\CMRD})
 \eCMRR,\eCMRR,estimated causal marginal risk ratio (prints \Est{\CMRR})
 \ecoef,\ecoef{a},estimated regression coefficient for covariate (β̂_x)

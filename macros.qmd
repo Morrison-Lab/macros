@@ -2082,6 +2082,10 @@
 \providecommand{\classdensf}[2]{{\classdens{#1}\paren{#2}}}
 \providecommand{\classfeatdens}[2]{\pdf_{#1 #2}}
 \providecommand{\classfeatdensf}[3]{{\classfeatdens{#1}{#2}\paren{#3}}}
+\providecommand{\classprob}[1]{p_{#1}}
+\providecommand{\classprobf}[2]{{\classprob{#1}\paren{#2}}}
+\providecommand{\eclassprob}[1]{\est{p}_{#1}}
+\providecommand{\eclassprobf}[2]{{\eclassprob{#1}\paren{#2}}}
 \providecommand{\discrim}[1]{\delta_{#1}}
 \providecommand{\discrimf}[2]{{\discrim{#1}\paren{#2}}}
 \def\actfn{\varphi}

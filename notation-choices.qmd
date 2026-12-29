@@ -1736,6 +1736,18 @@ The two factors of a generative classifier's score for class $k$ are then $\clas
 
 Hastie, Tibshirani and Friedman write the same estimate as $\hat\pi_k = N_k / N$, with $N_k$ the number of class-$k$ observations [@hastie2009esl, Section 4.3, p. 109].
 
+## The posterior probability of a class {#sec-class-probability}
+
+The posterior [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of class $k$ at an input $\vx$ is the probability that an [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) with inputs $\vx$ belongs to class $k$.
+We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) it by $\classprobf{k}{\vx}$, from `\classprobf{k}{\vx}`, and its estimate by $\eclassprobf{k}{\vx}$, from `\eclassprobf{k}{\vx}`.
+`\classprob{k}` and `\eclassprob{k}` print the symbols alone.
+ISL writes the posterior probability as $p_k(x)$ in Bayes' theorem for classes, Equation 4.15 [@james2021islr, Section 4.4, p. 142, after Equation 4.15].
+The same equation writes the prior as $\pi_k$ and the class density as $f_k(x)$.
+We keep ISL's letter,
+because $\pi$ already names the class prior on the same pages.
+The plain $p$ does not clash with the density symbols $\p$ and $\pdf$, which are blackboard letters.
+A page that wrote the estimate as $\hat p_k$ by hand now writes $\eclassprob{k}$.
+
 ## The discriminant function of a class {#sec-discriminant-function}
 
 A discriminant function of class $k$ gives each input a score, and a classifier predicts the class whose score is largest.
