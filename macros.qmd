@@ -1804,6 +1804,8 @@
 \def\ngroups{G}
 \def\groupidx{g}
 \providecommand{\groupsize}[1]{{\nobs_{#1}}}
+\def\grouppred{u}
+\providecommand{\grouppredof}[1]{\grouppred_{#1}}
 \def\cella{a}
 \providecommand{\cellaof}[1]{{\cella_{#1}}}
 \def\cellb{b}

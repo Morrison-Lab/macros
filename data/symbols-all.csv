@@ -765,6 +765,7 @@ macros,symbol,interpretation
 \gram,\gram{a},Gram matrix X′X (alias for \stprod)
 \gray,\gray{a},typeset argument in gray
 \green,\green{a},typeset argument in green
+\grouppredof,\grouppredof{a},"value of the group-level predictor in the group named by the argument, shared by every observation in that group (prints u_g)"
 \groupsize,\groupsize{a},number of observations in the group named by the argument (prints n_g)
 \growthfn,\growthfn,"growth function, capital Pi with the prediction function family as subscript (prints \Pi_{\predfam}): the most labelings of n points that the prediction function family can produce"
 \growthfnf,\growthfnf{a},growth function at n points (prints \growthfn\paren{n})
@@ -964,7 +965,7 @@ macros,symbol,interpretation
 \Intcoef,\Intcoef,uppercase regression intercept (B_0)
 \intcoef,\intcoef,regression intercept (β_0)
 \interest \comparefn,\interest,a parameter of interest (prints \psi); or convex function that bounds the excess error rate by the excess margin risk (prints \psi)
-\intvar \ubound \candval,\intvar,"the variable of integration after a substitution in an integral, with no meaning outside the integral (prints u); or an upper bound of a set (u); or value of one coordinate of the candidate state of a gated recurrent layer (prints u)"
+\intvar \ubound \candval \grouppred,\intvar,"the variable of integration after a substitution in an integral, with no meaning outside the integral (prints u); or an upper bound of a set (u); or value of one coordinate of the candidate state of a gated recurrent layer (prints u); or group-level predictor of a multilevel model, a covariate that takes one value per group (prints u)"
 \inv,\inv{a},multiplicative inverse (·)^{−1} with parentheses
 \invcb,\invcb{a},inverse with curly braces {·}^{−1}
 \invf \invp,\invf{a},multiplicative inverse (alias for \inv)
