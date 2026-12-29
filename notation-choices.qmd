@@ -3254,6 +3254,13 @@ $\fnRvar = \genfnf{\Rvar_1, \ldots, \Rvar_{\splitidx}}$.
 Two of them are $\fnRvar_1$ and $\fnRvar_2$, where probability texts often write $Y$ and $Z$, or $U$ and $V$.
 A set of tuples of values, such as the values of the first group that give $\fnRvar = \fnrvar$, is $\tupset$, from `\tupset`.
 
+The index set of a stochastic process is $\procidx$, from `\procidx`,
+so the process holds one random variable $\Rvar_{\tidx}$ for each $\tidx \in \procidx$.
+The macro prints the calligraphic capital of the index $\tidx$.
+The set is $T$ and the index is $t$ in most texts.
+We already use $\trainset$ for the training set,
+and a set of locations or trading days is not a stretch of time.
+
 The circle constant is $\circconst$, from `\circconst`,
 so the formula for the t density writes $\sqrt{\df \circconst}$ with a macro, as formulas write Euler's number $\euler$ with `\euler`.
 

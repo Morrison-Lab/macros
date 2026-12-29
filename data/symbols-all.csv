@@ -1245,6 +1245,7 @@ macros,symbol,interpretation
 \probit,\probit,probit link function
 \probst,\probst,probs operator label
 \probt,\probt,prob operator label
+\procidx,\procidx,"index set of a stochastic process, such as a set of times or locations (prints a calligraphic K)"
 \prodin,\prodin,product over i from 1 to n
 \prodinf,\prodinf{a},product over i from 1 to n of the argument (·)
 \prodto,\prodto{a}{b},product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})

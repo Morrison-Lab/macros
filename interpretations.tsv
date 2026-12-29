@@ -1393,6 +1393,7 @@ name	interpretation
 \fnRvar	a random variable computed as a function of other random variables (prints Y)
 \fnrvar	a value of the random variable \fnRvar (prints y)
 \tupset	a set of tuples of values of several random variables (prints C)
+\procidx	index set of a stochastic process, such as a set of times or locations (prints a calligraphic K)
 \masspt	the location of a point mass, the one value that has positive probability (prints c)
 \Stdgauss	a random variable with the standard Gaussian distribution N(0, 1) (prints Z)
 \stdgauss	a value of a standard Gaussian random variable (prints z)
