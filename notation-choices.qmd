@@ -482,6 +482,23 @@ and its difference from the baseline log-hazard is $\conddiffloghaz{t}{\vx}$, wi
 We use these macros instead of typing the bar,
 as we do for a [conditional probability](#sec-probability-notation).
 Some sources separate the covariates with a semicolon or a comma instead of a bar.
+The [survival function](https://morrison-lab.github.io/pds/survival-hazard.html#def-surv-fn) for that person is $\condsurvf{t}{\vx}$, with `\condsurvf{t}{\vx}`.
+Its name keeps the final `f` because `\condsurv` already prints $\condsurv$,
+the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of living past a time for someone alive just before it.
+
+A function for a person whose covariates are all 0 gets the subscript 0 and the word "baseline":
+
+-   the baseline hazard $\basehazf{t}$, with `\basehazf{t}`,
+-   the baseline log-hazard $\baseloghazf{t}$, with `\baseloghazf{t}`,
+-   the baseline cumulative hazard $\basecuhazf{t}$, with `\basecuhazf{t}`,
+-   the baseline survival function $\basesurvf{t}$, with `\basesurvf{t}`.
+
+Without the final `f`, each macro prints the symbol alone, as in $\basehaz$.
+The [estimated](https://morrison-lab.github.io/sds/estimation.html#def-estimate) baseline cumulative hazard is $\ebasecuhazf{t}$, with `\ebasecuhazf{t}`.
+We use these macros instead of typing `\haz_0`,
+so that a change to the baseline symbol is made in one place.
+Klein and Moeschberger write the baseline hazard as $h_0(t)$ [@klein2003survival, p. 244]
+and its estimated cumulative form as $\est{H}_0(t)$ [@klein2003survival, p. 258], so readers meet the same subscript there.
 
 Sources use both pairs of letters.
 Wikipedia's article on [survival analysis](https://en.wikipedia.org/wiki/Survival_analysis) introduces the hazard function as $h$,
