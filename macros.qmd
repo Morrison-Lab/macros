@@ -1812,6 +1812,9 @@
 \providecommand{\groupsize}[1]{{\nobs_{#1}}}
 \def\grouppred{u}
 \providecommand{\grouppredof}[1]{\grouppred_{#1}}
+\def\raneff{b}
+\providecommand{\raneffof}[1]{\raneff_{#1}}
+\def\varbetween{{\sdbetween^{2}}}
 \def\cella{a}
 \providecommand{\cellaof}[1]{{\cella_{#1}}}
 \def\cellb{b}
