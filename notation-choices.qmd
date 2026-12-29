@@ -930,6 +930,18 @@ It gets its own letter rather than another column of the predictors $\predvar$,
 because its subscript names a group, not an observation.
 A page that indexes groups by $j$ writes $\grouppredof{j}$.
 
+In a random-intercept model, the random effect of group $\groupidx$ is $\raneffof{\groupidx}$, from `\raneffof`:
+the amount by which that group's intercept term differs from the overall intercept term.
+The random effects have the [standard deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-sd) $\sdbetween$, from `\sdbetween`,
+and the [variance](https://morrison-lab.github.io/pds/variance-covariance.html#def-variance) $\varbetween$, from `\varbetween`.
+The standard deviation stays $\tau$, as `\sdbetween` already printed,
+so the macro names the same quantity on every page that used it.
+The random effect gets the letter $\raneff$, from `\raneff`,
+because $\alpha$ already names a significance level and a learning rate here,
+and $\grouppred$ names a group-level predictor.
+A page that denoted the standard deviation by $\sigma_\alpha$ and the random effect by $\alpha_j$
+now uses $\sdbetween$ and $\raneffof{j}$.
+
 Other sources use other symbols:
 
 - Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 14.1] denotes the number of values of the outcome by $k$.
