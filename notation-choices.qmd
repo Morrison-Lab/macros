@@ -2109,8 +2109,10 @@ A negative control outcome is $\Ncout$, with `\Ncout`,
 a negative control exposure is $\Ncexp$, with `\Ncexp`,
 and an unmeasured confounder is $\Unmconf$, with `\Unmconf`.
 
-A measured [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) that a causal comparison adjusts for is $\Adjcov$, with `\Adjcov`, and a value of it is $\adjcov$, with `\adjcov`.
-Several of them form the vector $\vAdjcov$, with `\vAdjcov`, with the value $\vadjcov$, with `\vadjcov`,
+A measured [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) that a causal comparison adjusts for is $\Adjcov$, with `\Adjcov`.
+A value of it is $\adjcov$, with `\adjcov`.
+Several of them form the vector $\vAdjcov$, with `\vAdjcov`,
+whose value is $\vadjcov$, with `\vadjcov`,
 as in the propensity score $\condPr{\Trtvar = 1}{\vAdjcov = \vadjcov}$.
 The letter matches the covariate history $\covhist{\tidx}$.
 That history follows Hernán and Robins (see the [histories](#sec-histories) section).
