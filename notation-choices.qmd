@@ -262,6 +262,12 @@ so the set of features that $\classrule$ assigns to that class is $\setbuild{\vx
 The macro keeps the class label apart from other uses of the letter $k$,
 such as the number of cross-validation folds, $\nfolds$.
 
+A rule fitted to data is $\eclassrule$, from `\eclassrule`.
+The Bayes classifier, the rule with the smallest risk under 0-1 loss, is $\bayesrule$, from `\bayesrule`.
+The hat and the star mark them as they mark $\epredfn$ and $\bestpredfn$:
+the hat marks a fitted rule,
+and the star marks the best of all rules (macros#528).
+
 Other sources use other letters.
 Hastie, Tibshirani and Friedman write the class as $G$,
 and the class a rule predicts at $x$ as $\hat{G}(x)$ [@hastie2009esl, Section 2.4, Equations 2.21 to 2.23].
@@ -1834,6 +1840,20 @@ We do not make them aliases of `\truemean`, and we do not define a `\popmeanf` a
 In the source, `\mean`, `\popmean` and `\pmean` name the population mean of a variable.
 The names `\truemean` and `\truemeanf` name the true mean function.
 Each name then says which of the two a formula means, even though all of them print $\mu$.
+
+The target function `\targetfn` is an alias of `\truemean`, kept so that older pages still build (macros#528).
+Under squared-error loss the best prediction function is the true mean function, so the two names print one symbol.
+Under another loss the target is a different function, so a page that uses another loss names its target in words.
+
+## The true distribution and the true score {#sec-true-distribution}
+
+The distribution that generated the data is $\truedist$, from `\truedist`.
+It is the member $\distmem$ of a distribution model with the subscript 0 for "true" (macros#528).
+We chose the subscript 0 over a star, because a star on $\bestmod$ marks the best member of a family.
+The older macro `\popdist` prints $\popdist$ with no subscript, and the lds notes still use it.
+
+The score function that the fitted score $\decfn$ estimates is $\truescore$, from `\truescore`,
+so a page can say that $\decfn$ estimates $\truescore$.
 
 ## The logistic function {#sec-logistic-function-symbol}
 

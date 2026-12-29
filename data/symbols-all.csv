@@ -66,6 +66,8 @@ macros,symbol,interpretation
 \basemeasuref,\basemeasuref{a},base measure of an exponential family at its argument (same as \rfacf; prints h(#1))
 \basesurv,\basesurv,baseline survival function: the survival function when every covariate is 0 (prints \surv with subscript 0)
 \basesurvf,\basesurvf{a},"baseline survival function applied to a time, \basesurvf{t}"
+\bayesrule,\bayesrule,Bayes classifier: the classification rule with the smallest risk under 0-1 loss (prints c^*)
+\bayesrulef,\bayesrulef{a},Bayes classifier applied to an argument: the class it predicts (prints \bayesrule(·))
 \bbC,\bbC,blackboard bold C (complex numbers)
 \bbQ,\bbQ,blackboard bold Q (rational numbers)
 \bbR \reals,\bbR,blackboard bold R (real numbers); or real numbers ℝ
@@ -474,6 +476,8 @@ macros,symbol,interpretation
 \eclassprior,\eclassprior,estimated class prior π̂ (prints \est{\classprior}); write \eclassprior_k for the prior of class k
 \eclassprob,\eclassprob{a},estimated posterior class probability for the class given as the argument (prints \est{p} with the class as subscript)
 \eclassprobf,\eclassprobf{a}{b},estimated posterior probability of class #1 at the input #2 (prints \eclassprob{#1}\paren{#2})
+\eclassrule,\eclassrule,estimated classification rule: the rule fitted to the data (prints \est{\classrule})
+\eclassrulef,\eclassrulef{a},estimated classification rule applied to an argument: the class the fitted rule predicts (prints \eclassrule(·))
 \eCMRD,\eCMRD,estimated causal marginal risk difference (prints \Est{\CMRD})
 \eCMRR,\eCMRR,estimated causal marginal risk ratio (prints \Est{\CMRR})
 \ecoef,\ecoef{a},estimated regression coefficient for covariate (β̂_x)
@@ -1041,7 +1045,7 @@ macros,symbol,interpretation
 \llikf,\llikf{a},log-likelihood function ℓ(·)
 \lnf,\lnf{a},"natural log function applied to its argument, ln(·)"
 \logf,\logf{a},log{·} function applied to argument
-\loghaz \lincomp \logodds \lograte \natparam \dobrushin,\loghaz,"log-hazard symbol η; or linear combination symbol η; or log-odds symbol η; or log-rate symbol η; or natural parameter of an exponential family (prints \eta); or contraction coefficient of a channel, also called the Dobrushin coefficient, without its argument (prints \eta)"
+\loghaz \lincomp \logodds \lograte \natparam \dobrushin \truescore,\loghaz,"log-hazard symbol η; or linear combination symbol η; or log-odds symbol η; or log-rate symbol η; or natural parameter of an exponential family (prints \eta); or contraction coefficient of a channel, also called the Dobrushin coefficient, without its argument (prints \eta); or true score, or decision, function: the function that the fitted score \decfn estimates (prints η)"
 \logit,\logit,logit function
 \logitf,\logitf{a},logit applied to argument
 \logoddsf,\logoddsf{a},log-odds function η(·)
@@ -1060,7 +1064,7 @@ macros,symbol,interpretation
 \lpnorm \obsloss,\lpnorm{a},"name of an ℓ_p norm or penalty, such as ℓ_1 or ℓ_2 (argument: p); or loss on one observation, ℓ_i (argument: the observation index)"
 \lrstat \rvrate \Eigvals \penaltygrid,\lrstat,a likelihood-ratio test statistic (prints \Lambda); or a random event rate (prints \Lambda); or a diagonal matrix of eigenvalues (prints \Lambda); or a grid of candidate penalty values (prints \Lambda)
 \lssol,\lssol,least squares solution of a system of linear equations: the vector \vx that brings \genmat\vx closest to \linrhs (prints \hat{\vx})
-\m \gm \mean \pmean \eigvalb \measure \popmean \targetfn \truemean \strongconv \truemeanfn \coordfactor,\m,"Greek letter mu / population mean (μ); or population mean symbol μ; or an eigenvalue of a second matrix, beside \eigval for the first (prints \mu); or a measure (prints \mu); or target function \mu: the true relationship between inputs and outcomes; or true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn; or a strong-convexity constant (prints \mu); or the per-coordinate contraction factor of gradient descent (prints \mu)"
+\m \gm \mean \pmean \eigvalb \measure \popmean \targetfn \truemean \strongconv \truemeanfn \coordfactor,\m,"Greek letter mu / population mean (μ); or population mean symbol μ; or an eigenvalue of a second matrix, beside \eigval for the first (prints \mu); or a measure (prints \mu); or true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn; or a strong-convexity constant (prints \mu); or the per-coordinate contraction factor of gradient descent (prints \mu)"
 \M \Mu \gM \Msg \impset \nmodels,\M,"message that one person computes from their own observation, as a random variable (prints M); or a set written by an implicit description, when it is compared with another description (prints M); or number M of models (classifiers) in a model family"
 \maelr,\maelr{a},mean absolute error function MAE(·)
 \magenta,\magenta{a},typeset argument in magenta
@@ -1516,11 +1520,13 @@ macros,symbol,interpretation
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
 \trtvalfullhist,\trtvalfullhist,a treatment-history value through the end of follow-up (prints \bar{a})
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)
+\truedist,\truedist,true distribution: the member of a distribution model that generated the data (prints \distmem_{0}; see notation-choices #sec-true-distribution)
 \truemeanf,\truemeanf{a},"true mean function applied to its argument, \mu(·); replaces the deprecated \truemeanfnf"
 \truemeanfnf,\truemeanfnf{a},"true mean function applied to its argument, \mu(·); deprecated, use \truemeanf"
 \truemeansubf,\truemeansubf{a}{b},"true mean function with the subscript given as the first argument, applied to the second argument; with the subscript \Outvar \given \Predvar it is the conditional population mean \condE{\Outvar}{\Predvar = x}"
 \truenulls,\truenulls,index set I_0 of the true null hypotheses
 \truepmff,\truepmff{a},the true probability mass function of an outcome at one value (prints p(k))
+\truescoref,\truescoref{a},true score function applied to an argument (prints \truescore(·))
 \truthindf,\truthindf{a},"prints \truthind\paren{...}, the truth indicator of its condition; deprecated, use \indicp"
 \TSS,\TSS,"total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean"
 \tupset \concordance \clusterassign,\tupset,"a set of tuples of values of several random variables (prints C); or concordance probability (C-statistic) of a risk score: the probability that it ranks a random case above a random non-case, with ties counted as one half (prints C); or cluster-assignment function (the encoder) of a clustering method such as k-means, C"
