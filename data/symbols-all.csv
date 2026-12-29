@@ -57,7 +57,15 @@ macros,symbol,interpretation
 \ba,\ba a\ea,begin aligned math environment
 \balacc,\balacc,"balanced accuracy of a binary classifier, the mean of its true positive and true negative rates (prints BA, upright)"
 \ball,\ball{a}{b},"open ball, the points whose distance from a center is less than a radius (arguments: center, radius; prints B_r(x))"
+\basecuhaz,\basecuhaz,baseline cumulative hazard function: the cumulative hazard function when every covariate is 0 (prints \cuhaz with subscript 0)
+\basecuhazf,\basecuhazf{a},"baseline cumulative hazard function applied to a time, \basecuhazf{t}"
+\basehaz,\basehaz,baseline hazard function: the hazard function when every covariate is 0 (prints \haz with subscript 0)
+\basehazf,\basehazf{a},"baseline hazard function applied to a time, \basehazf{t}"
+\baseloghaz,\baseloghaz,baseline log-hazard function: the log-hazard function when every covariate is 0 (prints \loghaz with subscript 0)
+\baseloghazf,\baseloghazf{a},"baseline log-hazard function applied to a time, \baseloghazf{t}"
 \basemeasuref,\basemeasuref{a},base measure of an exponential family at its argument (same as \rfacf; prints h(#1))
+\basesurv,\basesurv,baseline survival function: the survival function when every covariate is 0 (prints \surv with subscript 0)
+\basesurvf,\basesurvf{a},"baseline survival function applied to a time, \basesurvf{t}"
 \bbC,\bbC,blackboard bold C (complex numbers)
 \bbQ,\bbQ,blackboard bold Q (rational numbers)
 \bbR \reals,\bbR,blackboard bold R (real numbers); or real numbers ℝ
@@ -280,6 +288,7 @@ macros,symbol,interpretation
 \condpmf,\condpmf{a}{b},"conditional probability mass function (prints \pmf of A given B), \condpmf{A}{B}"
 \condpopriskf,\condpopriskf{a}{b},"conditional (pointwise) risk of a model at an input, R(f | x): the expected loss given the input; its average over the input is the population risk"
 \condPr,\condPr{a}{b},"conditional probability Pr(A | B), \condPr{A}{B}"
+\condsurvf,\condsurvf{a}{b},"conditional survival function: the probability of surviving past the time in the first argument given the covariates in the second, \condsurvf{t}{\vx} (prints \surv of A given B)"
 \condVar,\condVar{a}{b},"conditional variance Var(A | B), \condVar{A}{B}"
 \cons,\cons,"function that builds a list from its first element and the list of the rest, prints cons in upright type"
 \consf,\consf{a}{b},"list whose first element is x and whose rest is the list L, prints \cons\paren{x, L}"
@@ -455,6 +464,8 @@ macros,symbol,interpretation
 \eb,\eb,estimated beta coefficient β̂
 \Ebar,\Ebar,expectation operator with bar
 \Ebarf,\Ebarf{a},expectation with bar applied to subscript
+\ebasecuhaz,\ebasecuhaz,estimated baseline cumulative hazard function (prints \ecuhaz with subscript 0)
+\ebasecuhazf,\ebasecuhazf{a},"estimated baseline cumulative hazard function applied to a time, \ebasecuhazf{t}"
 \eBias,\eBias{a},estimated bias applied to argument (composable \Est form)
 \ebias,\ebias{a},estimated bias applied to argument (lowercase alias)
 \eBiast,\eBiast,estimated bias operator (composable \Est form)

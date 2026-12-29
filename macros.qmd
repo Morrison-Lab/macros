@@ -820,6 +820,14 @@
 \def\diffloghaz{\diff \loghaz}
 \def\cuhaz{{\distop{H}}}
 \def\cumhaz{\cuhaz}
+\def\basehaz{{\haz_0}}
+\providecommand{\basehazf}[1]{{\basehaz\paren{#1}}}
+\def\baseloghaz{{\loghaz_0}}
+\providecommand{\baseloghazf}[1]{{\baseloghaz\paren{#1}}}
+\def\basecuhaz{{\cuhaz_0}}
+\providecommand{\basecuhazf}[1]{{\basecuhaz\paren{#1}}}
+\def\basesurv{{\surv_0}}
+\providecommand{\basesurvf}[1]{{\basesurv\paren{#1}}}
 \def\cuhazratio{\ratio_{\cuhaz}}
 \def\rcuhaz{\cuhazratio}
 \def\cuhazr{\cuhazratio}
@@ -1372,6 +1380,8 @@
 \def\ehaz{\est{\haz}}
 \def\ecuhaz{\est{\cuhaz}}
 \def\ecumhaz{\ecuhaz}
+\def\ebasecuhaz{{\ecuhaz_0}}
+\providecommand{\ebasecuhazf}[1]{{\ebasecuhaz\paren{#1}}}
 \def\ekoppa{\est{\koppa}}
 \def\eKoppa{\est{\Koppa}}
 \def\eqoppa{\ekoppa}
@@ -2012,6 +2022,7 @@
 \providecommand{\condcuhaz}[2]{{\cuhaz\paren{#1 \given #2}}}
 \providecommand{\condloghaz}[2]{{\loghaz\paren{#1 \given #2}}}
 \providecommand{\conddiffloghaz}[2]{{\diffloghaz\paren{#1 \given #2}}}
+\providecommand{\condsurvf}[2]{{\survf{#1 \given #2}}}
 \def\generr{\operatorname{Err}}
 \providecommand{\expgenerr}[2]{{\generr^{#1}\paren{#2}}}
 \providecommand{\cvest}[1]{\Est{\generr}_{\text{CV}(#1)}}
