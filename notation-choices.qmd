@@ -921,6 +921,15 @@ Group $\groupidx$, from `\groupidx`, has $\groupsize{\groupidx}$ observations, f
 which is the sample size $\nobs$ with the group as its subscript.
 A group in a fairness definition is $\groupvar$ instead (see [Groups in fairness definitions](#sec-fairness-groups)).
 
+In a multilevel model, a group-level predictor is a [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) that takes one value per group,
+such as a county's soil uranium level when the observations are houses.
+We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) it by $\grouppred$, from `\grouppred`,
+and its value in group $\groupidx$ by $\grouppredof{\groupidx}$, from `\grouppredof`.
+Every observation in the group shares that value.
+It gets its own letter rather than another column of the predictors $\predvar$,
+because its subscript names a group, not an observation.
+A page that indexes groups by $j$ writes $\grouppredof{j}$.
+
 Other sources use other symbols:
 
 - Duchi's *Information Theory, Learning, and Statistics* [@duchi2026information, section 14.1] denotes the number of values of the outcome by $k$.
