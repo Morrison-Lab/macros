@@ -1511,6 +1511,7 @@
 \def\fnRvar{Y}
 \def\fnrvar{y}
 \def\tupset{C}
+\def\procidx{\mathcal{K}}
 \def\masspt{c}
 \def\Stdgauss{Z}
 \def\stdgauss{z}
