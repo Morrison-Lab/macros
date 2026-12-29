@@ -1675,7 +1675,10 @@ name	interpretation
 \nreps	number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model)
 \nevents	number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k
 \popdist	population distribution P that the data are drawn from
-\targetfn	target function \mu: the true relationship between inputs and outcomes
+\truedist	true distribution: the member of a distribution model that generated the data (prints \distmem_{0}; see notation-choices #sec-true-distribution)
+\truescore	true score, or decision, function: the function that the fitted score \decfn estimates (prints η)
+\truescoref	true score function applied to an argument (prints \truescore(·))
+\targetfn	target function: the true relationship between inputs and outcomes; an alias of \truemean, kept so older pages still build (prints \truemean; see notation-choices #sec-true-mean-function)
 \truemeanfn	true mean function \mu: the population mean of the outcome given the inputs; deprecated, use \truemean
 \truemean	true mean function \mu: the population mean of the outcome given the inputs; replaces the deprecated \truemeanfn
 \dataset	data set: the whole collection of labelled observations that the training, validation and test sets are subsets of (prints a calligraphic D)
@@ -1944,6 +1947,10 @@ name	interpretation
 \econcordance	estimated concordance probability (C-index), such as the fraction of comparable pairs that a risk score orders correctly (prints \est{\concordance})
 \classrule	a classification rule, which maps features to a class (prints c)
 \classrulef	classification rule applied to an argument: the predicted class (prints c(·))
+\eclassrule	estimated classification rule: the rule fitted to the data (prints \est{\classrule})
+\eclassrulef	estimated classification rule applied to an argument: the class the fitted rule predicts (prints \eclassrule(·))
+\bayesrule	Bayes classifier: the classification rule with the smallest risk under 0-1 loss (prints c^*)
+\bayesrulef	Bayes classifier applied to an argument: the class it predicts (prints \bayesrule(·))
 \classlabel	a class label: one of the values the outcome can take in a classification problem (prints k)
 \given	the conditioning bar "given" (prints |), for conditional expressions such as E[Y | X]
 \condE	conditional expected value E[A | B], \condE{A}{B}

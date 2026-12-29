@@ -218,7 +218,7 @@
 \def\nreps{m}
 \def\nevents{s}
 \def\popdist{P}
-\def\targetfn{\mu}
+\def\targetfn{\truemean}
 \providecommand{\targetfnf}[1]{{\targetfn\paren{#1}}}
 \def\truemeanfn{\mu}
 \providecommand{\truemeanfnf}[1]{{\truemeanfn\paren{#1}}}
@@ -1351,6 +1351,8 @@
 \providecommand{\eprobf}[1]{{\eprob\paren{#1}}}
 \def\decfn{\est{\logodds}}
 \providecommand{\decfnf}[1]{{\decfn\paren{#1}}}
+\def\truescore{\eta}
+\providecommand{\truescoref}[1]{{\truescore\paren{#1}}}
 \providecommand{\ePr}[1]{{\mathop{\Est{\Pr}}\nolimits\paren{#1}}}
 \def\erisk{\eprob}
 \def\eprev{\eprob}
@@ -2008,6 +2010,10 @@
 \def\econcordance{\est{\concordance}}
 \def\classrule{c}
 \providecommand{\classrulef}[1]{{\classrule\paren{#1}}}
+\def\eclassrule{\est{\classrule}}
+\providecommand{\eclassrulef}[1]{{\eclassrule\paren{#1}}}
+\def\bayesrule{\classrule^*}
+\providecommand{\bayesrulef}[1]{{\bayesrule\paren{#1}}}
 \def\classlabel{k}
 \def\given{\mid}
 \providecommand{\condE}[2]{{\E{#1 \given #2}}}
@@ -2067,6 +2073,7 @@
 \providecommand{\distmemof}[1]{\distmem_{#1}}
 \def\edistmem{\est{\distmem}}
 \providecommand{\edistmemof}[1]{\edistmem_{#1}}
+\def\truedist{\distmem_{0}}
 \def\model{\mathcal{M}}
 \def\fitmodel{\emodmem}
 \providecommand{\meanfnof}[1]{\mean_{#1}}
