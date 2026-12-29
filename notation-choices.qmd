@@ -3144,6 +3144,17 @@ Where a new object is a special case of an existing one, its macro builds on tha
     It keeps the $L$ that most optimization texts use, such as @boyd2004convex [Section 5.1.1],
     and its own macro separates it from the loss function `\loss`, which prints the same letter.
     @hastie2009esl [Section 12.2.1] write $L_P$ for it, to pair it with the dual $L_D$.
+-   The linear equality constraints of an optimization problem are $\ccprod{\constrmat}{\vx} = \linrhs$.
+    Their coefficient matrix $\constrmat$ comes from `\constrmat`,
+    and the number of constraints is $\nconstr$, from `\nconstr`.
+    The constraints form a system of linear equations,
+    so their right-hand side is $\linrhs$, from `\linrhs`, as in any other such system.
+    With $\vx \in \reals^{\coorddim}$, the matrix $\constrmat$ is $\coorddim \times \nconstr$,
+    so each of its columns holds the coefficients of one constraint.
+    The gradient of the Lagrangian then contains $\constrmat \vlagmult$, with no transpose.
+    @boyd2004convex [Section 10.1] instead write $\constrmat \vx = \linrhs$, with one constraint per row.
+    The matrix prints the usual bold $A$,
+    and its name separates it from a generic matrix, `\genmat`, which prints the same letter.
 -   The decision variable of a one-variable optimization problem, the number chosen to minimize or maximize the objective, is $\decvar$, from `\decvar`.
     It prints $x$, as calculus and optimization texts do,
     and its own macro separates it from an observed predictor value, `\predvar`, which prints the same letter.
