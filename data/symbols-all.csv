@@ -606,6 +606,7 @@ macros,symbol,interpretation
 \erorof,\erorof{a},estimated odds ratio within the stratum given as the argument (prints \est{\ror}_g)
 \eRR,\eRR,estimated risk ratio RR̂ (via \Est)
 \errcov \universe \negentropy \samplespace,\errcov,the covariance matrix of observation errors (prints \Omega); or a universal set (prints \Omega); or convex function that generates a proper loss: minus the entropy of the loss (prints \Omega); or a sample space (prints \Omega)
+\eRRD,\eRRD,estimated relative risk difference (prints \Est{\RRD})
 \errsym,\errsym,"the error symbol, double-struck lowercase e 𝕖, for an error: an estimate or prediction minus its estimand (\esterr, \erf, \prederrf); distinct from the noise \Noise, which prints ε, and from Euler's number \euler (the PDF needs bbm, see macros-pdf-header.tex)"
 \ersurv \esurvr \esurvratio,\ersurv,"estimated survival ratio ϙ̂_S (\eratio subscripted by \surv, so the hat covers only the main symbol)"
 \ersurvf \esurvrf,\ersurvf{a},estimated survival ratio function (alias for \esurvratiof)
@@ -1284,6 +1285,7 @@ macros,symbol,interpretation
 \Ratiof,\Ratiof{a},capital ratio function Ϙ(·)
 \ratiof,\ratiof{a},generic ratio function ϙ(·)
 \RD,\RD,risk difference label RD
+\RDf,\RDf{a},"risk difference of the probabilities in the argument, the first minus the second: RD(·) (prints \RD\paren{·})"
 \red,\red{a},typeset argument in red
 \regbetasum,\regbetasum,expanded regression sum β₁x₁+⋯+βₚxₚ
 \Regcoef \ballsym \brierscore \infobudget,\Regcoef,"uppercase regression coefficient symbol B (italic, because a coefficient is a variable); or open ball symbol B; or the Brier score, without its arguments (prints B); or upper bound on the information that one message has about its observation (prints B)"
@@ -1314,6 +1316,8 @@ macros,symbol,interpretation
 \rotmat \eigvecmatb,\rotmat,"a rotation matrix (prints bold R); or an orthogonal matrix whose columns are eigenvectors of a second matrix, beside \eigvecmat for the first (prints bold R)"
 \rowcov \svdleft,\rowcov,"the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U); or the left orthogonal matrix of a singular value decomposition; its columns are the left singular vectors (prints bold U)"
 \RR,\RR,risk ratio label RR
+\RRD,\RRD,relative risk difference label RRD: a risk difference divided by the risk it is compared with
+\RRDf,\RRDf{a},"relative risk difference of the probabilities in the argument, compared with the second: RRD(·) (prints \RRD\paren{·})"
 \RSS,\RSS,"residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model"
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
 \rsurvf \survrf,\rsurvf{a},survival ratio function (alias for \survratiof)

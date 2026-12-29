@@ -732,6 +732,9 @@
 \def\odds{\omega}
 \def\OR{\operatorname{OR}}
 \def\RD{\operatorname{RD}}
+\providecommand{\RDf}[1]{{\RD\paren{#1}}}
+\def\RRD{\operatorname{RRD}}
+\providecommand{\RRDf}[1]{{\RRD\paren{#1}}}
 \def\RR{\operatorname{RR}}
 \def\OMRD{\operatorname{OMRD}}
 \def\OMRR{\operatorname{OMRR}}
@@ -1399,6 +1402,7 @@
 \def\erriskf{\eriskratiof}
 \def\eriskrf{\eriskratiof}
 \def\eRD{\Est{\RD}}
+\def\eRRD{\Est{\RRD}}
 \def\eRR{\Est{\RR}}
 \def\eOMRD{\Est{\OMRD}}
 \def\eOMRR{\Est{\OMRR}}

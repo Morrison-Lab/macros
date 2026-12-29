@@ -622,6 +622,9 @@ name	interpretation
 \odds	odds symbol ω
 \OR	odds ratio label OR
 \RD	risk difference label RD
+\RDf	risk difference of the probabilities in the argument, the first minus the second: RD(·) (prints \RD\paren{·})
+\RRD	relative risk difference label RRD: a risk difference divided by the risk it is compared with
+\RRDf	relative risk difference of the probabilities in the argument, compared with the second: RRD(·) (prints \RRD\paren{·})
 \RR	risk ratio label RR
 \OMRD	observed marginal risk difference label OMRD
 \OMRR	observed marginal risk ratio label OMRR
@@ -997,6 +1000,7 @@ name	interpretation
 \erriskf	estimated risk ratio function (alias for \eriskratiof)
 \eriskrf	estimated risk ratio function (alias for \eriskratiof)
 \eRD	estimated risk difference RD̂ (via \Est)
+\eRRD	estimated relative risk difference (prints \Est{\RRD})
 \eRR	estimated risk ratio RR̂ (via \Est)
 \eOMRD	estimated observed marginal risk difference (prints \Est{\OMRD})
 \eOMRR	estimated observed marginal risk ratio (prints \Est{\OMRR})
