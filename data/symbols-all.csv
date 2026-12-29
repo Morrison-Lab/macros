@@ -1027,6 +1027,8 @@ macros,symbol,interpretation
 \logoddsf,\logoddsf{a},log-odds function η(·)
 \logoddst,\logoddst,log-odds text label
 \logpartitionf,\logpartitionf{a},log-partition function of an exponential family at its argument (prints A(#1))
+\logsumexp,\logsumexp,"log-sum-exp function symbol, the logarithm of the sum of the exponentials of the entries (prints LSE)"
+\logsumexpf,\logsumexpf{a},log-sum-exp applied to a vector of scores (prints LSE(·))
 \logt,\logt,log operator symbol
 \lossentropy,\lossentropy,"entropy of a loss function, without its argument: the least expected loss of a forecast (prints H_L, blackboard bold)"
 \lossentropyf,\lossentropyf{a},"entropy of a loss function at a mass function: the least expected loss of a forecast when the outcome has that mass function (prints H_L(p), blackboard bold)"

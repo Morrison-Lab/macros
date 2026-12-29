@@ -1804,6 +1804,24 @@ Some texts write $\sigma(\vecf{z})$, which collides with the standard deviation 
 Others write "softargmax", the more accurate name, since the function is a smooth version of the indicator of the largest entry rather than of the maximum.
 We keep "softmax", the name readers meet in software and most deep learning texts.
 
+## The log-sum-exp function {#sec-log-sum-exp-symbol}
+
+The log-sum-exp function maps a vector of scores $\vecf{z}$ to the number $\log \sum_k \e{z_k}$.
+Our convention is to print it as the upright name $\logsumexpf{\vecf{z}}$,
+with `\logsumexp` for the bare name and `\logsumexpf` for the name applied to an argument in parentheses.
+It is upright,
+because a named function is upright (ISO 80000-2).
+The macro has the name that software uses, as in PyTorch's `torch.logsumexp`.
+
+Boyd and Vandenberghe call the function "log-sum-exp",
+and give its formula instead of a symbol [@boyd2004convex, Section 3.1.5].
+We did not print the full name "logsumexp".
+The function can appear several times in one line of a derivation,
+where a short name is easier to read.
+The letters LSE can also stand for a least-squares estimator,
+so a page says what $\logsumexp$ is where it first uses it.
+We print an estimator with a hat instead of naming its method.
+
 ## Queries, keys and values {#sec-attention-qkv-symbols}
 
 In attention, a query vector is scored against key vectors,

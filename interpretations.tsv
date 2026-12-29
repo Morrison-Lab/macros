@@ -304,6 +304,8 @@ name	interpretation
 \reluf	rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))
 \softmax	softmax function symbol, exponentials normalized to sum to 1 (prints softmax)
 \softmaxf	softmax applied to a vector of scores (prints softmax(·))
+\logsumexp	log-sum-exp function symbol, the logarithm of the sum of the exponentials of the entries (prints LSE)
+\logsumexpf	log-sum-exp applied to a vector of scores (prints LSE(·))
 \posenc	positional encoding symbol (prints PE)
 \posencf	positional encoding of a position (prints PE(·))
 \attention	scaled dot-product attention symbol (prints Attention)
