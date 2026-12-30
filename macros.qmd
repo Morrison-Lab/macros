@@ -1829,6 +1829,7 @@
 \def\ngroups{G}
 \def\groupidx{g}
 \providecommand{\groupsize}[1]{{\nobs_{#1}}}
+\providecommand{\relfreq}[1]{{f_{#1}}}
 \def\grouppred{u}
 \providecommand{\grouppredof}[1]{\grouppred_{#1}}
 \def\raneff{b}
