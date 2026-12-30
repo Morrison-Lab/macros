@@ -1754,6 +1754,7 @@
 \def\Runvar{R}
 \def\runvar{r}
 \def\cutoff{c}
+\providecommand{\synwt}[1]{w_{#1}}
 \def\codealph{\Sigma}
 \def\srcalph{\mathcal{X}}
 \providecommand{\ffield}[1]{\mathbb{F}_{#1}}

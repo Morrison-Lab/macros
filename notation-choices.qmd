@@ -2145,6 +2145,22 @@ and a page can need both.
 The population risk $\poprisk$ prints the same italic letter as $\Runvar$.
 A page that needs both should say which is which.
 
+## Synthetic control weights {#sec-synthetic-control-weights}
+
+A synthetic control is a weighted average of places that an event did not reach.
+Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) by $\synwt{\iobs}$, with `\synwt{\iobs}`,
+the weight of comparison place $\iobs$.
+No weight is negative,
+and together they add up to 1.
+
+Abadie, Diamond, and Hainmueller use the same letter [@abadie2010synthetic, p. 495].
+They number the exposed place 1 and the comparison places from 2.
+We number the exposed place 0,
+so the comparison places run from 1 to $n$ and the sum over them is `\sumin`.
+
+The Mantel-Haenszel weight and the weights of experts print the same letter.
+A page that needs one of them beside $\synwt{\iobs}$ should say which is which.
+
 ## Inverse probability weights {#sec-ip-weights}
 
 Our convention is to write an inverse probability weight as $\ipw$, with `\ipw`,
