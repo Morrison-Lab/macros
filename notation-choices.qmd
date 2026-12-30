@@ -2083,6 +2083,26 @@ Our convention is to write the product of two vectors or matrices of the same sh
 The symbol is the usual one for the Hadamard product.
 Some sources write $\circ$ or $\otimes$ instead; we avoid $\otimes$, which also names the Kronecker product.
 
+## The selection indicator {#sec-selection-indicator}
+
+Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) by $\Selvar$, with `\Selvar`, the indicator that the analysis includes a unit:
+1 if it does, and 0 if it does not.
+For example, $\Selvar = 0$ for a person who never entered the study,
+or whom the analysis drops because they were lost to follow-up.
+A value of the indicator is $\selvar$, with `\selvar`.
+
+Hernán and Robins use both codings.
+A selection node $S$ of theirs is 1 for a person who is included [@hernan2020whatif, fig. 6.9],
+and their censoring indicator $C$ is 1 for a person who is left out [@hernan2020whatif, chap. 8].
+We keep the first, because a sum over the analyzed units is then a sum of terms multiplied by $\Selvar$,
+and because $C$ already denotes a [competing event](#sec-competing-events), as in $\compevent{\tidx}$.
+
+The [survival function](https://morrison-lab.github.io/pds/survival-hazard.html#def-surv-fn) $\surv$ prints in blackboard bold,
+so it differs from the italic $\Selvar$.
+Two other macros do print the same italic letter:
+`\Sumsym`, for a sum of random variables, and `\descset`, for a described set.
+A page that needs one of them beside $\Selvar$ should say which is which.
+
 ## Inverse probability weights {#sec-ip-weights}
 
 Our convention is to write an inverse probability weight as $\ipw$, with `\ipw`,
@@ -2102,29 +2122,15 @@ We drop the superscript because each of our pages weights for one exposure at a 
 
 A weight for selection does take a superscript:
 $\selipw$, with `\selipw`, and $\eselipw$, with `\eselipw`, for its estimate.
-It is one over the probability of being selected, given the exposure and the covariates,
-where $\Selvar$ is the [selection indicator](#sec-selection-indicator).
+For a unit with [selection indicator](#sec-selection-indicator) $\Selvar = 1$,
+it is one over the probability of being selected, given the exposure and the covariates.
+A unit with $\Selvar = 0$ has weight 0.
 One analysis can use both kinds of weight and multiply them,
 so the superscript tells them apart.
 A censoring weight is the same quantity,
 with "selected" meaning "still under follow-up".
 Hernán and Robins [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) it by $W^C$,
 where $C$ is 1 for a censored person.
-
-## The selection indicator {#sec-selection-indicator}
-
-Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) by $\Selvar$, with `\Selvar`, the indicator that the analysis includes a unit.
-It is 1 for a person whose outcome is known,
-and 0 for a person who was lost to follow-up or never entered the study.
-A value of it is $\selvar$, with `\selvar`.
-
-Hernán and Robins denote the reverse by $C$,
-which is 1 for a person who is left out [@hernan2020whatif, chap. 8].
-We code inclusion as 1 because the analysis conditions on it,
-as in $\condPr{\Outvar = 1}{\Predvar = \predvar, \Selvar = 1}$.
-The letter $C$ also already denotes a [competing event](#sec-competing-events), as in $\compevent{\tidx}$.
-The [survival function](https://morrison-lab.github.io/pds/survival-hazard.html#def-surv-fn) $\Sf{t}$ uses the same letter as the indicator,
-but it always takes a time as its argument, and $\Selvar$ never takes one.
 
 ## Treatment, covariate and censoring histories {#sec-histories}
 
