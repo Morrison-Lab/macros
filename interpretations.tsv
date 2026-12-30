@@ -1438,6 +1438,9 @@ name	interpretation
 \vfeatmap	a vector of feature-map outputs (hidden-unit features) (alias for \vdesign)
 \mdesign	a design matrix built from a feature map (prints bold D); the matrix form of \vdesign
 \design	a design matrix built from a feature map (prints bold D) (alias for \mdesign)
+\basisfn	a basis function: a function of the input vector whose value is one feature (prints \phi)
+\basisfnof	the basis function whose index is the argument (prints \phi with the index as subscript)
+\basisfnoff	the basis function whose index is the first argument, applied to the second argument (prints \phi with the index as subscript, then the input in parentheses)
 \vdesign	the design vector for one input: the feature-map outputs (prints \vecf{D}, with the vector mark and no bold)
 \normpdf	the standard normal density (prints \phi)
 \normcdf	the standard normal CDF (prints \Phi)
