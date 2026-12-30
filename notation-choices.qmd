@@ -1513,12 +1513,15 @@ The macro `\vfeatmap` still works and prints the same symbol as `\vdesign`, so e
 The standard Gaussian density is `\normpdf`, which prints $\normpdf$.
 The standard Gaussian distribution function is `\normcdf`, which prints $\normcdf$.
 
-A basis function is one of the functions that a feature map is built from: its value at an input is one feature.
-We write a basis function as $\basisfn$, from `\basisfn`.
-The function with index $j$ is $\basisfnof{j}$, from `\basisfnof`,
-and its value at the input vector $\vx$ is $\basisfnoff{j}{\vx}$, from `\basisfnoff`.
-We keep the letter $\phi$ for basis functions, as @bishop2006prml [Section 3.1.1] does.
-A basis function takes an input and usually has a subscript, which tells it apart from the Gaussian density.
+A basis function is one of the functions that a feature map is built from:
+its value at an input is one feature.
+We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) a basis function by $\basisfn$, from `\basisfn`.
+The function with index $j$ is $\basisfnof{j}$, from `\basisfnof`.
+Its value at the input vector $\vx$ is $\basisfnoff{j}{\vx}$, from `\basisfnoff`.
+We keep the letter $\phi$ for basis functions,
+as @bishop2006prml [Section 3.1] does.
+Here $\phi$ with a subscript is a basis function,
+and $\phi$ with no subscript is the Gaussian density.
 
 The deviance used to print $D$ as well, which collided with the design matrix.
 The deviance is twice the gap between the log-likelihood of the saturated model and that of the fitted model.
