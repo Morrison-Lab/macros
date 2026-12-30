@@ -1566,6 +1566,9 @@
 \def\vdesign{\vecf{D}}
 \def\featmap{D}
 \def\vfeatmap{\vdesign}
+\def\basisfn{\phi}
+\providecommand{\basisfnof}[1]{\basisfn_{#1}}
+\providecommand{\basisfnoff}[2]{{\basisfnof{#1}\paren{#2}}}
 \def\normpdf{\phi}
 \def\normcdf{\Phi}
 \def\backerr{\delta}

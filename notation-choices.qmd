@@ -1509,7 +1509,14 @@ We chose the letter $D$ because the design matrix involves no parameters, so it 
 Greek letters are for parameters.
 Earlier versions used $\phi$ for the feature map and the design vector; the design matrix was already $D$.
 The macro `\vfeatmap` still works and prints the same symbol as `\vdesign`, so existing pages keep rendering.
-The letters $\phi$ and $\Phi$ stay with the standard normal density and distribution function, `\normpdf` and `\normcdf`.
+The standard normal density and distribution function, `\normpdf` and `\normcdf`, print $\normpdf$ and $\normcdf$.
+
+A basis function is one of the functions that a feature map is built from: its value at an input is one feature.
+We write a basis function as $\basisfn$, from `\basisfn`.
+The function with index $j$ is $\basisfnof{j}$, from `\basisfnof`,
+and its value at the input vector $\vx$ is $\basisfnoff{j}{\vx}$, from `\basisfnoff`.
+We keep the letter $\phi$ for basis functions, as @bishop2006prml [Section 3.1.1] does.
+A basis function takes an input and usually has a subscript, which tells it apart from the normal density.
 
 The deviance used to print $D$ as well, which collided with the design matrix.
 The deviance is twice the gap between the log-likelihood of the saturated model and that of the fitted model.

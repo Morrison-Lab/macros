@@ -66,6 +66,8 @@ macros,symbol,interpretation
 \basemeasuref,\basemeasuref{a},base measure of an exponential family at its argument (same as \rfacf; prints h(#1))
 \basesurv,\basesurv,baseline survival function: the survival function when every covariate is 0 (prints \surv with subscript 0)
 \basesurvf,\basesurvf{a},"baseline survival function applied to a time, \basesurvf{t}"
+\basisfnof,\basisfnof{a},the basis function whose index is the argument (prints \phi with the index as subscript)
+\basisfnoff,\basisfnoff{a}{b},"the basis function whose index is the first argument, applied to the second argument (prints \phi with the index as subscript, then the input in parentheses)"
 \bayesrule,\bayesrule,Bayes classifier: the classification rule with the smallest risk under 0-1 loss (prints c^*)
 \bayesrulef,\bayesrulef{a},Bayes classifier applied to an argument: the class it predicts (prints \bayesrule(·))
 \bbC,\bbC,blackboard bold C (complex numbers)
@@ -1035,7 +1037,7 @@ macros,symbol,interpretation
 \likf \loglf \loglikf,\likf{a},log-likelihood function ℓ(·) (alias for \llikf)
 \likgaus,\likgaus,Gaussian likelihood expression
 \lime,\lime{a},typeset argument in lime green
-\linefn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
+\linefn \basisfn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or a basis function: a function of the input vector whose value is one feature (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
 \lingrad,\lingrad,"linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})"
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
 \link \sfac \augfn \genfn \fitproc \groupidx \linerestr,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or one of the functions that data augmentation applies to each input, a member of \augset (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g; or index of one of the groups that a sample is divided into (prints g); or the restriction of a function of several variables to a line, as a function of the line parameter \lineparam (prints g)"
