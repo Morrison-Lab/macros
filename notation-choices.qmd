@@ -2108,12 +2108,12 @@ One analysis can use both kinds of weight and multiply them,
 so the superscript tells them apart.
 A censoring weight is the same quantity,
 with "selected" meaning "still under follow-up".
-Hernán and Robins write $W^C$ for it,
-where $C$ is 1 for a censored person [@hernan2020whatif, chap. 12].
+Hernán and Robins [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) it by $W^C$,
+where $C$ is 1 for a censored person.
 
 ## The selection indicator {#sec-selection-indicator}
 
-Our convention is to denote by $\Selvar$, with `\Selvar`, the indicator that the analysis includes a unit.
+Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) by $\Selvar$, with `\Selvar`, the indicator that the analysis includes a unit.
 It is 1 for a person whose outcome is known,
 and 0 for a person who was lost to follow-up or never entered the study.
 A value of it is $\selvar$, with `\selvar`.
@@ -2123,7 +2123,7 @@ which is 1 for a person who is left out [@hernan2020whatif, chap. 8].
 We code inclusion as 1 because the analysis conditions on it,
 as in $\condPr{\Outvar = 1}{\Predvar = \predvar, \Selvar = 1}$.
 The letter $C$ also already denotes a [competing event](#sec-competing-events), as in $\compevent{\tidx}$.
-The survival function $\Sf{t}$ uses the same letter as the indicator,
+The [survival function](https://morrison-lab.github.io/pds/survival-hazard.html#def-surv-fn) $\Sf{t}$ uses the same letter as the indicator,
 but it always takes a time as its argument, and $\Selvar$ never takes one.
 
 ## Treatment, covariate and censoring histories {#sec-histories}
