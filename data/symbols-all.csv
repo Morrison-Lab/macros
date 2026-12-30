@@ -639,6 +639,7 @@ macros,symbol,interpretation
 \ESEf,\ESEf{a},expected squared error ESE(·) applied to argument (alias for \ESE)
 \eSEf,\eSEf{a},estimated standard error function (alias)
 \esef,\esef{a},estimated standard error (alias for \ese)
+\eselipw,\eselipw,an estimated inverse probability weight for selection (prints \eipw^{\Selvar})
 \esemp,\esemp,empirical survival function estimator Ŝ_emp
 \esempf,\esempf{a},empirical survival function estimator Ŝ_emp(·) applied to argument
 \ESEt,\ESEt,"expected squared error operator ESE, of a predicted value or a parameter estimate"
@@ -1371,6 +1372,9 @@ macros,symbol,interpretation
 \SEf,\SEf{a},standard error function (alias for \SE)
 \sef,\sef{a},standard error function (alias for \se)
 \selcand,\selcand,"candidate model that a model search selects (prints \hat{\icand}, the candidate model with a hat because the search estimates it from the data)"
+\selipw,\selipw,"an inverse probability weight for selection, or censoring weight: one over the probability of being selected given the exposure and the covariates (prints \ipw^{\Selvar})"
+\Selvar \Sumsym \descset,\Selvar,"selection indicator: 1 for a unit that the analysis includes and 0 for one that it leaves out, such as a person lost to follow-up, random variable (prints S); or symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)"
+\selvar \sumsym \nevents \rawpred \steplen \attnscore \colidxalt \blocktarget,\selvar,"selection indicator, a given value (prints s); or symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or real-valued prediction of a binary outcome, before it is turned into a probability or a class (prints s); or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s); or block size that a calculation asks for, before it is rounded to an integer \blocksize (prints s)"
 \sens,\sens,"sensitivity of a diagnostic test, the same quantity as \TPR (prints sens, upright)"
 \seq,\seq{a}{b},"sequence (colon range) from first to second argument, e.g. 1:n"
 \set,\set{a},set notation {·}
@@ -1469,8 +1473,6 @@ macros,symbol,interpretation
 \sumof,\sumof{a},sum of the elements of a vector of values (prints s_{#1})
 \sumover,\sumover{a},"sum over what the argument names: every value of a variable, given by its lowercase letter, or the values in a set (prints \sum_{l} for \sumover{l}, and \sum_{l \in A} for \sumover{l \in A})"
 \sumoverf,\sumoverf{a}{b},"sum over what the first argument names, as in \sumover, of the second argument (·)"
-\Sumsym \descset,\Sumsym,symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)
-\sumsym \nevents \rawpred \steplen \attnscore \colidxalt \blocktarget,\sumsym,"symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or real-valued prediction of a binary outcome, before it is turned into a probability or a class (prints s); or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s); or block size that a calculation asks for, before it is rounded to an integer \blocksize (prints s)"
 \sumto,\sumto{a}{b},sum over the first argument from 1 to the second
 \sumtof,\sumtof{a}{b}{c},sum over the first argument from 1 to the second of the third argument (·)
 \surprisal,\surprisal,surprisal symbol s

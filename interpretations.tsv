@@ -665,6 +665,8 @@ name	interpretation
 \sipw	a stabilized inverse probability weight: the marginal probability of the observed exposure times \ipw (prints \tilde{\ipw})
 \eipw	an estimated inverse probability weight (prints \est{\ipw})
 \esipw	an estimated stabilized inverse probability weight (prints \est{\sipw})
+\selipw	an inverse probability weight for selection, or censoring weight: one over the probability of being selected given the exposure and the covariates (prints \ipw^{\Selvar})
+\eselipw	an estimated inverse probability weight for selection (prints \eipw^{\Selvar})
 \probit	probit link function
 \oddsf	odds function odds{·}
 \doddsf	derivative of odds function odds′{·}
@@ -1610,6 +1612,8 @@ name	interpretation
 \adjcov	measured covariate that a causal comparison adjusts for, a given value (prints l)
 \vAdjcov	vector of the measured covariates that a causal comparison adjusts for, random vector (prints \vecf{L})
 \vadjcov	vector of the measured covariates that a causal comparison adjusts for, a given value (prints \vecf{l})
+\Selvar	selection indicator: 1 for a unit that the analysis includes and 0 for one that it leaves out, such as a person lost to follow-up, random variable (prints S)
+\selvar	selection indicator, a given value (prints s)
 \modelfam	model family (hypothesis class), M-script, the same symbol as \model: the set of prediction functions that training chooses from, such as regression functions, classifiers or score functions (prediction-function level; the distribution level is \distfam)
 \hyperplane	hyperplane: the set of points where an affine function is zero (prints \mathcal{H})
 \halfspacepos	positive open half-space of a hyperplane: the points where the affine function is positive (prints \hyperplane^{+})

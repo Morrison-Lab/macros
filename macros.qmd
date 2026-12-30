@@ -782,6 +782,8 @@
 \def\sipw{\tilde{\ipw}}
 \def\eipw{\est{\ipw}}
 \def\esipw{\est{\sipw}}
+\def\selipw{{\ipw^{\Selvar}}}
+\def\eselipw{{\eipw^{\Selvar}}}
 \def\probit{\operatorname{probit}}
 \providecommand{\oddsf}[1]{{\oddst\cb{#1}}}
 \providecommand{\doddsf}[1]{{{\oddst}'\cb{#1}}}
@@ -1743,6 +1745,8 @@
 \def\adjcov{l}
 \def\vAdjcov{\vecf{\Adjcov}}
 \def\vadjcov{\vecf{\adjcov}}
+\def\Selvar{S}
+\def\selvar{s}
 \def\codealph{\Sigma}
 \def\srcalph{\mathcal{X}}
 \providecommand{\ffield}[1]{\mathbb{F}_{#1}}
