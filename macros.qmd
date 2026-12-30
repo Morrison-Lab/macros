@@ -249,6 +249,7 @@
 \def\hidval{h}
 \providecommand{\hidvalof}[1]{\hidval_{#1}}
 \def\vhidval{\vecf{\hidval}}
+\def\nhidden{L}
 \def\droprate{\phi}
 \def\keepind{\delta}
 \providecommand{\keepindof}[1]{\keepind_{#1}}

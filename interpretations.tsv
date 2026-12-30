@@ -1639,6 +1639,7 @@ name	interpretation
 \hidval	value of a hidden unit in a neural network, h
 \hidvalof	value of the hidden unit given as the argument, h with the unit as subscript
 \vhidval	vector of hidden-unit values (or a recurrent network's hidden state), h̰
+\nhidden	number L of units in a hidden layer, which is the width of the layer
 \droprate	dropout rate: the probability that dropout zeroes a unit (prints \phi)
 \keepind	dropout keep indicator: 1 if dropout keeps a unit and 0 if it drops it (prints \delta)
 \keepindof	dropout keep indicator of the unit given as the argument, \delta with the unit as subscript

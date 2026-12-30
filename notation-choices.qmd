@@ -324,6 +324,15 @@ Each weight matrix is one computation from one row of units to the next, so coun
 This is a choice, not a requirement, and both names are in use.
 Check which one a source means before comparing the depths of two networks.
 
+We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the number of units in a hidden layer, which is the width of the layer,
+by $\nhidden$, from `\nhidden`.
+Here $\nhidden$ is a width, not the depth of the network.
+We chose a macro so that pages name the quantity, not the letter.
+
+Other sources differ.
+@james2023introduction [Section 10.1] writes the number of hidden units as $K$.
+Here $K$ is the number of classes, from `\nclasses`.
+
 ## Dropout's rate and keep indicator {#sec-dropout-symbols}
 
 Dropout zeroes each unit of a layer independently during training.
