@@ -1879,7 +1879,7 @@ Table&nbsp;1: Meanings of the letter delta, lowercase first, other than a differ
 </section>
 <section id="sec-training-symbols" class="level2">
 <h2 class="anchored" data-anchor-id="sec-training-symbols">Sums of squares, and counts and indices for training</h2>
-<p>We write the residual sum of squares as <span class="math inline">\(\RSS\)</span>, from the macro <code>\RSS</code>, the sum of squared errors as <span class="math inline">\(\SSE\)</span>, from the macro <code>\SSE</code>, and the total sum of squares as <span class="math inline">\(\TSS\)</span>, from the macro <code>\TSS</code>. The <span class="math inline">\(\SSE\)</span> and the <span class="math inline">\(\RSS\)</span> are the same quantity under two names. They are names of statistics, so they are upright, and a subscript marks a model, as in <span class="math inline">\(\RSS_0\)</span>. We avoid writing <code>\text{RSS}</code> in the source, because the macro keeps the spelling and the font the same on every page.</p>
+<p>We write the residual sum of squares as <span class="math inline">\(\RSS\)</span>, from the macro <code>\RSS</code>, the sum of squared errors as <span class="math inline">\(\SSE\)</span>, from the macro <code>\SSE</code>, and the total sum of squares as <span class="math inline">\(\TSS\)</span>, from the macro <code>\TSS</code>. The <span class="math inline">\(\SSE\)</span> and the <span class="math inline">\(\RSS\)</span> are the same quantity under two names. We write the explained sum of squares as <span class="math inline">\(\ESS\)</span>, from the macro <code>\ESS</code>. We avoid the abbreviation SSR, which has two meanings. Some sources use it for the regression sum of squares, another name of the <span class="math inline">\(\ESS\)</span> <span class="citation" data-cites="wikipedia_explained_sum_of_squares"><a href="#ref-wikipedia_explained_sum_of_squares" role="doc-biblioref">[37]</a></span>. Others use it for the sum of squared residuals, another name of the <span class="math inline">\(\RSS\)</span> <span class="citation" data-cites="wikipedia_residual_sum_of_squares"><a href="#ref-wikipedia_residual_sum_of_squares" role="doc-biblioref">[38]</a></span>. These four macros print names of statistics, so they are upright. A subscript marks a model, as in <span class="math inline">\(\RSS_0\)</span>. We avoid writing <code>\text{RSS}</code> in the source, because the macro keeps the spelling and the font the same on every page.</p>
 <p>The training symbols below name a role, so the macro names the role and the letter is our choice.</p>
 <ul>
 <li>The number of parameters in a neural network is <span class="math inline">\(\nnetparams\)</span>, from <code>\nnetparams</code>. We use a capital letter because it counts every weight and bias in the network, and it differs from the number of input variables <span class="math inline">\(\ninputvars\)</span>.</li>
@@ -2224,6 +2224,12 @@ Table&nbsp;2: The four counts of a two-by-two table
 </div>
 <div id="ref-sloczynski2022interpreting" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[36] </div><div class="csl-right-inline">T. Słoczyński, <span>“Interpreting <span>OLS</span> estimands when treatment effects are heterogeneous: Smaller groups get larger weights,”</span> <em>The Review of Economics and Statistics</em>, vol. 104, no. 3, pp. 501–509, 2022, doi: <a href="https://doi.org/10.1162/rest_a_00953">10.1162/rest_a_00953</a>.</div>
+</div>
+<div id="ref-wikipedia_explained_sum_of_squares" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[37] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Explained sum of squares — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Explained_sum_of_squares">https://en.wikipedia.org/wiki/Explained_sum_of_squares</a></div>
+</div>
+<div id="ref-wikipedia_residual_sum_of_squares" class="csl-entry" role="listitem">
+<div class="csl-left-margin">[38] </div><div class="csl-right-inline">Wikipedia contributors, <span>“Residual sum of squares — <span>Wikipedia</span><span>,</span> the free encyclopedia.”</span> 2026. Available: <a href="https://en.wikipedia.org/wiki/Residual_sum_of_squares">https://en.wikipedia.org/wiki/Residual_sum_of_squares</a></div>
 </div>
 </div>
 
