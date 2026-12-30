@@ -2687,7 +2687,12 @@ A plain italic letter reads as a scalar, so the bold type is what marks each one
 
 We write the residual sum of squares as $\RSS$, from the macro `\RSS`, the sum of squared errors as $\SSE$, from the macro `\SSE`, and the total sum of squares as $\TSS$, from the macro `\TSS`.
 The $\SSE$ and the $\RSS$ are the same quantity under two names.
-They are names of statistics, so they are upright, and a subscript marks a model, as in $\RSS_0$.
+We write the explained sum of squares as $\ESS$, from the macro `\ESS`.
+We avoid the abbreviation SSR, which has two meanings.
+Some sources use it for the regression sum of squares, another name of the $\ESS$ [@wikipedia_explained_sum_of_squares].
+Others use it for the sum of squared residuals, another name of the $\RSS$ [@wikipedia_residual_sum_of_squares].
+These four macros print names of statistics, so they are upright.
+A subscript marks a model, as in $\RSS_0$.
 We avoid writing `\text{RSS}` in the source, because the macro keeps the spelling and the font the same on every page.
 
 The training symbols below name a role, so the macro names the role and the letter is our choice.

@@ -214,6 +214,7 @@
 \def\RSS{\operatorname{RSS}}
 \def\SSE{\operatorname{SSE}}
 \def\TSS{\operatorname{TSS}}
+\def\ESS{\operatorname{ESS}}
 \def\npatterns{K}
 \def\nreps{m}
 \def\nevents{s}
