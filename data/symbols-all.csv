@@ -788,7 +788,7 @@ macros,symbol,interpretation
 \gray,\gray{a},typeset argument in gray
 \green,\green{a},typeset argument in green
 \grouppredof,\grouppredof{a},"value of the group-level predictor in the group named by the argument, shared by every observation in that group (prints u_g)"
-\groupsize,\groupsize{a},number of observations in the group named by the argument (prints n_g)
+\groupsize,\groupsize{a},number of observations in the group or set named by the argument (prints n_g)
 \growthfn,\growthfn,"growth function, capital Pi with the prediction function family as subscript (prints \Pi_{\predfam}): the most labelings of n points that the prediction function family can produce"
 \growthfnf,\growthfnf{a},growth function at n points (prints \growthfn\paren{n})
 \h,\h,hazard function symbol h

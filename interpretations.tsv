@@ -1803,7 +1803,7 @@ name	interpretation
 \nclasses	number of classes: the number of values that a categorical outcome can take (prints K)
 \ngroups	number of groups that a sample is divided into (prints G)
 \groupidx	index of one of the groups that a sample is divided into (prints g)
-\groupsize	number of observations in the group named by the argument (prints n_g)
+\groupsize	number of observations in the group or set named by the argument (prints n_g)
 \relfreq	relative frequency of the set named by the argument, the fraction of observed values that lie in it (prints f_A)
 \grouppred	group-level predictor of a multilevel model, a covariate that takes one value per group (prints u)
 \grouppredof	value of the group-level predictor in the group named by the argument, shared by every observation in that group (prints u_g)

@@ -2942,7 +2942,8 @@ $T_i$ for the size of stratum $i$, $R$ for the shared odds ratio, and $\xi_{\tex
 ## Frequency and relative frequency {#sec-frequency-notation}
 
 We let $\groupsize{\rvset}$, from `\groupsize{\rvset}`, [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the number of observed values in a set $\rvset$,
-and let $\relfreq{\rvset}$, from `\relfreq{\rvset}`, denote that number divided by $\nobs$.
+and let $\relfreq{\rvset}$, from `\relfreq{\rvset}`, denote that number divided by $\nobs$,
+so that $\relfreq{\rvset} = \groupsize{\rvset} / \nobs$.
 The two symbols share the subscript, so a reader can see that they count the same set.
 
 In the [Wikipedia article on frequency](https://en.wikipedia.org/wiki/Frequency_(statistics)),
