@@ -10,7 +10,8 @@
 -- text, so the filter adds them.
 
 -- Each locator label that citeproc knows: its singular names, its plural names,
--- and the two forms that numeric-author.csl prints.
+-- and the two forms that numeric-author.csl prints. The names are those of the
+-- citeproc in Quarto 1.10.18. A label that a later citeproc adds needs a row here.
 local LABELS = {}
 for _, row in ipairs({
   { "book bk.", "books bks.", "Bk.", "Bks." },
