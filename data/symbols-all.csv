@@ -788,7 +788,7 @@ macros,symbol,interpretation
 \gray,\gray{a},typeset argument in gray
 \green,\green{a},typeset argument in green
 \grouppredof,\grouppredof{a},"value of the group-level predictor in the group named by the argument, shared by every observation in that group (prints u_g)"
-\groupsize,\groupsize{a},number of observations in the group named by the argument (prints n_g)
+\groupsize,\groupsize{a},number of observations in the group or set named by the argument (prints n_g)
 \growthfn,\growthfn,"growth function, capital Pi with the prediction function family as subscript (prints \Pi_{\predfam}): the most labelings of n points that the prediction function family can produce"
 \growthfnf,\growthfnf{a},growth function at n points (prints \growthfn\paren{n})
 \h,\h,hazard function symbol h
@@ -1309,6 +1309,7 @@ macros,symbol,interpretation
 \regret,\regret,"regret operator: a total loss minus the least total loss of the experts (prints Reg, upright)"
 \regretf,\regretf{a}{b},"regret of the forecaster in the first argument on the sequence in the second (prints Reg(q, y))"
 \relates,\relates{a}{b}{c},"relation statement: \relates{R}{a}{b} means the pair (a, b) is in the relation R (prints a R b, with R spaced as a relation)"
+\relfreq,\relfreq{a},"relative frequency of the set named by the argument, the fraction of observed values that lie in it (prints f_A)"
 \relu,\relu,rectified linear unit function symbol (prints ReLU)
 \reluf,\reluf{a},"rectified linear unit applied to its argument, max(0, ·) entry by entry (prints ReLU(·))"
 \remainderf,\remainderf{a}{b},remainder of the first argument on division by the second: \remainderf{a}{n} is a mod n (prints a \bmod n)

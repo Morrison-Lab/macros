@@ -2939,6 +2939,18 @@ and $\dchisq$ is only the chi-square distribution that they are compared with.
 The [Wikipedia article on the Cochran-Mantel-Haenszel test](https://en.wikipedia.org/wiki/Cochran%E2%80%93Mantel%E2%80%93Haenszel_statistics) writes capital letters $A_i$, $B_i$, $C_i$, and $D_i$ for the counts,
 $T_i$ for the size of stratum $i$, $R$ for the shared odds ratio, and $\xi_{\text{CMH}}$ for the statistic.
 
+## Frequency and relative frequency {#sec-frequency-notation}
+
+We let $\groupsize{\rvset}$, from `\groupsize{\rvset}`, [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the number of observed values in a set $\rvset$,
+and let $\relfreq{\rvset}$, from `\relfreq{\rvset}`, denote that number divided by $\nobs$,
+so that $\relfreq{\rvset} = \groupsize{\rvset} / \nobs$.
+The two symbols share the subscript, so a reader can see that they count the same set.
+
+In the [Wikipedia article on frequency](https://en.wikipedia.org/wiki/Frequency_(statistics)),
+which numbers the events,
+$n_i$ denotes the frequency of event $i$ and $f_i$ its relative frequency.
+In other sources, $\hat{p}$ denotes the fraction of successes in a [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample).
+
 ## The modes of a density {#sec-modes-of-a-density}
 
 A mode belongs to a density or mass function, not to the random variable: the function has a largest value at its modes, and a continuous random variable has many densities that differ on a null set.
