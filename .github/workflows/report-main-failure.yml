@@ -15,6 +15,7 @@ on:  # zizmor: ignore[dangerous-triggers] -- the job checks out nothing and runs
   workflow_run:
     workflows:
       - Check caller permissions
+      - Check citations
       - Check Word output
       - Check LaTeX
       - Check Quarto links

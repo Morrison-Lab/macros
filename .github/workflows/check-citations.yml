@@ -1,0 +1,32 @@
+# Converts sample citations with the lab's citation style and its filter, and
+# checks the text that each one prints. See tools/test_numeric_citations.py.
+name: Check citations
+
+on:
+  pull_request:
+    paths:
+      - citations/**
+      - tools/test_numeric_citations.py
+      - .github/workflows/check-citations.yml
+  push:
+    branches: [main]
+    paths:
+      - citations/**
+      - tools/test_numeric_citations.py
+      - .github/workflows/check-citations.yml
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: quarto-dev/quarto-actions/setup@v2
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Check the printed citations
+        run: python3 tools/test_numeric_citations.py
