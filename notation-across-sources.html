@@ -2792,6 +2792,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">baseline survival function applied to a time, <code>\basesurvf{t}</code></td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\basisfnof{a}\)</span></td>
+<td style="text-align: left;"><code>\basisfnof</code></td>
+<td style="text-align: left;">the basis function whose index is the argument (prints <code>\phi</code> with the index as subscript)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\basisfnoff{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\basisfnoff</code></td>
+<td style="text-align: left;">the basis function whose index is the first argument, applied to the second argument (prints <code>\phi</code> with the index as subscript, then the input in parentheses)</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\bayesrule\)</span></td>
 <td style="text-align: left;"><code>\bayesrule</code></td>
 <td style="text-align: left;">Bayes classifier: the classification rule with the smallest risk under 0-1 loss (prints c^*)</td>
@@ -7638,8 +7648,8 @@ Table&nbsp;10: Every symbol that a macro prints
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\linefn\)</span></td>
-<td style="text-align: left;"><code>\linefn \normpdf \droprate \poismean</code></td>
-<td style="text-align: left;">the one-variable function a line search minimizes (prints <code>\phi</code>); or the standard normal density (prints <code>\phi</code>); or dropout rate: the probability that dropout zeroes a unit (prints <code>\phi</code>); or a Poisson mean in the zeros trick (prints <code>\phi</code>)</td>
+<td style="text-align: left;"><code>\linefn \basisfn \normpdf \droprate \poismean</code></td>
+<td style="text-align: left;">the one-variable function a line search minimizes (prints <code>\phi</code>); or a basis function: a function of the input vector whose value is one feature (prints <code>\phi</code>); or the standard normal density (prints <code>\phi</code>); or dropout rate: the probability that dropout zeroes a unit (prints <code>\phi</code>); or a Poisson mean in the zeros trick (prints <code>\phi</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\lingrad\)</span></td>
