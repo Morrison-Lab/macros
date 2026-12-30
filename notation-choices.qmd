@@ -2103,6 +2103,27 @@ Two other macros do print the same italic letter:
 `\Sumsym`, for a sum of random variables, and `\descset`, for a described set.
 A page that needs one of them beside $\Selvar$ should say which is which.
 
+## The running variable and its cutoff {#sec-running-variable}
+
+Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) by $\Runvar$, with `\Runvar`, the running variable of a regression discontinuity design:
+the measured variable that decides the exposure.
+A value of it is $\runvar$, with `\runvar`.
+The exposure changes at the cutoff $\cutoff$, with `\cutoff`.
+In a study of a program for people aged 40 or older,
+$\Runvar$ is age,
+and the cutoff is age 40.
+
+Hernán and Robins denote the running variable by $L$ [@hernan2020whatif, p. 225],
+the letter that they also use for measured confounders.
+Bor and colleagues denote it by $Z_i$,
+and call it the assignment variable [@bor2014regression].
+We use a letter of its own,
+because $\vZ$ already denotes the [covariates](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) that an analysis adjusts for,
+and a page can need both.
+
+The population risk $\poprisk$ prints the same italic letter as $\Runvar$.
+A page that needs both should say which is which.
+
 ## Inverse probability weights {#sec-ip-weights}
 
 Our convention is to write an inverse probability weight as $\ipw$, with `\ipw`,
