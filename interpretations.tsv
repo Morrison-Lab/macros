@@ -1673,6 +1673,7 @@ name	interpretation
 \RSS	residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model
 \SSE	sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS
 \TSS	total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean
+\ESS	explained sum of squares, ESS: the sum over the observations of the squared differences of the fitted values from the sample mean of the outcome
 \npatterns	number K of distinct covariate patterns in a dataset
 \nreps	number m of replicates (observations) that share one covariate pattern; written with a pattern index, as \nreps_k (prints m, the same letter as one model \modmem; see notation-choices #sec-one-prediction-model)
 \nevents	number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k

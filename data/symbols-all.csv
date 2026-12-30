@@ -651,6 +651,7 @@ macros,symbol,interpretation
 \ESPE,\ESPE{a},"expected squared prediction error ESPE(·) of a predicted value, applied to argument"
 \ESPEf,\ESPEf{a},expected squared prediction error ESPE(·) applied to argument (alias for \ESPE)
 \ESPEt,\ESPEt,"expected squared prediction error operator ESPE, of a predicted value"
+\ESS,\ESS,"explained sum of squares, ESS: the sum over the observations of the squared differences of the fitted values from the sample mean of the outcome"
 \Est,\Est{a},estimated / wide-hat version of argument (for multi-character targets)
 \est,\est{a},estimated / hat version of argument
 \esterr,\esterr{a}{b},"estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}; deprecated, use \erf of the estimand's symbol with a hat, as in \erf{\est{\theta}} or \erf{\emean}, and state once what that estimate equals, as in \emean = \fitted"
