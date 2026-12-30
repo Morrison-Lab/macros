@@ -2941,13 +2941,14 @@ $T_i$ for the size of stratum $i$, $R$ for the shared odds ratio, and $\xi_{\tex
 
 ## Frequency and relative frequency {#sec-frequency-notation}
 
-We write the number of observed values in a set $\rvset$ as $\groupsize{\rvset}$, with `\groupsize{\rvset}`,
-and that number divided by $\nobs$ as $\relfreq{\rvset}$, with `\relfreq{\rvset}`.
+We let $\groupsize{\rvset}$, from `\groupsize{\rvset}`, [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the number of observed values in a set $\rvset$,
+and let $\relfreq{\rvset}$, from `\relfreq{\rvset}`, denote that number divided by $\nobs$.
 The two symbols share the subscript, so a reader can see that they count the same set.
 
-The [Wikipedia article on frequency](https://en.wikipedia.org/wiki/Frequency_(statistics)) numbers the events,
-and writes $n_i$ for the frequency of event $i$ and $f_i$ for its relative frequency.
-Other sources write $\hat{p}$ for the fraction of successes in a sample.
+In the [Wikipedia article on frequency](https://en.wikipedia.org/wiki/Frequency_(statistics)),
+which numbers the events,
+$n_i$ denotes the frequency of event $i$ and $f_i$ its relative frequency.
+In other sources, $\hat{p}$ denotes the fraction of successes in a [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample).
 
 ## The modes of a density {#sec-modes-of-a-density}
 
