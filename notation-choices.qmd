@@ -144,8 +144,9 @@ Other sources write the class as a subscript, as in $TP_c$,
 or drop the class from the symbol and say which class in the text.
 We denote the number of examples that a classifier misclassifies,
 with any number of classes, by $\nwrong$, from the macro `\nwrong`.
-It is a count out of the $\nobs$ examples in the data set, so it keeps their letter,
-and its subscript is a word, so it prints upright.
+It is a count out of the $\nobs$ examples in the data set,
+so it keeps their letter.
+Its subscript is a word and prints upright.
 Those two sign symbols are class names rather than numbers,
 unlike the numerical labels $+1$ and $-1$ used in some models.
 
