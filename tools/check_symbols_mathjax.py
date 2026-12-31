@@ -6,7 +6,9 @@ MathJax rejects shows as an error in the browser while the build stays
 green. This writes the macro definitions and the symbols to JSON, then runs
 tools/check_symbols_mathjax.js on them, which exits 1 on any rejection.
 
-Usage (mathjax-full must be resolvable, for example through NODE_PATH):
+Usage, from the repository root:
+    npm ci --prefix tools/mathjax
+    export NODE_PATH="$PWD/tools/mathjax/node_modules"
     python3 tools/check_symbols_mathjax.py
 
 No browser is used (CLAUDE.md, "Check math without a browser").
