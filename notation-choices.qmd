@@ -2261,6 +2261,73 @@ Others keep the subscript on the whole history, as in $\bar{A}_K$.
 So check which form a source uses
 before reading a bare $\bar{A}$ as the whole history.
 
+A definition that compares two covariate histories marks the second with a star:
+$\covvalhist{\tidx}$ and $\covvalhistalt{\tidx}$, with `\covvalhistalt`.
+
+## Treatment strategies {#sec-treatment-strategies}
+
+A treatment strategy is a rule that assigns the treatment of every interval of follow-up, given the history so far.
+Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) a strategy by $\trtstrat$, with `\trtstrat`:
+
+- $\trtstratat{\tidx}$, with `\trtstratat`, is its part for interval $\tidx$.
+- $\trtstratatf{\tidx}{\covhist{\tidx}}$, with `\trtstratatf`, is the treatment that a deterministic strategy assigns after the [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) history $\covhist{\tidx}$.
+- $\trtstratatf{\tidx}{\trtvar \given \pasthist}$, with the same macro, is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that a random strategy gives the treatment $\trtvar$ after the past $\pasthist$.
+- $\trtstrathist{\tidx}$, with `\trtstrathist`, and $\trtstratfullhist$, with `\trtstratfullhist`,
+  are the treatments that the strategy assigns through interval $\tidx$ and through the end of follow-up.
+
+When the intervals are numbered from 0, the last one in which a treatment is chosen is $\lasttidx$, with `\lasttidx`,
+and there are $\lasttidx + 1$ intervals.
+The letter differs from $\horizon$, the last interval at which a risk is evaluated.
+
+Hernán and Robins also denote a strategy by $g$ and the last interval by $K$ [@hernan2020whatif, p. 257].
+Their rule takes the past treatments as well as the covariates.
+We leave the past treatments out of $\trtstratatf{\tidx}{\covhist{\tidx}}$,
+because a person who follows a deterministic strategy has the treatments that it assigned.
+
+The [link function](#sec-link-function) $\link$ prints the same letter as $\trtstrat$,
+and the number of classes $\nclasses$ prints the same letter as $\lasttidx$.
+A page that needs both meanings of a letter should say which is which.
+
+## Schedules, and clones that leave them {#sec-treatment-schedules}
+
+A schedule is a random strategy that gives the next treatment within a window after the last one.
+The window runs from $\windowstart$, with `\windowstart`, to $\windowend$, with `\windowend`,
+counted in intervals since the last treatment.
+That count is $\Timesince_{\tidx}$, with `\Timesince`,
+and it is part of the past $\Pasthist_{\tidx}$, with `\Pasthist`,
+which holds everything recorded before the treatment of interval $\tidx$ is chosen.
+A value of the past is $\pasthist$, with `\pasthist`.
+Under a strategy, the treatment and the past take it as a superscript:
+$\trtunder{\tidx}{\trtstrat}$, with `\trtunder`, and $\pasthistunder{\tidx}{\trtstrat}$, with `\pasthistunder`.
+
+To compare schedules, an analysis can copy each person once per schedule and censor a copy, or clone, when it leaves its schedule.
+Two symbols describe that censoring:
+
+- $\stayprob_{\tidx}$, with `\stayprob`, is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability), given the past, that the clone stays uncensored in interval $\tidx$.
+- $\Stayind_{\tidx}$, with `\Stayind`, is 1 if the person is alive at the start of interval $\tidx$ and the clone is still uncensored after that interval's decision, and 0 otherwise.
+
+These letters are our own choice, and each has a reason:
+
+- $\Pasthist$ stands for *history*.
+  One symbol replaces a pair of histories,
+  because a schedule can depend on more than one [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) and on the past treatments.
+- $\Timesince$ stands for *since*.
+- $\Stayind$ stands for *risk*, because the clones with $\Stayind_{\tidx} = 1$ are the ones at risk of the outcome in interval $\tidx$.
+- $\stayprob$ is a probability, and $\p$ is taken by the probability mass function of a whole past.
+- $\windowstart$ and $\windowend$ count intervals, as the [last interval](#sec-competing-events) $\horizon$ does.
+
+Hernán and Robins describe cloning and grace periods in words [@hernan2020whatif, pp. 316--317],
+so their chapter has no letters to match.
+
+Several of the letters also have another meaning in these notes:
+
+- $\Timesince$ prints like the [selection indicator](#sec-selection-indicator) $\Selvar$.
+- $\Stayind$ prints like the [running variable](#sec-running-variable) $\Runvar$.
+- $\pasthist$ prints like the base measure $\basemeasure$.
+- $\stayprob$ prints like a probability forecast $\forecast$.
+
+A page that needs both meanings of a letter should say which is which.
+
 ## Discrete-time competing events {#sec-competing-events}
 
 Our convention is to denote the index of an interval of follow-up, such as a month, by $\tidx$, with `\tidx`,
@@ -2770,6 +2837,8 @@ such as the expectation of a function of two variables, $\sumover{x} \sumover{y}
 When a sum covers only some of the values, put the set in the argument:
 `\sumover{l \in A}` prints $\sumover{l \in A}$.
 A sum over the integers from 1 to a last value is `\sumto`, which prints both ends.
+`\sumfrom` also takes the first value: `\sumfrom{\tidx}{0}{\lasttidx}` prints $\sumfrom{\tidx}{0}{\lasttidx}$.
+The products are `\prodto` and `\prodfrom`.
 
 Other sources write the same sum in two other ways:
 

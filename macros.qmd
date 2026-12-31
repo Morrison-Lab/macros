@@ -700,6 +700,7 @@
 \providecommand{\sumnf}[2]{{\sumn{#1} \paren{#2}}}
 \providecommand{\sumto}[2]{\sum_{#1=1}^{#2}}
 \providecommand{\sumtof}[3]{{\sumto{#1}{#2} \paren{#3}}}
+\providecommand{\sumfrom}[3]{\sum_{#1=#2}^{#3}}
 \providecommand{\sumover}[1]{\sum_{#1}}
 \providecommand{\sumoverf}[2]{{\sumover{#1} \paren{#2}}}
 \def\sumin{\sum_{i=1}^n}
@@ -717,6 +718,7 @@
 \def\prodin{\prod_{i=1}^n}
 \providecommand{\prodinf}[1]{{\prodin \paren{#1}}}
 \providecommand{\prodto}[2]{\prod_{#1=1}^{#2}}
+\providecommand{\prodfrom}[3]{\prod_{#1=#2}^{#3}}
 \def\avgin{\frac{1}{n}\sumin}
 \providecommand{\avginf}[1]{{\avgin \paren{#1}}}
 \def\avgiN{\frac{1}{N}\sumiN}
@@ -1717,6 +1719,7 @@
 \providecommand{\trtvalhist}[1]{\hist{a}{#1}}
 \providecommand{\covhist}[1]{\hist{L}{#1}}
 \providecommand{\covvalhist}[1]{\hist{l}{#1}}
+\providecommand{\covvalhistalt}[1]{{\covvalhist{#1}^{*}}}
 \providecommand{\censhist}[1]{\hist{C}{#1}}
 \providecommand{\censvalhist}[1]{\hist{c}{#1}}
 \providecommand{\fullhist}[1]{\bar{#1}}
@@ -1729,6 +1732,7 @@
 \providecommand{\eventnocens}[1]{D^{\bar{c}=0}_{#1}}
 \def\tidx{k}
 \def\tidxalt{j}
+\def\lasttidx{K}
 \def\horizon{m}
 \providecommand{\outevent}[1]{D_{#1}}
 \providecommand{\outeventunder}[2]{D^{#2}_{#1}}
@@ -1743,6 +1747,20 @@
 \providecommand{\subdisthazf}[2]{{{\subdisthaz{#1}}\paren{#2}}}
 \def\Trtvar{A}
 \def\trtvar{a}
+\providecommand{\trtunder}[2]{{\Trtvar_{#1}^{#2}}}
+\def\trtstrat{g}
+\providecommand{\trtstratat}[1]{\trtstrat_{#1}}
+\providecommand{\trtstratatf}[2]{{\trtstratat{#1}\paren{#2}}}
+\providecommand{\trtstrathist}[1]{\hist{\trtstrat}{#1}}
+\def\trtstratfullhist{\fullhist{\trtstrat}}
+\def\Pasthist{H}
+\def\pasthist{h}
+\providecommand{\pasthistunder}[2]{{\Pasthist_{#1}^{#2}}}
+\def\Timesince{S}
+\def\windowstart{{m_1}}
+\def\windowend{{m_2}}
+\def\stayprob{q}
+\def\Stayind{R}
 \def\Ncout{N}
 \def\Ncexp{E}
 \def\Unmconf{U}
