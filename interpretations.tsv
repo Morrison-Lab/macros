@@ -1970,6 +1970,7 @@ name	interpretation
 \nfpof	number of false positives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfp with the class as a parenthesized superscript)
 \nfnof	number of false negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \nfn with the class as a parenthesized superscript)
 \ntnof	number of true negatives for the class given as the argument, in the one-vs-rest reduction of a multiclass confusion matrix (prints \ntn with the class as a parenthesized superscript)
+\nwrong	number of examples in a data set that a classifier misclassifies: the sum of the off-diagonal entries of its confusion matrix (prints n_{wrong}, with an upright subscript)
 \FPR	false positive rate of a binary classifier (prints FPR, upright)
 \FNR	false negative rate of a binary classifier (prints FNR, upright)
 \PPV	positive predictive value of a binary classifier (prints PPV, upright)
