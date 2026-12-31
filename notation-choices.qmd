@@ -2230,7 +2230,7 @@ When the intervals are numbered from 0, the last one in which a treatment is cho
 and there are $\lasttidx + 1$ intervals.
 The letter differs from $\horizon$, the last interval at which a risk is evaluated.
 
-Hernán and Robins also write $g$ and $K$ [@hernan2020whatif, p. 257].
+Hernán and Robins also denote a strategy by $g$ and the last interval by $K$ [@hernan2020whatif, p. 257].
 Their rule takes the past treatments as well as the covariates.
 We leave the past treatments out of $\trtstratatf{\tidx}{\covhist{\tidx}}$,
 because a person who follows a deterministic strategy has the treatments that it assigned.
@@ -2262,7 +2262,8 @@ These letters are our own choice, and each has a reason:
 - $\Pasthist$ stands for *history*.
   One symbol replaces a pair of histories,
   because a schedule can depend on more than one [covariate](https://morrison-lab.github.io/sds/model-validation.html#def-covariate) and on the past treatments.
-- $\Timesince$ stands for *since*, and $\Stayind$ for *remaining*.
+- $\Timesince$ stands for *since*.
+- $\Stayind$ stands for *risk*, because the clones with $\Stayind_{\tidx} = 1$ are the ones at risk of the outcome in interval $\tidx$.
 - $\stayprob$ is a probability, and $\p$ is taken by the probability mass function of a whole past.
 - $\windowstart$ and $\windowend$ count intervals, as the [last interval](#sec-competing-events) $\horizon$ does.
 
