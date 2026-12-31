@@ -836,7 +836,7 @@ and the surrounding text says which one a formula means.
 
 A penalized estimate minimizes a criterion plus $\regpar \cdot \penfnf{\param}$.
 The penalty function is $\penfn$, from `\penfn`, and `\penfnf{\param}` prints its value.
-We chose $\penfn$ because @hastie2009esl [eq. 3.76, p. 89] denote a penalty on coefficients by $J(\beta)$.
+We chose $\penfn$ because @hastie2009esl [eq. 3.76, p. 89] use the same letter for a penalty on coefficients, $J(\beta)$.
 [Youden's J statistic](#sec-binary-labels), from `\youdenindex`, prints the same letter,
 but it takes no argument.
 
