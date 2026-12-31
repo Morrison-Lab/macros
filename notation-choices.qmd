@@ -465,6 +465,7 @@ The symbol is the entropy symbol of `\crossentropy` with a bar, not a plain ital
 
 Every function that describes a population distribution is blackboard bold (Ezra, 2026-11-04).
 This covers the probability mass $\P$, the density $\p$ (and $\f$), the distribution function $\F$, the survival function $\S$, the hazard $\haz$ and the cumulative hazard $\cuhaz$ (see [their entry](#sec-hazard-notation)), the quantile function $\Q$, the entropy $\entropy$, the mutual information $\mutinfo$ and the surprisal $\surprisal$.
+It also covers $\functional$, the symbol for [a general function of a distribution](#sec-constructing-estimators).
 All of them except $\P$ print through `\distop`, so a new function of a distribution uses `\distop{...}` too.
 The macros `\P` and `\pmf` print their blackboard letter directly.
 The blackboard letter marks a function of the distribution, as it marks the operators $\Expp$, $\biassym$ and $\varsym$ in [the bias and variance entry](#sec-bias-variance-symbols), and it cannot be mistaken for an italic variable.
@@ -816,6 +817,35 @@ We made this decision on 2026-10-22, so that a hat has one source form, the `e` 
 Each deprecated macro still works, so no existing page breaks.
 
 Other sources use other symbols, so check which symbol a source uses for the estimand before reading a formula.
+
+## Symbols for constructing an estimator {#sec-constructing-estimators}
+
+A functional is a function that maps a population distribution to a number or a vector, such as the distribution's mean.
+We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) one by $\functional$, with `\functional`, and its value at a distribution as $\functionalf{\popdist}$, with `\functionalf`.
+The letter is blackboard bold because [every function of a population distribution is](#sec-distribution-function-notation).
+An italic $\stat$ is a [statistic](https://morrison-lab.github.io/sds/sufficiency.html#def-statistic), which is a function of the [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample).
+@wasserman2004all [sec. 7.2] writes $T(F)$, where $F$ is the distribution function.
+
+An estimating equation sets a sum over the [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) to zero.
+The function that it sums is the estimating function $\estfn$, from `\estfn`.
+We chose $\estfn$ because Casella and Berger use that letter for the function that an M-estimator's equation sums [@casella2002statistical, Section 10.2.2, p. 485].
+The macro `\estfnf{\param}{\rvar}` prints $\estfnf{\param}{\rvar}$, with the parameter first,
+because we also denote the score of one observation, which is one estimating function, with the parameter first.
+The parameter of interest `\interest` and the comparison function `\comparefn` print the same letter,
+and the surrounding text says which one a formula means.
+
+A penalized estimate minimizes a criterion plus $\regpar \cdot \penfnf{\param}$.
+The penalty function is $\penfn$, from `\penfn`, and `\penfnf{\param}` prints its value.
+We chose $\penfn$ because @hastie2009esl [eq. 3.76, p. 89] use the same letter for a penalty on coefficients, $J(\beta)$.
+[Youden's J statistic](#sec-binary-labels), from `\youdenindex`, prints the same letter,
+so say in words which one a bare $\penfn$ means.
+
+The inclusion [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of unit $\iobs$ of a population is $\inclprob{\iobs}$, from `\inclprob{\iobs}`.
+It is the probability that the sampling design selects the unit.
+We chose the letter because Wikipedia's article on the [Horvitz--Thompson estimator](https://en.wikipedia.org/wiki/Horvitz%E2%80%93Thompson_estimator) uses it.
+@wasserman2004all [Example 11.9, pp. 186--188] writes $\xi$ instead.
+An outcome probability `\prob`, a class prior `\classprior`, and a stationary probability `\stationary` print the same letter, also with a subscript,
+so say in words which one a formula means.
 
 ## Short symbols for the pieces of the bias-variance decomposition {#sec-bias-variance-symbols}
 

@@ -2276,3 +2276,10 @@ name	interpretation
 \covnumf	covering number at radius #1: the fewest points such that every member of a set is within #1 of one of them
 \mincurv	a positive lower bound on the second derivative of a convex function near its minimizer (prints \kappa)
 \bestparam	the parameter value that minimizes the risk (prints \theta^*)
+\functional	a functional: a function that maps a population distribution to a number or a vector, such as its mean (prints a blackboard-bold T)
+\functionalf	the functional evaluated at a distribution, \functionalf{\popdist} (prints \functional(\popdist))
+\estfn	the estimating function: the function of an observation and a parameter whose sample sum an estimating equation sets to zero (prints \psi)
+\estfnf	the estimating function evaluated at a parameter value #1 and an observation #2, \estfnf{\param}{\rvar} (prints \psi(\theta ; x))
+\penfn	the penalty function of a penalized estimate, before its tuning parameter \regpar multiplies it (prints J)
+\penfnf	the penalty function evaluated at a parameter value, \penfnf{\param} (prints J(\theta))
+\inclprob	the inclusion probability of population unit #1: the probability that the sampling design selects it (prints \pi_i)

@@ -668,6 +668,8 @@ macros,symbol,interpretation
 \Est,\Est{a},estimated / wide-hat version of argument (for multi-character targets)
 \est,\est{a},estimated / hat version of argument
 \esterr,\esterr{a}{b},"estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}; deprecated, use \erf of the estimand's symbol with a hat, as in \erf{\est{\theta}} or \erf{\emean}, and state once what that estimate equals, as in \emean = \fitted"
+\estfn \interest \comparefn,\estfn,the estimating function: the function of an observation and a parameter whose sample sum an estimating equation sets to zero (prints \psi); or a parameter of interest (prints \psi); or convex function that bounds the excess error rate by the excess margin risk (prints \psi)
+\estfnf,\estfnf{a}{b},"the estimating function evaluated at a parameter value #1 and an observation #2, \estfnf{\param}{\rvar} (prints \psi(\theta ; x))"
 \estmeanf,\estmeanf{a},"estimate of the mean function value at the covariate value given as the argument (prints \emean\paren{x}, the estimated mean function applied to x; the value that the fitted model's prediction \predvalf{x} estimates, here named by its role as an estimator of \truemeanf{x} rather than as a prediction)"
 \esttmp,\esttmp{a},alternative estimate notation (·̂*)
 \esttmpl,\esttmpl,alternative estimate of lambda
@@ -754,6 +756,8 @@ macros,symbol,interpretation
 \fsurv \survfactor,\fsurv,survival factor θ_S (factor symbol with survival subscript; survival for a covariate pattern vs. baseline)
 \fsurvf \survff,\fsurvf{a},survival factor function (alias for \survfactorf)
 \fullhist,\fullhist{a},"history of a variable through the end of follow-up, as in \fullhist{X} (prints \bar{X})"
+\functional,\functional,"a functional: a function that maps a population distribution to a number or a vector, such as its mean (prints a blackboard-bold T)"
+\functionalf,\functionalf{a},"the functional evaluated at a distribution, \functionalf{\popdist} (prints \functional(\popdist))"
 \fwddiff,\fwddiff{a}{b}{c},forward difference of the function #1 at the input #2 with step #3 (prints \fwddiffop{#3} #1\paren{#2})
 \fwddiffop,\fwddiffop{a},forward-difference operator with step #1 (prints \change_{#1})
 \g \gg \resp \decay \excesslevel,\g,Greek letter gamma (γ); or a mixture component's responsibility for a point (prints \gamma); or a multiplicative learning-rate decay factor (prints \gamma); or factor that multiplies the second mass function in the excess \excessdivf (prints \gamma)
@@ -987,6 +991,7 @@ macros,symbol,interpretation
 \imgwidth \intwidth,\imgwidth,"width of an image or feature map, in pixels; or width of an interval that contains every value of a random variable or function (prints w)"
 \inas,\inas,convergence almost surely arrow
 \incidence,\incidence,incidence rate (average hazard)
+\inclprob,\inclprob{a},the inclusion probability of population unit #1: the probability that the sampling design selects it (prints \pi_i)
 \ind \indpt,\ind,statistical independence symbol (⊥⊥)
 \indic,\indic{a},indicator function 𝟙_{·} (blackboard bold)
 \indiccb,\indiccb{a},indicator function 𝟙{·} with curly braces
@@ -999,7 +1004,6 @@ macros,symbol,interpretation
 \inprob,\inprob,convergence in probability arrow
 \Intcoef,\Intcoef,uppercase regression intercept (B_0)
 \intcoef,\intcoef,regression intercept (β_0)
-\interest \comparefn,\interest,a parameter of interest (prints \psi); or convex function that bounds the excess error rate by the excess margin risk (prints \psi)
 \intvar \ubound \candval \grouppred,\intvar,"the variable of integration after a substitution in an integral, with no meaning outside the integral (prints u); or an upper bound of a set (u); or value of one coordinate of the candidate state of a gated recurrent layer (prints u); or group-level predictor of a multilevel model, a covariate that takes one value per group (prints u)"
 \inv,\inv{a},multiplicative inverse (·)^{−1} with parentheses
 \invcb,\invcb{a},inverse with curly braces {·}^{−1}
@@ -1214,6 +1218,8 @@ macros,symbol,interpretation
 \Pasthist,\Pasthist,"everything recorded about a person before the treatment of an interval is chosen, random variable (prints H)"
 \pasthistunder,\pasthistunder{a}{b},"past before the treatment of the interval in the first argument is chosen, under the strategy in the second (prints \Pasthist_{#1}^{#2})"
 \pastof,\pastof{a}{b},the terms of the sequence in the first argument that come before the round in the second (prints y_{<t})
+\penfn \youdenindex,\penfn,"the penalty function of a penalized estimate, before its tuning parameter \regpar multiplies it (prints J); or Youden's J statistic of a binary classifier, its true positive rate plus its true negative rate minus 1 (prints J)"
+\penfnf,\penfnf{a},"the penalty function evaluated at a parameter value, \penfnf{\param} (prints J(\theta))"
 \penllik,\penllik,"penalized log-likelihood, the log-likelihood minus a penalty scaled by the regularization parameter (prints \llik with subscript \regpar)"
 \penllikf,\penllikf{a},penalized log-likelihood at its argument (prints \penllik\paren{#1})
 \perplexity,\perplexity,perplexity symbol PP
@@ -1686,6 +1692,5 @@ macros,symbol,interpretation
 \Xxin,\Xxin,"paired sequence X₁=x₁, …, Xₙ=xₙ"
 \yellow,\yellow{a},typeset argument in yellow
 \yin,\yin,"sequence of outcomes y₁, …, yₙ"
-\youdenindex,\youdenindex,"Youden's J statistic of a binary classifier, its true positive rate plus its true negative rate minus 1 (prints J)"
 \za,\za,normal critical value z_{1−α/2}
 \~,\~,approximately equal (≈)
