@@ -669,7 +669,7 @@ macros,symbol,interpretation
 \est,\est{a},estimated / hat version of argument
 \esterr,\esterr{a}{b},"estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}; deprecated, use \erf of the estimand's symbol with a hat, as in \erf{\est{\theta}} or \erf{\emean}, and state once what that estimate equals, as in \emean = \fitted"
 \estfn \interest \comparefn,\estfn,the estimating function: the function of an observation and a parameter whose sample sum an estimating equation sets to zero (prints \psi); or a parameter of interest (prints \psi); or convex function that bounds the excess error rate by the excess margin risk (prints \psi)
-\estfnf,\estfnf{a}{b},"the estimating function evaluated at an observation #1 and a parameter value #2, \estfnf{\rvar}{\param} (prints \psi(x ; \theta))"
+\estfnf,\estfnf{a}{b},"the estimating function evaluated at a parameter value #1 and an observation #2, \estfnf{\param}{\rvar} (prints \psi(\theta ; x))"
 \estmeanf,\estmeanf{a},"estimate of the mean function value at the covariate value given as the argument (prints \emean\paren{x}, the estimated mean function applied to x; the value that the fitted model's prediction \predvalf{x} estimates, here named by its role as an estimator of \truemeanf{x} rather than as a prediction)"
 \esttmp,\esttmp{a},alternative estimate notation (·̂*)
 \esttmpl,\esttmpl,alternative estimate of lambda
