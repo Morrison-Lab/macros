@@ -2310,6 +2310,11 @@ which holds everything recorded before the treatment of interval $\tidx$ is chos
 A value of the past is $\pasthist$, with `\pasthist`.
 Under a strategy, the treatment and the past take it as a superscript:
 $\trtunder{\tidx}{\trtstrat}$, with `\trtunder`, and $\pasthistunder{\tidx}{\trtstrat}$, with `\pasthistunder`.
+The [probability mass function](https://morrison-lab.github.io/pds/random-variables.html#def-pmf) of the past takes the strategy as a subscript:
+$\pfunder{\trtstrat}{\pasthist}$, with `\pfunder`, is its value at $\pasthist$ under the strategy,
+and $\pf{\pasthist}$, with `\pf`, is its value in the observed data.
+A subscript on $\p$ names the distribution,
+like the first argument of `\Prunder`, which prints the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of an event.
 
 To compare schedules, an analysis can copy each person once per schedule and censor a copy, or clone, when it leaves its schedule.
 Two symbols describe that censoring:

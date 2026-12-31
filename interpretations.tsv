@@ -450,6 +450,7 @@ name	interpretation
 \indicf	indicator function (alias for \indic)
 \set	set notation {·}
 \pf	probability density/mass p(·)
+\pfunder	probability mass function when the distribution is indexed by the first argument, such as a treatment strategy, at the value in the second (prints p_g(h) for \pfunder{g}{h}); the probability of an event under the same distribution is \Prunder
 \Pf	probability (prints \P with the argument in parentheses)
 \Bias	bias function Bias(·)
 \bias	bias function (alias for \Bias)
