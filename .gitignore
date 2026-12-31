@@ -17,6 +17,7 @@
 /_tests/*.tex
 /_tests/*_files/
 __pycache__/
+/tools/mathjax/node_modules/
 
 # Source HTML partials we intentionally track (not build output).
 !theme-picker.html

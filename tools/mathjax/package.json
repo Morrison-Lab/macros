@@ -1,0 +1,8 @@
+{
+  "name": "macros-mathjax",
+  "description": "The MathJax version that the notation checks run, with its lockfile",
+  "private": true,
+  "dependencies": {
+    "mathjax-full": "3.2.2"
+  }
+}
