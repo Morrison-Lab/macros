@@ -556,6 +556,7 @@
 \def\setdiffop{\setminus}
 \providecommand{\setcomp}[1]{{{#1}^{c}}}
 \providecommand{\pf}[1]{{\p \paren{#1}}}
+\providecommand{\pfunder}[2]{{\p_{#1}\paren{#2}}}
 \providecommand{\Pf}[1]{{\P \paren{#1}}}
 \providecommand{\Bias}[1]{{\operatorname{Bias}\paren{#1}}}
 \def\bias{\Bias}

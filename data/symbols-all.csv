@@ -1215,6 +1215,7 @@ macros,symbol,interpretation
 \perplexityf,\perplexityf{a},"perplexity of a random variable, PP(X) = b^{H_b(X)}, the geometric mean of the rarities"
 \Pf,\Pf{a},probability (prints \P with the argument in parentheses)
 \pf,\pf{a},probability density/mass p(·)
+\pfunder,\pfunder{a}{b},"probability mass function when the distribution is indexed by the first argument, such as a treatment strategy, at the value in the second (prints p_g(h) for \pfunder{g}{h}); the probability of an event under the same distribution is \Prunder"
 \phaz,\phaz,expected hazard E[h] (Poisson hazard)
 \piecepoly,\piecepoly{a},polynomial that a spline uses on the piece given as the argument (prints q with subscript #1)
 \piecepolyf,\piecepolyf{a}{b},polynomial on spline piece #1 at the value #2 (prints \piecepoly{#1}\paren{#2})
