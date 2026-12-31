@@ -21,9 +21,9 @@
     {
       "path": "anchor-index.py",
       "source_path": "anchor-index.py",
-      "commit": "08f834e456eaa9504122ab5c3c7361380cc7e4b0",
-      "sha256": "d6e0d61a60718036d0bfe41c41b604455686200eaea21e15ec8da8d57805b6f1",
-      "source_url": "https://github.com/Morrison-Lab/qwt/blob/08f834e456eaa9504122ab5c3c7361380cc7e4b0/anchor-index.py",
+      "commit": "b1e10dc05bb5432795ad9fdaa7917ba656a1c0aa",
+      "sha256": "a1bf3edc7b134b0e6ac2514c02916df8b3802247cec583a04666ce36aad52390",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/b1e10dc05bb5432795ad9fdaa7917ba656a1c0aa/anchor-index.py",
       "source_repo": "Morrison-Lab/qwt",
       "source_ref": "main"
     },
