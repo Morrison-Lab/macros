@@ -58,7 +58,7 @@ macros,symbol,interpretation
 \avgtof,\avgtof{a}{b}{c},average over the first argument from 1 to the second of the third argument (·)
 \b \gb \shapeb \combwtb \highend \regcoef \shrinkfac \quantlevel \typetwoerr \recallweight,\b,"Greek letter beta (β); or the second shape parameter of a Beta distribution (prints \beta); or a second scalar weight in a linear combination (prints \beta); or the upper endpoint of an interval (prints \beta); or regression coefficient symbol β; or the factor in (0, 1) by which a backtracking line search multiplies the step length after each rejected step (prints \beta); or a quantile level (prints \beta); or the probability of a type II error (prints \beta); or the F-beta weight on recall (prints \beta)"
 \ba,\ba a\ea,begin aligned math environment
-\balacc,\balacc,"balanced accuracy of a binary classifier, the mean of its true positive and true negative rates (prints BA, upright)"
+\balacc,\balacc,"balanced accuracy of a classifier, the average over the classes of the probability of a correct answer given the class; for two classes, the mean of the true positive and true negative rates (prints BA, upright)"
 \ball,\ball{a}{b},"open ball, the points whose distance from a center is less than a radius (arguments: center, radius; prints B_r(x))"
 \basecuhaz,\basecuhaz,baseline cumulative hazard function: the cumulative hazard function when every covariate is 0 (prints \cuhaz with subscript 0)
 \basecuhazf,\basecuhazf{a},"baseline cumulative hazard function applied to a time, \basecuhazf{t}"
