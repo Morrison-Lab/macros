@@ -2036,6 +2036,15 @@ The macros name the role rather than the letter,
 so a page's source can tell the forget gate $\vforgetgate_t$ from a density or a model,
 which the notes once also wrote with $f$ ([lds#4168](https://github.com/Morrison-Lab/lds/issues/4168)).
 
+A plain recurrent layer has no gates,
+and the vector of intercept terms of its hidden state is $\vhidint$, from `\vhidint`.
+Its entry for one unit is built on `\hidint`, which prints $\hidint$.
+It takes the same letter as `\gatebias`, so a plain layer and a gated layer read alike.
+Neural network texts call it the bias,
+but we name it an intercept term, as [the weights entry](#sec-network-weights) does for $\vnnint$.
+A feedforward layer's vector of intercept terms prints $\vnnint$ instead,
+because its weights print as $\omega$ and a recurrent layer's print as $\matr{W}$.
+
 ## A Gaussian process, its mean function and its kernel {#sec-gp-symbols}
 
 A Gaussian process is a random function $\gpfn$, from `\gpfn`, with value $\gpfnf{x}$ at an input $x$, from `\gpfnf`.
