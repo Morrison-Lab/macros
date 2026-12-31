@@ -821,7 +821,7 @@ Other sources use other symbols, so check which symbol a source uses for the est
 ## Symbols for constructing an estimator {#sec-constructing-estimators}
 
 A functional is a function that maps a population distribution to a number or a vector, such as the distribution's mean.
-We write one as $\functional$, with `\functional`, and its value at a distribution as $\functionalf{\popdist}$, with `\functionalf`.
+We [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) one by $\functional$, with `\functional`, and its value at a distribution as $\functionalf{\popdist}$, with `\functionalf`.
 The letter is blackboard bold because [every function of a population distribution is](#sec-distribution-function-notation).
 An italic $\stat$ is a [statistic](https://morrison-lab.github.io/sds/sufficiency.html#def-statistic), which is a function of the [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample).
 @wasserman2004all [sec. 7.2] writes $T(F)$, where $F$ is the distribution function.
@@ -830,7 +830,7 @@ An estimating equation sets a sum over the [observations](https://morrison-lab.g
 The function that it sums is the estimating function $\estfn$, from `\estfn`.
 We chose $\estfn$ because Casella and Berger use that letter for the function that an M-estimator's equation sums [@casella2002statistical, Section 10.2.2, p. 485].
 The macro `\estfnf{\param}{\rvar}` prints $\estfnf{\param}{\rvar}$, with the parameter first,
-because we also write the score of one observation, which is one estimating function, with the parameter first.
+because we also denote the score of one observation, which is one estimating function, with the parameter first.
 The parameter of interest `\interest` and the comparison function `\comparefn` print the same letter,
 and the surrounding text says which one a formula means.
 
