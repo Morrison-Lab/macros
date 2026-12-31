@@ -1,0 +1,15 @@
+version: 2
+
+updates:
+  # Outside actions name a full commit, with the version in a comment.
+  # This weekly update changes both.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore(actions)"
+    # Wait before adopting a new release, so that a compromised or broken one
+    # is not pulled in the hour it ships.
+    cooldown:
+      default-days: 7
