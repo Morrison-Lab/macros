@@ -720,6 +720,8 @@ window.Quarto = {
   <li><a href="#sec-loss-entropy-notation" id="toc-sec-loss-entropy-notation" class="nav-link" data-scroll-target="#sec-loss-entropy-notation">The entropy of a loss, and margin losses</a></li>
   <li><a href="#sec-sequential-prediction-notation" id="toc-sec-sequential-prediction-notation" class="nav-link" data-scroll-target="#sec-sequential-prediction-notation">Sequential prediction</a></li>
   <li><a href="#sec-lower-bound-notation" id="toc-sec-lower-bound-notation" class="nav-link" data-scroll-target="#sec-lower-bound-notation">Lower bounds, channels and messages</a></li>
+  <li><a href="#sec-channel-code-notation" id="toc-sec-channel-code-notation" class="nav-link" data-scroll-target="#sec-channel-code-notation">Channel codes and their errors</a></li>
+  <li><a href="#sec-elbo-aic-notation" id="toc-sec-elbo-aic-notation" class="nav-link" data-scroll-target="#sec-elbo-aic-notation">The evidence lower bound and AIC</a></li>
   <li><a href="#sec-average-fit" id="toc-sec-average-fit" class="nav-link" data-scroll-target="#sec-average-fit">The average fit</a></li>
   <li><a href="#sec-single-variance-symbol" id="toc-sec-single-variance-symbol" class="nav-link" data-scroll-target="#sec-single-variance-symbol">One symbol for a variance</a></li>
   <li><a href="#sec-concentration-matrix" id="toc-sec-concentration-matrix" class="nav-link" data-scroll-target="#sec-concentration-matrix">The concentration matrix</a></li>
@@ -1187,7 +1189,7 @@ window.Quarto = {
 <p>A sequential forecaster predicts one outcome in each round, from the outcomes before it.</p>
 <ul>
 <li>A round is <span class="math inline">\(\roundidx\)</span>, from <code>\roundidx</code>. The number of rounds is <span class="math inline">\(\nobs\)</span>, because each round adds one observation.</li>
-<li>The outcomes before round <span class="math inline">\(\roundidx\)</span> are <span class="math inline">\(\pastof{\outvar}{\roundidx}\)</span>, from <code>\pastof</code>. The subscript says which terms are included, so no bar or superscript is needed. A history <span class="math inline">\(\hist{A}{k}\)</span> (<a href="#sec-histories" class="quarto-xref">Section&nbsp;74</a>) differs, because it includes the term at time <span class="math inline">\(k\)</span>.</li>
+<li>The outcomes before round <span class="math inline">\(\roundidx\)</span> are <span class="math inline">\(\pastof{\outvar}{\roundidx}\)</span>, from <code>\pastof</code>. The subscript says which terms are included, so no bar or superscript is needed. A history <span class="math inline">\(\hist{A}{k}\)</span> (<a href="#sec-histories" class="quarto-xref">Section&nbsp;76</a>) differs, because it includes the term at time <span class="math inline">\(k\)</span>.</li>
 <li>The forecaster competes with <span class="math inline">\(\nexperts\)</span> experts, from <code>\nexperts</code>. Expert <span class="math inline">\(\expertidx\)</span> gives the probability <span class="math inline">\(\expertpmff{\expertidx}{\vy}\)</span> to a whole sequence.</li>
 <li>The weights of the experts in round <span class="math inline">\(\roundidx\)</span> are a mass function <span class="math inline">\(\expertwt{\roundidx}\)</span>. The weight of one expert is <span class="math inline">\(\expertwtf{\roundidx}{\expertidx}\)</span>. The loss of that expert is <span class="math inline">\(\expertlossf{\roundidx}{\expertidx}\)</span>, which is built from the loss <span class="math inline">\(\obsloss{\roundidx}\)</span> of one observation.</li>
 <li>The regret of a forecaster <span class="math inline">\(\forecast\)</span> on a sequence is <span class="math inline">\(\regretf{\forecast}{\vy}\)</span>, from <code>\regretf</code>.</li>
@@ -1219,6 +1221,36 @@ window.Quarto = {
 <li>Duchi’s <em>Information Theory, Learning, and Statistics</em> <span class="citation" data-cites="duchi2026information"><a href="#ref-duchi2026information" role="doc-biblioref">[15, <span class="nocase">Ch. 9 and 10</span>]</a></span> indexes the distributions by a list of <span class="math inline">\(-1\)</span> and <span class="math inline">\(+1\)</span>, denotes a channel by <span class="math inline">\(Q\)</span>, and denotes the contraction coefficient by <span class="math inline">\(\alpha_{\mathrm{TV}}(Q)\)</span>. We do not use <span class="math inline">\(Q\)</span>, because it is the random forecast <span class="math inline">\(\Forecast\)</span>.</li>
 <li>That book denotes the output distributions by <span class="math inline">\(M_0\)</span> and <span class="math inline">\(M_1\)</span>. Our <span class="math inline">\(\chanoutpmf{\truepmf}{\chankernel}\)</span> shows the input distribution and the channel in the symbol.</li>
 </ul>
+</section>
+<section id="sec-channel-code-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-channel-code-notation">Channel codes and their errors</h2>
+<p>A channel takes each input from the alphabet <span class="math inline">\(\srcalph\)</span>, from <code>\srcalph</code>, and gives each output from the alphabet <span class="math inline">\(\outalph\)</span>, from <code>\outalph</code>. The two letters match the variables <span class="math inline">\(\Predvar\)</span> and <span class="math inline">\(\Outvar\)</span>.</p>
+<p>A binary erasure channel either delivers its input or loses it.</p>
+<ul>
+<li>The <a href="https://morrison-lab.github.io/pds/probability-basics.html#def-probability">probability</a> that it loses the input is <span class="math inline">\(\eraseprob\)</span>, from <code>\eraseprob</code>.</li>
+<li>When it loses the input, it outputs the erasure symbol <span class="math inline">\(\erasure\)</span>, from <code>\erasure</code>. This symbol is upright, like Euler’s number <span class="math inline">\(\euler\)</span>, but it is not a number. A page that needs both should say which is which.</li>
+</ul>
+<p>The binary entropy function is <span class="math inline">\(\binentropy\)</span>, from <code>\binentropy</code>, and <code>\binentropyf{\flipprob}</code> prints <span class="math inline">\(\binentropyf{\flipprob}\)</span>. We use a lowercase letter because its argument is a probability, while the argument of the entropy <span class="math inline">\(\entropy\)</span> is a random variable.</p>
+<p>The probabilities of error of a channel code share one letter:</p>
+<ul>
+<li>When the message <span class="math inline">\(\msgval\)</span> is sent, the decoder is wrong with probability <span class="math inline">\(\msgerrof{\msgval}\)</span>, from <code>\msgerrof</code>.</li>
+<li>The average over the messages is <span class="math inline">\(\avgmsgerr\)</span>, from <code>\avgmsgerr</code>. The bar marks an average, as in <span class="math inline">\(\outbar\)</span>.</li>
+<li>The largest value over the messages is <span class="math inline">\(\maxmsgerr{\nobs}\)</span> for codewords of length <span class="math inline">\(\nobs\)</span>, from <code>\maxmsgerr</code>. The parentheses show that <span class="math inline">\(\nobs\)</span> is not an exponent.</li>
+</ul>
+<p><span class="citation" data-cites="cover2006elements">Cover and Thomas <a href="#ref-cover2006elements" role="doc-biblioref">[12]</a></span> use the same symbols for the alphabets, for the erasure channel, and for the largest probability of error. Their book differs from us in two places:</p>
+<ul>
+<li>It <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes">denotes</a> the binary entropy function by <span class="math inline">\(H(p)\)</span>, the same letter as the entropy of a random variable (equation 2.5).</li>
+<li>It denotes the average probability of error by <span class="math inline">\(P_e^{(n)}\)</span> (section 7.5). Our <span class="math inline">\(\avgmsgerr\)</span> shows that it is an average of the <span class="math inline">\(\msgerrof{\msgval}\)</span>.</li>
+</ul>
+</section>
+<section id="sec-elbo-aic-notation" class="level2">
+<h2 class="anchored" data-anchor-id="sec-elbo-aic-notation">The evidence lower bound and AIC</h2>
+<p>We print two quantities by their abbreviations:</p>
+<ul>
+<li>The evidence lower bound of a distribution <span class="math inline">\(\altpmf\)</span> is <span class="math inline">\(\elbof{\altpmf}\)</span>, from <code>\elbof</code>. The macro <code>\elbo</code> prints <span class="math inline">\(\elbo\)</span>, without the argument.</li>
+<li>The Akaike information criterion is <span class="math inline">\(\aic\)</span>, from <code>\aic</code>, as the <a href="https://morrison-lab.github.io/sds/correlation-regression.html#def-rss">residual sum of squares</a> is <span class="math inline">\(\RSS\)</span>.</li>
+</ul>
+<p><span class="citation" data-cites="bishop2006prml">Bishop <a href="#ref-bishop2006prml" role="doc-biblioref">[10, <span class="nocase">Sec. 10.1</span>]</a></span> <a href="https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes">denotes</a> the evidence lower bound by <span class="math inline">\(\mathcal{L}(q)\)</span>. We do not use that letter, because it already denotes the likelihood <span class="math inline">\(\Lik\)</span>.</p>
 </section>
 <section id="sec-average-fit" class="level2">
 <h2 class="anchored" data-anchor-id="sec-average-fit">The average fit</h2>
