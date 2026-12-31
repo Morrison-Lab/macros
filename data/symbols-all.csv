@@ -13,7 +13,7 @@ macros,symbol,interpretation
 \addcompf,\addcompf{a}{b},component function #1 of an additive model at the value #2 (prints \addcomp{#1}\paren{#2})
 \adjcov \sumidxinner,\adjcov,"measured covariate that a causal comparison adjusts for, a given value (prints l); or index of the inner sum of a double sum whose outer index is \sumidx (prints l)"
 \all,\all,universal quantifier (∀)
-\altpmf \planept \forecast \noutvars \poolsize \quadmodel,\altpmf,"second mass function on the same set as \truepmf, for a comparison of the two (prints q); or a generic point of the plane, an ordered pair (prints q); or a probability forecast: a probability mass function chosen before the outcome is observed (prints q); or number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
+\altpmf \planept \forecast \noutvars \poolsize \stayprob \quadmodel,\altpmf,"second mass function on the same set as \truepmf, for a comparison of the two (prints q); or a generic point of the plane, an ordered pair (prints q); or a probability forecast: a probability mass function chosen before the outcome is observed (prints q); or number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or probability, given the past, that a person's clone stays uncensored in an interval (prints q); or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \altpmff,\altpmff{a},value of the second mass function at #1 (prints q(x))
 \am \argmax,\am,arg max operator
 \amin \argmin,\amin,arg min operator
@@ -323,6 +323,7 @@ macros,symbol,interpretation
 \Covt,\Covt,covariance operator symbol Cov
 \covvalfullhist,\covvalfullhist,a covariate-history value through the end of follow-up (prints \bar{l})
 \covvalhist,\covvalhist{a},a covariate-history value through time k (prints \bar{l}_k)
+\covvalhistalt,\covvalhistalt{a},"a second covariate-history value through time k, for a comparison of two histories (prints \covvalhist{k} with a superscript *)"
 \cprob,\cprob{a},"complementary probability, the probability 1 - p of the complement (prints p^{\mathsf{c}})"
 \CPVE,\CPVE,cumulative proportion of variance explained; write \CPVE_M for the first M principal components together (prints CPVE in upright type)
 \cR \Range \range \riskset,\cR,range / codomain symbol ℛ; or risk set symbol ℛ (survival analysis)
@@ -1014,7 +1015,7 @@ macros,symbol,interpretation
 \kldiv,\kldiv,Kullback–Leibler divergence symbol D_KL
 \kldivf,\kldivf{a}{b},"Kullback–Leibler divergence of the second distribution from the first, D_KL(p ‖ q)"
 \km,\km,"Kaplan-Meier estimator label (""KM"" subscript)"
-\kolm \nclasses \npatterns,\kolm,Kolmogorov complexity symbol K; or number of classes: the number of values that a categorical outcome can take (prints K); or number K of distinct covariate patterns in a dataset
+\kolm \lasttidx \nclasses \npatterns,\kolm,"Kolmogorov complexity symbol K; or the last interval of follow-up in which a treatment is chosen, when the intervals are numbered from 0 (prints K); or number of classes: the number of values that a categorical outcome can take (prints K); or number K of distinct covariate patterns in a dataset"
 \kolmf,\kolmf{a},"Kolmogorov complexity of a string, K(x)"
 \Koppa \Qoppa \Ratio,\Koppa,archaic Greek letter Koppa Ϙ (uppercase; capital quotient/ratio symbol); or capital ratio symbol Ϙ (\Koppa)
 \koppa \qoppa \ratio,\koppa,"archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios); or generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)"
@@ -1040,7 +1041,7 @@ macros,symbol,interpretation
 \linefn \basisfn \normpdf \droprate \poismean,\linefn,the one-variable function a line search minimizes (prints \phi); or a basis function: a function of the input vector whose value is one feature (prints \phi); or the standard normal density (prints \phi); or dropout rate: the probability that dropout zeroes a unit (prints \phi); or a Poisson mean in the zeros trick (prints \phi)
 \lingrad,\lingrad,"linear approximation of the gradient of a function around a point, the gradient of the quadratic model, whose root is the Newton step (prints \vg_{\quadmodel})"
 \lingradf,\lingradf{a},linear approximation of the gradient evaluated at a step; takes the step (prints \lingrad\paren{#1})
-\link \sfac \augfn \genfn \fitproc \groupidx \linerestr,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or one of the functions that data augmentation applies to each input, a member of \augset (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g; or index of one of the groups that a sample is divided into (prints g); or the restriction of a function of several variables to a line, as a function of the line parameter \lineparam (prints g)"
+\link \sfac \augfn \genfn \fitproc \groupidx \trtstrat \linerestr,\link,"link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g); or the factor of a density that depends on the data only through a statistic, in the factorization theorem for sufficiency (prints g); or one of the functions that data augmentation applies to each input, a member of \augset (prints g); or generic function in a calculus or algebra example, not a model (prints g); or fitting procedure: a rule that turns data and a covariate value into a prediction, g; or index of one of the groups that a sample is divided into (prints g); or treatment strategy: a rule that assigns the treatment of every interval of follow-up, given the history so far (prints g); or the restriction of a function of several variables to a line, as a function of the line parameter \lineparam (prints g)"
 \linkf,\linkf{a},link function applied to argument (prints g(·))
 \linrhs,\linrhs,right-hand side vector of a system of linear equations \genmat\vx = \linrhs (prints \vecf{b})
 \littleo,\littleo{a},"little-o asymptotic negligibility applied to its argument (prints o(g), italic)"
@@ -1195,6 +1196,8 @@ macros,symbol,interpretation
 \P \mass \pmass,\P,probability operator ℙ (blackboard bold)
 \p \pr \dens \pdens,\p,probability density/mass function symbol p
 \paren,\paren{a},auto-sized parentheses around argument
+\Pasthist,\Pasthist,"everything recorded about a person before the treatment of an interval is chosen, random variable (prints H)"
+\pasthistunder,\pasthistunder{a}{b},"past before the treatment of the interval in the first argument is chosen, under the strategy in the second (prints \Pasthist_{#1}^{#2})"
 \pastof,\pastof{a}{b},the terms of the sequence in the first argument that come before the round in the second (prints y_{<t})
 \penllik,\penllik,"penalized log-likelihood, the log-likelihood minus a penalty scaled by the regularization parameter (prints \llik with subscript \regpar)"
 \penllikf,\penllikf{a},penalized log-likelihood at its argument (prints \penllik\paren{#1})
@@ -1268,6 +1271,7 @@ macros,symbol,interpretation
 \probst,\probst,probs operator label
 \probt,\probt,prob operator label
 \procidx,\procidx,"index set of a stochastic process, such as a set of times or locations (prints a calligraphic K)"
+\prodfrom,\prodfrom{a}{b}{c},"product over the first argument from the second to the third, for a product that does not start at 1 (prints \prod_{k=0}^{K} for \prodfrom{k}{0}{K})"
 \prodin,\prodin,product over i from 1 to n
 \prodinf,\prodinf{a},product over i from 1 to n of the argument (·)
 \prodto,\prodto{a}{b},product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
@@ -1319,7 +1323,7 @@ macros,symbol,interpretation
 \Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
-\rfac \hidval \fwdstep \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
+\rfac \hidval \fwdstep \pasthist \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or everything recorded about a person before the treatment of an interval is chosen, a given value (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
 \riskr \rrisk \riskratio,\riskr,risk ratio ϙ_π (ratio symbol with risk subscript)
@@ -1340,7 +1344,7 @@ macros,symbol,interpretation
 \rsurv \survr \survratio,\rsurv,survival ratio ϙ_S (ratio symbol with survival subscript)
 \rsurvf \survrf,\rsurvf{a},survival ratio function (alias for \survratiof)
 \runvar \polyroot \resetgate \rowidxalt,\runvar,"running variable of a regression discontinuity design, a given value (prints r); or a root of a polynomial, a number at which it equals 0; number several roots with subscripts, as in \polyroot_1 (prints r); or value of one coordinate of the reset gate of a gated recurrent unit (prints r); or a second row index, beside \rowidx, such as a row within a block (prints r)"
-\Runvar \poprisk,\Runvar,"running variable of a regression discontinuity design, whose value against a cutoff decides the exposure, random variable (prints R); or population (true) risk symbol R: the expected loss of a model"
+\Runvar \Stayind \poprisk,\Runvar,"running variable of a regression discontinuity design, whose value against a cutoff decides the exposure, random variable (prints R); or indicator that a person is alive at the start of an interval and their clone is still uncensored after its treatment decision (prints R); or population (true) risk symbol R: the expected loss of a model"
 \rvar \decvar \hcoord \predvar \realvar \setelem,\rvar,"a generic value of a random variable in probability expressions (prints x); or the decision variable of an optimization problem: the quantity chosen to minimize or maximize the objective; with a coordinate index as its subscript, one entry of the vector of decision variables (prints x); or the horizontal (first) coordinate of a point of the plane (prints x); or predictor variable, observed value (prints x); or a generic real number that a function in a calculus or algebra example takes as input (prints x); or a generic element of a set (prints x)"
 \Rvar \Predvar,\Rvar,"a generic random variable in probability expressions (prints X); or predictor variable, random variable (prints X)"
 \rvarbar,\rvarbar,sample mean of a generic variable (prints \bar{\rvar})
@@ -1375,7 +1379,7 @@ macros,symbol,interpretation
 \sef,\sef{a},standard error function (alias for \se)
 \selcand,\selcand,"candidate model that a model search selects (prints \hat{\icand}, the candidate model with a hat because the search estimates it from the data)"
 \selipw,\selipw,"an inverse probability weight for selection, or censoring weight: for a selected unit, one over the probability of being selected given the exposure and the covariates (prints \ipw^{\Selvar})"
-\Selvar \Sumsym \descset,\Selvar,"selection indicator: 1 for a unit that the analysis includes and 0 for one that it leaves out, random variable (prints S); or symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S)"
+\Selvar \Sumsym \descset \Timesince,\Selvar,"selection indicator: 1 for a unit that the analysis includes and 0 for one that it leaves out, random variable (prints S); or symbol for the sum of the elements of a vector of random variables (prints S); or a set that an implicit or generative description describes (prints S); or number of intervals since a person's last treatment, random variable (prints S)"
 \selvar \sumsym \nevents \rawpred \steplen \attnscore \colidxalt \blocktarget,\selvar,"selection indicator, a given value (prints s); or symbol for the sum of the elements of a vector of values (prints s); or number s of events among the replicates of one covariate pattern; written with a pattern index, as \nevents_k; or real-valued prediction of a binary outcome, before it is turned into a probability or a class (prints s); or scalar length of a step of an iterative algorithm, such as gradient descent (prints s); or an attention score, the similarity of a query and a key before the softmax (prints s); or a second column index, beside \colidx, such as a column within a block (prints s); or block size that a calculation asks for, before it is rounded to an integer \blocksize (prints s)"
 \sens,\sens,"sensitivity of a diagnostic test, the same quantity as \TPR (prints sens, upright)"
 \seq,\seq{a}{b},"sequence (colon range) from first to second argument, e.g. 1:n"
@@ -1457,6 +1461,7 @@ macros,symbol,interpretation
 \subgradatf,\subgradatf{a}{b},"the entry, for the outcome in the second argument, of the subgradient at the mass function in the first (prints g_q(k))"
 \successor,\successor,"successor function on the nonnegative integers, which maps n to n + 1 (prints succ in upright type)"
 \successorf,\successorf{a},successor of the argument: \successorf{n} is n + 1 (prints \successor\paren{n})
+\sumfrom,\sumfrom{a}{b}{c},"sum over the first argument from the second to the third, for a sum that does not start at 1 (prints \sum_{k=0}^{K} for \sumfrom{k}{0}{K})"
 \sumiN,\sumiN,sum over i from 1 to N
 \sumin,\sumin,sum over i from 1 to n
 \sumiNf,\sumiNf{a},sum over i from 1 to N of the argument (·)
@@ -1525,6 +1530,11 @@ macros,symbol,interpretation
 \trf,\trf{a},matrix trace applied to argument
 \trtfullhist,\trtfullhist,treatment history through the end of follow-up (prints \bar{A})
 \trthist,\trthist{a},treatment history through time k (prints \bar{A}_k)
+\trtstratat,\trtstratat{a},the part of a treatment strategy for the interval given as the argument (prints \trtstrat with that subscript)
+\trtstratatf,\trtstratatf{a}{b},"the part of a treatment strategy for the interval in the first argument, applied to the second: a history for a deterministic strategy, or a treatment given a history for a random one (prints \trtstratat{k} followed by the second argument in parentheses)"
+\trtstratfullhist,\trtstratfullhist,treatments that a strategy assigns through the end of follow-up (prints \bar{g})
+\trtstrathist,\trtstrathist{a},treatments that a strategy assigns through time k (prints \bar{g}_k)
+\trtunder,\trtunder{a}{b},treatment in the interval given as the first argument under the strategy in the second (prints A_{#1}^{#2})
 \trtvalfullhist,\trtvalfullhist,a treatment-history value through the end of follow-up (prints \bar{a})
 \trtvalhist,\trtvalhist{a},a treatment-history value through time k (prints \bar{a}_k)
 \truedist,\truedist,true distribution: the member of a distribution model that generated the data (prints \distmem_{0}; see notation-choices #sec-true-distribution)
@@ -1644,6 +1654,8 @@ macros,symbol,interpretation
 \wassdistf,\wassdistf{a}{b}{c},"Wasserstein distance of the given order between two distributions, W_1(p, q)"
 \weaklearnerf,\weaklearnerf{a}{b},weak learner of boosting round #1 at the input #2 (prints \weaklearner{#1}\paren{#2})
 \white,\white{a},typeset argument in white
+\windowend,\windowend,last interval after the last treatment in which a schedule allows the next one (prints m_2)
+\windowstart,\windowstart,first interval after the last treatment in which a schedule allows the next one (prints m_1)
 \woolfstat,\woolfstat,Woolf's statistic for testing that the odds ratio is the same in every stratum (prints X^2 with subscript W)
 \woolfweight,\woolfweight{a},"Woolf weight of the stratum given as the argument, one over \ewoolfvar (prints u_g)"
 \xbar,\xbar,sample mean x̄
