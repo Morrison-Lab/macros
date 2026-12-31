@@ -1986,7 +1986,7 @@ name	interpretation
 \TNR	true negative rate (specificity) of a binary classifier (prints TNR, upright)
 \acc	accuracy of a classifier, the probability that it classifies a new example correctly (prints Acc, upright)
 \eacc	estimated accuracy of a classifier, such as the fraction of test examples it classifies correctly (prints \Est{\acc})
-\balacc	balanced accuracy of a binary classifier, the mean of its true positive and true negative rates (prints BA, upright)
+\balacc	balanced accuracy of a classifier, the average over the classes of the probability of a correct answer given the class; for two classes, the mean of the true positive and true negative rates (prints BA, upright)
 \rocarea	area under the ROC curve of a risk score, which equals the concordance \concordance for a binary outcome (prints AUC, upright)
 \youdenindex	Youden's J statistic of a binary classifier, its true positive rate plus its true negative rate minus 1 (prints J)
 \concordance	concordance probability (C-statistic) of a risk score: the probability that it ranks a random case above a random non-case, with ties counted as one half (prints C)

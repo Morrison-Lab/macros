@@ -194,12 +194,16 @@ It has its own macros:
 the risk `\popriskf` under the 0-1 loss,
 and its estimate `\epopriskf`.
 
-We denote a binary classifier's balanced accuracy by $\balacc$, from the macro `\balacc`,
-and Youden's J statistic by $\youdenindex$, from the macro `\youdenindex`:
-$\balacc = (\TPR + \TNR) / 2$ and $\youdenindex = \TPR + \TNR - 1$.
+We denote a classifier's balanced accuracy by $\balacc$, from the macro `\balacc`.
+It is the average over the classes of the probability of a correct answer given the class,
+so it applies to any number of classes.
+For a binary classifier it is $\balacc = (\TPR + \TNR) / 2$.
+We denote Youden's J statistic by $\youdenindex$, from the macro `\youdenindex`:
+$\youdenindex = \TPR + \TNR - 1$.
 The balanced accuracy is an abbreviation of two words, so it prints upright like $\acc$.
 Youden's statistic keeps the single italic letter that its name gives it.
-The two carry the same information, since $\balacc = (\youdenindex + 1) / 2$.
+For two classes, the two carry the same information, since $\balacc = (\youdenindex + 1) / 2$.
+With more than two classes, this identity does not apply.
 Other sources write the balanced accuracy as $\mathrm{BACC}$ or spell it out,
 and call Youden's statistic the Youden index.
 
