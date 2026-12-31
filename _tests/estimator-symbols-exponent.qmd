@@ -1,0 +1,37 @@
+---
+title: "Exponents after the symbols for constructing an estimator"
+format:
+  pdf:
+    include-in-header:
+      - ../macros-pdf-header.tex
+      - ../macros.qmd
+---
+
+An exponent after the value of a functional, an estimating function, or a penalty function
+must rise over a tall argument,
+and the inclusion probability must print its unit as a subscript.
+
+```{=latex}
+\newsavebox{\withexp}\newsavebox{\withoutexp}
+\sbox{\withexp}{$\functionalf{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\functionalf{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt FUNCTIONALEXPRISES\else FUNCTIONALEXPSTUCK\fi
+\sbox{\withexp}{$\estfnf{\rvar}{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\estfnf{\rvar}{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt ESTFNEXPRISES\else ESTFNEXPSTUCK\fi
+\sbox{\withexp}{$\penfnf{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\penfnf{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt PENFNEXPRISES\else PENFNEXPSTUCK\fi
+\sbox{\withexp}{$\inclprob{\iobs}$}
+\sbox{\withoutexp}{$\pi$}
+\par\ifdim\dimexpr\wd\withexp-\wd\withoutexp\relax>1pt INCLSUBPRINTED\else INCLSUBMISSING\fi
+```
+
+The rejected form is the control: an unbraced body must not rise, so the test can fail.
+
+```{=latex}
+\newcommand{\unbracedcontrol}[1]{J\paren{#1}}
+\sbox{\withexp}{$\unbracedcontrol{\frac{a}{b}}^2$}
+\sbox{\withoutexp}{$\unbracedcontrol{\frac{a}{b}}$}
+\par\ifdim\dimexpr\ht\withexp-\ht\withoutexp\relax>1.5pt CTRLRISES\else CTRLSTUCK\fi
+```

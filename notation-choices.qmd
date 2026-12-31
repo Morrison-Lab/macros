@@ -817,6 +817,29 @@ Each deprecated macro still works, so no existing page breaks.
 
 Other sources use other symbols, so check which symbol a source uses for the estimand before reading a formula.
 
+## Symbols for constructing an estimator {#sec-constructing-estimators}
+
+A functional is a function that maps a population distribution to a number or a vector, such as the distribution's mean.
+We write one as $\functional$, with `\functional`, and its value at a distribution as $\functionalf{\popdist}$, with `\functionalf`.
+The letter is blackboard bold because [every function of a population distribution is](#sec-distribution-function-notation).
+An italic $\stat$ is a statistic, which is a function of the [sample](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample).
+@wasserman2004all [sec. 7.2] writes $T(F)$, where $F$ is the distribution function.
+
+An estimating equation sets a sum over the [observations](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation) to zero.
+The function that it sums is the estimating function $\estfn$, from `\estfn`,
+and `\estfnf{\rvar}{\param}` prints $\estfnf{\rvar}{\param}$, with the observation before the semicolon and the parameter after it.
+@CaseBerg01 [sec. 10.2.2] also write $\psi$, for the derivative of the function that an M-estimator minimizes.
+The same letter is an effect of interest in `\interest` and a comparison function in `\comparefn`,
+and the surrounding text says which one a formula means.
+
+A penalized estimate minimizes a criterion plus $\regpar \cdot \penfnf{\param}$.
+The penalty function is $\penfn$, from `\penfn`, and `\penfnf{\param}` prints its value.
+@hastie2009esl [sec. 5.8] also write $J$, for a penalty on a function rather than on a parameter.
+
+The inclusion [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) of unit $\iobs$ of a population is $\inclprob{\iobs}$, from `\inclprob{\iobs}`.
+It is the probability that the sampling design selects the unit.
+The subscript separates it from the outcome probability $\prob$, which prints the same letter.
+
 ## Short symbols for the pieces of the bias-variance decomposition {#sec-bias-variance-symbols}
 
 Fix a covariate value $\predvar$, a training sample size, and a fitting procedure.
