@@ -1170,6 +1170,7 @@ macros,symbol,interpretation
 \nulldeviance,\nulldeviance,null deviance: the deviance of the intercept-only model
 \nullityf,\nullityf{a},"matrix nullity applied to argument, written out (prints nullity(...))"
 \nullityname,\nullityname,"matrix nullity operator, written out (prints nullity)"
+\nwrong,\nwrong,"number of examples in a data set that a classifier misclassifies: the sum of the off-diagonal entries of its confusion matrix (prints n_{wrong}, with an upright subscript)"
 \objfn,\objfn,objective function that a fitting procedure minimizes over a model family (prints \mathcal{J})
 \objfnf,\objfnf{a},"value of the objective function at a candidate model, the argument (prints \objfn applied to the argument)"
 \obsmean,\obsmean{a},observed outcome mean μ(a) (given observed exposure a)

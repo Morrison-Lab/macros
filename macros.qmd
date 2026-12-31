@@ -2037,6 +2037,7 @@
 \providecommand{\nfpof}[1]{{\nfp^{(#1)}}}
 \providecommand{\nfnof}[1]{{\nfn^{(#1)}}}
 \providecommand{\ntnof}[1]{{\ntn^{(#1)}}}
+\def\nwrong{n_{\mathrm{wrong}}}
 \def\FPR{\mathrm{FPR}}
 \def\FNR{\mathrm{FNR}}
 \def\PPV{\mathrm{PPV}}
