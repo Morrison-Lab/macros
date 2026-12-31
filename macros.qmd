@@ -2279,3 +2279,10 @@
 \providecommand{\covnumf}[1]{{\covnum\paren{#1}}}
 \def\mincurv{\kappa}
 \def\bestparam{{\param^{*}}}
+\def\functional{\distop{T}}
+\providecommand{\functionalf}[1]{{\functional\paren{#1}}}
+\def\estfn{\psi}
+\providecommand{\estfnf}[2]{{\estfn\paren{#1 ; #2}}}
+\def\penfn{J}
+\providecommand{\penfnf}[1]{{\penfn\paren{#1}}}
+\providecommand{\inclprob}[1]{{\pi_{#1}}}

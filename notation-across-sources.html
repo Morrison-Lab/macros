@@ -103,9 +103,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e3ac20659c0a3f945146e3820e53c347.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-e67d272f840b3375907c012a7faa47dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-e3ac20659c0a3f945146e3820e53c347.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-afc80be6e72a92dd8675ffcbe6ae1e58.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9e64b39255f63df88307ea218a11abe6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-afc80be6e72a92dd8675ffcbe6ae1e58.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -5799,6 +5799,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol <code>\errsym</code> (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with <code>\devof{estimate}{estimand}</code>; deprecated, use <code>\erf</code> of the estimand’s symbol with a hat, as in <code>\erf{\est{\theta}}</code> or <code>\erf{\emean}</code>, and state once what that estimate equals, as in <code>\emean</code> = <code>\fitted</code></td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\estfn\)</span></td>
+<td style="text-align: left;"><code>\estfn \interest \comparefn</code></td>
+<td style="text-align: left;">the estimating function: the function of an observation and a parameter whose sample sum an estimating equation sets to zero (prints <code>\psi</code>); or a parameter of interest (prints <code>\psi</code>); or convex function that bounds the excess error rate by the excess margin risk (prints <code>\psi</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\estfnf{a}{b}\)</span></td>
+<td style="text-align: left;"><code>\estfnf</code></td>
+<td style="text-align: left;">the estimating function evaluated at a parameter value #1 and an observation #2, <code>\estfnf{\param}{\rvar}</code> (prints <code>\psi</code>(<code>\theta</code> ; x))</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\estmeanf{a}\)</span></td>
 <td style="text-align: left;"><code>\estmeanf</code></td>
 <td style="text-align: left;">estimate of the mean function value at the covariate value given as the argument (prints <code>\emean\paren{x}</code>, the estimated mean function applied to x; the value that the fitted model’s prediction <code>\predvalf{x}</code> estimates, here named by its role as an estimator of <code>\truemeanf{x}</code> rather than as a prediction)</td>
@@ -6227,6 +6237,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\fullhist{a}\)</span></td>
 <td style="text-align: left;"><code>\fullhist</code></td>
 <td style="text-align: left;">history of a variable through the end of follow-up, as in <code>\fullhist{X}</code> (prints <code>\bar{X}</code>)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\functional\)</span></td>
+<td style="text-align: left;"><code>\functional</code></td>
+<td style="text-align: left;">a functional: a function that maps a population distribution to a number or a vector, such as its mean (prints a blackboard-bold T)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\functionalf{a}\)</span></td>
+<td style="text-align: left;"><code>\functionalf</code></td>
+<td style="text-align: left;">the functional evaluated at a distribution, <code>\functionalf{\popdist}</code> (prints <code>\functional</code>(<code>\popdist</code>))</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\fwddiff{a}{b}{c}\)</span></td>
@@ -7394,69 +7414,69 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">incidence rate (average hazard)</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\inclprob{a}\)</span></td>
+<td style="text-align: left;"><code>\inclprob</code></td>
+<td style="text-align: left;">the inclusion probability of population unit #1: the probability that the sampling design selects it (prints <code>\pi_i</code>)</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\ind\)</span></td>
 <td style="text-align: left;"><code>\ind \indpt</code></td>
 <td style="text-align: left;">statistical independence symbol (⊥⊥)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\indic{a}\)</span></td>
 <td style="text-align: left;"><code>\indic</code></td>
 <td style="text-align: left;">indicator function 𝟙_{·} (blackboard bold)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\indiccb{a}\)</span></td>
 <td style="text-align: left;"><code>\indiccb</code></td>
 <td style="text-align: left;">indicator function 𝟙{·} with curly braces</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\indicf{a}\)</span></td>
 <td style="text-align: left;"><code>\indicf</code></td>
 <td style="text-align: left;">indicator function (alias for <code>\indic</code>)</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\indicp{a}\)</span></td>
 <td style="text-align: left;"><code>\indicp</code></td>
 <td style="text-align: left;">indicator function 𝟙(·) with parentheses</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\indist\)</span></td>
 <td style="text-align: left;"><code>\indist</code></td>
 <td style="text-align: left;">convergence in distribution arrow</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\indold\)</span></td>
 <td style="text-align: left;"><code>\indold</code></td>
 <td style="text-align: left;">independence symbol (legacy Unicode)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\inorder\)</span></td>
 <td style="text-align: left;"><code>\inorder</code></td>
 <td style="text-align: left;">inorder traversal function of a binary tree, prints inorder in upright type</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\inorderf{a}\)</span></td>
 <td style="text-align: left;"><code>\inorderf</code></td>
 <td style="text-align: left;">inorder traversal of the binary tree T: the list of its labels with the left subtree first, then the root, then the right subtree, prints <code>\inorder\paren{T}</code></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\inprob\)</span></td>
 <td style="text-align: left;"><code>\inprob</code></td>
 <td style="text-align: left;">convergence in probability arrow</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\Intcoef\)</span></td>
 <td style="text-align: left;"><code>\Intcoef</code></td>
 <td style="text-align: left;">uppercase regression intercept (B_0)</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\intcoef\)</span></td>
 <td style="text-align: left;"><code>\intcoef</code></td>
 <td style="text-align: left;">regression intercept (β_0)</td>
-</tr>
-<tr class="odd">
-<td style="text-align: left;"><span class="math inline">\(\interest\)</span></td>
-<td style="text-align: left;"><code>\interest \comparefn</code></td>
-<td style="text-align: left;">a parameter of interest (prints <code>\psi</code>); or convex function that bounds the excess error rate by the excess margin risk (prints <code>\psi</code>)</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\intvar\)</span></td>
@@ -8527,6 +8547,16 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;"><span class="math inline">\(\pastof{a}{b}\)</span></td>
 <td style="text-align: left;"><code>\pastof</code></td>
 <td style="text-align: left;">the terms of the sequence in the first argument that come before the round in the second (prints y_{&lt;t})</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><span class="math inline">\(\penfn\)</span></td>
+<td style="text-align: left;"><code>\penfn \youdenindex</code></td>
+<td style="text-align: left;">the penalty function of a penalized estimate, before its tuning parameter <code>\regpar</code> multiplies it (prints J); or Youden’s J statistic of a binary classifier, its true positive rate plus its true negative rate minus 1 (prints J)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\penfnf{a}\)</span></td>
+<td style="text-align: left;"><code>\penfnf</code></td>
+<td style="text-align: left;">the penalty function evaluated at a parameter value, <code>\penfnf{\param}</code> (prints J(<code>\theta</code>))</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><span class="math inline">\(\penllik\)</span></td>
@@ -10889,16 +10919,11 @@ Table&nbsp;10: Every symbol that a macro prints
 <td style="text-align: left;">sequence of outcomes y₁, …, yₙ</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><span class="math inline">\(\youdenindex\)</span></td>
-<td style="text-align: left;"><code>\youdenindex</code></td>
-<td style="text-align: left;">Youden’s J statistic of a binary classifier, its true positive rate plus its true negative rate minus 1 (prints J)</td>
-</tr>
-<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\za\)</span></td>
 <td style="text-align: left;"><code>\za</code></td>
 <td style="text-align: left;">normal critical value z_{1−α/2}</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><span class="math inline">\(\~\)</span></td>
 <td style="text-align: left;"><code>\~</code></td>
 <td style="text-align: left;">approximately equal (≈)</td>
