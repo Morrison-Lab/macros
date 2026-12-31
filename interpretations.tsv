@@ -194,6 +194,9 @@ name	interpretation
 \satdeviance	deviance relative to the saturated model: twice the difference between the saturated model's and the fitted model's maximized log-likelihoods
 \dicdev	Bayesian deviance used by the deviance information criterion: minus twice the log-likelihood, with no saturated term (prints \deviance_{\mathrm{DIC}})
 \dicdevf	Bayesian deviance at a parameter value, dev_DIC(·) (prints \dicdev followed by its argument in parentheses)
+\meandicdev	posterior mean of the Bayesian deviance, used by the deviance information criterion (prints \dicdev under a bar)
+\dicnparams	effective number of parameters used by the deviance information criterion: the posterior mean deviance minus the deviance at the posterior mean
+\dic	deviance information criterion of a model, DIC
 \deviation	observed deviation 𝕕 (double-struck lowercase d, via \devval; the operator is \devsym, 𝔻)
 \devn	deviation symbol (alias for \deviation)
 \deviationv	deviation vector (the vec accent applied to 𝕕)

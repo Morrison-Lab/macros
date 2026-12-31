@@ -1636,6 +1636,15 @@ It has its own macro, `\dicdev`, which prints $\dicdev$, and a call form `\dicde
 The two differ by a constant that does not depend on the parameter, and that constant drops out when models are compared.
 In symbols, the deviance of a fitted model is the difference between this quantity at the fitted model and at the saturated model.
 
+Three more macros go with it.
+
+-   `\meandicdev` prints $\meandicdev$, the mean of this deviance over the posterior distribution of the parameters.
+-   `\dicnparams` prints $\dicnparams$, the effective number of parameters.
+    It is $\meandicdev$ minus the deviance at the posterior mean.
+    The subscript names the criterion.
+    Dobson and Barnett's textbook uses the letter of our feature map there.
+-   `\dic` prints $\dic$, the criterion itself, as `\aic` prints $\aic$.
+
 Other sources differ.
 Some write the design matrix as $X$.
 Bishop writes the design matrix as $\Phi$, with entries $\Phi_{nj} = \phi_j(x_n)$ built from the basis functions $\phi_j$ [@bishop2006prml, Section 3.1.1, Equation 3.16, p. 142].

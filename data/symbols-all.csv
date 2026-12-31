@@ -402,8 +402,10 @@ macros,symbol,interpretation
 \dGamf,\dGamf{a},Gamma distribution applied to parameters
 \diag,\diag,diagonal matrix operator (diag)
 \diagf,\diagf{a},diagonal of matrix applied to argument
+\dic,\dic,"deviance information criterion of a model, DIC"
 \dicdev,\dicdev,"Bayesian deviance used by the deviance information criterion: minus twice the log-likelihood, with no saturated term (prints \deviance_{\mathrm{DIC}})"
 \dicdevf,\dicdevf{a},"Bayesian deviance at a parameter value, dev_DIC(·) (prints \dicdev followed by its argument in parentheses)"
+\dicnparams,\dicnparams,effective number of parameters used by the deviance information criterion: the posterior mean deviance minus the deviance at the posterior mean
 \dif,\dif{a}{b},"total derivative fraction dF/dt (numerator first, denominator second)"
 \diffeta,\diffeta,difference in eta Δη (alias for \difflogodds)
 \diffloghaz,\diffloghaz,difference in log-hazard Δη
@@ -1103,6 +1105,7 @@ macros,symbol,interpretation
 \maxMSEt,\maxMSEt,worst-case mean squared error operator (prints MSE with the subscript sup)
 \maxmsgerr,\maxmsgerr{a},maximal probability of error of a channel code whose codewords have the length #1: the largest \msgerrof over the messages (prints \lambda with the length in parentheses as superscript)
 \mcoef,\mcoef,"coefficient matrix of a multivariate linear model, one column per outcome variable (prints bold B)"
+\meandicdev,\meandicdev,"posterior mean of the Bayesian deviance, used by the deviance information criterion (prints \dicdev under a bar)"
 \meanfnoff,\meanfnoff{a}{b},"mean function of the distribution model in the first argument, applied to the covariate value in the second"
 \meanmat \Eigvalsb,\meanmat,"the mean matrix of a matrix normal distribution: the expected value of the random matrix (prints bold M); or a diagonal matrix of eigenvalues of a second matrix, beside \Eigvals for the first (prints bold M)"
 \med,\med,median operator symbol
