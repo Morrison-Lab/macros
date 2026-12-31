@@ -1101,6 +1101,55 @@ Other sources use other symbols:
 - That book denotes the output distributions by $M_0$ and $M_1$.
   Our $\chanoutpmf{\truepmf}{\chankernel}$ shows the input distribution and the channel in the symbol.
 
+## Channel codes and their errors {#sec-channel-code-notation}
+
+A channel takes each input from the alphabet $\srcalph$, from `\srcalph`,
+and gives each output from the alphabet $\outalph$, from `\outalph`.
+The two letters match the variables $\Predvar$ and $\Outvar$.
+
+A binary erasure channel either delivers its input or loses it.
+
+-   The [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability) that it loses the input is $\eraseprob$, from `\eraseprob`.
+-   When it loses the input, it outputs the erasure symbol $\erasure$, from `\erasure`.
+    This symbol is upright, like Euler's number $\euler$,
+    but it is not a number.
+    A page that needs both should say which is which.
+
+The binary entropy function is $\binentropy$, from `\binentropy`,
+and `\binentropyf{\flipprob}` prints $\binentropyf{\flipprob}$.
+We use a lowercase letter
+because its argument is a probability,
+while the argument of the entropy $\entropy$ is a random variable.
+
+The probabilities of error of a channel code share one letter:
+
+-   When the message $\msgval$ is sent, the decoder is wrong with probability $\msgerrof{\msgval}$, from `\msgerrof`.
+-   The average over the messages is $\avgmsgerr$, from `\avgmsgerr`.
+    The bar marks an average, as in $\outbar$.
+-   The largest value over the messages is $\maxmsgerr{\nobs}$ for codewords of length $\nobs$, from `\maxmsgerr`.
+    The parentheses show that $\nobs$ is not an exponent.
+
+@cover2006elements use the same symbols for the alphabets, for the erasure channel, and for the largest probability of error.
+Their book differs from us in two places:
+
+- It [denotes](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the binary entropy function by $H(p)$,
+  the same letter as the entropy of a random variable (equation 2.5).
+- It denotes the average probability of error by $P_e^{(n)}$ (section 7.5).
+  Our $\avgmsgerr$ shows that it is an average of the $\msgerrof{\msgval}$.
+
+## The evidence lower bound and AIC {#sec-elbo-aic-notation}
+
+We print two quantities by their abbreviations:
+
+-   The evidence lower bound of a distribution $\altpmf$ is $\elbof{\altpmf}$, from `\elbof`.
+    The macro `\elbo` prints $\elbo$, without the argument.
+-   The Akaike information criterion is $\aic$, from `\aic`,
+    as the [residual sum of squares](https://morrison-lab.github.io/sds/correlation-regression.html#def-rss) is $\RSS$.
+
+@bishop2006prml [section 10.1] [denotes](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the evidence lower bound by $\mathcal{L}(q)$.
+We do not use that letter,
+because it already denotes the likelihood $\Lik$.
+
 ## The average fit {#sec-average-fit}
 
 The average fit at $\predvar$ is the population mean over training sets of the prediction $\predvalf{\predvar}$, the expectation $\Epredvalf{\predvar}$.
