@@ -209,6 +209,12 @@ They write either one as $C$, $c$, or $\mathrm{AUC}$.
 We keep one letter and mark the estimate with a hat, like every other estimate (see `\est`),
 rather than with a subscript such as "index".
 
+We denote the area under the ROC curve by $\rocarea$, from the macro `\rocarea`.
+The area gets its own symbol, although it equals $\concordance$ for a binary outcome.
+One is an area and the other is a probability,
+so $\rocarea = \concordance$ is a result that needs a proof.
+The area is an abbreviation, so it prints upright like $\balacc$.
+
 We denote the negative predictive value by $\NPV$ and the number needed to evaluate by $\NNE$,
 from the macros `\NPV` and `\NNE`.
 The number needed to evaluate is the reciprocal of $\PPV$.

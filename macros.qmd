@@ -2036,6 +2036,7 @@
 \def\youdenindex{J}
 \def\concordance{C}
 \def\econcordance{\est{\concordance}}
+\def\rocarea{\mathrm{AUC}}
 \def\classrule{c}
 \providecommand{\classrulef}[1]{{\classrule\paren{#1}}}
 \def\eclassrule{\est{\classrule}}
