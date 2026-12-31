@@ -2031,12 +2031,12 @@ The weight matrices print bold through `\matr`, as the hidden-to-hidden weight m
 The candidate's weights take the cell symbol, as in $\gateinwt{\cellval}$.
 
 A plain recurrent layer has no gates,
-and the intercept vector of its hidden state is $\vhidint$, from `\vhidint`.
+and the vector of intercept terms of its hidden state is $\vhidint$, from `\vhidint`.
 Its entry for one unit is built on `\hidint`, which prints $\hidint$.
 It takes the same letter as `\gatebias`, so a plain layer and a gated layer read alike.
 Neural network texts call it the bias,
-but we name it an intercept, as [the weights entry](#sec-network-weights) does for $\vnnint$.
-A feedforward layer's intercept vector prints $\vnnint$ instead,
+but we name it an intercept term, as [the weights entry](#sec-network-weights) does for $\vnnint$.
+A feedforward layer's vector of intercept terms prints $\vnnint$ instead,
 because its weights print as $\omega$ and a recurrent layer's print as $\matr{W}$.
 
 The letters are the initials of the gate names.

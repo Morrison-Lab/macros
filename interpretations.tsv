@@ -2137,7 +2137,7 @@ name	interpretation
 \projmapf	linear projection map applied to its argument (prints \projmap\paren{#1})
 \hidwt	hidden-to-hidden weight matrix of a recurrent neural network (prints bold W with subscript \hidval\hidval)
 \hidint	intercept term of one hidden unit of a recurrent neural network, which neural network texts call the bias (prints b)
-\vhidint	intercept vector of a recurrent layer's hidden state, which neural network texts call the bias (prints \vecf{b})
+\vhidint	vector of intercept terms of a recurrent layer's hidden state, which neural network texts call the bias (prints \vecf{b})
 \cellval	value of one coordinate of the cell state of a long short-term memory layer (prints c)
 \vcellval	cell state vector of a long short-term memory layer (prints \vecf{c})
 \forgetgate	value of one coordinate of the forget gate of a long short-term memory layer (prints f)

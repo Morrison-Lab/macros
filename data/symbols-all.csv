@@ -1612,7 +1612,7 @@ macros,symbol,interpretation
 \vgpcovtrainf,\vgpcovtrainf{a},vector of the covariances of the input given as the argument with the training inputs (prints \vgpcovtrain\paren{#1})
 \vgpmean,\vgpmean,vector of the mean function's values at the inputs of a Gaussian process (prints \vecf{\mean} with subscript \gpfn)
 \vh \vdisp,\vh,"vector h, such as hidden-unit values (h̰); or a displacement from the base point \vbasept, as in \vbasept + \vdisp (prints \vecf{h})"
-\vhidint,\vhidint,"intercept vector of a recurrent layer's hidden state, which neural network texts call the bias (prints \vecf{b})"
+\vhidint,\vhidint,"vector of intercept terms of a recurrent layer's hidden state, which neural network texts call the bias (prints \vecf{b})"
 \vhidval,\vhidval,"vector of hidden-unit values (or a recurrent network's hidden state), h̰"
 \vinputgate,\vinputgate,input gate vector of a long short-term memory layer (prints \vecf{i})
 \violet,\violet{a},typeset argument in violet
