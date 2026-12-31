@@ -2177,6 +2177,8 @@
 \def\projmap{\mathrm{P}}
 \providecommand{\projmapf}[1]{{\projmap\paren{#1}}}
 \def\hidwt{{\matr{W}_{\hidval\hidval}}}
+\def\hidint{b}
+\def\vhidint{\vecf{\hidint}}
 \def\cellval{c}
 \def\vcellval{\vecf{\cellval}}
 \def\forgetgate{f}
