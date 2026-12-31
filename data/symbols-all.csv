@@ -1284,6 +1284,8 @@ macros,symbol,interpretation
 \prodfrom,\prodfrom{a}{b}{c},"product over the first argument from the second to the third, for a product that does not start at 1 (prints \prod_{k=0}^{K} for \prodfrom{k}{0}{K})"
 \prodin,\prodin,product over i from 1 to n
 \prodinf,\prodinf{a},product over i from 1 to n of the argument (·)
+\prodover,\prodover{a},"product over what the argument names: every value of a variable, given by its lowercase letter, or the values that meet a condition (prints \prod_{l} for \prodover{l}, and \prod_{t_i \le t} for \prodover{t_i \le t})"
+\prodoverf,\prodoverf{a}{b},"product over what the first argument names, as in \prodover, of the second argument (·)"
 \prodto,\prodto{a}{b},product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
 \projmapf,\projmapf{a},linear projection map applied to its argument (prints \projmap\paren{#1})
 \prr \prevratio,\prr,prevalence ratio ϙ_π (ratio symbol with prevalence subscript)
