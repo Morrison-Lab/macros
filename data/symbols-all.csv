@@ -1486,6 +1486,7 @@ macros,symbol,interpretation
 \survfactorf,\survfactorf{a},survival factor function θ_S(·)
 \survratiof,\survratiof{a},survival ratio function ϙ_S(·)
 \svfrac \nullity \measureb \shrinkage,\svfrac,the nu-SVM bound on the fraction of margin errors (prints \nu); or the nullity of a matrix (prints \nu); or a second measure (prints \nu); or the gradient-boosting shrinkage factor (prints \nu)
+\synwt,\synwt{a},weight of the comparison place given as the argument in a synthetic control (prints w_i)
 \tanhf,\tanhf{a},"hyperbolic tangent function applied to its argument, tanh(·)"
 \targeterr,\targeterr,error of the fitted target function: target function minus its fitted counterpart (the deviation operator 𝔻 subscripted by the target function)
 \targeterrf,\targeterrf{a},error of the fitted target function at a point (via \targeterr)
