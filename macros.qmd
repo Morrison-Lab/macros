@@ -915,6 +915,11 @@
 \def\llexpmean{-\logf{\pmean} - \frac{x}{\pmean}}
 \def\signt{\operatorname{sign}}
 \providecommand{\signf}[1]{{\signt\cb{#1}}}
+\def\orop{\mathbin{\mathrm{OR}}}
+\def\andop{\mathbin{\mathrm{AND}}}
+\def\notop{\mathop{\mathrm{NOT}}\nolimits}
+\def\csval{\operatorname{val}}
+\providecommand{\csvalf}[1]{{\csval\paren{#1}}}
 \def\reals{\mathbb{R}}
 \def\NA{\text{NA}}
 \def\resid{\residual}
