@@ -755,6 +755,11 @@ name	interpretation
 \llexpmean	log-likelihood expression for exponential mean model
 \signt	sign operator symbol
 \signf	sign function sign{·}
+\orop	logical "or" of two Boolean formulas, as a binary operator (prints OR)
+\andop	logical "and" of two Boolean formulas, as a binary operator (prints AND)
+\notop	logical "not" of a Boolean formula, as a prefix operator (prints NOT)
+\csval	value of a constraint system, the largest share of its constraints that one assignment satisfies (prints val)
+\csvalf	value of the constraint system given as the argument (·)
 \reals	real numbers ℝ
 \NA	not-available / missing-value placeholder (text "NA")
 \ub	underbrace shorthand (alias for \underbrace)

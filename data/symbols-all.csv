@@ -19,6 +19,7 @@ macros,symbol,interpretation
 \am \argmax,\am,arg max operator
 \amin \argmin,\amin,arg min operator
 \and,\and,set intersection (∩)
+\andop,\andop,"logical ""and"" of two Boolean formulas, as a binary operator (prints AND)"
 \angb,\angb{a},angle brackets ⟨·⟩ sized to their contents
 \antiderivf,\antiderivf{a},an antiderivative applied to its argument (prints \antideriv\paren{#1})
 \app,\app,"append function of two lists, prints app in upright type"
@@ -332,6 +333,8 @@ macros,symbol,interpretation
 \cR \Range \range \riskset,\cR,range / codomain symbol ℛ; or risk set symbol ℛ (survival analysis)
 \crossentropyf,\crossentropyf{a}{b},"cross-entropy of the second distribution relative to the first, H(p, q)"
 \cshazf,\cshazf{a},cause-specific hazard of the outcome event in the interval given as the argument (prints \h(#1))
+\csval,\csval,"value of a constraint system, the largest share of its constraints that one assignment satisfies (prints val)"
+\csvalf,\csvalf{a},value of the constraint system given as the argument (·)
 \cuhaz \cumhaz,\cuhaz,cumulative hazard symbol H
 \cuhazfactorf,\cuhazfactorf{a},cumulative hazard factor function θ_H(·)
 \cuhazff \fcuhazf,\cuhazff{a},cumulative hazard factor function (shorthand for \cuhazfactorf)
@@ -1161,6 +1164,7 @@ macros,symbol,interpretation
 \normF,\normF{a},Frobenius norm ‖·‖_F
 \normFsq,\normFsq{a},squared Frobenius norm ‖·‖_F²
 \normsq,\normsq{a},squared norm ‖·‖²
+\notop,\notop,"logical ""not"" of a Boolean formula, as a prefix operator (prints NOT)"
 \nparams,\nparams,number p* of parameters: the columns of the design matrix after any feature map
 \NPV,\NPV,"negative predictive value of a diagnostic test or binary classifier (prints NPV, upright)"
 \ntn,\ntn,number of true negatives in a confusion matrix (prints n_{T\negclass})
@@ -1196,6 +1200,7 @@ macros,symbol,interpretation
 \OR,\OR,odds ratio label OR
 \orange,\orange{a},typeset argument in orange
 \orf,\orf{a},odds ratio function ϙ_ω(·)
+\orop,\orop,"logical ""or"" of two Boolean formulas, as a binary operator (prints OR)"
 \outalph \predfam,\outalph,"output alphabet of a channel: the finite set of values that the channel can output, calligraphic Y; or prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \outbar,\outbar,sample mean of the outcome values (prints \bar{\outvar})
 \outeventunder,\outeventunder{a}{b},indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})

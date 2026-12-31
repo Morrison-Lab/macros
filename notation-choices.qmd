@@ -3667,6 +3667,17 @@ It is not always the true value $\param$ of a model,
 because the model can be wrong and the loss need not come from a model.
 A positive lower bound on the second derivative of a convex function is $\mincurv$, from `\mincurv`.
 
+## Logical connectives written as words {#sec-connective-words}
+
+Some pages write a Boolean formula with the words OR, AND, and NOT in place of the symbols $\lor$, $\land$, and $\lnot$.
+The macros are `\orop`, `\andop`, and `\notop`:
+`(x \orop y) \andop (\notop x)` prints $(x \orop y) \andop (\notop x)$.
+`\OR` is not the logical "or", although it prints the same word,
+because `\OR` is the label of the odds ratio.
+
+The [value of a constraint system](https://morrison-lab.github.io/acc/hardness-of-approximation.html#def-constraint-system-value) $\phi$ is $\csvalf{\phi}$, from `\csvalf`.
+The operator name alone is $\csval$, from `\csval`.
+
 ## References {#references .unnumbered}
 
 ::: {#refs}
