@@ -2867,7 +2867,7 @@ The products over integers are `\prodto` and `\prodfrom`.
 
 The product over the values that meet a condition is `\prodover`, which matches `\sumover`:
 `\prodover{t_i \le t}` prints $\prodover{t_i \le t}$, a product over the event times $t_i$ that are at most $t$.
-The Kaplan-Meier estimate of a survival function is such a product.
+The [Kaplan-Meier estimate](https://morrison-lab.github.io/rme/chapters/nonparametric-survival-analysis.html#def-KM-estimator) of a [survival function](https://morrison-lab.github.io/rme/chapters/intro-to-survival-analysis.html#def-surv-fn) is such a product.
 The macro `\prodoverf{l}{g(l)}` adds the factor in parentheses: $\prodoverf{l}{g(l)}$.
 
 Other sources write a sum over every value in two other ways:
