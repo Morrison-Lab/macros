@@ -68,9 +68,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-afc80be6e72a92dd8675ffcbe6ae1e58.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9e64b39255f63df88307ea218a11abe6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-afc80be6e72a92dd8675ffcbe6ae1e58.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-e3ac20659c0a3f945146e3820e53c347.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-e67d272f840b3375907c012a7faa47dd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-e3ac20659c0a3f945146e3820e53c347.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="site_libs/quarto-contrib/code-language-labels-1.2.2/code-language-labels.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
@@ -816,6 +816,7 @@ window.Quarto = {
   <li><a href="#sec-chi-square-t-f" id="toc-sec-chi-square-t-f" class="nav-link" data-scroll-target="#sec-chi-square-t-f">The chi-square, t and F distributions</a></li>
   <li><a href="#sec-matrix-normal" id="toc-sec-matrix-normal" class="nav-link" data-scroll-target="#sec-matrix-normal">The matrix normal distribution</a></li>
   <li><a href="#sec-concentration-notation" id="toc-sec-concentration-notation" class="nav-link" data-scroll-target="#sec-concentration-notation">Concentration and uniform laws</a></li>
+  <li><a href="#sec-connective-words" id="toc-sec-connective-words" class="nav-link" data-scroll-target="#sec-connective-words">Logical connectives written as words</a></li>
   <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   </ul>
 <div class="toc-actions"><ul><li><a href="https://github.com/Morrison-Lab/macros/blob/main/notation-choices.qmd" class="toc-action"><i class="bi bi-github"></i>View source</a></li></ul></div></nav>
@@ -2218,6 +2219,11 @@ Table&nbsp;2: The four counts of a two-by-two table
 <p>A martingale has the terms <span class="math inline">\(\martingale{0}, \martingale{1}, \ldots\)</span>, from <code>\martingale</code>, and the differences <span class="math inline">\(\martdiff{\iobs} = \martingale{\iobs} - \martingale{\iobs - 1}\)</span>, from <code>\martdiff</code>. Suppose that a change in argument <span class="math inline">\(\iobs\)</span> alone changes a function of <span class="math inline">\(\nobs\)</span> arguments by at most some constant. That constant is <span class="math inline">\(\bdiff{\iobs}\)</span>, from <code>\bdiff</code>.</p>
 <p>A set of functions is <span class="math inline">\(\fnset\)</span>, from <code>\fnset</code>. The largest absolute difference over <span class="math inline">\(\fnset\)</span> between a sample mean and its expected value is <span class="math inline">\(\unifdev{\nobs}\)</span>, from <code>\unifdev</code>. A random sign is <span class="math inline">\(\randsign{\iobs}\)</span>, from <code>\randsign</code>, and the Rademacher complexity is <span class="math inline">\(\radcomp{\nobs}\)</span>, from <code>\radcomp</code>. The covering number at radius <span class="math inline">\(\tolin\)</span> is <span class="math inline">\(\covnumf{\tolin}\)</span>, from <code>\covnumf</code>.</p>
 <p>The parameter value with the smallest risk is <span class="math inline">\(\bestparam\)</span>, from <code>\bestparam</code>. It is not always the true value <span class="math inline">\(\param\)</span> of a model, because the model can be wrong and the loss need not come from a model. A positive lower bound on the second derivative of a convex function is <span class="math inline">\(\mincurv\)</span>, from <code>\mincurv</code>.</p>
+</section>
+<section id="sec-connective-words" class="level2">
+<h2 class="anchored" data-anchor-id="sec-connective-words">Logical connectives written as words</h2>
+<p>Some pages write a Boolean formula with the words OR, AND, and NOT in place of the symbols <span class="math inline">\(\lor\)</span>, <span class="math inline">\(\land\)</span>, and <span class="math inline">\(\lnot\)</span>. The macros are <code>\orop</code>, <code>\andop</code>, and <code>\notop</code>: <code>(x \orop y) \andop (\notop x)</code> prints <span class="math inline">\((x \orop y) \andop (\notop x)\)</span>. <code>\OR</code> is not the logical “or”, although it prints the same word, because <code>\OR</code> is the label of the odds ratio.</p>
+<p>The <a href="https://morrison-lab.github.io/acc/hardness-of-approximation.html#def-constraint-system-value">value of a constraint system</a> <span class="math inline">\(\phi\)</span> is <span class="math inline">\(\csvalf{\phi}\)</span>, from <code>\csvalf</code>. The operator name alone is <span class="math inline">\(\csval\)</span>, from <code>\csval</code>.</p>
 </section>
 <section id="references" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="references">References</h2>
