@@ -1,7 +1,7 @@
 macros,symbol,interpretation
 \',\',transpose superscript ⊤
 \1,\1{a},indicator function 1_{·} (upright subscript style)
-\a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \reprcoef \siglevel \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or one coefficient of a kernel expansion over the training inputs, as in kernel ridge regression (prints \alpha); or the significance level of a test (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
+\a \ga \leak \shape \accept \combwt \lowend \votewt \dualvar \adjlevel \reprcoef \siglevel \eraseprob \learnrate \attnweight,\a,"Greek letter alpha (α); or the negative-side slope of a leaky ReLU (prints \alpha); or a shape parameter (Weibull, gamma, first Beta shape) (prints \alpha); or a Metropolis-Hastings acceptance probability (prints \alpha); or a scalar weight in a linear combination (prints \alpha); or the lower endpoint of an interval (prints \alpha); or an AdaBoost vote weight (prints \alpha); or an SVM dual variable (Lagrange multiplier of a margin constraint) (prints \alpha); or a BCa-adjusted percentile level (prints \alpha); or one coefficient of a kernel expansion over the training inputs, as in kernel ridge regression (prints \alpha); or the significance level of a test (prints \alpha); or erasure probability of a binary erasure channel: the probability that it loses its input (prints \alpha); or a learning rate (gradient-descent step size) (prints \alpha); or an attention weight (prints \alpha)"
 \abs,\abs{a},absolute value |·|
 \acc,\acc,"accuracy of a classifier, the probability that it classifies a new example correctly (prints Acc, upright)"
 \accelfactor,\accelfactor,"acceleration factor θ_T (factor symbol with the event time as its subscript; speed at which time passes for a covariate pattern vs. baseline, in an accelerated failure time model)"
@@ -12,6 +12,7 @@ macros,symbol,interpretation
 \addcomp \modmemof \weaklearner,\addcomp{a},component function of an additive model for the input variable given as the argument (prints \modmem with subscript #1); or member (or fit) of the model family given as the argument (prints \modmem with the family as subscript); or weak learner that boosting fits in the round given as the argument (prints \modmem with subscript #1)
 \addcompf,\addcompf{a}{b},component function #1 of an additive model at the value #2 (prints \addcomp{#1}\paren{#2})
 \adjcov \sumidxinner,\adjcov,"measured covariate that a causal comparison adjusts for, a given value (prints l); or index of the inner sum of a double sum whose outer index is \sumidx (prints l)"
+\aic,\aic,"Akaike information criterion of a fitted model, AIC"
 \all,\all,universal quantifier (∀)
 \altpmf \planept \forecast \noutvars \poolsize \stayprob \quadmodel,\altpmf,"second mass function on the same set as \truepmf, for a comparison of the two (prints q); or a generic point of the plane, an ordered pair (prints q); or a probability forecast: a probability mass function chosen before the outcome is observed (prints q); or number q of outcome variables: the length of the response vector in multivariate regression, not the number of classes; or side length q of a square pooling block, in pixels; or probability, given the past, that a person's clone stays uncensored in an interval (prints q); or quadratic model of a function around a point, the second-order Taylor approximation used by Newton's method (prints q)"
 \altpmff,\altpmff{a},value of the second mass function at #1 (prints q(x))
@@ -49,6 +50,7 @@ macros,symbol,interpretation
 \avgiNf,\avgiNf{a},average over i from 1 to N of the argument (·)
 \avginf,\avginf{a},average over i from 1 to n of the argument (·)
 \avgleverage,\avgleverage,"mean leverage, h-bar"
+\avgmsgerr,\avgmsgerr,average probability of error of a channel code: the average of \msgerrof over the messages (prints \lambda with a bar)
 \avgon,\avgon{a},average over the observations in an index set: one over the set's size times the sum over its members
 \avgonf,\avgonf{a}{b},average over the observations in an index set of the second argument (·)
 \avgto,\avgto{a}{b},average over the first argument from 1 to the second: one over the second argument times the sum
@@ -187,6 +189,7 @@ macros,symbol,interpretation
 \biassymf,\biassymf{a},"short bias operator applied to an estimator, like \E (prints \biassym with its argument in square brackets)"
 \Biast \biast,\Biast,bias operator Bias
 \bigO \asymub,\bigO{a},"big-O asymptotic upper bound applied to its argument (prints O(g), italic)"
+\binentropyf,\binentropyf{a},binary entropy function at the probability #1: the entropy of an outcome that has this probability of being 1 and is otherwise 0 (prints h(p))
 \binomial,\binomial{a}{b},"binomial coefficient, ""n choose k"" (prints \binom{n}{k})"
 \bitlist \chisqvar,\bitlist,list of zeros and ones that picks one of two values for each component of a parameter vector (prints v); or a value of a random variable with a chi-square distribution (prints v)
 \black,\black{a},typeset argument in black
@@ -550,6 +553,8 @@ macros,symbol,interpretation
 \eKoppa \eQoppa,\eKoppa,estimated Koppa Ϙ̂ (estimator-wrapped \Koppa)
 \ekoppa \eqoppa,\ekoppa,estimated koppa ϙ̂ (estimator-wrapped \koppa)
 \el,\el,estimated lambda λ̂
+\elbo,\elbo,"evidence lower bound, without its argument, ELBO"
+\elbof,\elbof{a},"evidence lower bound of the distribution #1 of the unobserved variables, ELBO(q)"
 \emean,\emean,an estimated mean (forward-looking form) (prints \est{\mean})
 \emhor,\emhor,Mantel-Haenszel estimate of the odds ratio that the strata share (prints \est{\ror} with subscript MH)
 \emodmem \fitmodel,\emodmem,"fitted model: estimate of a member of a model family (via \est); or fitted model (prints \emodmem, m with a hat): the member of the model \model that estimating its parameters from data chooses"
@@ -601,6 +606,7 @@ macros,symbol,interpretation
 \equantile,\equantile,estimated quantile function (alias for \eQ)
 \equantilef,\equantilef{a},estimated quantile function applied to argument (alias for \eQf)
 \eR,\eR,"Gelman-Rubin convergence diagnostic (potential scale reduction factor, R-hat)"
+\erasure,\erasure,erasure symbol: what an erasure channel outputs in place of an input that it lost (prints an upright e)
 \erate,\erate,estimated rate λ̂
 \eratefactorf,\eratefactorf{a},estimated rate factor function θ̂_λ(·)
 \erater \errate \erateratio,\erater,"estimated rate ratio ϙ̂_λ (\eratio subscripted by \rate, so the hat covers only the main symbol)"
@@ -1019,7 +1025,7 @@ macros,symbol,interpretation
 \kolmf,\kolmf{a},"Kolmogorov complexity of a string, K(x)"
 \Koppa \Qoppa \Ratio,\Koppa,archaic Greek letter Koppa Ϙ (uppercase; capital quotient/ratio symbol); or capital ratio symbol Ϙ (\Koppa)
 \koppa \qoppa \ratio,\koppa,"archaic Greek letter koppa ϙ (lowercase; base symbol for quotient and ratios); or generic ratio symbol ϙ (base for \ror, \hr, and similar ratio macros; subscript denotes the ratio type)"
-\l \gl \lam \eigval \mgfarg \regpar \tuning \lagmult \lebesgue \nuisance,\l,"Greek letter lambda (λ); or an eigenvalue (prints \lambda); or the argument of a moment generating function, or the free parameter of an exponential bound (prints \lambda); or a regularization penalty (tuning) parameter (prints \lambda); or a generic tuning parameter (prints \lambda); or a Lagrange multiplier (prints \lambda); or Lebesgue measure (prints \lambda); or a nuisance parameter (prints \lambda)"
+\l \gl \lam \eigval \mgfarg \msgerr \regpar \tuning \lagmult \lebesgue \nuisance,\l,"Greek letter lambda (λ); or an eigenvalue (prints \lambda); or the argument of a moment generating function, or the free parameter of an exponential bound (prints \lambda); or probability that the decoder of a channel code is wrong, without the message (prints \lambda); or a regularization penalty (tuning) parameter (prints \lambda); or a generic tuning parameter (prints \lambda); or a Lagrange multiplier (prints \lambda); or Lebesgue measure (prints \lambda); or a nuisance parameter (prints \lambda)"
 \lagrf,\lagrf{a},"the Lagrangian applied to its arguments, the decision variables and the Lagrange multipliers (prints \lagr\paren{#1})"
 \latent \preact \cplxvar \stdgauss \updategate,\latent,"a scalar latent variable, such as one entry of a variational autoencoder's code (prints z); or pre-activation of one unit of a neural network: its weighted inputs plus its bias, before the activation function is applied (prints z); or a generic complex number, as in the input of a complex polynomial (prints z); or a value of a standard Gaussian random variable (prints z); or value of one coordinate of the update gate of a gated recurrent unit (prints z)"
 \layernorm,\layernorm,layer normalization symbol (prints LayerNorm)
@@ -1088,6 +1094,7 @@ macros,symbol,interpretation
 \maxf,\maxf{a},"maximum of a comma-separated list, max(·)"
 \maxMSE,\maxMSE{a},worst-case mean squared error of an estimator: the supremum of its mean squared error over the parameter space (prints \maxMSEt\paren{·})
 \maxMSEt,\maxMSEt,worst-case mean squared error operator (prints MSE with the subscript sup)
+\maxmsgerr,\maxmsgerr{a},maximal probability of error of a channel code whose codewords have the length #1: the largest \msgerrof over the messages (prints \lambda with the length in parentheses as superscript)
 \mcoef,\mcoef,"coefficient matrix of a multivariate linear model, one column per outcome variable (prints bold B)"
 \meanfnoff,\meanfnoff{a}{b},"mean function of the distribution model in the first argument, applied to the covariate value in the second"
 \meanmat \Eigvalsb,\meanmat,"the mean matrix of a matrix normal distribution: the expected value of the random matrix (prints bold M); or a diagonal matrix of eigenvalues of a second matrix, beside \Eigvals for the first (prints bold M)"
@@ -1113,6 +1120,7 @@ macros,symbol,interpretation
 \MSEf,\MSEf{a},mean squared error MSE(·) applied to argument (alias for \MSE)
 \mselr,\mselr{a},mean squared error function MSE(·)
 \MSEt,\MSEt,mean squared error operator MSE
+\msgerrof,\msgerrof{a},probability that the decoder of a channel code is wrong when the message #1 is sent (prints \lambda with the message as subscript)
 \mult,\mult,"multiplication of numbers, as in a \mult b (prints a times sign)"
 \multihead,\multihead,multi-head attention symbol (prints MultiHead)
 \multiheadf,\multiheadf{a},multi-head attention applied to its input (prints MultiHead(·))
@@ -1187,6 +1195,7 @@ macros,symbol,interpretation
 \OR,\OR,odds ratio label OR
 \orange,\orange{a},typeset argument in orange
 \orf,\orf{a},odds ratio function ϙ_ω(·)
+\outalph \predfam,\outalph,"output alphabet of a channel: the finite set of values that the channel can output, calligraphic Y; or prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \outbar,\outbar,sample mean of the outcome values (prints \bar{\outvar})
 \outeventunder,\outeventunder{a}{b},indicator that the outcome event has happened by the interval in the first argument under the intervention in the second (prints D^{#2}_{#1})
 \outputgate,\outputgate,value of one coordinate of the output gate of a long short-term memory layer (prints o)
@@ -1248,7 +1257,6 @@ macros,symbol,interpretation
 \prederr,\prederr,"prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); an estimation error whose estimand is the new outcome \Outvar"
 \prederri,\prederri{a},"prediction error of observation i, its prediction minus its observed outcome (prints \prederrif{i}{\eoutvar})"
 \prederrif,\prederrif{a}{b},"prediction error of the predictor in the second argument on the observation indexed by the first (prints the error symbol \errsym with the index as its subscript, followed by the predictor in parentheses)"
-\predfam,\predfam,"prediction function family Y-script: the set of prediction functions that training chooses from (prediction level; a member is \predfn, a fitted member is \epredfn)"
 \predfamof,\predfamof{a},"prediction function family with its label as the subscript, Y-script with the label below"
 \predfnf,\predfnf{a},prediction function applied to the argument
 \predmargin,\predmargin,predictive margin label PM
@@ -1323,7 +1331,7 @@ macros,symbol,interpretation
 \Resid \resid \Residual \residual,\Resid,residual symbol ε̂: the estimate of the noise \Noise (via \est)
 \residv,\residv,residual vector ε̰̂
 \resvarf,\resvarf{a},"residual variance at the input value given as the argument, the variance of the noise given that the input equals it (prints \ssqf{x}; the pointwise form of \resvar, for noise whose variance changes with the input)"
-\rfac \hidval \fwdstep \pasthist \cutheight \imgheight \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or everything recorded about a person before the treatment of an interval is chosen, a given value (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
+\rfac \hidval \fwdstep \pasthist \cutheight \imgheight \binentropy \treeheight \basemeasure,\rfac,"the factor of a density that does not depend on the parameter, in the factorization theorem for sufficiency (prints h); or value of a hidden unit in a neural network, h; or step of a forward difference or a difference quotient: how far the input moves (prints h); or everything recorded about a person before the treatment of an interval is chosen, a given value (prints h); or height h at which a dendrogram is cut; or height of an image or feature map, in pixels; or binary entropy function, without its argument (prints h); or height of a rooted tree: the largest level of any of its vertices, with the root at level 0 (prints h)"
 \rfacf,\rfacf{a},"the parameter-free factor evaluated at a sample, \rfacf{\vx} (prints h(x))"
 \riskfactorf,\riskfactorf{a},risk factor function θ_π(·)
 \riskr \rrisk \riskratio,\riskr,risk ratio ϙ_π (ratio symbol with risk subscript)

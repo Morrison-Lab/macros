@@ -1701,6 +1701,7 @@ name	interpretation
 \iterpoint	point that an iterative algorithm has reached after the given number of steps; takes the point's symbol and the step index (prints #1^{(#2)})
 \layeridx	index ℓ of a layer of a neural network
 \RSS	residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model
+\aic	Akaike information criterion of a fitted model, AIC
 \SSE	sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS
 \TSS	total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean
 \ESS	explained sum of squares, ESS: the sum over the observations of the squared differences of the fitted values from the sample mean of the outcome
@@ -1750,6 +1751,7 @@ name	interpretation
 \targeterrf	error of the fitted target function at a point (via \targeterr)
 \codealph	alphabet of a block code (the set of symbols codewords use), Sigma
 \srcalph	alphabet of a source: the finite set of values a random variable takes, calligraphic X
+\outalph	output alphabet of a channel: the finite set of values that the channel can output, calligraphic Y
 \ffield	finite field with the given number of elements, F_q
 \hamdist	Hamming distance: number of positions where two strings differ, Delta(x, y)
 \errfrac	fraction of a received word's positions that are corrupted, delta
@@ -2228,6 +2230,16 @@ name	interpretation
 \dobrushin	contraction coefficient of a channel, also called the Dobrushin coefficient, without its argument (prints \eta)
 \dobrushinf	contraction coefficient of the channel #1: the largest total variation distance between its output distributions for two inputs (prints \eta(W))
 \flipprob	crossover probability of a binary symmetric channel: the probability that it changes its input (prints \epsilon)
+\erasure	erasure symbol: what an erasure channel outputs in place of an input that it lost (prints an upright e)
+\eraseprob	erasure probability of a binary erasure channel: the probability that it loses its input (prints \alpha)
+\binentropy	binary entropy function, without its argument (prints h)
+\binentropyf	binary entropy function at the probability #1: the entropy of an outcome that has this probability of being 1 and is otherwise 0 (prints h(p))
+\msgerr	probability that the decoder of a channel code is wrong, without the message (prints \lambda)
+\msgerrof	probability that the decoder of a channel code is wrong when the message #1 is sent (prints \lambda with the message as subscript)
+\avgmsgerr	average probability of error of a channel code: the average of \msgerrof over the messages (prints \lambda with a bar)
+\maxmsgerr	maximal probability of error of a channel code whose codewords have the length #1: the largest \msgerrof over the messages (prints \lambda with the length in parentheses as superscript)
+\elbo	evidence lower bound, without its argument, ELBO
+\elbof	evidence lower bound of the distribution #1 of the unobserved variables, ELBO(q)
 \pospart	positive part: the larger of #1 and 0
 \excesslevel	factor that multiplies the second mass function in the excess \excessdivf (prints \gamma)
 \excessdiv	excess of one mass function over a multiple of another, without its arguments (prints E)

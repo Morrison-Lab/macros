@@ -212,6 +212,7 @@
 \providecommand{\iterpoint}[2]{{{#1}^{(#2)}}}
 \def\layeridx{\ell}
 \def\RSS{\operatorname{RSS}}
+\def\aic{\operatorname{AIC}}
 \def\SSE{\operatorname{SSE}}
 \def\TSS{\operatorname{TSS}}
 \def\ESS{\operatorname{ESS}}
@@ -1775,6 +1776,7 @@
 \providecommand{\synwt}[1]{w_{#1}}
 \def\codealph{\Sigma}
 \def\srcalph{\mathcal{X}}
+\def\outalph{\mathcal{Y}}
 \providecommand{\ffield}[1]{\mathbb{F}_{#1}}
 \providecommand{\hamdist}[2]{{\Delta\paren{#1, #2}}}
 \def\errfrac{\delta}
@@ -1941,6 +1943,16 @@
 \def\dobrushin{\eta}
 \providecommand{\dobrushinf}[1]{{\dobrushin\paren{#1}}}
 \def\flipprob{\epsilon}
+\def\erasure{\mathrm{e}}
+\def\eraseprob{\alpha}
+\def\binentropy{h}
+\providecommand{\binentropyf}[1]{{\binentropy\paren{#1}}}
+\def\msgerr{\lambda}
+\providecommand{\msgerrof}[1]{\msgerr_{#1}}
+\def\avgmsgerr{\smean{\msgerr}}
+\providecommand{\maxmsgerr}[1]{\msgerr^{\paren{#1}}}
+\def\elbo{\operatorname{ELBO}}
+\providecommand{\elbof}[1]{{\elbo\paren{#1}}}
 \providecommand{\pospart}[1]{{{\paren{#1}}_{+}}}
 \def\excesslevel{\gamma}
 \def\excessdiv{E}
