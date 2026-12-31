@@ -1342,6 +1342,7 @@ macros,symbol,interpretation
 \RMSE \rmselr,\RMSE{a},"root mean squared error RMSE(·) applied to argument; or root mean squared error function RMSE(·), counterpart of \mselr"
 \RMSEf,\RMSEf{a},root mean squared error RMSE(·) applied to argument (alias for \RMSE)
 \RMSEt,\RMSEt,root mean squared error operator RMSE
+\rocarea,\rocarea,"area under the ROC curve of a risk score, which equals the concordance \concordance for a binary outcome (prints AUC, upright)"
 \ror,\ror,odds ratio ϙ_ω (ratio symbol with odds subscript)
 \rotmat \eigvecmatb,\rotmat,"a rotation matrix (prints bold R); or an orthogonal matrix whose columns are eigenvectors of a second matrix, beside \eigvecmat for the first (prints bold R)"
 \rowcov \svdleft,\rowcov,"the row covariance matrix of a matrix normal distribution, which describes how the rows covary (prints bold U); or the left orthogonal matrix of a singular value decomposition; its columns are the left singular vectors (prints bold U)"
