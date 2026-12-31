@@ -615,6 +615,8 @@ name	interpretation
 \prodinf	product over i from 1 to n of the argument (·)
 \prodto	product over the first argument from 1 to the second (prints \prod_{s=1}^{t} for \prodto{s}{t})
 \prodfrom	product over the first argument from the second to the third, for a product that does not start at 1 (prints \prod_{k=0}^{K} for \prodfrom{k}{0}{K})
+\prodover	product over what the argument names: every value of a variable, given by its lowercase letter, or the values that meet a condition (prints \prod_{l} for \prodover{l}, and \prod_{t_i \le t} for \prodover{t_i \le t})
+\prodoverf	product over what the first argument names, as in \prodover, of the second argument (·)
 \lp	linear predictor x′β
 \lpdp	linear predictor at x (dot product x⃗·β⃗)
 \link	link function of a generalized linear model, which takes the mean of the outcome to the linear predictor (prints g)

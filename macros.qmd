@@ -720,6 +720,8 @@
 \providecommand{\prodinf}[1]{{\prodin \paren{#1}}}
 \providecommand{\prodto}[2]{\prod_{#1=1}^{#2}}
 \providecommand{\prodfrom}[3]{\prod_{#1=#2}^{#3}}
+\providecommand{\prodover}[1]{\prod_{#1}}
+\providecommand{\prodoverf}[2]{{\prodover{#1} \paren{#2}}}
 \def\avgin{\frac{1}{n}\sumin}
 \providecommand{\avginf}[1]{{\avgin \paren{#1}}}
 \def\avgiN{\frac{1}{N}\sumiN}
