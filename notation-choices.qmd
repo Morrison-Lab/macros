@@ -276,7 +276,7 @@ its features $\Predvar$ are random,
 so its predicted class is a random variable too.
 We write it as $\eOutvar = \classrulef{\Predvar}$, from the macro `\eOutvar`,
 with a capital letter as in $\Outvar$, the true class of that observation.
-So $\Prf{\eOutvar = 1 \given \Outvar = 1}$ is the probability
+So $\Prf{\eOutvar = 1 \given \Outvar = 1}$ is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability)
 that the rule predicts class $1$ for an observation whose true class is $1$.
 The lowercase $\eoutvar$ is one particular value,
 such as the predicted class at the features $\predvar$.
