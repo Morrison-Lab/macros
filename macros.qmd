@@ -213,6 +213,9 @@
 \def\layeridx{\ell}
 \def\RSS{\operatorname{RSS}}
 \def\aic{\operatorname{AIC}}
+\def\bic{\operatorname{BIC}}
+\def\effdf{\operatorname{EDF}}
+\providecommand{\effdff}[1]{{\effdf\paren{#1}}}
 \def\SSE{\operatorname{SSE}}
 \def\TSS{\operatorname{TSS}}
 \def\ESS{\operatorname{ESS}}
