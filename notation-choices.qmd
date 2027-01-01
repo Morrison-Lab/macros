@@ -271,6 +271,16 @@ and $\eoutvar$ names its output for one observation.
 A macro keeps the rule apart from other uses of the letter $c$,
 such as a constant that cancels in a derivation.
 
+When the observation is chosen at random,
+its features $\Predvar$ are random,
+so its predicted class is a random variable too.
+We write it as $\eOutvar = \classrulef{\Predvar}$, from the macro `\eOutvar`,
+with a capital letter as in $\Outvar$, the true class of that observation.
+So $\Prf{\eOutvar = 1 \given \Outvar = 1}$ is the [probability](https://morrison-lab.github.io/pds/probability-basics.html#def-probability)
+that the rule predicts class $1$ for an observation whose true class is $1$.
+The lowercase $\eoutvar$ is one particular value,
+such as the predicted class at the features $\predvar$.
+
 We write a generic class label, one of the values the outcome can take, as $\classlabel$,
 from the macro `\classlabel`,
 so the set of features that $\classrule$ assigns to that class is $\setbuild{\vx}{\classrulef{\vx} = \classlabel}$.
@@ -287,6 +297,8 @@ Other sources use other letters.
 Hastie, Tibshirani and Friedman write the class as $G$,
 and the class a rule predicts at $x$ as $\hat{G}(x)$ [@hastie2009esl, Section 2.4, Equations 2.21 to 2.23].
 James, Witten, Hastie and Tibshirani write the class label that an estimate $\hat{f}$ predicts for observation $i$ as $\hat{y}_i$ [@james2021islr, Section 2.2.3, Equation 2.8].
+Hardt, Price, and Srebro write a binary predictor of a random outcome as $\hat{Y}$,
+as we do [@hardt2016equality, Definition 2.1].
 
 ## The intercept {#sec-intercept}
 
