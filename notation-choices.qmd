@@ -1468,9 +1468,9 @@ Some sources subtract in the other order.
 ISL defines the residual as $e_i = y_i - \hat{y}_i$, the observed value minus the predicted one [@james2021islr, Section 3.1.1, p. 62], where our `\prederr` is the predicted value minus the observed one.
 Check the sign before comparing a formula with ours.
 
-## A discrepancy, a deviation and a difference {#sec-deviation-difference}
+## A discrepancy, a deviation, and a difference {#sec-deviation-difference}
 
-A [discrepancy](https://morrison-lab.github.io/pds/variance-covariance.html#def-discrepancy), a [deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation) and a difference are each one value minus another.
+A [discrepancy](https://morrison-lab.github.io/pds/variance-covariance.html#def-discrepancy), a [deviation](https://morrison-lab.github.io/pds/variance-covariance.html#def-deviation), and a difference are each one value minus another.
 They differ in what the second value is.
 
 - A discrepancy is a value minus any reference value, such as an estimand or a target.
@@ -1489,7 +1489,7 @@ A difference answers "how much does this change between two values?".
 The deviance of a fitted model is a difference, between the minus twice log-likelihood at the fitted model and at the saturated model, so it is named $\deviance$ rather than written with either symbol.
 
 In prose, use the most specific defined term that fits:
-an error, a [residual](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-residual), a deviation or a difference, and "discrepancy" when none of them does.
+an error, a [residual](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-residual), a deviation, or a difference, and "discrepancy" when none of them does.
 The phrase "low-discrepancy sequence" is a standard name, so we keep it as it is.
 
 ## The letter delta {#sec-delta-letters}
@@ -1521,7 +1521,7 @@ each for a meaning that its own field writes with that letter.
 | $\estimand$ | the quantity of interest in Bayesian model averaging | `\estimand` |
 | $\hamdist{\vx}{\vz}$ | the Hamming distance between two strings | `\hamdist` |
 | $\signcost$ | the cost of the wrong sign under a margin loss | `\signcost` |
-| $\unifdev{\nobs}$ | the largest [discrepancy](https://morrison-lab.github.io/pds/variance-covariance.html#def-discrepancy) of a sample mean from its expectation, over a set of functions | `\unifdev` |
+| $\unifdev{\nobs}$ | the largest [discrepancy](https://morrison-lab.github.io/pds/variance-covariance.html#def-discrepancy) of a [sample mean](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-sample-mean) from its expectation, over a set of functions | `\unifdev` |
 
 Meanings of the letter delta, lowercase first, other than a difference
 ::::
