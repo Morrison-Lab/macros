@@ -553,7 +553,7 @@ and says that the cumulative hazard function is "conventionally denoted" $\Lambd
 
 Our convention is to [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the [acceleration factor](https://morrison-lab.github.io/rme/chapters/parametric-survival-models.html#def-acceleration-factor)
 of an [accelerated failure time model](https://morrison-lab.github.io/rme/chapters/parametric-survival-models.html#def-aft) by $\accelfactor$, with `\accelfactor`.
-For a [covariate pattern](https://morrison-lab.github.io/sds/logistic-inference.html#def-covariate-pattern) $\vx$ it is $\accelfactorf{\vx}$, with `\accelfactorf{\vx}`.
+For a [covariate pattern](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-covariate-pattern) $\vx$ it is $\accelfactorf{\vx}$, with `\accelfactorf{\vx}`.
 The [estimates](https://morrison-lab.github.io/sds/estimation.html#def-estimate) are $\eaccelfactor$ and $\eaccelfactorf{\vx}$, with `\eaccelfactor` and `\eaccelfactorf{\vx}`.
 
 A factor compares one covariate pattern with the baseline,
@@ -3438,7 +3438,7 @@ Where a new object is a special case of an existing one, its macro builds on tha
 -   The penalized log-likelihood is $\penllik$, from `\penllik`, and `\penllikf{\vb}` prints $\penllikf{\vb}$.
     It is the log-likelihood $\llik$ of `\llik` with the regularization parameter $\regpar$ of `\regpar` as subscript, as $\satllik$ marks the saturated model.
     Other sources write $\llik_p$, $\llik^{\mathrm{pen}}$ or a plain $f$.
--   The [saturated model](https://morrison-lab.github.io/sds/exponential-families.html#def-glm-saturated-model) has one mean for each [covariate pattern](https://morrison-lab.github.io/sds/logistic-inference.html#def-covariate-pattern), and its maximized log-likelihood is $\satllik$, from `\satllik`.
+-   The [saturated model](https://morrison-lab.github.io/sds/exponential-families.html#def-glm-saturated-model) has one mean for each [covariate pattern](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-covariate-pattern), and its maximized log-likelihood is $\satllik$, from `\satllik`.
     The subject-specific saturated model has one mean for each [observation](https://morrison-lab.github.io/sds/exploratory-descriptive.html#def-observation), and its maximized log-likelihood is $\ssllik$, from `\ssllik`.
     The two differ when several observations share a covariate pattern, so each has its own subscript.
     @dobson4e [Section 5.5] also define the saturated model by covariate pattern.
