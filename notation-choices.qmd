@@ -297,7 +297,7 @@ Other sources use other letters.
 Hastie, Tibshirani and Friedman write the class as $G$,
 and the class a rule predicts at $x$ as $\hat{G}(x)$ [@hastie2009esl, Section 2.4, Equations 2.21 to 2.23].
 James, Witten, Hastie and Tibshirani write the class label that an estimate $\hat{f}$ predicts for observation $i$ as $\hat{y}_i$ [@james2021islr, Section 2.2.3, Equation 2.8].
-Hardt, Price and Srebro write a binary predictor of a random outcome as $\hat{Y}$,
+Hardt, Price, and Srebro write a binary predictor of a random outcome as $\hat{Y}$,
 as we do [@hardt2016equality, Definition 2.1].
 
 ## The intercept {#sec-intercept}
