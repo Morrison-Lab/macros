@@ -389,7 +389,7 @@ macros,symbol,interpretation
 \deviationf,\deviationf{a}{b},"deviation of the first argument from the reference value in the second, 𝔻_r(z)"
 \Devn \diff \mahal \change \degmat \subdiv \estimand \mbackerr \Deviation,\Devn,difference operator Δ; or the Mahalanobis distance function (prints \Delta); or a change or difference (prints \Delta); or the degree matrix of a similarity graph (prints \Delta); or a subdivision of a region into rectangles (prints \Delta); or a quantity of interest in Bayesian model averaging (prints \Delta); or a batch matrix of backpropagation error signals (prints \Delta); or uppercase deviation symbol Δ
 \devnv \deviationv,\devnv,deviation vector (the vec accent applied to 𝕕)
-\devof,\devof{a}{b},deviation of the first argument from the reference value in the second (prints the first minus the second inside parentheses; see notation-choices for compound references)
+\devof,\devof{a}{b},"discrepancy of the first argument from the reference value in the second, a deviation when that value is a center (prints the first minus the second inside parentheses; see notation-choices for compound references)"
 \devsq,\devsq{a}{b},squared deviation of the first argument from the reference value in the second (𝔻_r(z))²
 \devsym,\devsym,"deviation operator 𝔻 for any random variable, X minus its mean (blackboard bold like \varsym and \Expp; the design matrix \mdesign is bold D, and the observed value 𝕕 is \deviation)"
 \devsymf,\devsymf{a},"deviation operator applied to a random variable, like \varsymf (prints \devsym with its argument in square brackets)"
