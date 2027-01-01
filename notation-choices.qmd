@@ -1194,18 +1194,32 @@ Their book differs from us in two places:
 - It denotes the average probability of error by $P_e^{(n)}$ (section 7.5).
   Our $\avgmsgerr$ shows that it is an average of the $\msgerrof{\msgval}$.
 
-## The evidence lower bound and AIC {#sec-elbo-aic-notation}
+## The evidence lower bound, AIC, BIC, and EDF {#sec-elbo-aic-notation}
 
-We print two quantities by their abbreviations:
+We print four quantities by their abbreviations:
 
 -   The evidence lower bound of a distribution $\altpmf$ is $\elbof{\altpmf}$, from `\elbof`.
     The macro `\elbo` prints $\elbo$, without the argument.
 -   The Akaike information criterion is $\aic$, from `\aic`,
     as the [residual sum of squares](https://morrison-lab.github.io/sds/correlation-regression.html#def-rss) is $\RSS$.
+-   The Bayesian information criterion is $\bic$, from `\bic`.
+-   The effective degrees of freedom of a penalized fit are $\effdf$, from `\effdf`.
+    The macro `\effdff` adds the penalty parameter, as in $\effdff{\l}$.
 
 @bishop2006prml [section 10.1] [denotes](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) the evidence lower bound by $\mathcal{L}(q)$.
 We do not use that letter,
 because it already denotes the likelihood $\Lik$.
+
+Some sources call the $\bic$ the Schwarz information criterion,
+and abbreviate it SIC, SBC, or SBIC [@wikipedia_bayesian_information_criterion].
+
+@james2021islr [p. 303] write the effective degrees of freedom as $\df_{\l}$,
+with the penalty parameter as a subscript.
+@wood2017generalized [p. 84] uses the letter $\tau$.
+We use a different name from the ordinary degrees of freedom $\df$,
+because the effective degrees of freedom need not be a whole number.
+The macro is not called `\edf`,
+because that name already belongs to the [estimated](https://morrison-lab.github.io/sds/estimation.html#def-estimate) degrees of freedom $\edf$.
 
 ## The average fit {#sec-average-fit}
 
