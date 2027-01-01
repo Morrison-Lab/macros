@@ -580,6 +580,7 @@ macros,symbol,interpretation
 \eOMRD,\eOMRD,estimated observed marginal risk difference (prints \Est{\OMRD})
 \eOMRR,\eOMRR,estimated observed marginal risk ratio (prints \Est{\OMRR})
 \eorf,\eorf{a},estimated odds ratio function ϙ̂_ω(·)
+\eOutvar,\eOutvar,"predicted outcome of a randomly chosen case, a random variable, such as the predicted class in fairness definitions (prints Y with a hat)"
 \eoutvar \predval,\eoutvar,"predicted outcome, through \est (prints ŷ)"
 \ep,\ep,estimated probability density (hat p)
 \Ep \Expp,\Ep,expectation operator 𝔼 (no argument; blackboard bold)

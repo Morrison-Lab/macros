@@ -63,3 +63,5 @@ Step length and iterate, plain, squared and with a tall argument: $\steplen$, $\
 Average treatment effects, plain, squared, subscripted, and with a tall argument: $\ATE^2$, $\ATU_i$, $\ATEf{\frac{a}{b}}^2$, $\ATUf{x}_i$, $\eATE^2$, $\eATU_i$, $\eATEf{\frac{a}{b}}^2$, $\eATUf{x}_i$, $\ATE = \Prf{\Trtvar = 1} \cdot \ATT + \Prf{\Trtvar = 0} \cdot \ATU$.
 
 Measured version, plain, squared, subscripted, and with a tall argument: $\measured{\Outvar}$, $\measured{\Outvar}^2$, $\measured{\prev}_1$, $\measured{\frac{a}{b}}^2$, $\Prf{\measured{\Outvar} = 1 \given \Outvar = 1}$.
+
+Predicted outcome of a random case, subscripted and squared, and inside a conditional probability: $\eOutvar_i^2$, $\eOutvar$, $\Prf{\eOutvar = 1 \given \Outvar = 1}$.
