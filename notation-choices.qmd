@@ -1367,7 +1367,7 @@ The macro `\erf` prints the error symbol $\errsym$, so an error is not mistaken 
 The noise has its own symbol, $\Noise$, and the prediction error is $\prederr$.
 In all three we subtract the reference from the quantity.
 So an estimate or prediction that is too large has a positive error.
-The [residual](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-residual) `\resid` is the exception, because it is the observed outcome minus the predicted outcome, the opposite sign of the prediction error.
+The [residual](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual) `\resid` is the exception, because it is the observed outcome minus the predicted outcome, the opposite sign of the prediction error.
 The macro `\devof` always prints parentheses around the difference, so a power such as $\devof{a}{b}^2$ squares the whole difference.
 When the reference is a sum, wrap it in `\paren` yourself, as in $\devof{a}{\paren{b + c}}$.
 The macro `\devsq` prints a squared deviation, and `\ssdev` prints the sum of squared deviations over observations.
@@ -1489,7 +1489,7 @@ A difference answers "how much does this change between two values?".
 The deviance of a fitted model is a difference, between the minus twice log-likelihood at the fitted model and at the saturated model, so it is named $\deviance$ rather than written with either symbol.
 
 In prose, use the most specific defined term that fits:
-an error, a [residual](https://morrison-lab.github.io/lds/chapters/linear-regression.html#def-residual), a deviation, or a difference, and "discrepancy" when none of them does.
+an error, a [residual](https://morrison-lab.github.io/lds/chapters/anatomy.html#def-residual), a deviation, or a difference, and "discrepancy" when none of them does.
 The phrase "low-discrepancy sequence" is a standard name, so we keep it as it is.
 
 ## The letter delta {#sec-delta-letters}
