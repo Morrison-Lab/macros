@@ -1714,6 +1714,9 @@ name	interpretation
 \layeridx	index ℓ of a layer of a neural network
 \RSS	residual sum of squares, RSS: the sum over the observations of the squared residuals of a fitted model
 \aic	Akaike information criterion of a fitted model, AIC
+\bic	Bayesian information criterion of a fitted model, BIC
+\effdf	effective degrees of freedom of a penalized fit, EDF: the trace of the matrix that maps the outcomes to the fitted values (not \edf, the estimated degrees of freedom)
+\effdff	effective degrees of freedom as a function of the penalty parameter (prints \effdf followed by its argument in parentheses)
 \SSE	sum of squared errors, SSE: the sum over the observations of the squared errors of a model, the same quantity as the RSS
 \TSS	total sum of squares, TSS: the sum over the observations of the squared differences of the outcome from its sample mean
 \ESS	explained sum of squares, ESS: the sum over the observations of the squared differences of the fitted values from the sample mean of the outcome

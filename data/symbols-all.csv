@@ -189,6 +189,7 @@ macros,symbol,interpretation
 \biassym,\biassym,"short bias operator 𝔹 (no argument, blackboard bold like \Expp)"
 \biassymf,\biassymf{a},"short bias operator applied to an estimator, like \E (prints \biassym with its argument in square brackets)"
 \Biast \biast,\Biast,bias operator Bias
+\bic,\bic,"Bayesian information criterion of a fitted model, BIC"
 \bigO \asymub,\bigO{a},"big-O asymptotic upper bound applied to its argument (prints O(g), italic)"
 \binentropyf,\binentropyf{a},binary entropy function at the probability #1: the entropy of an outcome that has this probability of being 1 and is otherwise 0 (prints h(p))
 \binomial,\binomial{a}{b},"binomial coefficient, ""n choose k"" (prints \binom{n}{k})"
@@ -526,6 +527,8 @@ macros,symbol,interpretation
 \efactorf,\efactorf{a},generic estimated factor function θ̂(·)
 \efcuhaz \ecuhazfactor,\efcuhaz,"estimated cumulative hazard factor θ̂_H (\efactor subscripted by \cuhaz, so the hat covers only the main symbol)"
 \eff,\eff{a},generic estimated factor function (shorthand for \efactorf)
+\effdf,\effdf,"effective degrees of freedom of a penalized fit, EDF: the trace of the matrix that maps the outcomes to the fitted values (not \edf, the estimated degrees of freedom)"
+\effdff,\effdff{a},effective degrees of freedom as a function of the penalty parameter (prints \effdf followed by its argument in parentheses)
 \efhaz \ehazfactor,\efhaz,"estimated hazard factor θ̂_h (\efactor subscripted by \haz, so the hat covers only the main symbol)"
 \efhazf \ehazff,\efhazf{a},estimated hazard factor function (alias for \ehazfactorf)
 \efodds \eoddsfactor,\efodds,"estimated odds factor θ̂_ω (\efactor subscripted by \odds, so the hat covers only the main symbol)"
