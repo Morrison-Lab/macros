@@ -271,13 +271,13 @@ and $\eoutvar$ names its output for one observation.
 A macro keeps the rule apart from other uses of the letter $c$,
 such as a constant that cancels in a derivation.
 
-When the case is chosen at random,
+When the observation is chosen at random,
 its features $\Predvar$ are random,
 so its predicted class is a random variable too.
 We write it as $\eOutvar = \classrulef{\Predvar}$, from the macro `\eOutvar`,
-with a capital letter as in $\Outvar$, the true class of that case.
+with a capital letter as in $\Outvar$, the true class of that observation.
 So $\Prf{\eOutvar = 1 \given \Outvar = 1}$ is the probability
-that the rule predicts class $1$ for a case whose true class is $1$.
+that the rule predicts class $1$ for an observation whose true class is $1$.
 The lowercase $\eoutvar$ is one particular value,
 such as the predicted class at the features $\predvar$.
 
