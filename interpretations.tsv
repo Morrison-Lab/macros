@@ -220,7 +220,7 @@ name	interpretation
 \modresid	modified residual (alias for \modresidual)
 \ModResidual	modified residual ε̂* (alias for \modresidual)
 \ModResid	modified residual (alias)
-\devof	deviation of the first argument from the reference value in the second (prints the first minus the second inside parentheses; see notation-choices for compound references)
+\devof	discrepancy of the first argument from the reference value in the second, a deviation when that value is a center (prints the first minus the second inside parentheses; see notation-choices for compound references)
 \esterr	estimation error: the error of the estimate in the first argument for the estimand in the second, written with the error symbol \errsym (𝕖) and the estimand as its subscript, 𝕖_estimand(estimate); the estimate minus the estimand, written explicitly with \devof{estimate}{estimand}; deprecated, use \erf of the estimand's symbol with a hat, as in \erf{\est{\theta}} or \erf{\emean}, and state once what that estimate equals, as in \emean = \fitted
 \prederr	prediction error of the prediction \eoutvar, predicted minus observed outcome (prints \prederrf{\eoutvar}); an estimation error whose estimand is the new outcome \Outvar
 \sqprederr	squared prediction error, the square of \prederr (prints \sqf{\prederr})
