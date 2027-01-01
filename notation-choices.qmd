@@ -1213,9 +1213,9 @@ because it already denotes the likelihood $\Lik$.
 Some sources call the $\bic$ the Schwarz information criterion,
 and abbreviate it SIC, SBC, or SBIC [@wikipedia_bayesian_information_criterion].
 
-@james2021islr [p. 303] write the effective degrees of freedom as $\df_{\l}$,
+@james2021islr [p. 303] denote the effective degrees of freedom by $\df_{\l}$,
 with the penalty parameter as a subscript.
-@wood2017generalized [p. 84] uses the letter $\tau$.
+@wood2017generalized [p. 84] denotes them by $\tau$.
 We use a different name from the ordinary degrees of freedom $\df$,
 because the effective degrees of freedom need not be a whole number.
 The macro is not called `\edf`,
